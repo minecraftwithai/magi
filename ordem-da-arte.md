@@ -13,6 +13,31 @@ O que desenhar, e em que ordem. Segue a "Ordem para dar vida" do [magi.md](magi.
 
 `[x]` já tem desenho pronto, só falta você confirmar se vale para o mod.
 
+## As telas do mod
+
+Todas usam a mesma família de peças: painel, aba, botão, espaço de item, nó, barra e moldura de ícone. As peças nascem na leva 0 e as telas são montadas com elas, cada uma na leva em que passa a ser usada.
+
+| Tela | Onde aparece | Leva |
+|---|---|---|
+| Árvore, com uma aba por maestria e o texto do nó | Altar | 0 (estilo) e 2 (completa) |
+| Barra da varinha: oito espaços, mana, custo e espera | Sobre o jogo | 2 |
+| Ordem das três maestrias | Ao beber o suco, e no altar para trocar | 2 |
+| Montar a varinha e lapidar cristal * | Altar | 2 |
+| Livros: plantas, criaturas, poções e magias | Na mão | 3 |
+| Pilha de goles guardados | Sobre o jogo | 4 |
+| Envio do correio * | Correio | 5 |
+| Mesa de coleta, com as cargas de cada espécie | Mesa de coleta | 6 |
+| Escolha de forma, com a essência que resta * | Sobre o jogo | 6 |
+| Aceite do rosto de outro jogador | Altar | 6 |
+| Escolha do encantamento * | Ao usar a poção | 6 |
+| Barras de fôlego e de calor | Sobre o jogo | 6 |
+| Espera do clique dos mantos * | Sobre o jogo | 7 |
+| Destino do teletransporte * | Ao lançar a magia | 8 |
+
+`*` o `magi.md` descreve a ação, mas não diz que há uma tela. É proposta.
+
+O caldeirão não tem tela: tudo acontece no mundo. As trocas com elfo, centauro e sereia podem usar a tela de troca do próprio Minecraft.
+
 ## Leva 0: o estilo
 
 Uma peça de cada tipo. Daqui saem as cores e o jeito do mod inteiro, então é a leva para mudar de ideia à vontade.
@@ -21,7 +46,7 @@ Uma peça de cada tipo. Daqui saem as cores e o jeito do mod inteiro, então é 
 - [ ] Altar dos bruxos, rachado e consertado (`witch_altar`)
 - [ ] Rosa-de-bruxa (`witch_rose`)
 - [ ] Coelho-lunar (`moon_rabbit`)
-- [ ] Peças da tela da árvore: painel, aba e nó nos quatro estados (`skill_tree`)
+- [ ] Peças da tela da árvore: painel, aba, botão, barra e nó nos quatro estados (`skill_tree`)
 - [ ] Brilho verde da varinha, a primeira partícula (`grove_aura`)
 
 ## Leva 1: virar bruxo
@@ -38,7 +63,7 @@ Do primeiro item até beber o suco.
 - **Mob:** golem, dormindo e acordado (`tower_golem`)
 - **Blocos:** pedestal com e sem a pedra (`tower_pedestal`), pedra reforçada (`reinforced_stone`)
 - **Itens:** pedra preciosa (`precious_stone`), lasca de pedra preciosa (`precious_shard`), token de golem (`golem_token`), lasca de núcleo (`core_shard`), núcleo de golem (`golem_core`)
-- **Telas:** barra da varinha com oito espaços e mana, árvore com três abas, escolha da ordem das maestrias
+- **Telas:** barra da varinha com oito espaços e mana, árvore com três abas, escolha da ordem das maestrias, montar a varinha e lapidar
 - **Ícones:** Levantar itens, Repulsão, Fumaça, e os símbolos das três maestrias
 
 ## Leva 3: o bosque vivo
@@ -67,6 +92,7 @@ Do primeiro item até beber o suco.
 - **Itens:** concha, frasco de concha, escama de sereia, lágrima de mar, pena rosa, barbatana elétrica, rede, arpão, balde do cavalo-marinho
 - [x] Escama de lago, dente de monstro, tinta de monstro
 - **Blocos:** coral do santuário, altar de coral, correio
+- **Telas:** envio do correio
 
 ## Leva 6: transmutação e criaturas
 
@@ -77,6 +103,7 @@ Do primeiro item até beber o suco.
 - **Plantas do Nether:** brasa-de-alma, fungo-ácido
 - **Blocos e itens de ofício:** mesa de coleta, carga engarrafada, capa de invisibilidade, armadura de couro raro
 - **Poções:** Inversão, Domesticação, Asas, Sorte, Azar, Transmutação, Encantamento, Gigante
+- **Telas:** mesa de coleta, escolha de forma, aceite do rosto, escolha do encantamento, barras de fôlego e de calor
 - **Formas do jogador:** elfo, cobra, golem, lobisomem, fada, peixe
 
 ## Leva 7: dragões e grandes guardiãs
@@ -88,6 +115,7 @@ Do primeiro item até beber o suco.
 - **Armaduras:** quatro de dragão, seis de cristal de veio, manto da salamandra-mãe, manto da mãe das marés
 - **Blocos e plantas:** pedra da oferta, ovos do ninho, erva-do-trovão
 - **Itens:** varinha de coração de dragão, vassoura
+- **Telas:** espera do clique dos mantos
 - **Formas do jogador:** dragão
 
 ## Leva 8: trevas e o Véu
@@ -104,4 +132,5 @@ Do primeiro item até beber o suco.
 - **Ferramentas de espectro:** madeira, pedra, ferro, diamante e netherite
 - **Poções:** Mira, Bomba, Duplicação, sinistra
 - **Ícones e efeitos:** Proteção, Encantar, Sangue, Morte, Trovão, Explosão, Teletransporte, Invocação, Possuir, Voo de fumaça, Gerar ovos, Mudança de tempo, e os aprimoramentos (Aprimorar Fogo, Aprimorar Água, Aprimorar Trovão, Aprimorar Gelo, Blocos permanentes, Munição de mana, Morte maior)
+- **Telas:** destino do teletransporte
 - **Formas do jogador:** morto-vivo, fantasma, vazio
