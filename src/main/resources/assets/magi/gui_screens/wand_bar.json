@@ -1,0 +1,327 @@
+{
+  "format": 1,
+  "window": [
+    427,
+    240
+  ],
+  "elements": [
+    {
+      "id": "powers",
+      "type": "group",
+      "anchor": "right",
+      "at": [
+        -2,
+        24
+      ],
+      "x": 401,
+      "y": 62,
+      "width": 24,
+      "height": 164
+    },
+    {
+      "id": "power_1",
+      "type": "piece",
+      "parent": "powers",
+      "anchor": "top_left",
+      "at": [
+        1,
+        1
+      ],
+      "x": 402,
+      "y": 63,
+      "width": 22,
+      "height": 22,
+      "piece": "magi_gui/slot",
+      "state": "normal"
+    },
+    {
+      "id": "power_1_icon",
+      "type": "piece",
+      "parent": "power_1",
+      "anchor": "center",
+      "at": [
+        0,
+        0
+      ],
+      "x": 405,
+      "y": 66,
+      "width": 16,
+      "height": 16,
+      "piece": "magic_icons/levitate",
+      "state": "normal"
+    },
+    {
+      "id": "power_2",
+      "type": "piece",
+      "parent": "powers",
+      "anchor": "top_left",
+      "at": [
+        1,
+        21
+      ],
+      "x": 402,
+      "y": 83,
+      "width": 22,
+      "height": 22,
+      "piece": "magi_gui/slot",
+      "state": "normal"
+    },
+    {
+      "id": "power_2_icon",
+      "type": "piece",
+      "parent": "power_2",
+      "anchor": "center",
+      "at": [
+        0,
+        0
+      ],
+      "x": 405,
+      "y": 86,
+      "width": 16,
+      "height": 16,
+      "piece": "magic_icons/repulse",
+      "state": "normal"
+    },
+    {
+      "id": "power_2_cooldown",
+      "type": "bar",
+      "parent": "power_2",
+      "anchor": "center",
+      "at": [
+        0,
+        0
+      ],
+      "x": 405,
+      "y": 86,
+      "width": 16,
+      "height": 16,
+      "piece": "magi_gui/cooldown",
+      "state": "normal",
+      "value": 0.5
+    },
+    {
+      "id": "power_3",
+      "type": "piece",
+      "parent": "powers",
+      "anchor": "top_left",
+      "at": [
+        1,
+        41
+      ],
+      "x": 402,
+      "y": 103,
+      "width": 22,
+      "height": 22,
+      "piece": "magi_gui/slot",
+      "state": "normal"
+    },
+    {
+      "id": "power_3_icon",
+      "type": "piece",
+      "parent": "power_3",
+      "anchor": "center",
+      "at": [
+        0,
+        0
+      ],
+      "x": 405,
+      "y": 106,
+      "width": 16,
+      "height": 16,
+      "piece": "magic_icons/smoke",
+      "state": "normal"
+    },
+    {
+      "id": "power_4",
+      "type": "piece",
+      "parent": "powers",
+      "anchor": "top_left",
+      "at": [
+        1,
+        61
+      ],
+      "x": 402,
+      "y": 123,
+      "width": 22,
+      "height": 22,
+      "piece": "magi_gui/slot",
+      "state": "normal"
+    },
+    {
+      "id": "power_4_icon",
+      "type": "piece",
+      "parent": "power_4",
+      "anchor": "center",
+      "at": [
+        0,
+        0
+      ],
+      "x": 405,
+      "y": 126,
+      "width": 16,
+      "height": 16,
+      "piece": "magic_icons/fire",
+      "state": "normal"
+    },
+    {
+      "id": "power_5",
+      "type": "piece",
+      "parent": "powers",
+      "anchor": "top_left",
+      "at": [
+        1,
+        81
+      ],
+      "x": 402,
+      "y": 143,
+      "width": 22,
+      "height": 22,
+      "piece": "magi_gui/slot",
+      "state": "normal"
+    },
+    {
+      "id": "power_6",
+      "type": "piece",
+      "parent": "powers",
+      "anchor": "top_left",
+      "at": [
+        1,
+        101
+      ],
+      "x": 402,
+      "y": 163,
+      "width": 22,
+      "height": 22,
+      "piece": "magi_gui/slot",
+      "state": "normal"
+    },
+    {
+      "id": "power_7",
+      "type": "piece",
+      "parent": "powers",
+      "anchor": "top_left",
+      "at": [
+        1,
+        121
+      ],
+      "x": 402,
+      "y": 183,
+      "width": 22,
+      "height": 22,
+      "piece": "magi_gui/slot",
+      "state": "normal"
+    },
+    {
+      "id": "power_8",
+      "type": "piece",
+      "parent": "powers",
+      "anchor": "top_left",
+      "at": [
+        1,
+        141
+      ],
+      "x": 402,
+      "y": 203,
+      "width": 22,
+      "height": 22,
+      "piece": "magi_gui/slot",
+      "state": "normal"
+    },
+    {
+      "id": "selector",
+      "type": "piece",
+      "parent": "powers",
+      "anchor": "top_left",
+      "at": [
+        0,
+        60
+      ],
+      "x": 401,
+      "y": 122,
+      "width": 24,
+      "height": 24,
+      "piece": "magi_gui/selector",
+      "state": "normal"
+    },
+    {
+      "id": "mana_bar",
+      "type": "bar",
+      "anchor": "right",
+      "at": [
+        -29,
+        24
+      ],
+      "x": 389,
+      "y": 63,
+      "width": 9,
+      "height": 162,
+      "piece": "magi_gui/mana_bar",
+      "state": "normal",
+      "value": 0.72
+    },
+    {
+      "id": "mana_plate",
+      "type": "piece",
+      "anchor": "right",
+      "at": [
+        -24,
+        113
+      ],
+      "x": 385,
+      "y": 226,
+      "width": 18,
+      "height": 13,
+      "piece": "magi_gui/plate",
+      "state": "normal"
+    },
+    {
+      "id": "mana_text",
+      "type": "text",
+      "parent": "mana_plate",
+      "anchor": "center",
+      "at": [
+        0,
+        0
+      ],
+      "x": 388,
+      "y": 228,
+      "width": 12,
+      "height": 8,
+      "text": "65",
+      "color": "#8fe6ff",
+      "shadow": true
+    },
+    {
+      "id": "power_plate",
+      "type": "piece",
+      "anchor": "right",
+      "at": [
+        -42,
+        14
+      ],
+      "x": 354,
+      "y": 127,
+      "width": 31,
+      "height": 13,
+      "piece": "magi_gui/plate",
+      "state": "normal"
+    },
+    {
+      "id": "power_name",
+      "type": "text",
+      "parent": "power_plate",
+      "anchor": "center",
+      "at": [
+        0,
+        0
+      ],
+      "x": 357,
+      "y": 129,
+      "width": 24,
+      "height": 8,
+      "text": "Fogo",
+      "color": "#ffdf7e",
+      "shadow": true
+    }
+  ]
+}

@@ -1,0 +1,310 @@
+{
+  "format": 1,
+  "sheet": [
+    256,
+    256
+  ],
+  "pieces": {
+    "window": {
+      "size": [
+        72,
+        72
+      ],
+      "at": {
+        "normal": [
+          0,
+          0
+        ]
+      },
+      "stretch": {
+        "type": "nine_slice",
+        "border": [
+          20,
+          24,
+          20,
+          16
+        ]
+      }
+    },
+    "background": {
+      "size": [
+        32,
+        32
+      ],
+      "at": {
+        "normal": [
+          73,
+          0
+        ]
+      },
+      "stretch": {
+        "type": "tile",
+        "border": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "tab": {
+      "size": [
+        28,
+        32
+      ],
+      "at": {
+        "normal": [
+          106,
+          0
+        ],
+        "selected": [
+          135,
+          0
+        ]
+      }
+    },
+    "node": {
+      "size": [
+        26,
+        26
+      ],
+      "at": {
+        "normal": [
+          164,
+          0
+        ],
+        "open": [
+          191,
+          0
+        ],
+        "learned": [
+          218,
+          0
+        ],
+        "prepared": [
+          0,
+          73
+        ]
+      }
+    },
+    "title": {
+      "size": [
+        30,
+        26
+      ],
+      "at": {
+        "normal": [
+          27,
+          73
+        ],
+        "open": [
+          58,
+          73
+        ],
+        "learned": [
+          89,
+          73
+        ],
+        "prepared": [
+          120,
+          73
+        ]
+      },
+      "stretch": {
+        "type": "nine_slice",
+        "border": [
+          4,
+          4,
+          4,
+          4
+        ]
+      }
+    },
+    "details": {
+      "size": [
+        30,
+        30
+      ],
+      "at": {
+        "normal": [
+          151,
+          73
+        ]
+      },
+      "stretch": {
+        "type": "nine_slice",
+        "border": [
+          4,
+          4,
+          4,
+          4
+        ]
+      }
+    },
+    "button": {
+      "size": [
+        40,
+        20
+      ],
+      "at": {
+        "normal": [
+          182,
+          73
+        ],
+        "hover": [
+          0,
+          104
+        ],
+        "disabled": [
+          41,
+          104
+        ]
+      },
+      "stretch": {
+        "type": "nine_slice",
+        "border": [
+          8,
+          4,
+          8,
+          4
+        ]
+      }
+    },
+    "slot": {
+      "size": [
+        22,
+        22
+      ],
+      "at": {
+        "normal": [
+          82,
+          104
+        ]
+      }
+    },
+    "selector": {
+      "size": [
+        24,
+        24
+      ],
+      "at": {
+        "normal": [
+          105,
+          104
+        ]
+      }
+    },
+    "cooldown": {
+      "size": [
+        16,
+        16
+      ],
+      "at": {
+        "normal": [
+          130,
+          104
+        ],
+        "full": [
+          147,
+          104
+        ]
+      },
+      "fill": "up"
+    },
+    "mana_bar": {
+      "size": [
+        9,
+        26
+      ],
+      "at": {
+        "normal": [
+          164,
+          104
+        ],
+        "full": [
+          174,
+          104
+        ]
+      },
+      "stretch": {
+        "type": "nine_slice",
+        "border": [
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "fill": "up"
+    },
+    "plate": {
+      "size": [
+        12,
+        13
+      ],
+      "at": {
+        "normal": [
+          184,
+          104
+        ]
+      },
+      "stretch": {
+        "type": "nine_slice",
+        "border": [
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    "point": {
+      "size": [
+        9,
+        9
+      ],
+      "at": {
+        "normal": [
+          197,
+          104
+        ]
+      }
+    },
+    "vine_left": {
+      "size": [
+        58,
+        40
+      ],
+      "at": {
+        "normal": [
+          0,
+          131
+        ]
+      }
+    },
+    "vine_right": {
+      "size": [
+        58,
+        40
+      ],
+      "at": {
+        "normal": [
+          59,
+          131
+        ]
+      }
+    },
+    "moss": {
+      "size": [
+        20,
+        8
+      ],
+      "at": {
+        "normal": [
+          118,
+          131
+        ]
+      }
+    }
+  }
+}
