@@ -13,59 +13,10 @@
         0,
         14
       ],
-      "x": 65,
-      "y": 43,
-      "width": 296,
-      "height": 182
-    },
-    {
-      "id": "tab_mastery_magic",
-      "type": "piece",
-      "parent": "root",
-      "anchor": "top_left",
-      "at": [
-        20,
-        -31
-      ],
-      "x": 85,
-      "y": 12,
-      "width": 84,
-      "height": 36,
-      "piece": "magi_gui/tab",
-      "state": "selected"
-    },
-    {
-      "id": "icon_mastery_magic",
-      "type": "piece",
-      "parent": "tab_mastery_magic",
-      "anchor": "top",
-      "at": [
-        0,
-        4
-      ],
-      "x": 119,
-      "y": 16,
-      "width": 16,
-      "height": 16,
-      "piece": "magic_icons/mastery_magic",
-      "state": "normal"
-    },
-    {
-      "id": "label_mastery_magic",
-      "type": "text",
-      "parent": "tab_mastery_magic",
-      "anchor": "top",
-      "at": [
-        0,
-        20
-      ],
-      "x": 114,
-      "y": 32,
-      "width": 26,
-      "height": 8,
-      "text": "Magia",
-      "color": "#f8d262",
-      "shadow": true
+      "x": 81,
+      "y": 50,
+      "width": 264,
+      "height": 168
     },
     {
       "id": "tab_mastery_potions",
@@ -73,13 +24,13 @@
       "parent": "root",
       "anchor": "top_left",
       "at": [
-        106,
-        -31
+        32,
+        -28
       ],
-      "x": 171,
-      "y": 12,
-      "width": 84,
-      "height": 36,
+      "x": 113,
+      "y": 22,
+      "width": 28,
+      "height": 32,
       "piece": "magi_gui/tab",
       "state": "normal"
     },
@@ -87,34 +38,17 @@
       "id": "icon_mastery_potions",
       "type": "piece",
       "parent": "tab_mastery_potions",
-      "anchor": "top",
+      "anchor": "center",
       "at": [
         0,
-        4
+        1
       ],
-      "x": 205,
-      "y": 16,
+      "x": 119,
+      "y": 31,
       "width": 16,
       "height": 16,
       "piece": "magic_icons/mastery_potions",
       "state": "normal"
-    },
-    {
-      "id": "label_mastery_potions",
-      "type": "text",
-      "parent": "tab_mastery_potions",
-      "anchor": "top",
-      "at": [
-        0,
-        20
-      ],
-      "x": 195,
-      "y": 32,
-      "width": 36,
-      "height": 8,
-      "text": "Poções",
-      "color": "#e9d3b0",
-      "shadow": true
     },
     {
       "id": "tab_mastery_transmutation",
@@ -122,13 +56,13 @@
       "parent": "root",
       "anchor": "top_left",
       "at": [
-        192,
-        -31
+        64,
+        -28
       ],
-      "x": 257,
-      "y": 12,
-      "width": 84,
-      "height": 36,
+      "x": 145,
+      "y": 22,
+      "width": 28,
+      "height": 32,
       "piece": "magi_gui/tab",
       "state": "normal"
     },
@@ -136,366 +70,245 @@
       "id": "icon_mastery_transmutation",
       "type": "piece",
       "parent": "tab_mastery_transmutation",
-      "anchor": "top",
+      "anchor": "center",
       "at": [
         0,
-        4
+        1
       ],
-      "x": 291,
-      "y": 16,
+      "x": 151,
+      "y": 31,
       "width": 16,
       "height": 16,
       "piece": "magic_icons/mastery_transmutation",
       "state": "normal"
     },
     {
-      "id": "label_mastery_transmutation",
-      "type": "text",
-      "parent": "tab_mastery_transmutation",
-      "anchor": "top",
-      "at": [
-        0,
-        20
-      ],
-      "x": 264,
-      "y": 32,
-      "width": 70,
-      "height": 8,
-      "text": "Transmutação",
-      "color": "#e9d3b0",
-      "shadow": true
-    },
-    {
-      "id": "panel",
+      "id": "background",
       "type": "piece",
       "parent": "root",
       "anchor": "top_left",
       "at": [
-        0,
-        0
+        8,
+        17
       ],
-      "x": 65,
-      "y": 43,
-      "width": 296,
-      "height": 182,
-      "piece": "magi_gui/panel",
+      "x": 89,
+      "y": 67,
+      "width": 248,
+      "height": 143,
+      "piece": "magi_gui/background",
       "state": "normal"
     },
     {
-      "id": "vine_left",
-      "type": "piece",
-      "parent": "panel",
-      "anchor": "top_left",
-      "at": [
-        -5,
-        42
-      ],
-      "x": 60,
-      "y": 85,
-      "width": 16,
-      "height": 122,
-      "piece": "magi_gui/vine_left",
-      "state": "normal"
-    },
-    {
-      "id": "vine_right",
-      "type": "piece",
-      "parent": "panel",
-      "anchor": "top_right",
-      "at": [
-        5,
-        42
-      ],
-      "x": 350,
-      "y": 85,
-      "width": 16,
-      "height": 122,
-      "piece": "magi_gui/vine_right",
-      "state": "normal"
-    },
-    {
-      "id": "vine_bottom_left",
-      "type": "piece",
-      "parent": "panel",
-      "anchor": "bottom_left",
-      "at": [
-        4,
-        5
-      ],
-      "x": 69,
-      "y": 204,
-      "width": 56,
-      "height": 26,
-      "piece": "magi_gui/vine_bottom_left",
-      "state": "normal"
-    },
-    {
-      "id": "vine_bottom_right",
-      "type": "piece",
-      "parent": "panel",
-      "anchor": "bottom_right",
-      "at": [
-        -4,
-        5
-      ],
-      "x": 301,
-      "y": 204,
-      "width": 56,
-      "height": 26,
-      "piece": "magi_gui/vine_bottom_right",
-      "state": "normal"
-    },
-    {
-      "id": "roots",
-      "type": "piece",
-      "parent": "panel",
-      "anchor": "top_left",
-      "at": [
-        -3,
-        7
-      ],
-      "x": 62,
-      "y": 50,
-      "width": 74,
-      "height": 40,
-      "piece": "magi_gui/roots",
-      "state": "normal"
-    },
-    {
-      "id": "moss_1",
-      "type": "piece",
-      "parent": "panel",
-      "anchor": "top_left",
-      "at": [
-        86,
-        1
-      ],
-      "x": 151,
-      "y": 44,
-      "width": 20,
-      "height": 8,
-      "piece": "magi_gui/moss",
-      "state": "normal"
-    },
-    {
-      "id": "moss_2",
-      "type": "piece",
-      "parent": "panel",
-      "anchor": "top_left",
-      "at": [
-        216,
-        1
-      ],
-      "x": 281,
-      "y": 44,
-      "width": 20,
-      "height": 8,
-      "piece": "magi_gui/moss",
-      "state": "normal"
-    },
-    {
-      "id": "moss_3",
-      "type": "piece",
-      "parent": "panel",
-      "anchor": "bottom_left",
-      "at": [
-        74,
-        0
-      ],
-      "x": 139,
-      "y": 217,
-      "width": 20,
-      "height": 8,
-      "piece": "magi_gui/moss",
-      "state": "normal"
-    },
-    {
-      "id": "moss_4",
-      "type": "piece",
-      "parent": "panel",
-      "anchor": "bottom_right",
-      "at": [
-        -84,
-        0
-      ],
-      "x": 257,
-      "y": 217,
-      "width": 20,
-      "height": 8,
-      "piece": "magi_gui/moss",
-      "state": "normal"
-    },
-    {
-      "id": "title",
-      "type": "text",
-      "parent": "panel",
-      "anchor": "top",
-      "at": [
-        0,
-        10
-      ],
-      "x": 200,
-      "y": 53,
-      "width": 26,
-      "height": 8,
-      "text": "Magia",
-      "color": "#f8d262",
-      "shadow": true
-    },
-    {
-      "id": "level",
-      "type": "text",
-      "parent": "panel",
-      "anchor": "top_right",
-      "at": [
-        -78,
-        10
-      ],
-      "x": 249,
-      "y": 53,
-      "width": 34,
-      "height": 8,
-      "text": "Nível 6",
-      "color": "#e9d3b0",
-      "shadow": true
-    },
-    {
-      "id": "node_points",
-      "type": "text",
-      "parent": "panel",
-      "anchor": "top_right",
-      "at": [
-        -25,
-        10
-      ],
-      "x": 290,
-      "y": 53,
-      "width": 46,
-      "height": 8,
-      "text": "Pontos: 2",
-      "color": "#e9d3b0",
-      "shadow": true
-    },
-    {
-      "id": "point",
-      "type": "piece",
-      "parent": "panel",
-      "anchor": "top_right",
-      "at": [
-        -13,
-        9
-      ],
-      "x": 339,
-      "y": 52,
-      "width": 9,
-      "height": 9,
-      "piece": "magi_gui/point",
-      "state": "normal"
-    },
-    {
-      "id": "line_levitate_repulse",
+      "id": "edge_levitate_repulse",
       "type": "line",
-      "parent": "panel",
-      "x": 130,
-      "y": 85,
-      "width": 22,
-      "height": 38,
-      "color": "#f0cd74",
+      "parent": "root",
+      "x": 128,
+      "y": 137,
+      "width": 29,
+      "height": 35,
+      "color": "#170d08",
       "link": [
         "node_levitate",
         "node_repulse"
       ],
       "points": [
         [
-          151,
-          86
+          129,
+          138
         ],
         [
-          141,
-          86
+          142,
+          138
         ],
         [
-          141,
-          122
+          142,
+          170
         ],
         [
-          131,
-          122
+          155,
+          170
         ]
       ],
-      "thickness": 2
+      "thickness": 3
     },
     {
-      "id": "line_levitate_smoke",
+      "id": "edge_levitate_smoke",
       "type": "line",
-      "parent": "panel",
-      "x": 164,
-      "y": 99,
-      "width": 2,
-      "height": 10,
-      "color": "#f0cd74",
+      "parent": "root",
+      "x": 128,
+      "y": 121,
+      "width": 29,
+      "height": 19,
+      "color": "#170d08",
       "link": [
         "node_levitate",
         "node_smoke"
       ],
       "points": [
         [
-          165,
-          100
+          129,
+          138
         ],
         [
-          165,
-          108
+          142,
+          138
+        ],
+        [
+          142,
+          122
+        ],
+        [
+          155,
+          122
         ]
       ],
-      "thickness": 2
+      "thickness": 3
     },
     {
-      "id": "line_levitate_fire",
+      "id": "edge_levitate_fire",
       "type": "line",
-      "parent": "panel",
-      "x": 178,
-      "y": 85,
-      "width": 22,
-      "height": 38,
-      "color": "#f0cd74",
+      "parent": "root",
+      "x": 128,
+      "y": 89,
+      "width": 29,
+      "height": 51,
+      "color": "#170d08",
       "link": [
         "node_levitate",
         "node_fire"
       ],
       "points": [
         [
-          179,
-          86
+          129,
+          138
         ],
         [
-          189,
-          86
+          142,
+          138
         ],
         [
-          189,
+          142,
+          90
+        ],
+        [
+          155,
+          90
+        ]
+      ],
+      "thickness": 3
+    },
+    {
+      "id": "line_levitate_repulse",
+      "type": "line",
+      "parent": "root",
+      "x": 129,
+      "y": 138,
+      "width": 27,
+      "height": 33,
+      "color": "#a5e06a",
+      "link": [
+        "node_levitate",
+        "node_repulse"
+      ],
+      "points": [
+        [
+          129,
+          138
+        ],
+        [
+          142,
+          138
+        ],
+        [
+          142,
+          170
+        ],
+        [
+          155,
+          170
+        ]
+      ],
+      "thickness": 1
+    },
+    {
+      "id": "line_levitate_smoke",
+      "type": "line",
+      "parent": "root",
+      "x": 129,
+      "y": 122,
+      "width": 27,
+      "height": 17,
+      "color": "#a5e06a",
+      "link": [
+        "node_levitate",
+        "node_smoke"
+      ],
+      "points": [
+        [
+          129,
+          138
+        ],
+        [
+          142,
+          138
+        ],
+        [
+          142,
           122
         ],
         [
-          199,
+          155,
           122
         ]
       ],
-      "thickness": 2
+      "thickness": 1
+    },
+    {
+      "id": "line_levitate_fire",
+      "type": "line",
+      "parent": "root",
+      "x": 129,
+      "y": 90,
+      "width": 27,
+      "height": 49,
+      "color": "#a5e06a",
+      "link": [
+        "node_levitate",
+        "node_fire"
+      ],
+      "points": [
+        [
+          129,
+          138
+        ],
+        [
+          142,
+          138
+        ],
+        [
+          142,
+          90
+        ],
+        [
+          155,
+          90
+        ]
+      ],
+      "thickness": 1
     },
     {
       "id": "node_levitate",
       "type": "piece",
-      "parent": "panel",
+      "parent": "root",
       "anchor": "top_left",
       "at": [
-        86,
-        29
+        22,
+        75
       ],
-      "x": 151,
-      "y": 72,
-      "width": 28,
-      "height": 28,
+      "x": 103,
+      "y": 125,
+      "width": 26,
+      "height": 26,
       "piece": "magi_gui/node",
       "state": "prepared"
     },
@@ -508,189 +321,26 @@
         0,
         0
       ],
-      "x": 157,
-      "y": 78,
+      "x": 108,
+      "y": 130,
       "width": 16,
       "height": 16,
       "piece": "magic_icons/levitate",
       "state": "normal"
     },
     {
-      "id": "line_repulse_water",
-      "type": "line",
-      "parent": "panel",
-      "x": 92,
-      "y": 135,
-      "width": 26,
-      "height": 10,
-      "color": "#c3cad8",
-      "link": [
-        "node_repulse",
-        "node_water"
-      ],
-      "points": [
-        [
-          117,
-          136
-        ],
-        [
-          117,
-          140
-        ],
-        [
-          93,
-          140
-        ],
-        [
-          93,
-          144
-        ]
-      ],
-      "thickness": 2
-    },
-    {
-      "id": "line_repulse_breathing",
-      "type": "line",
-      "parent": "panel",
-      "x": 116,
-      "y": 135,
-      "width": 26,
-      "height": 10,
-      "color": "#c3cad8",
-      "link": [
-        "node_repulse",
-        "node_breathing"
-      ],
-      "points": [
-        [
-          117,
-          136
-        ],
-        [
-          117,
-          140
-        ],
-        [
-          141,
-          140
-        ],
-        [
-          141,
-          144
-        ]
-      ],
-      "thickness": 2
-    },
-    {
-      "id": "node_repulse",
-      "type": "piece",
-      "parent": "panel",
-      "anchor": "top_left",
-      "at": [
-        38,
-        65
-      ],
-      "x": 103,
-      "y": 108,
-      "width": 28,
-      "height": 28,
-      "piece": "magi_gui/node",
-      "state": "prepared"
-    },
-    {
-      "id": "icon_repulse",
-      "type": "piece",
-      "parent": "node_repulse",
-      "anchor": "center",
-      "at": [
-        0,
-        0
-      ],
-      "x": 109,
-      "y": 114,
-      "width": 16,
-      "height": 16,
-      "piece": "magic_icons/repulse",
-      "state": "normal"
-    },
-    {
-      "id": "line_smoke_shrink",
-      "type": "line",
-      "parent": "panel",
-      "x": 164,
-      "y": 135,
-      "width": 26,
-      "height": 10,
-      "color": "#f0cd74",
-      "link": [
-        "node_smoke",
-        "node_shrink"
-      ],
-      "points": [
-        [
-          165,
-          136
-        ],
-        [
-          165,
-          140
-        ],
-        [
-          189,
-          140
-        ],
-        [
-          189,
-          144
-        ]
-      ],
-      "thickness": 2
-    },
-    {
-      "id": "node_smoke",
-      "type": "piece",
-      "parent": "panel",
-      "anchor": "top_left",
-      "at": [
-        86,
-        65
-      ],
-      "x": 151,
-      "y": 108,
-      "width": 28,
-      "height": 28,
-      "piece": "magi_gui/node",
-      "state": "prepared"
-    },
-    {
-      "id": "icon_smoke",
-      "type": "piece",
-      "parent": "node_smoke",
-      "anchor": "center",
-      "at": [
-        0,
-        0
-      ],
-      "x": 157,
-      "y": 114,
-      "width": 16,
-      "height": 16,
-      "piece": "magic_icons/smoke",
-      "state": "normal"
-    },
-    {
       "id": "node_fire",
       "type": "piece",
-      "parent": "panel",
+      "parent": "root",
       "anchor": "top_left",
       "at": [
-        134,
-        65
+        74,
+        27
       ],
-      "x": 199,
-      "y": 108,
-      "width": 28,
-      "height": 28,
+      "x": 155,
+      "y": 77,
+      "width": 26,
+      "height": 26,
       "piece": "magi_gui/node",
       "state": "prepared"
     },
@@ -703,165 +353,322 @@
         0,
         0
       ],
-      "x": 205,
-      "y": 114,
+      "x": 160,
+      "y": 82,
       "width": 16,
       "height": 16,
       "piece": "magic_icons/fire",
       "state": "normal"
     },
     {
-      "id": "line_water_ice",
+      "id": "edge_smoke_shrink",
       "type": "line",
-      "parent": "panel",
-      "x": 92,
-      "y": 171,
-      "width": 2,
-      "height": 10,
-      "color": "#6b5a50",
+      "parent": "root",
+      "x": 180,
+      "y": 121,
+      "width": 29,
+      "height": 3,
+      "color": "#170d08",
       "link": [
-        "node_water",
-        "node_ice"
+        "node_smoke",
+        "node_shrink"
       ],
       "points": [
         [
-          93,
-          172
+          181,
+          122
         ],
         [
-          93,
-          180
+          207,
+          122
         ]
       ],
-      "thickness": 2
+      "thickness": 3
     },
     {
-      "id": "node_water",
+      "id": "line_smoke_shrink",
+      "type": "line",
+      "parent": "root",
+      "x": 181,
+      "y": 122,
+      "width": 27,
+      "height": 1,
+      "color": "#ffd45e",
+      "link": [
+        "node_smoke",
+        "node_shrink"
+      ],
+      "points": [
+        [
+          181,
+          122
+        ],
+        [
+          207,
+          122
+        ]
+      ],
+      "thickness": 1
+    },
+    {
+      "id": "node_smoke",
       "type": "piece",
-      "parent": "panel",
+      "parent": "root",
       "anchor": "top_left",
       "at": [
-        14,
-        101
+        74,
+        59
       ],
-      "x": 79,
-      "y": 144,
-      "width": 28,
-      "height": 28,
+      "x": 155,
+      "y": 109,
+      "width": 26,
+      "height": 26,
       "piece": "magi_gui/node",
-      "state": "learned"
+      "state": "prepared"
     },
     {
-      "id": "icon_water",
+      "id": "icon_smoke",
       "type": "piece",
-      "parent": "node_water",
+      "parent": "node_smoke",
       "anchor": "center",
       "at": [
         0,
         0
       ],
-      "x": 85,
-      "y": 150,
+      "x": 160,
+      "y": 114,
       "width": 16,
       "height": 16,
-      "piece": "magic_icons/water",
+      "piece": "magic_icons/smoke",
       "state": "normal"
     },
     {
-      "id": "line_breathing_wind_cloud",
+      "id": "edge_repulse_water",
       "type": "line",
-      "parent": "panel",
-      "x": 140,
-      "y": 171,
-      "width": 2,
-      "height": 10,
-      "color": "#6b5a50",
+      "parent": "root",
+      "x": 180,
+      "y": 153,
+      "width": 29,
+      "height": 19,
+      "color": "#170d08",
       "link": [
-        "node_breathing",
-        "node_wind_cloud"
+        "node_repulse",
+        "node_water"
       ],
       "points": [
         [
-          141,
-          172
+          181,
+          170
         ],
         [
-          141,
-          180
+          194,
+          170
+        ],
+        [
+          194,
+          154
+        ],
+        [
+          207,
+          154
         ]
       ],
-      "thickness": 2
+      "thickness": 3
     },
     {
-      "id": "node_breathing",
+      "id": "edge_repulse_breathing",
+      "type": "line",
+      "parent": "root",
+      "x": 180,
+      "y": 169,
+      "width": 29,
+      "height": 19,
+      "color": "#170d08",
+      "link": [
+        "node_repulse",
+        "node_breathing"
+      ],
+      "points": [
+        [
+          181,
+          170
+        ],
+        [
+          194,
+          170
+        ],
+        [
+          194,
+          186
+        ],
+        [
+          207,
+          186
+        ]
+      ],
+      "thickness": 3
+    },
+    {
+      "id": "line_repulse_water",
+      "type": "line",
+      "parent": "root",
+      "x": 181,
+      "y": 154,
+      "width": 27,
+      "height": 17,
+      "color": "#ffffff",
+      "link": [
+        "node_repulse",
+        "node_water"
+      ],
+      "points": [
+        [
+          181,
+          170
+        ],
+        [
+          194,
+          170
+        ],
+        [
+          194,
+          154
+        ],
+        [
+          207,
+          154
+        ]
+      ],
+      "thickness": 1
+    },
+    {
+      "id": "line_repulse_breathing",
+      "type": "line",
+      "parent": "root",
+      "x": 181,
+      "y": 170,
+      "width": 27,
+      "height": 17,
+      "color": "#ffffff",
+      "link": [
+        "node_repulse",
+        "node_breathing"
+      ],
+      "points": [
+        [
+          181,
+          170
+        ],
+        [
+          194,
+          170
+        ],
+        [
+          194,
+          186
+        ],
+        [
+          207,
+          186
+        ]
+      ],
+      "thickness": 1
+    },
+    {
+      "id": "node_repulse",
       "type": "piece",
-      "parent": "panel",
+      "parent": "root",
       "anchor": "top_left",
       "at": [
-        62,
-        101
+        74,
+        107
       ],
-      "x": 127,
-      "y": 144,
-      "width": 28,
-      "height": 28,
+      "x": 155,
+      "y": 157,
+      "width": 26,
+      "height": 26,
       "piece": "magi_gui/node",
-      "state": "learned"
+      "state": "prepared"
     },
     {
-      "id": "icon_breathing",
+      "id": "icon_repulse",
       "type": "piece",
-      "parent": "node_breathing",
+      "parent": "node_repulse",
       "anchor": "center",
       "at": [
         0,
         0
       ],
-      "x": 133,
-      "y": 150,
+      "x": 160,
+      "y": 162,
       "width": 16,
       "height": 16,
-      "piece": "magic_icons/breathing",
+      "piece": "magic_icons/repulse",
       "state": "normal"
     },
     {
-      "id": "line_shrink_sonic",
+      "id": "edge_shrink_sonic",
       "type": "line",
-      "parent": "panel",
-      "x": 188,
-      "y": 171,
-      "width": 2,
-      "height": 10,
-      "color": "#6b5a50",
+      "parent": "root",
+      "x": 232,
+      "y": 121,
+      "width": 29,
+      "height": 3,
+      "color": "#170d08",
       "link": [
         "node_shrink",
         "node_sonic"
       ],
       "points": [
         [
-          189,
-          172
+          233,
+          122
         ],
         [
-          189,
-          180
+          259,
+          122
         ]
       ],
-      "thickness": 2
+      "thickness": 3
+    },
+    {
+      "id": "line_shrink_sonic",
+      "type": "line",
+      "parent": "root",
+      "x": 233,
+      "y": 122,
+      "width": 27,
+      "height": 1,
+      "color": "#85868e",
+      "link": [
+        "node_shrink",
+        "node_sonic"
+      ],
+      "points": [
+        [
+          233,
+          122
+        ],
+        [
+          259,
+          122
+        ]
+      ],
+      "thickness": 1
     },
     {
       "id": "node_shrink",
       "type": "piece",
-      "parent": "panel",
+      "parent": "root",
       "anchor": "top_left",
       "at": [
-        110,
-        101
+        126,
+        59
       ],
-      "x": 175,
-      "y": 144,
-      "width": 28,
-      "height": 28,
+      "x": 207,
+      "y": 109,
+      "width": 26,
+      "height": 26,
       "piece": "magi_gui/node",
       "state": "open"
     },
@@ -874,90 +681,190 @@
         0,
         0
       ],
-      "x": 181,
-      "y": 150,
+      "x": 212,
+      "y": 114,
       "width": 16,
       "height": 16,
       "piece": "magic_icons/shrink",
       "state": "normal"
     },
     {
-      "id": "node_ice",
-      "type": "piece",
-      "parent": "panel",
-      "anchor": "top_left",
-      "at": [
-        14,
-        137
+      "id": "edge_water_ice",
+      "type": "line",
+      "parent": "root",
+      "x": 232,
+      "y": 153,
+      "width": 29,
+      "height": 3,
+      "color": "#170d08",
+      "link": [
+        "node_water",
+        "node_ice"
       ],
-      "x": 79,
-      "y": 180,
-      "width": 28,
-      "height": 28,
-      "piece": "magi_gui/node",
-      "state": "normal"
+      "points": [
+        [
+          233,
+          154
+        ],
+        [
+          259,
+          154
+        ]
+      ],
+      "thickness": 3
     },
     {
-      "id": "icon_ice",
+      "id": "line_water_ice",
+      "type": "line",
+      "parent": "root",
+      "x": 233,
+      "y": 154,
+      "width": 27,
+      "height": 1,
+      "color": "#85868e",
+      "link": [
+        "node_water",
+        "node_ice"
+      ],
+      "points": [
+        [
+          233,
+          154
+        ],
+        [
+          259,
+          154
+        ]
+      ],
+      "thickness": 1
+    },
+    {
+      "id": "node_water",
       "type": "piece",
-      "parent": "node_ice",
+      "parent": "root",
+      "anchor": "top_left",
+      "at": [
+        126,
+        91
+      ],
+      "x": 207,
+      "y": 141,
+      "width": 26,
+      "height": 26,
+      "piece": "magi_gui/node",
+      "state": "learned"
+    },
+    {
+      "id": "icon_water",
+      "type": "piece",
+      "parent": "node_water",
       "anchor": "center",
       "at": [
         0,
         0
       ],
-      "x": 85,
-      "y": 186,
+      "x": 212,
+      "y": 146,
       "width": 16,
       "height": 16,
-      "piece": "magic_icons/ice",
+      "piece": "magic_icons/water",
       "state": "normal"
     },
     {
-      "id": "node_wind_cloud",
+      "id": "edge_breathing_wind_cloud",
+      "type": "line",
+      "parent": "root",
+      "x": 232,
+      "y": 185,
+      "width": 29,
+      "height": 3,
+      "color": "#170d08",
+      "link": [
+        "node_breathing",
+        "node_wind_cloud"
+      ],
+      "points": [
+        [
+          233,
+          186
+        ],
+        [
+          259,
+          186
+        ]
+      ],
+      "thickness": 3
+    },
+    {
+      "id": "line_breathing_wind_cloud",
+      "type": "line",
+      "parent": "root",
+      "x": 233,
+      "y": 186,
+      "width": 27,
+      "height": 1,
+      "color": "#85868e",
+      "link": [
+        "node_breathing",
+        "node_wind_cloud"
+      ],
+      "points": [
+        [
+          233,
+          186
+        ],
+        [
+          259,
+          186
+        ]
+      ],
+      "thickness": 1
+    },
+    {
+      "id": "node_breathing",
       "type": "piece",
-      "parent": "panel",
+      "parent": "root",
       "anchor": "top_left",
       "at": [
-        62,
-        137
+        126,
+        123
       ],
-      "x": 127,
-      "y": 180,
-      "width": 28,
-      "height": 28,
+      "x": 207,
+      "y": 173,
+      "width": 26,
+      "height": 26,
       "piece": "magi_gui/node",
-      "state": "normal"
+      "state": "learned"
     },
     {
-      "id": "icon_wind_cloud",
+      "id": "icon_breathing",
       "type": "piece",
-      "parent": "node_wind_cloud",
+      "parent": "node_breathing",
       "anchor": "center",
       "at": [
         0,
         0
       ],
-      "x": 133,
-      "y": 186,
+      "x": 212,
+      "y": 178,
       "width": 16,
       "height": 16,
-      "piece": "magic_icons/wind_cloud",
+      "piece": "magic_icons/breathing",
       "state": "normal"
     },
     {
       "id": "node_sonic",
       "type": "piece",
-      "parent": "panel",
+      "parent": "root",
       "anchor": "top_left",
       "at": [
-        110,
-        137
+        178,
+        59
       ],
-      "x": 175,
-      "y": 180,
-      "width": 28,
-      "height": 28,
+      "x": 259,
+      "y": 109,
+      "width": 26,
+      "height": 26,
       "piece": "magi_gui/node",
       "state": "normal"
     },
@@ -970,244 +877,255 @@
         0,
         0
       ],
-      "x": 181,
-      "y": 186,
+      "x": 264,
+      "y": 114,
       "width": 16,
       "height": 16,
       "piece": "magic_icons/sonic",
       "state": "normal"
     },
     {
-      "id": "details",
+      "id": "node_ice",
       "type": "piece",
-      "parent": "panel",
-      "anchor": "top_right",
+      "parent": "root",
+      "anchor": "top_left",
       "at": [
-        -11,
-        29
+        178,
+        91
       ],
-      "x": 238,
-      "y": 72,
-      "width": 112,
-      "height": 144,
-      "piece": "magi_gui/card",
+      "x": 259,
+      "y": 141,
+      "width": 26,
+      "height": 26,
+      "piece": "magi_gui/node",
       "state": "normal"
     },
     {
-      "id": "detail_icon",
+      "id": "icon_ice",
       "type": "piece",
-      "parent": "details",
-      "anchor": "top_left",
-      "at": [
-        9,
-        3
-      ],
-      "x": 247,
-      "y": 75,
-      "width": 16,
-      "height": 16,
-      "piece": "magic_icons/shrink",
-      "state": "normal"
-    },
-    {
-      "id": "detail_name",
-      "type": "text",
-      "parent": "details",
-      "anchor": "top_left",
-      "at": [
-        28,
-        8
-      ],
-      "x": 266,
-      "y": 80,
-      "width": 45,
-      "height": 8,
-      "text": "Encolher",
-      "color": "#ffffff",
-      "shadow": true
-    },
-    {
-      "id": "detail_level",
-      "type": "text",
-      "parent": "details",
-      "anchor": "top_left",
-      "at": [
-        10,
-        25
-      ],
-      "x": 248,
-      "y": 97,
-      "width": 34,
-      "height": 8,
-      "text": "Nível 6",
-      "color": "#f8d262",
-      "shadow": true
-    },
-    {
-      "id": "detail_points",
-      "type": "text",
-      "parent": "details",
-      "anchor": "top_right",
-      "at": [
-        -10,
-        25
-      ],
-      "x": 296,
-      "y": 97,
-      "width": 44,
-      "height": 8,
-      "text": "2 pontos",
-      "color": "#f8d262",
-      "shadow": true
-    },
-    {
-      "id": "detail_mana",
-      "type": "text",
-      "parent": "details",
-      "anchor": "top_left",
-      "at": [
-        10,
-        35
-      ],
-      "x": 248,
-      "y": 107,
-      "width": 56,
-      "height": 8,
-      "text": "25 de mana",
-      "color": "#8fe6ff",
-      "shadow": true
-    },
-    {
-      "id": "divider_1",
-      "type": "piece",
-      "parent": "details",
-      "anchor": "top_left",
-      "at": [
-        9,
-        45
-      ],
-      "x": 247,
-      "y": 117,
-      "width": 94,
-      "height": 2,
-      "piece": "magi_gui/divider",
-      "state": "normal"
-    },
-    {
-      "id": "detail_text",
-      "type": "text",
-      "parent": "details",
-      "anchor": "top_left",
-      "at": [
-        10,
-        51
-      ],
-      "x": 248,
-      "y": 123,
-      "width": 94,
-      "height": 17,
-      "text": "Metade do tamanho por 30 segundos.",
-      "wrap": 94,
-      "color": "#e9d3b0",
-      "shadow": true
-    },
-    {
-      "id": "divider_2",
-      "type": "piece",
-      "parent": "details",
-      "anchor": "top_left",
-      "at": [
-        9,
-        74
-      ],
-      "x": 247,
-      "y": 146,
-      "width": 94,
-      "height": 2,
-      "piece": "magi_gui/divider",
-      "state": "normal"
-    },
-    {
-      "id": "needs",
-      "type": "text",
-      "parent": "details",
-      "anchor": "top_left",
-      "at": [
-        10,
-        80
-      ],
-      "x": 248,
-      "y": 152,
-      "width": 56,
-      "height": 8,
-      "text": "Precisa de:",
-      "color": "#c4a27a",
-      "shadow": true
-    },
-    {
-      "id": "catalyst",
-      "type": "icon",
-      "parent": "details",
-      "anchor": "top_left",
-      "at": [
-        8,
-        90
-      ],
-      "x": 246,
-      "y": 162,
-      "width": 16,
-      "height": 16,
-      "texture": "fairy_orchid"
-    },
-    {
-      "id": "catalyst_name",
-      "type": "text",
-      "parent": "details",
-      "anchor": "top_left",
-      "at": [
-        26,
-        95
-      ],
-      "x": 264,
-      "y": 167,
-      "width": 74,
-      "height": 8,
-      "text": "Orquídea-fada",
-      "color": "#e9d3b0",
-      "shadow": true
-    },
-    {
-      "id": "learn",
-      "type": "piece",
-      "parent": "details",
-      "anchor": "bottom",
-      "at": [
-        0,
-        -9
-      ],
-      "x": 248,
-      "y": 187,
-      "width": 92,
-      "height": 20,
-      "piece": "magi_gui/button",
-      "state": "normal"
-    },
-    {
-      "id": "learn_text",
-      "type": "text",
-      "parent": "learn",
+      "parent": "node_ice",
       "anchor": "center",
       "at": [
         0,
         0
       ],
-      "x": 270,
-      "y": 193,
-      "width": 48,
+      "x": 264,
+      "y": 146,
+      "width": 16,
+      "height": 16,
+      "piece": "magic_icons/ice",
+      "state": "normal"
+    },
+    {
+      "id": "node_wind_cloud",
+      "type": "piece",
+      "parent": "root",
+      "anchor": "top_left",
+      "at": [
+        178,
+        123
+      ],
+      "x": 259,
+      "y": 173,
+      "width": 26,
+      "height": 26,
+      "piece": "magi_gui/node",
+      "state": "normal"
+    },
+    {
+      "id": "icon_wind_cloud",
+      "type": "piece",
+      "parent": "node_wind_cloud",
+      "anchor": "center",
+      "at": [
+        0,
+        0
+      ],
+      "x": 264,
+      "y": 178,
+      "width": 16,
+      "height": 16,
+      "piece": "magic_icons/wind_cloud",
+      "state": "normal"
+    },
+    {
+      "id": "window",
+      "type": "piece",
+      "parent": "root",
+      "anchor": "top_left",
+      "at": [
+        0,
+        0
+      ],
+      "x": 81,
+      "y": 50,
+      "width": 264,
+      "height": 168,
+      "piece": "magi_gui/window",
+      "state": "normal"
+    },
+    {
+      "id": "moss_1",
+      "type": "piece",
+      "parent": "window",
+      "anchor": "top_left",
+      "at": [
+        120,
+        0
+      ],
+      "x": 201,
+      "y": 50,
+      "width": 20,
       "height": 8,
-      "text": "Aprender",
-      "color": "#ffffff",
+      "piece": "magi_gui/moss",
+      "state": "normal"
+    },
+    {
+      "id": "moss_2",
+      "type": "piece",
+      "parent": "window",
+      "anchor": "bottom_left",
+      "at": [
+        70,
+        1
+      ],
+      "x": 151,
+      "y": 211,
+      "width": 20,
+      "height": 8,
+      "piece": "magi_gui/moss",
+      "state": "normal"
+    },
+    {
+      "id": "vine_left",
+      "type": "piece",
+      "parent": "window",
+      "anchor": "bottom_left",
+      "at": [
+        -4,
+        5
+      ],
+      "x": 77,
+      "y": 183,
+      "width": 58,
+      "height": 40,
+      "piece": "magi_gui/vine_left",
+      "state": "normal"
+    },
+    {
+      "id": "vine_right",
+      "type": "piece",
+      "parent": "window",
+      "anchor": "bottom_right",
+      "at": [
+        4,
+        5
+      ],
+      "x": 291,
+      "y": 183,
+      "width": 58,
+      "height": 40,
+      "piece": "magi_gui/vine_right",
+      "state": "normal"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "parent": "window",
+      "anchor": "top_left",
+      "at": [
+        8,
+        6
+      ],
+      "x": 89,
+      "y": 56,
+      "width": 26,
+      "height": 8,
+      "text": "Magia",
+      "color": "#ffdf7e",
       "shadow": true
+    },
+    {
+      "id": "node_points",
+      "type": "text",
+      "parent": "window",
+      "anchor": "top_right",
+      "at": [
+        -19,
+        6
+      ],
+      "x": 280,
+      "y": 56,
+      "width": 46,
+      "height": 8,
+      "text": "Pontos: 2",
+      "color": "#f0dcbc",
+      "shadow": true
+    },
+    {
+      "id": "point",
+      "type": "piece",
+      "parent": "window",
+      "anchor": "top_right",
+      "at": [
+        -8,
+        5
+      ],
+      "x": 328,
+      "y": 55,
+      "width": 9,
+      "height": 9,
+      "piece": "magi_gui/point",
+      "state": "normal"
+    },
+    {
+      "id": "level",
+      "type": "text",
+      "parent": "window",
+      "anchor": "top_right",
+      "at": [
+        -78,
+        6
+      ],
+      "x": 233,
+      "y": 56,
+      "width": 34,
+      "height": 8,
+      "text": "Nível 6",
+      "color": "#f0dcbc",
+      "shadow": true
+    },
+    {
+      "id": "tab_mastery_magic",
+      "type": "piece",
+      "parent": "root",
+      "anchor": "top_left",
+      "at": [
+        0,
+        -28
+      ],
+      "x": 81,
+      "y": 22,
+      "width": 28,
+      "height": 32,
+      "piece": "magi_gui/tab",
+      "state": "selected"
+    },
+    {
+      "id": "icon_mastery_magic",
+      "type": "piece",
+      "parent": "tab_mastery_magic",
+      "anchor": "center",
+      "at": [
+        0,
+        -1
+      ],
+      "x": 87,
+      "y": 29,
+      "width": 16,
+      "height": 16,
+      "piece": "magic_icons/mastery_magic",
+      "state": "normal"
     }
   ]
 }

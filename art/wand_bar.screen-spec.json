@@ -15,13 +15,13 @@
       "id": "powers",
       "type": "group",
       "at": [
-        -3,
+        -2,
         24
       ],
       "anchor": "right",
       "size": [
-        22,
-        176
+        24,
+        164
       ],
       "piece": null,
       "state": "normal",
@@ -41,13 +41,13 @@
           "id": "power_1",
           "type": "piece",
           "at": [
-            0,
-            0
+            1,
+            1
           ],
           "anchor": "top_left",
           "size": null,
           "piece": "magi_gui/slot",
-          "state": "filled",
+          "state": "normal",
           "texture": null,
           "text": null,
           "color": null,
@@ -90,13 +90,13 @@
           "id": "power_2",
           "type": "piece",
           "at": [
-            0,
-            22
+            1,
+            21
           ],
           "anchor": "top_left",
           "size": null,
           "piece": "magi_gui/slot",
-          "state": "filled",
+          "state": "normal",
           "texture": null,
           "text": null,
           "color": null,
@@ -163,13 +163,13 @@
           "id": "power_3",
           "type": "piece",
           "at": [
-            0,
-            44
+            1,
+            41
           ],
           "anchor": "top_left",
           "size": null,
           "piece": "magi_gui/slot",
-          "state": "filled",
+          "state": "normal",
           "texture": null,
           "text": null,
           "color": null,
@@ -212,13 +212,13 @@
           "id": "power_4",
           "type": "piece",
           "at": [
-            0,
-            66
+            1,
+            61
           ],
           "anchor": "top_left",
           "size": null,
           "piece": "magi_gui/slot",
-          "state": "selected",
+          "state": "normal",
           "texture": null,
           "text": null,
           "color": null,
@@ -261,8 +261,8 @@
           "id": "power_5",
           "type": "piece",
           "at": [
-            0,
-            88
+            1,
+            81
           ],
           "anchor": "top_left",
           "size": null,
@@ -285,8 +285,8 @@
           "id": "power_6",
           "type": "piece",
           "at": [
-            0,
-            110
+            1,
+            101
           ],
           "anchor": "top_left",
           "size": null,
@@ -309,8 +309,8 @@
           "id": "power_7",
           "type": "piece",
           "at": [
-            0,
-            132
+            1,
+            121
           ],
           "anchor": "top_left",
           "size": null,
@@ -333,12 +333,36 @@
           "id": "power_8",
           "type": "piece",
           "at": [
-            0,
-            154
+            1,
+            141
           ],
           "anchor": "top_left",
           "size": null,
           "piece": "magi_gui/slot",
+          "state": "normal",
+          "texture": null,
+          "text": null,
+          "color": null,
+          "shadow": true,
+          "wrap": null,
+          "value": null,
+          "link": null,
+          "route": "elbow",
+          "thickness": 2,
+          "grid": null,
+          "fixed": false,
+          "children": []
+        },
+        {
+          "id": "selector",
+          "type": "piece",
+          "at": [
+            0,
+            60
+          ],
+          "anchor": "top_left",
+          "size": null,
+          "piece": "magi_gui/selector",
           "state": "normal",
           "texture": null,
           "text": null,
@@ -360,12 +384,12 @@
       "type": "bar",
       "at": [
         -29,
-        18
+        24
       ],
       "anchor": "right",
       "size": [
-        14,
-        164
+        9,
+        162
       ],
       "piece": "magi_gui/mana_bar",
       "state": "normal",
@@ -386,15 +410,15 @@
       "id": "mana_plate",
       "type": "piece",
       "at": [
-        -27,
-        108
+        -24,
+        113
       ],
       "anchor": "right",
       "size": [
         18,
         13
       ],
-      "piece": "magi_gui/name_plate",
+      "piece": "magi_gui/plate",
       "state": "normal",
       "texture": null,
       "text": null,
@@ -438,15 +462,15 @@
       "id": "power_plate",
       "type": "piece",
       "at": [
-        -47,
-        13
+        -42,
+        14
       ],
       "anchor": "right",
       "size": [
         31,
         13
       ],
-      "piece": "magi_gui/name_plate",
+      "piece": "magi_gui/plate",
       "state": "normal",
       "texture": null,
       "text": null,
@@ -473,7 +497,7 @@
           "state": "normal",
           "texture": null,
           "text": "Fogo",
-          "color": "#f8d262",
+          "color": "#ffdf7e",
           "shadow": true,
           "wrap": null,
           "value": null,

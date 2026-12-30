@@ -1,0 +1,237 @@
+{
+  "format": 1,
+  "window": [
+    427,
+    240
+  ],
+  "elements": [
+    {
+      "id": "details",
+      "type": "group",
+      "anchor": "center",
+      "at": [
+        0,
+        0
+      ],
+      "x": 148,
+      "y": 66,
+      "width": 130,
+      "height": 107
+    },
+    {
+      "id": "details_body",
+      "type": "piece",
+      "parent": "details",
+      "anchor": "top_left",
+      "at": [
+        0,
+        22
+      ],
+      "x": 148,
+      "y": 88,
+      "width": 130,
+      "height": 85,
+      "piece": "magi_gui/details",
+      "state": "normal"
+    },
+    {
+      "id": "detail_points",
+      "type": "text",
+      "parent": "details_body",
+      "anchor": "top_left",
+      "at": [
+        6,
+        9
+      ],
+      "x": 154,
+      "y": 97,
+      "width": 44,
+      "height": 8,
+      "text": "2 pontos",
+      "color": "#ffdf7e",
+      "shadow": true
+    },
+    {
+      "id": "detail_mana",
+      "type": "text",
+      "parent": "details_body",
+      "anchor": "top_right",
+      "at": [
+        -6,
+        9
+      ],
+      "x": 216,
+      "y": 97,
+      "width": 56,
+      "height": 8,
+      "text": "25 de mana",
+      "color": "#8fe6ff",
+      "shadow": true
+    },
+    {
+      "id": "detail_text",
+      "type": "text",
+      "parent": "details_body",
+      "anchor": "top_left",
+      "at": [
+        6,
+        21
+      ],
+      "x": 154,
+      "y": 109,
+      "width": 116,
+      "height": 17,
+      "text": "Metade do tamanho por 30 segundos.",
+      "wrap": 118,
+      "color": "#f0dcbc",
+      "shadow": true
+    },
+    {
+      "id": "catalyst",
+      "type": "icon",
+      "parent": "details_body",
+      "anchor": "top_left",
+      "at": [
+        5,
+        42
+      ],
+      "x": 153,
+      "y": 130,
+      "width": 16,
+      "height": 16,
+      "texture": "fairy_orchid"
+    },
+    {
+      "id": "catalyst_name",
+      "type": "text",
+      "parent": "details_body",
+      "anchor": "top_left",
+      "at": [
+        25,
+        46
+      ],
+      "x": 173,
+      "y": 134,
+      "width": 74,
+      "height": 8,
+      "text": "Orquídea-fada",
+      "color": "#f0dcbc",
+      "shadow": true
+    },
+    {
+      "id": "learn",
+      "type": "piece",
+      "parent": "details_body",
+      "anchor": "bottom",
+      "at": [
+        0,
+        -4
+      ],
+      "x": 152,
+      "y": 149,
+      "width": 122,
+      "height": 20,
+      "piece": "magi_gui/button",
+      "state": "normal"
+    },
+    {
+      "id": "learn_text",
+      "type": "text",
+      "parent": "learn",
+      "anchor": "center",
+      "at": [
+        0,
+        0
+      ],
+      "x": 189,
+      "y": 155,
+      "width": 48,
+      "height": 8,
+      "text": "Aprender",
+      "color": "#ffffff",
+      "shadow": true
+    },
+    {
+      "id": "details_title",
+      "type": "piece",
+      "parent": "details",
+      "anchor": "top_left",
+      "at": [
+        0,
+        0
+      ],
+      "x": 148,
+      "y": 66,
+      "width": 130,
+      "height": 26,
+      "piece": "magi_gui/title",
+      "state": "open"
+    },
+    {
+      "id": "detail_name",
+      "type": "text",
+      "parent": "details_title",
+      "anchor": "top_left",
+      "at": [
+        30,
+        9
+      ],
+      "x": 178,
+      "y": 75,
+      "width": 45,
+      "height": 8,
+      "text": "Encolher",
+      "color": "#ffffff",
+      "shadow": true
+    },
+    {
+      "id": "detail_level",
+      "type": "text",
+      "parent": "details_title",
+      "anchor": "top_right",
+      "at": [
+        -6,
+        9
+      ],
+      "x": 238,
+      "y": 75,
+      "width": 34,
+      "height": 8,
+      "text": "Nível 6",
+      "color": "#ffffff",
+      "shadow": true
+    },
+    {
+      "id": "details_node",
+      "type": "piece",
+      "parent": "details",
+      "anchor": "top_left",
+      "at": [
+        0,
+        0
+      ],
+      "x": 148,
+      "y": 66,
+      "width": 26,
+      "height": 26,
+      "piece": "magi_gui/node",
+      "state": "open"
+    },
+    {
+      "id": "details_icon",
+      "type": "piece",
+      "parent": "details_node",
+      "anchor": "center",
+      "at": [
+        0,
+        0
+      ],
+      "x": 153,
+      "y": 71,
+      "width": 16,
+      "height": 16,
+      "piece": "magic_icons/shrink",
+      "state": "normal"
+    }
+  ]
+}
