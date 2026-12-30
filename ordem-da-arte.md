@@ -1,0 +1,136 @@
+# Ordem da arte
+
+O que desenhar, e em que ordem. Segue a "Ordem para dar vida" do [magi.md](magi.md), com uma leva de estilo antes.
+
+## Como trabalhamos
+
+1. Uma leva por vez. Leva grande vira mais de uma PR, com 8 a 15 peças cada.
+2. Dentro da leva: primeiro o que o jogador mais olha (criatura, bloco principal), depois os itens. As cores dos itens saem da criatura ou do lugar de onde vêm.
+3. Cada peça aprovada vai para `src/main/resources/assets/magi/`, e o desenho em texto dela para `art/`.
+4. A PR mostra a prévia de cada peça. Merge quer dizer aprovado.
+
+**O que não entra aqui:** construções (torre, castelo) esperam a ferramenta de estruturas. Animação dos mobs é feita no anima3d depois do desenho aprovado, e entra no mod quando ele exportar para o GeckoLib.
+
+`[x]` já tem desenho pronto, só falta você confirmar se vale para o mod.
+
+## As telas do mod
+
+Todas usam a mesma família de peças: painel, aba, botão, espaço de item, nó, barra e moldura de ícone. As peças nascem na leva 0 e as telas são montadas com elas, cada uma na leva em que passa a ser usada.
+
+| Tela | Onde aparece | Leva |
+|---|---|---|
+| Árvore, com uma aba por maestria e o texto do nó | Altar | 0 (estilo) e 2 (completa) |
+| Barra da varinha: oito espaços, mana, custo e espera | Sobre o jogo | 2 |
+| Ordem das três maestrias | Ao beber o suco, e no altar para trocar | 2 |
+| Montar a varinha e lapidar cristal * | Altar | 2 |
+| Livros: plantas, criaturas, poções e magias | Na mão | 3 |
+| Pilha de goles guardados | Sobre o jogo | 4 |
+| Envio do correio * | Correio | 5 |
+| Mesa de coleta, com as cargas de cada espécie | Mesa de coleta | 6 |
+| Escolha de forma, com a essência que resta * | Sobre o jogo | 6 |
+| Aceite do rosto de outro jogador | Altar | 6 |
+| Escolha do encantamento * | Ao usar a poção | 6 |
+| Barras de fôlego e de calor | Sobre o jogo | 6 |
+| Espera do clique dos mantos * | Sobre o jogo | 7 |
+| Destino do teletransporte * | Ao lançar a magia | 8 |
+
+`*` o `magi.md` descreve a ação, mas não diz que há uma tela. É proposta.
+
+O caldeirão não tem tela: tudo acontece no mundo. As trocas com elfo, centauro e sereia podem usar a tela de troca do próprio Minecraft.
+
+## Leva 0: o estilo
+
+Uma peça de cada tipo. Daqui saem as cores e o jeito do mod inteiro, então é a leva para mudar de ideia à vontade.
+
+- [ ] Varinha de galho, 3D na mão (`grove_wand`)
+- [ ] Altar dos bruxos, rachado e consertado (`witch_altar`)
+- [ ] Rosa-de-bruxa (`witch_rose`)
+- [ ] Coelho-lunar (`moon_rabbit`)
+- [ ] Peças da tela da árvore: painel, aba, botão, barra e nó nos quatro estados (`skill_tree`)
+- [ ] Brilho verde da varinha, a primeira partícula (`grove_aura`)
+
+## Leva 1: virar bruxo
+
+Do primeiro item até beber o suco.
+
+- **Mobs:** corvo (`raven`), sapo-de-bruxa (`witch_toad`), e os ovos de invocação dos três
+- **Ingredientes:** dedo de bruxa (`witch_finger`), rabo de coelho-lunar (`moon_rabbit_tail`), pena de corvo (`raven_feather`), pé de sapo-de-bruxa (`witch_toad_foot`)
+- **Itens:** colher de madeira (`wooden_spoon`), suco (`witch_brew`), galho do bosque (`grove_branch`), lasca de altar (`altar_shard`), página solta (`loose_page`)
+- **Efeito:** o momento em que vira bruxo
+
+## Leva 2: a torre e as telas
+
+- **Mob:** golem, dormindo e acordado (`tower_golem`)
+- **Blocos:** pedestal com e sem a pedra (`tower_pedestal`), pedra reforçada (`reinforced_stone`)
+- **Itens:** pedra preciosa (`precious_stone`), lasca de pedra preciosa (`precious_shard`), token de golem (`golem_token`), lasca de núcleo (`core_shard`), núcleo de golem (`golem_core`)
+- **Telas:** barra da varinha com oito espaços e mana, árvore com três abas, escolha da ordem das maestrias, montar a varinha e lapidar
+- **Ícones:** Levantar itens, Repulsão, Fumaça, e os símbolos das três maestrias
+
+## Leva 3: o bosque vivo
+
+- **Mobs:** slime de elixir, coruja, pato
+- **Plantas:** campânula, fruto-do-bosque, cogumelo-de-elixir, orquídea-fada, trevo-de-quatro-folhas
+- **Veio de seiva:** minério, cristal bruto, cristal lapidado, pó, bloco de luz, lanterna de seiva, varinha de galho com o cristal
+- **Itens:** geleia de elixir, frasco de elixir, pilão, pó de ouro, livro de plantas, livro de criaturas, livro de poções, livro de magias
+- **Blocos:** fogueira colorida nas seis cores
+- **Telas:** as páginas dos livros
+
+## Leva 4: os primeiros poderes
+
+- **Mobs:** fada, elfo, unicórnio
+- **Ícones e efeitos:** Fogo, Água, Respiração, Encolher, Dano, Pontes, Nuvem de vento, Enfeitiçar comida, Expulsão de fantasmas, Gelo, Sonora
+- **Poções:** Crescimento, Mineração, Peixe, Velocidade, Encolhimento, Captura, Amor, e a tela da pilha
+- **Plantas:** musgo-de-brasa, videira-de-névoa, flor-de-geada, lírio-do-véu, salgueiro-sangrento e a seiva sangrenta, raiz-de-ogro
+- **Itens:** pó limpo, pó sujo, pelo de unicórnio, lágrima de unicórnio, chifre de unicórnio, pó de chifre, frasco de chifre, semente antiga, pigmento de fada, teia grossa, sino rachado, pena de grifo, pote de captura
+
+## Leva 5: o mar
+
+- **Mobs:** sereia, flamingo, cavalo-marinho luminoso, caranguejo-das-marés, enguia-de-tempestade
+- [x] Monstro do lago
+- **Plantas:** alga-lunar, junco-de-correio, urtiga-invertida, lótus-abissal
+- **Veio de maré:** minério, cristal bruto, cristal lapidado, pó, bloco de luz, frasco de maré
+- **Itens:** concha, frasco de concha, escama de sereia, lágrima de mar, pena rosa, barbatana elétrica, rede, arpão, balde do cavalo-marinho
+- [x] Escama de lago, dente de monstro, tinta de monstro
+- **Blocos:** coral do santuário, altar de coral, correio
+- **Telas:** envio do correio
+
+## Leva 6: transmutação e criaturas
+
+- **Mobs:** goblin, centauro, gigante, cobra, rato, javali, grifo, lobisomem, aranha gigante, salamandra, espectro de alma
+- [x] Ogro
+- **Itens dos mobs:** moeda, mapa rasgado, adaga de pedra, adaga venenosa, ferradura, osso enorme, couro gigante, couro raro, pele de rato, presa de javali, escudo de presas, presa de aranha, seda real, presa de cobra, pele de cobra, pelo de lobisomem, coração de lobisomem, pele de salamandra, cinza de alma
+- [x] Dente de ogro, pólvora grossa, clava quebrada, clava do ogro
+- **Plantas do Nether:** brasa-de-alma, fungo-ácido
+- **Blocos e itens de ofício:** mesa de coleta, carga engarrafada, capa de invisibilidade, armadura de couro raro
+- **Poções:** Inversão, Domesticação, Asas, Sorte, Azar, Transmutação, Encantamento, Gigante
+- **Telas:** mesa de coleta, escolha de forma, aceite do rosto, escolha do encantamento, barras de fôlego e de calor
+- **Formas do jogador:** elfo, cobra, golem, lobisomem, fada, peixe
+
+## Leva 7: dragões e grandes guardiãs
+
+- **Mobs:** dragão de fogo, dragão de gelo, dragão do raio, dragão d'água, salamandra-mãe, mãe das marés
+- **Itens, um de cada elemento:** escama de dragão, pele de dragão, coração de dragão
+- **Itens únicos:** crista, presa de dragão, pérola, pele-real, escama-real, manto de espuma
+- **Veios de brasa, geada e tempestade:** minério, cristal bruto, cristal lapidado, pó e bloco de luz de cada; bloco que não queima, bloco que não derrete
+- **Armaduras:** quatro de dragão, seis de cristal de veio, manto da salamandra-mãe, manto da mãe das marés
+- **Blocos e plantas:** pedra da oferta, ovos do ninho, erva-do-trovão
+- **Itens:** varinha de coração de dragão, vassoura
+- **Telas:** espera do clique dos mantos
+- **Formas do jogador:** dragão
+
+## Leva 8: trevas e o Véu
+
+- **Mobs:** fantasma, fantasma antigo, feiticeiro das trevas, esqueleto da ilha
+- [x] Basilisco, monstro da fossa
+- **Itens:** ectoplasma, ectoplasma espesso, cinza de feiticeiro, osso pálido (úmido e seco), presa de basilisco, relógio lunar, cano de feiticeiro, pistola mágica, frasco de sangue, pó de teletransporte e a marca dele no chão, fragmento de vazio
+- [x] Olho de basilisco, pele de basilisco
+- **Varinhas:** osso pálido, presa de basilisco, núcleo de golem
+- **Armadura e ferramentas de basilisco**
+- **Plantas:** cacto-de-sal, dedaleira
+- **Veio do Véu:** minério, cristal bruto, cristal lapidado, pó, bloco de luz
+- **Blocos:** altar do Véu e o portal, blocos de espectro
+- **Ferramentas de espectro:** madeira, pedra, ferro, diamante e netherite
+- **Poções:** Mira, Bomba, Duplicação, sinistra
+- **Ícones e efeitos:** Proteção, Encantar, Sangue, Morte, Trovão, Explosão, Teletransporte, Invocação, Possuir, Voo de fumaça, Gerar ovos, Mudança de tempo, e os aprimoramentos (Aprimorar Fogo, Aprimorar Água, Aprimorar Trovão, Aprimorar Gelo, Blocos permanentes, Munição de mana, Morte maior)
+- **Telas:** destino do teletransporte
+- **Formas do jogador:** morto-vivo, fantasma, vazio
