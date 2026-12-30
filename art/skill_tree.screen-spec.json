@@ -1,0 +1,1694 @@
+{
+  "name": "skill_tree",
+  "window": [
+    427,
+    240
+  ],
+  "canvas": null,
+  "scroll": [
+    0,
+    0
+  ],
+  "background": "dim",
+  "elements": [
+    {
+      "id": "root",
+      "type": "group",
+      "at": [
+        0,
+        14
+      ],
+      "anchor": "center",
+      "size": [
+        296,
+        182
+      ],
+      "piece": null,
+      "state": "normal",
+      "texture": null,
+      "text": null,
+      "color": null,
+      "shadow": true,
+      "wrap": null,
+      "value": null,
+      "link": null,
+      "route": "elbow",
+      "thickness": 2,
+      "grid": null,
+      "fixed": false,
+      "children": [
+        {
+          "id": "tab_mastery_magic",
+          "type": "piece",
+          "at": [
+            20,
+            -31
+          ],
+          "anchor": "top_left",
+          "size": [
+            84,
+            36
+          ],
+          "piece": "magi_gui/tab",
+          "state": "selected",
+          "texture": null,
+          "text": null,
+          "color": null,
+          "shadow": true,
+          "wrap": null,
+          "value": null,
+          "link": null,
+          "route": "elbow",
+          "thickness": 2,
+          "grid": null,
+          "fixed": false,
+          "children": [
+            {
+              "id": "icon_mastery_magic",
+              "type": "piece",
+              "at": [
+                0,
+                4
+              ],
+              "anchor": "top",
+              "size": null,
+              "piece": "magic_icons/mastery_magic",
+              "state": "normal",
+              "texture": null,
+              "text": null,
+              "color": null,
+              "shadow": true,
+              "wrap": null,
+              "value": null,
+              "link": null,
+              "route": "elbow",
+              "thickness": 2,
+              "grid": null,
+              "fixed": false,
+              "children": []
+            },
+            {
+              "id": "label_mastery_magic",
+              "type": "text",
+              "at": [
+                0,
+                20
+              ],
+              "anchor": "top",
+              "size": null,
+              "piece": null,
+              "state": "normal",
+              "texture": null,
+              "text": "Magia",
+              "color": "#f8d262",
+              "shadow": true,
+              "wrap": null,
+              "value": null,
+              "link": null,
+              "route": "elbow",
+              "thickness": 2,
+              "grid": null,
+              "fixed": false,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "tab_mastery_potions",
+          "type": "piece",
+          "at": [
+            106,
+            -31
+          ],
+          "anchor": "top_left",
+          "size": [
+            84,
+            36
+          ],
+          "piece": "magi_gui/tab",
+          "state": "normal",
+          "texture": null,
+          "text": null,
+          "color": null,
+          "shadow": true,
+          "wrap": null,
+          "value": null,
+          "link": null,
+          "route": "elbow",
+          "thickness": 2,
+          "grid": null,
+          "fixed": false,
+          "children": [
+            {
+              "id": "icon_mastery_potions",
+              "type": "piece",
+              "at": [
+                0,
+                4
+              ],
+              "anchor": "top",
+              "size": null,
+              "piece": "magic_icons/mastery_potions",
+              "state": "normal",
+              "texture": null,
+              "text": null,
+              "color": null,
+              "shadow": true,
+              "wrap": null,
+              "value": null,
+              "link": null,
+              "route": "elbow",
+              "thickness": 2,
+              "grid": null,
+              "fixed": false,
+              "children": []
+            },
+            {
+              "id": "label_mastery_potions",
+              "type": "text",
+              "at": [
+                0,
+                20
+              ],
+              "anchor": "top",
+              "size": null,
+              "piece": null,
+              "state": "normal",
+              "texture": null,
+              "text": "Poções",
+              "color": "#e9d3b0",
+              "shadow": true,
+              "wrap": null,
+              "value": null,
+              "link": null,
+              "route": "elbow",
+              "thickness": 2,
+              "grid": null,
+              "fixed": false,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "tab_mastery_transmutation",
+          "type": "piece",
+          "at": [
+            192,
+            -31
+          ],
+          "anchor": "top_left",
+          "size": [
+            84,
+            36
+          ],
+          "piece": "magi_gui/tab",
+          "state": "normal",
+          "texture": null,
+          "text": null,
+          "color": null,
+          "shadow": true,
+          "wrap": null,
+          "value": null,
+          "link": null,
+          "route": "elbow",
+          "thickness": 2,
+          "grid": null,
+          "fixed": false,
+          "children": [
+            {
+              "id": "icon_mastery_transmutation",
+              "type": "piece",
+              "at": [
+                0,
+                4
+              ],
+              "anchor": "top",
+              "size": null,
+              "piece": "magic_icons/mastery_transmutation",
+              "state": "normal",
+              "texture": null,
+              "text": null,
+              "color": null,
+              "shadow": true,
+              "wrap": null,
+              "value": null,
+              "link": null,
+              "route": "elbow",
+              "thickness": 2,
+              "grid": null,
+              "fixed": false,
+              "children": []
+            },
+            {
+              "id": "label_mastery_transmutation",
+              "type": "text",
+              "at": [
+                0,
+                20
+              ],
+              "anchor": "top",
+              "size": null,
+              "piece": null,
+              "state": "normal",
+              "texture": null,
+              "text": "Transmutação",
+              "color": "#e9d3b0",
+              "shadow": true,
+              "wrap": null,
+              "value": null,
+              "link": null,
+              "route": "elbow",
+              "thickness": 2,
+              "grid": null,
+              "fixed": false,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "panel",
+          "type": "piece",
+          "at": [
+            0,
+            0
+          ],
+          "anchor": "top_left",
+          "size": [
+            296,
+            182
+          ],
+          "piece": "magi_gui/panel",
+          "state": "normal",
+          "texture": null,
+          "text": null,
+          "color": null,
+          "shadow": true,
+          "wrap": null,
+          "value": null,
+          "link": null,
+          "route": "elbow",
+          "thickness": 2,
+          "grid": null,
+          "fixed": false,
+          "children": [
+            {
+              "id": "vine_left",
+              "type": "piece",
+              "at": [
+                -5,
+                42
+              ],
+              "anchor": "top_left",
+              "size": null,
+              "piece": "magi_gui/vine_left",
+              "state": "normal",
+              "texture": null,
+              "text": null,
+              "color": null,
+              "shadow": true,
+              "wrap": null,
+              "value": null,
+              "link": null,
+              "route": "elbow",
+              "thickness": 2,
+              "grid": null,
+              "fixed": false,
+              "children": []
+            },
+            {
+              "id": "vine_right",
+              "type": "piece",
+              "at": [
+                5,
+                42
+              ],
+              "anchor": "top_right",
+              "size": null,
+              "piece": "magi_gui/vine_right",
+              "state": "normal",
+              "texture": null,
+              "text": null,
+              "color": null,
+              "shadow": true,
+              "wrap": null,
+              "value": null,
+              "link": null,
+              "route": "elbow",
+              "thickness": 2,
+              "grid": null,
+              "fixed": false,
+              "children": []
+            },
+            {
+              "id": "vine_bottom_left",
+              "type": "piece",
+              "at": [
+                4,
+                5
+              ],
+              "anchor": "bottom_left",
+              "size": null,
+              "piece": "magi_gui/vine_bottom_left",
+              "state": "normal",
+              "texture": null,
+              "text": null,
+              "color": null,
+              "shadow": true,
+              "wrap": null,
+              "value": null,
+              "link": null,
+              "route": "elbow",
+              "thickness": 2,
+              "grid": null,
+              "fixed": false,
+              "children": []
+            },
+            {
+              "id": "vine_bottom_right",
+              "type": "piece",
+              "at": [
+                -4,
+                5
+              ],
+              "anchor": "bottom_right",
+              "size": null,
+              "piece": "magi_gui/vine_bottom_right",
+              "state": "normal",
+              "texture": null,
+              "text": null,
+              "color": null,
+              "shadow": true,
+              "wrap": null,
+              "value": null,
+              "link": null,
+              "route": "elbow",
+              "thickness": 2,
+              "grid": null,
+              "fixed": false,
+              "children": []
+            },
+            {
+              "id": "roots",
+              "type": "piece",
+              "at": [
+                -3,
+                7
+              ],
+              "anchor": "top_left",
+              "size": null,
+              "piece": "magi_gui/roots",
+              "state": "normal",
+              "texture": null,
+              "text": null,
+              "color": null,
+              "shadow": true,
+              "wrap": null,
+              "value": null,
+              "link": null,
+              "route": "elbow",
+              "thickness": 2,
+              "grid": null,
+              "fixed": false,
+              "children": []
+            },
+            {
+              "id": "moss_1",
+              "type": "piece",
+              "at": [
+                86,
+                1
+              ],
+              "anchor": "top_left",
+              "size": null,
+              "piece": "magi_gui/moss",
+              "state": "normal",
+              "texture": null,
+              "text": null,
+              "color": null,
+              "shadow": true,
+              "wrap": null,
+              "value": null,
+              "link": null,
+              "route": "elbow",
+              "thickness": 2,
+              "grid": null,
+              "fixed": false,
+              "children": []
+            },
+            {
+              "id": "moss_2",
+              "type": "piece",
+              "at": [
+                216,
+                1
+              ],
+              "anchor": "top_left",
+              "size": null,
+              "piece": "magi_gui/moss",
+              "state": "normal",
+              "texture": null,
+              "text": null,
+              "color": null,
+              "shadow": true,
+              "wrap": null,
+              "value": null,
+              "link": null,
+              "route": "elbow",
+              "thickness": 2,
+              "grid": null,
+              "fixed": false,
+              "children": []
+            },
+            {
+              "id": "moss_3",
+              "type": "piece",
+              "at": [
+                74,
+                0
+              ],
+              "anchor": "bottom_left",
+              "size": null,
+              "piece": "magi_gui/moss",
+              "state": "normal",
+              "texture": null,
+              "text": null,
+              "color": null,
+              "shadow": true,
+              "wrap": null,
+              "value": null,
+              "link": null,
+              "route": "elbow",
+              "thickness": 2,
+              "grid": null,
+              "fixed": false,
+              "children": []
+            },
+            {
+              "id": "moss_4",
+              "type": "piece",
+              "at": [
+                -84,
+                0
+              ],
+              "anchor": "bottom_right",
+              "size": null,
+              "piece": "magi_gui/moss",
+              "state": "normal",
+              "texture": null,
+              "text": null,
+              "color": null,
+              "shadow": true,
+              "wrap": null,
+              "value": null,
+              "link": null,
+              "route": "elbow",
+              "thickness": 2,
+              "grid": null,
+              "fixed": false,
+              "children": []
+            },
+            {
+              "id": "title",
+              "type": "text",
+              "at": [
+                0,
+                10
+              ],
+              "anchor": "top",
+              "size": null,
+              "piece": null,
+              "state": "normal",
+              "texture": null,
+              "text": "Magia",
+              "color": "#f8d262",
+              "shadow": true,
+              "wrap": null,
+              "value": null,
+              "link": null,
+              "route": "elbow",
+              "thickness": 2,
+              "grid": null,
+              "fixed": false,
+              "children": []
+            },
+            {
+              "id": "level",
+              "type": "text",
+              "at": [
+                -78,
+                10
+              ],
+              "anchor": "top_right",
+              "size": null,
+              "piece": null,
+              "state": "normal",
+              "texture": null,
+              "text": "Nível 6",
+              "color": "#e9d3b0",
+              "shadow": true,
+              "wrap": null,
+              "value": null,
+              "link": null,
+              "route": "elbow",
+              "thickness": 2,
+              "grid": null,
+              "fixed": false,
+              "children": []
+            },
+            {
+              "id": "node_points",
+              "type": "text",
+              "at": [
+                -25,
+                10
+              ],
+              "anchor": "top_right",
+              "size": null,
+              "piece": null,
+              "state": "normal",
+              "texture": null,
+              "text": "Pontos: 2",
+              "color": "#e9d3b0",
+              "shadow": true,
+              "wrap": null,
+              "value": null,
+              "link": null,
+              "route": "elbow",
+              "thickness": 2,
+              "grid": null,
+              "fixed": false,
+              "children": []
+            },
+            {
+              "id": "point",
+              "type": "piece",
+              "at": [
+                -13,
+                9
+              ],
+              "anchor": "top_right",
+              "size": null,
+              "piece": "magi_gui/point",
+              "state": "normal",
+              "texture": null,
+              "text": null,
+              "color": null,
+              "shadow": true,
+              "wrap": null,
+              "value": null,
+              "link": null,
+              "route": "elbow",
+              "thickness": 2,
+              "grid": null,
+              "fixed": false,
+              "children": []
+            },
+            {
+              "id": "line_water_ice",
+              "type": "line",
+              "at": [
+                0,
+                0
+              ],
+              "anchor": "top_left",
+              "size": null,
+              "piece": null,
+              "state": "normal",
+              "texture": null,
+              "text": null,
+              "color": "#6b5a50",
+              "shadow": true,
+              "wrap": null,
+              "value": null,
+              "link": [
+                "node_water",
+                "node_ice"
+              ],
+              "route": "elbow",
+              "thickness": 2,
+              "grid": null,
+              "fixed": false,
+              "children": []
+            },
+            {
+              "id": "line_breathing_wind_cloud",
+              "type": "line",
+              "at": [
+                0,
+                0
+              ],
+              "anchor": "top_left",
+              "size": null,
+              "piece": null,
+              "state": "normal",
+              "texture": null,
+              "text": null,
+              "color": "#6b5a50",
+              "shadow": true,
+              "wrap": null,
+              "value": null,
+              "link": [
+                "node_breathing",
+                "node_wind_cloud"
+              ],
+              "route": "elbow",
+              "thickness": 2,
+              "grid": null,
+              "fixed": false,
+              "children": []
+            },
+            {
+              "id": "line_shrink_sonic",
+              "type": "line",
+              "at": [
+                0,
+                0
+              ],
+              "anchor": "top_left",
+              "size": null,
+              "piece": null,
+              "state": "normal",
+              "texture": null,
+              "text": null,
+              "color": "#6b5a50",
+              "shadow": true,
+              "wrap": null,
+              "value": null,
+              "link": [
+                "node_shrink",
+                "node_sonic"
+              ],
+              "route": "elbow",
+              "thickness": 2,
+              "grid": null,
+              "fixed": false,
+              "children": []
+            },
+            {
+              "id": "line_repulse_water",
+              "type": "line",
+              "at": [
+                0,
+                0
+              ],
+              "anchor": "top_left",
+              "size": null,
+              "piece": null,
+              "state": "normal",
+              "texture": null,
+              "text": null,
+              "color": "#c3cad8",
+              "shadow": true,
+              "wrap": null,
+              "value": null,
+              "link": [
+                "node_repulse",
+                "node_water"
+              ],
+              "route": "elbow",
+              "thickness": 2,
+              "grid": null,
+              "fixed": false,
+              "children": []
+            },
+            {
+              "id": "line_repulse_breathing",
+              "type": "line",
+              "at": [
+                0,
+                0
+              ],
+              "anchor": "top_left",
+              "size": null,
+              "piece": null,
+              "state": "normal",
+              "texture": null,
+              "text": null,
+              "color": "#c3cad8",
+              "shadow": true,
+              "wrap": null,
+              "value": null,
+              "link": [
+                "node_repulse",
+                "node_breathing"
+              ],
+              "route": "elbow",
+              "thickness": 2,
+              "grid": null,
+              "fixed": false,
+              "children": []
+            },
+            {
+              "id": "line_smoke_shrink",
+              "type": "line",
+              "at": [
+                0,
+                0
+              ],
+              "anchor": "top_left",
+              "size": null,
+              "piece": null,
+              "state": "normal",
+              "texture": null,
+              "text": null,
+              "color": "#f0cd74",
+              "shadow": true,
+              "wrap": null,
+              "value": null,
+              "link": [
+                "node_smoke",
+                "node_shrink"
+              ],
+              "route": "elbow",
+              "thickness": 2,
+              "grid": null,
+              "fixed": false,
+              "children": []
+            },
+            {
+              "id": "line_levitate_repulse",
+              "type": "line",
+              "at": [
+                0,
+                0
+              ],
+              "anchor": "top_left",
+              "size": null,
+              "piece": null,
+              "state": "normal",
+              "texture": null,
+              "text": null,
+              "color": "#f0cd74",
+              "shadow": true,
+              "wrap": null,
+              "value": null,
+              "link": [
+                "node_levitate",
+                "node_repulse"
+              ],
+              "route": "elbow",
+              "thickness": 2,
+              "grid": null,
+              "fixed": false,
+              "children": []
+            },
+            {
+              "id": "line_levitate_smoke",
+              "type": "line",
+              "at": [
+                0,
+                0
+              ],
+              "anchor": "top_left",
+              "size": null,
+              "piece": null,
+              "state": "normal",
+              "texture": null,
+              "text": null,
+              "color": "#f0cd74",
+              "shadow": true,
+              "wrap": null,
+              "value": null,
+              "link": [
+                "node_levitate",
+                "node_smoke"
+              ],
+              "route": "elbow",
+              "thickness": 2,
+              "grid": null,
+              "fixed": false,
+              "children": []
+            },
+            {
+              "id": "line_levitate_fire",
+              "type": "line",
+              "at": [
+                0,
+                0
+              ],
+              "anchor": "top_left",
+              "size": null,
+              "piece": null,
+              "state": "normal",
+              "texture": null,
+              "text": null,
+              "color": "#f0cd74",
+              "shadow": true,
+              "wrap": null,
+              "value": null,
+              "link": [
+                "node_levitate",
+                "node_fire"
+              ],
+              "route": "elbow",
+              "thickness": 2,
+              "grid": null,
+              "fixed": false,
+              "children": []
+            },
+            {
+              "id": "node_levitate",
+              "type": "piece",
+              "at": [
+                86,
+                29
+              ],
+              "anchor": "top_left",
+              "size": null,
+              "piece": "magi_gui/node",
+              "state": "prepared",
+              "texture": null,
+              "text": null,
+              "color": null,
+              "shadow": true,
+              "wrap": null,
+              "value": null,
+              "link": null,
+              "route": "elbow",
+              "thickness": 2,
+              "grid": null,
+              "fixed": false,
+              "children": [
+                {
+                  "id": "icon_levitate",
+                  "type": "piece",
+                  "at": [
+                    0,
+                    0
+                  ],
+                  "anchor": "center",
+                  "size": null,
+                  "piece": "magic_icons/levitate",
+                  "state": "normal",
+                  "texture": null,
+                  "text": null,
+                  "color": null,
+                  "shadow": true,
+                  "wrap": null,
+                  "value": null,
+                  "link": null,
+                  "route": "elbow",
+                  "thickness": 2,
+                  "grid": null,
+                  "fixed": false,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "node_repulse",
+              "type": "piece",
+              "at": [
+                38,
+                65
+              ],
+              "anchor": "top_left",
+              "size": null,
+              "piece": "magi_gui/node",
+              "state": "prepared",
+              "texture": null,
+              "text": null,
+              "color": null,
+              "shadow": true,
+              "wrap": null,
+              "value": null,
+              "link": null,
+              "route": "elbow",
+              "thickness": 2,
+              "grid": null,
+              "fixed": false,
+              "children": [
+                {
+                  "id": "icon_repulse",
+                  "type": "piece",
+                  "at": [
+                    0,
+                    0
+                  ],
+                  "anchor": "center",
+                  "size": null,
+                  "piece": "magic_icons/repulse",
+                  "state": "normal",
+                  "texture": null,
+                  "text": null,
+                  "color": null,
+                  "shadow": true,
+                  "wrap": null,
+                  "value": null,
+                  "link": null,
+                  "route": "elbow",
+                  "thickness": 2,
+                  "grid": null,
+                  "fixed": false,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "node_smoke",
+              "type": "piece",
+              "at": [
+                86,
+                65
+              ],
+              "anchor": "top_left",
+              "size": null,
+              "piece": "magi_gui/node",
+              "state": "prepared",
+              "texture": null,
+              "text": null,
+              "color": null,
+              "shadow": true,
+              "wrap": null,
+              "value": null,
+              "link": null,
+              "route": "elbow",
+              "thickness": 2,
+              "grid": null,
+              "fixed": false,
+              "children": [
+                {
+                  "id": "icon_smoke",
+                  "type": "piece",
+                  "at": [
+                    0,
+                    0
+                  ],
+                  "anchor": "center",
+                  "size": null,
+                  "piece": "magic_icons/smoke",
+                  "state": "normal",
+                  "texture": null,
+                  "text": null,
+                  "color": null,
+                  "shadow": true,
+                  "wrap": null,
+                  "value": null,
+                  "link": null,
+                  "route": "elbow",
+                  "thickness": 2,
+                  "grid": null,
+                  "fixed": false,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "node_fire",
+              "type": "piece",
+              "at": [
+                134,
+                65
+              ],
+              "anchor": "top_left",
+              "size": null,
+              "piece": "magi_gui/node",
+              "state": "prepared",
+              "texture": null,
+              "text": null,
+              "color": null,
+              "shadow": true,
+              "wrap": null,
+              "value": null,
+              "link": null,
+              "route": "elbow",
+              "thickness": 2,
+              "grid": null,
+              "fixed": false,
+              "children": [
+                {
+                  "id": "icon_fire",
+                  "type": "piece",
+                  "at": [
+                    0,
+                    0
+                  ],
+                  "anchor": "center",
+                  "size": null,
+                  "piece": "magic_icons/fire",
+                  "state": "normal",
+                  "texture": null,
+                  "text": null,
+                  "color": null,
+                  "shadow": true,
+                  "wrap": null,
+                  "value": null,
+                  "link": null,
+                  "route": "elbow",
+                  "thickness": 2,
+                  "grid": null,
+                  "fixed": false,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "node_water",
+              "type": "piece",
+              "at": [
+                14,
+                101
+              ],
+              "anchor": "top_left",
+              "size": null,
+              "piece": "magi_gui/node",
+              "state": "learned",
+              "texture": null,
+              "text": null,
+              "color": null,
+              "shadow": true,
+              "wrap": null,
+              "value": null,
+              "link": null,
+              "route": "elbow",
+              "thickness": 2,
+              "grid": null,
+              "fixed": false,
+              "children": [
+                {
+                  "id": "icon_water",
+                  "type": "piece",
+                  "at": [
+                    0,
+                    0
+                  ],
+                  "anchor": "center",
+                  "size": null,
+                  "piece": "magic_icons/water",
+                  "state": "normal",
+                  "texture": null,
+                  "text": null,
+                  "color": null,
+                  "shadow": true,
+                  "wrap": null,
+                  "value": null,
+                  "link": null,
+                  "route": "elbow",
+                  "thickness": 2,
+                  "grid": null,
+                  "fixed": false,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "node_breathing",
+              "type": "piece",
+              "at": [
+                62,
+                101
+              ],
+              "anchor": "top_left",
+              "size": null,
+              "piece": "magi_gui/node",
+              "state": "learned",
+              "texture": null,
+              "text": null,
+              "color": null,
+              "shadow": true,
+              "wrap": null,
+              "value": null,
+              "link": null,
+              "route": "elbow",
+              "thickness": 2,
+              "grid": null,
+              "fixed": false,
+              "children": [
+                {
+                  "id": "icon_breathing",
+                  "type": "piece",
+                  "at": [
+                    0,
+                    0
+                  ],
+                  "anchor": "center",
+                  "size": null,
+                  "piece": "magic_icons/breathing",
+                  "state": "normal",
+                  "texture": null,
+                  "text": null,
+                  "color": null,
+                  "shadow": true,
+                  "wrap": null,
+                  "value": null,
+                  "link": null,
+                  "route": "elbow",
+                  "thickness": 2,
+                  "grid": null,
+                  "fixed": false,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "node_shrink",
+              "type": "piece",
+              "at": [
+                110,
+                101
+              ],
+              "anchor": "top_left",
+              "size": null,
+              "piece": "magi_gui/node",
+              "state": "open",
+              "texture": null,
+              "text": null,
+              "color": null,
+              "shadow": true,
+              "wrap": null,
+              "value": null,
+              "link": null,
+              "route": "elbow",
+              "thickness": 2,
+              "grid": null,
+              "fixed": false,
+              "children": [
+                {
+                  "id": "icon_shrink",
+                  "type": "piece",
+                  "at": [
+                    0,
+                    0
+                  ],
+                  "anchor": "center",
+                  "size": null,
+                  "piece": "magic_icons/shrink",
+                  "state": "normal",
+                  "texture": null,
+                  "text": null,
+                  "color": null,
+                  "shadow": true,
+                  "wrap": null,
+                  "value": null,
+                  "link": null,
+                  "route": "elbow",
+                  "thickness": 2,
+                  "grid": null,
+                  "fixed": false,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "node_ice",
+              "type": "piece",
+              "at": [
+                14,
+                137
+              ],
+              "anchor": "top_left",
+              "size": null,
+              "piece": "magi_gui/node",
+              "state": "normal",
+              "texture": null,
+              "text": null,
+              "color": null,
+              "shadow": true,
+              "wrap": null,
+              "value": null,
+              "link": null,
+              "route": "elbow",
+              "thickness": 2,
+              "grid": null,
+              "fixed": false,
+              "children": [
+                {
+                  "id": "icon_ice",
+                  "type": "piece",
+                  "at": [
+                    0,
+                    0
+                  ],
+                  "anchor": "center",
+                  "size": null,
+                  "piece": "magic_icons/ice",
+                  "state": "normal",
+                  "texture": null,
+                  "text": null,
+                  "color": null,
+                  "shadow": true,
+                  "wrap": null,
+                  "value": null,
+                  "link": null,
+                  "route": "elbow",
+                  "thickness": 2,
+                  "grid": null,
+                  "fixed": false,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "node_wind_cloud",
+              "type": "piece",
+              "at": [
+                62,
+                137
+              ],
+              "anchor": "top_left",
+              "size": null,
+              "piece": "magi_gui/node",
+              "state": "normal",
+              "texture": null,
+              "text": null,
+              "color": null,
+              "shadow": true,
+              "wrap": null,
+              "value": null,
+              "link": null,
+              "route": "elbow",
+              "thickness": 2,
+              "grid": null,
+              "fixed": false,
+              "children": [
+                {
+                  "id": "icon_wind_cloud",
+                  "type": "piece",
+                  "at": [
+                    0,
+                    0
+                  ],
+                  "anchor": "center",
+                  "size": null,
+                  "piece": "magic_icons/wind_cloud",
+                  "state": "normal",
+                  "texture": null,
+                  "text": null,
+                  "color": null,
+                  "shadow": true,
+                  "wrap": null,
+                  "value": null,
+                  "link": null,
+                  "route": "elbow",
+                  "thickness": 2,
+                  "grid": null,
+                  "fixed": false,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "node_sonic",
+              "type": "piece",
+              "at": [
+                110,
+                137
+              ],
+              "anchor": "top_left",
+              "size": null,
+              "piece": "magi_gui/node",
+              "state": "normal",
+              "texture": null,
+              "text": null,
+              "color": null,
+              "shadow": true,
+              "wrap": null,
+              "value": null,
+              "link": null,
+              "route": "elbow",
+              "thickness": 2,
+              "grid": null,
+              "fixed": false,
+              "children": [
+                {
+                  "id": "icon_sonic",
+                  "type": "piece",
+                  "at": [
+                    0,
+                    0
+                  ],
+                  "anchor": "center",
+                  "size": null,
+                  "piece": "magic_icons/sonic",
+                  "state": "normal",
+                  "texture": null,
+                  "text": null,
+                  "color": null,
+                  "shadow": true,
+                  "wrap": null,
+                  "value": null,
+                  "link": null,
+                  "route": "elbow",
+                  "thickness": 2,
+                  "grid": null,
+                  "fixed": false,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "details",
+              "type": "piece",
+              "at": [
+                -11,
+                29
+              ],
+              "anchor": "top_right",
+              "size": [
+                112,
+                144
+              ],
+              "piece": "magi_gui/card",
+              "state": "normal",
+              "texture": null,
+              "text": null,
+              "color": null,
+              "shadow": true,
+              "wrap": null,
+              "value": null,
+              "link": null,
+              "route": "elbow",
+              "thickness": 2,
+              "grid": null,
+              "fixed": false,
+              "children": [
+                {
+                  "id": "detail_icon",
+                  "type": "piece",
+                  "at": [
+                    9,
+                    3
+                  ],
+                  "anchor": "top_left",
+                  "size": null,
+                  "piece": "magic_icons/shrink",
+                  "state": "normal",
+                  "texture": null,
+                  "text": null,
+                  "color": null,
+                  "shadow": true,
+                  "wrap": null,
+                  "value": null,
+                  "link": null,
+                  "route": "elbow",
+                  "thickness": 2,
+                  "grid": null,
+                  "fixed": false,
+                  "children": []
+                },
+                {
+                  "id": "detail_name",
+                  "type": "text",
+                  "at": [
+                    28,
+                    8
+                  ],
+                  "anchor": "top_left",
+                  "size": null,
+                  "piece": null,
+                  "state": "normal",
+                  "texture": null,
+                  "text": "Encolher",
+                  "color": "#ffffff",
+                  "shadow": true,
+                  "wrap": null,
+                  "value": null,
+                  "link": null,
+                  "route": "elbow",
+                  "thickness": 2,
+                  "grid": null,
+                  "fixed": false,
+                  "children": []
+                },
+                {
+                  "id": "detail_level",
+                  "type": "text",
+                  "at": [
+                    10,
+                    25
+                  ],
+                  "anchor": "top_left",
+                  "size": null,
+                  "piece": null,
+                  "state": "normal",
+                  "texture": null,
+                  "text": "Nível 6",
+                  "color": "#f8d262",
+                  "shadow": true,
+                  "wrap": null,
+                  "value": null,
+                  "link": null,
+                  "route": "elbow",
+                  "thickness": 2,
+                  "grid": null,
+                  "fixed": false,
+                  "children": []
+                },
+                {
+                  "id": "detail_points",
+                  "type": "text",
+                  "at": [
+                    -10,
+                    25
+                  ],
+                  "anchor": "top_right",
+                  "size": null,
+                  "piece": null,
+                  "state": "normal",
+                  "texture": null,
+                  "text": "2 pontos",
+                  "color": "#f8d262",
+                  "shadow": true,
+                  "wrap": null,
+                  "value": null,
+                  "link": null,
+                  "route": "elbow",
+                  "thickness": 2,
+                  "grid": null,
+                  "fixed": false,
+                  "children": []
+                },
+                {
+                  "id": "detail_mana",
+                  "type": "text",
+                  "at": [
+                    10,
+                    35
+                  ],
+                  "anchor": "top_left",
+                  "size": null,
+                  "piece": null,
+                  "state": "normal",
+                  "texture": null,
+                  "text": "25 de mana",
+                  "color": "#8fe6ff",
+                  "shadow": true,
+                  "wrap": null,
+                  "value": null,
+                  "link": null,
+                  "route": "elbow",
+                  "thickness": 2,
+                  "grid": null,
+                  "fixed": false,
+                  "children": []
+                },
+                {
+                  "id": "divider_1",
+                  "type": "piece",
+                  "at": [
+                    9,
+                    45
+                  ],
+                  "anchor": "top_left",
+                  "size": [
+                    94,
+                    2
+                  ],
+                  "piece": "magi_gui/divider",
+                  "state": "normal",
+                  "texture": null,
+                  "text": null,
+                  "color": null,
+                  "shadow": true,
+                  "wrap": null,
+                  "value": null,
+                  "link": null,
+                  "route": "elbow",
+                  "thickness": 2,
+                  "grid": null,
+                  "fixed": false,
+                  "children": []
+                },
+                {
+                  "id": "detail_text",
+                  "type": "text",
+                  "at": [
+                    10,
+                    51
+                  ],
+                  "anchor": "top_left",
+                  "size": null,
+                  "piece": null,
+                  "state": "normal",
+                  "texture": null,
+                  "text": "Metade do tamanho por 30 segundos.",
+                  "color": "#e9d3b0",
+                  "shadow": true,
+                  "wrap": 94,
+                  "value": null,
+                  "link": null,
+                  "route": "elbow",
+                  "thickness": 2,
+                  "grid": null,
+                  "fixed": false,
+                  "children": []
+                },
+                {
+                  "id": "divider_2",
+                  "type": "piece",
+                  "at": [
+                    9,
+                    74
+                  ],
+                  "anchor": "top_left",
+                  "size": [
+                    94,
+                    2
+                  ],
+                  "piece": "magi_gui/divider",
+                  "state": "normal",
+                  "texture": null,
+                  "text": null,
+                  "color": null,
+                  "shadow": true,
+                  "wrap": null,
+                  "value": null,
+                  "link": null,
+                  "route": "elbow",
+                  "thickness": 2,
+                  "grid": null,
+                  "fixed": false,
+                  "children": []
+                },
+                {
+                  "id": "needs",
+                  "type": "text",
+                  "at": [
+                    10,
+                    80
+                  ],
+                  "anchor": "top_left",
+                  "size": null,
+                  "piece": null,
+                  "state": "normal",
+                  "texture": null,
+                  "text": "Precisa de:",
+                  "color": "#c4a27a",
+                  "shadow": true,
+                  "wrap": null,
+                  "value": null,
+                  "link": null,
+                  "route": "elbow",
+                  "thickness": 2,
+                  "grid": null,
+                  "fixed": false,
+                  "children": []
+                },
+                {
+                  "id": "catalyst",
+                  "type": "icon",
+                  "at": [
+                    8,
+                    90
+                  ],
+                  "anchor": "top_left",
+                  "size": null,
+                  "piece": null,
+                  "state": "normal",
+                  "texture": "fairy_orchid",
+                  "text": null,
+                  "color": null,
+                  "shadow": true,
+                  "wrap": null,
+                  "value": null,
+                  "link": null,
+                  "route": "elbow",
+                  "thickness": 2,
+                  "grid": null,
+                  "fixed": false,
+                  "children": []
+                },
+                {
+                  "id": "catalyst_name",
+                  "type": "text",
+                  "at": [
+                    26,
+                    95
+                  ],
+                  "anchor": "top_left",
+                  "size": null,
+                  "piece": null,
+                  "state": "normal",
+                  "texture": null,
+                  "text": "Orquídea-fada",
+                  "color": "#e9d3b0",
+                  "shadow": true,
+                  "wrap": null,
+                  "value": null,
+                  "link": null,
+                  "route": "elbow",
+                  "thickness": 2,
+                  "grid": null,
+                  "fixed": false,
+                  "children": []
+                },
+                {
+                  "id": "learn",
+                  "type": "piece",
+                  "at": [
+                    0,
+                    -9
+                  ],
+                  "anchor": "bottom",
+                  "size": [
+                    92,
+                    20
+                  ],
+                  "piece": "magi_gui/button",
+                  "state": "normal",
+                  "texture": null,
+                  "text": null,
+                  "color": null,
+                  "shadow": true,
+                  "wrap": null,
+                  "value": null,
+                  "link": null,
+                  "route": "elbow",
+                  "thickness": 2,
+                  "grid": null,
+                  "fixed": false,
+                  "children": [
+                    {
+                      "id": "learn_text",
+                      "type": "text",
+                      "at": [
+                        0,
+                        0
+                      ],
+                      "anchor": "center",
+                      "size": null,
+                      "piece": null,
+                      "state": "normal",
+                      "texture": null,
+                      "text": "Aprender",
+                      "color": "#ffffff",
+                      "shadow": true,
+                      "wrap": null,
+                      "value": null,
+                      "link": null,
+                      "route": "elbow",
+                      "thickness": 2,
+                      "grid": null,
+                      "fixed": false,
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

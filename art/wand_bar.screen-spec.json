@@ -1,0 +1,490 @@
+{
+  "name": "wand_bar",
+  "window": [
+    427,
+    240
+  ],
+  "canvas": null,
+  "scroll": [
+    0,
+    0
+  ],
+  "background": "world",
+  "elements": [
+    {
+      "id": "powers",
+      "type": "group",
+      "at": [
+        -3,
+        24
+      ],
+      "anchor": "right",
+      "size": [
+        22,
+        176
+      ],
+      "piece": null,
+      "state": "normal",
+      "texture": null,
+      "text": null,
+      "color": null,
+      "shadow": true,
+      "wrap": null,
+      "value": null,
+      "link": null,
+      "route": "elbow",
+      "thickness": 2,
+      "grid": null,
+      "fixed": false,
+      "children": [
+        {
+          "id": "power_1",
+          "type": "piece",
+          "at": [
+            0,
+            0
+          ],
+          "anchor": "top_left",
+          "size": null,
+          "piece": "magi_gui/slot",
+          "state": "filled",
+          "texture": null,
+          "text": null,
+          "color": null,
+          "shadow": true,
+          "wrap": null,
+          "value": null,
+          "link": null,
+          "route": "elbow",
+          "thickness": 2,
+          "grid": null,
+          "fixed": false,
+          "children": [
+            {
+              "id": "power_1_icon",
+              "type": "piece",
+              "at": [
+                0,
+                0
+              ],
+              "anchor": "center",
+              "size": null,
+              "piece": "magic_icons/levitate",
+              "state": "normal",
+              "texture": null,
+              "text": null,
+              "color": null,
+              "shadow": true,
+              "wrap": null,
+              "value": null,
+              "link": null,
+              "route": "elbow",
+              "thickness": 2,
+              "grid": null,
+              "fixed": false,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "power_2",
+          "type": "piece",
+          "at": [
+            0,
+            22
+          ],
+          "anchor": "top_left",
+          "size": null,
+          "piece": "magi_gui/slot",
+          "state": "filled",
+          "texture": null,
+          "text": null,
+          "color": null,
+          "shadow": true,
+          "wrap": null,
+          "value": null,
+          "link": null,
+          "route": "elbow",
+          "thickness": 2,
+          "grid": null,
+          "fixed": false,
+          "children": [
+            {
+              "id": "power_2_icon",
+              "type": "piece",
+              "at": [
+                0,
+                0
+              ],
+              "anchor": "center",
+              "size": null,
+              "piece": "magic_icons/repulse",
+              "state": "normal",
+              "texture": null,
+              "text": null,
+              "color": null,
+              "shadow": true,
+              "wrap": null,
+              "value": null,
+              "link": null,
+              "route": "elbow",
+              "thickness": 2,
+              "grid": null,
+              "fixed": false,
+              "children": []
+            },
+            {
+              "id": "power_2_cooldown",
+              "type": "bar",
+              "at": [
+                0,
+                0
+              ],
+              "anchor": "center",
+              "size": null,
+              "piece": "magi_gui/cooldown",
+              "state": "normal",
+              "texture": null,
+              "text": null,
+              "color": null,
+              "shadow": true,
+              "wrap": null,
+              "value": 0.5,
+              "link": null,
+              "route": "elbow",
+              "thickness": 2,
+              "grid": null,
+              "fixed": false,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "power_3",
+          "type": "piece",
+          "at": [
+            0,
+            44
+          ],
+          "anchor": "top_left",
+          "size": null,
+          "piece": "magi_gui/slot",
+          "state": "filled",
+          "texture": null,
+          "text": null,
+          "color": null,
+          "shadow": true,
+          "wrap": null,
+          "value": null,
+          "link": null,
+          "route": "elbow",
+          "thickness": 2,
+          "grid": null,
+          "fixed": false,
+          "children": [
+            {
+              "id": "power_3_icon",
+              "type": "piece",
+              "at": [
+                0,
+                0
+              ],
+              "anchor": "center",
+              "size": null,
+              "piece": "magic_icons/smoke",
+              "state": "normal",
+              "texture": null,
+              "text": null,
+              "color": null,
+              "shadow": true,
+              "wrap": null,
+              "value": null,
+              "link": null,
+              "route": "elbow",
+              "thickness": 2,
+              "grid": null,
+              "fixed": false,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "power_4",
+          "type": "piece",
+          "at": [
+            0,
+            66
+          ],
+          "anchor": "top_left",
+          "size": null,
+          "piece": "magi_gui/slot",
+          "state": "selected",
+          "texture": null,
+          "text": null,
+          "color": null,
+          "shadow": true,
+          "wrap": null,
+          "value": null,
+          "link": null,
+          "route": "elbow",
+          "thickness": 2,
+          "grid": null,
+          "fixed": false,
+          "children": [
+            {
+              "id": "power_4_icon",
+              "type": "piece",
+              "at": [
+                0,
+                0
+              ],
+              "anchor": "center",
+              "size": null,
+              "piece": "magic_icons/fire",
+              "state": "normal",
+              "texture": null,
+              "text": null,
+              "color": null,
+              "shadow": true,
+              "wrap": null,
+              "value": null,
+              "link": null,
+              "route": "elbow",
+              "thickness": 2,
+              "grid": null,
+              "fixed": false,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "power_5",
+          "type": "piece",
+          "at": [
+            0,
+            88
+          ],
+          "anchor": "top_left",
+          "size": null,
+          "piece": "magi_gui/slot",
+          "state": "normal",
+          "texture": null,
+          "text": null,
+          "color": null,
+          "shadow": true,
+          "wrap": null,
+          "value": null,
+          "link": null,
+          "route": "elbow",
+          "thickness": 2,
+          "grid": null,
+          "fixed": false,
+          "children": []
+        },
+        {
+          "id": "power_6",
+          "type": "piece",
+          "at": [
+            0,
+            110
+          ],
+          "anchor": "top_left",
+          "size": null,
+          "piece": "magi_gui/slot",
+          "state": "normal",
+          "texture": null,
+          "text": null,
+          "color": null,
+          "shadow": true,
+          "wrap": null,
+          "value": null,
+          "link": null,
+          "route": "elbow",
+          "thickness": 2,
+          "grid": null,
+          "fixed": false,
+          "children": []
+        },
+        {
+          "id": "power_7",
+          "type": "piece",
+          "at": [
+            0,
+            132
+          ],
+          "anchor": "top_left",
+          "size": null,
+          "piece": "magi_gui/slot",
+          "state": "normal",
+          "texture": null,
+          "text": null,
+          "color": null,
+          "shadow": true,
+          "wrap": null,
+          "value": null,
+          "link": null,
+          "route": "elbow",
+          "thickness": 2,
+          "grid": null,
+          "fixed": false,
+          "children": []
+        },
+        {
+          "id": "power_8",
+          "type": "piece",
+          "at": [
+            0,
+            154
+          ],
+          "anchor": "top_left",
+          "size": null,
+          "piece": "magi_gui/slot",
+          "state": "normal",
+          "texture": null,
+          "text": null,
+          "color": null,
+          "shadow": true,
+          "wrap": null,
+          "value": null,
+          "link": null,
+          "route": "elbow",
+          "thickness": 2,
+          "grid": null,
+          "fixed": false,
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "mana_bar",
+      "type": "bar",
+      "at": [
+        -29,
+        18
+      ],
+      "anchor": "right",
+      "size": [
+        14,
+        164
+      ],
+      "piece": "magi_gui/mana_bar",
+      "state": "normal",
+      "texture": null,
+      "text": null,
+      "color": null,
+      "shadow": true,
+      "wrap": null,
+      "value": 0.72,
+      "link": null,
+      "route": "elbow",
+      "thickness": 2,
+      "grid": null,
+      "fixed": false,
+      "children": []
+    },
+    {
+      "id": "mana_plate",
+      "type": "piece",
+      "at": [
+        -27,
+        108
+      ],
+      "anchor": "right",
+      "size": [
+        18,
+        13
+      ],
+      "piece": "magi_gui/name_plate",
+      "state": "normal",
+      "texture": null,
+      "text": null,
+      "color": null,
+      "shadow": true,
+      "wrap": null,
+      "value": null,
+      "link": null,
+      "route": "elbow",
+      "thickness": 2,
+      "grid": null,
+      "fixed": false,
+      "children": [
+        {
+          "id": "mana_text",
+          "type": "text",
+          "at": [
+            0,
+            0
+          ],
+          "anchor": "center",
+          "size": null,
+          "piece": null,
+          "state": "normal",
+          "texture": null,
+          "text": "65",
+          "color": "#8fe6ff",
+          "shadow": true,
+          "wrap": null,
+          "value": null,
+          "link": null,
+          "route": "elbow",
+          "thickness": 2,
+          "grid": null,
+          "fixed": false,
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "power_plate",
+      "type": "piece",
+      "at": [
+        -47,
+        13
+      ],
+      "anchor": "right",
+      "size": [
+        31,
+        13
+      ],
+      "piece": "magi_gui/name_plate",
+      "state": "normal",
+      "texture": null,
+      "text": null,
+      "color": null,
+      "shadow": true,
+      "wrap": null,
+      "value": null,
+      "link": null,
+      "route": "elbow",
+      "thickness": 2,
+      "grid": null,
+      "fixed": false,
+      "children": [
+        {
+          "id": "power_name",
+          "type": "text",
+          "at": [
+            0,
+            0
+          ],
+          "anchor": "center",
+          "size": null,
+          "piece": null,
+          "state": "normal",
+          "texture": null,
+          "text": "Fogo",
+          "color": "#f8d262",
+          "shadow": true,
+          "wrap": null,
+          "value": null,
+          "link": null,
+          "route": "elbow",
+          "thickness": 2,
+          "grid": null,
+          "fixed": false,
+          "children": []
+        }
+      ]
+    }
+  ]
+}

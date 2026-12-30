@@ -1,0 +1,318 @@
+{
+  "format": 1,
+  "sheet": [
+    512,
+    256
+  ],
+  "pieces": {
+    "panel": {
+      "size": [
+        120,
+        98
+      ],
+      "at": {
+        "normal": [
+          0,
+          0
+        ]
+      },
+      "stretch": {
+        "type": "nine_slice",
+        "border": [
+          18,
+          24,
+          18,
+          18
+        ]
+      }
+    },
+    "card": {
+      "size": [
+        60,
+        54
+      ],
+      "at": {
+        "normal": [
+          121,
+          0
+        ]
+      },
+      "stretch": {
+        "type": "nine_slice",
+        "border": [
+          12,
+          22,
+          12,
+          12
+        ]
+      }
+    },
+    "tab": {
+      "size": [
+        42,
+        34
+      ],
+      "at": {
+        "normal": [
+          182,
+          0
+        ],
+        "selected": [
+          225,
+          0
+        ]
+      },
+      "stretch": {
+        "type": "nine_slice",
+        "border": [
+          9,
+          9,
+          9,
+          2
+        ]
+      }
+    },
+    "button": {
+      "size": [
+        40,
+        20
+      ],
+      "at": {
+        "normal": [
+          268,
+          0
+        ],
+        "hover": [
+          309,
+          0
+        ],
+        "disabled": [
+          350,
+          0
+        ]
+      },
+      "stretch": {
+        "type": "nine_slice",
+        "border": [
+          8,
+          8,
+          8,
+          8
+        ]
+      }
+    },
+    "node": {
+      "size": [
+        28,
+        28
+      ],
+      "at": {
+        "normal": [
+          391,
+          0
+        ],
+        "open": [
+          420,
+          0
+        ],
+        "learned": [
+          449,
+          0
+        ],
+        "prepared": [
+          478,
+          0
+        ]
+      }
+    },
+    "slot": {
+      "size": [
+        22,
+        22
+      ],
+      "at": {
+        "normal": [
+          0,
+          99
+        ],
+        "filled": [
+          23,
+          99
+        ],
+        "selected": [
+          46,
+          99
+        ]
+      }
+    },
+    "cooldown": {
+      "size": [
+        16,
+        16
+      ],
+      "at": {
+        "normal": [
+          69,
+          99
+        ],
+        "full": [
+          86,
+          99
+        ]
+      },
+      "fill": "up"
+    },
+    "mana_bar": {
+      "size": [
+        14,
+        40
+      ],
+      "at": {
+        "normal": [
+          103,
+          99
+        ],
+        "full": [
+          118,
+          99
+        ]
+      },
+      "stretch": {
+        "type": "nine_slice",
+        "border": [
+          5,
+          8,
+          5,
+          8
+        ]
+      },
+      "fill": "up"
+    },
+    "divider": {
+      "size": [
+        24,
+        2
+      ],
+      "at": {
+        "normal": [
+          133,
+          99
+        ]
+      },
+      "stretch": {
+        "type": "tile",
+        "border": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "point": {
+      "size": [
+        9,
+        9
+      ],
+      "at": {
+        "normal": [
+          158,
+          99
+        ]
+      }
+    },
+    "roots": {
+      "size": [
+        74,
+        40
+      ],
+      "at": {
+        "normal": [
+          168,
+          99
+        ]
+      }
+    },
+    "vine_left": {
+      "size": [
+        16,
+        122
+      ],
+      "at": {
+        "normal": [
+          243,
+          99
+        ]
+      }
+    },
+    "vine_right": {
+      "size": [
+        16,
+        122
+      ],
+      "at": {
+        "normal": [
+          260,
+          99
+        ]
+      }
+    },
+    "vine_bottom_left": {
+      "size": [
+        56,
+        26
+      ],
+      "at": {
+        "normal": [
+          277,
+          99
+        ]
+      }
+    },
+    "vine_bottom_right": {
+      "size": [
+        56,
+        26
+      ],
+      "at": {
+        "normal": [
+          334,
+          99
+        ]
+      }
+    },
+    "name_plate": {
+      "size": [
+        12,
+        13
+      ],
+      "at": {
+        "normal": [
+          391,
+          99
+        ]
+      },
+      "stretch": {
+        "type": "nine_slice",
+        "border": [
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    "moss": {
+      "size": [
+        20,
+        8
+      ],
+      "at": {
+        "normal": [
+          404,
+          99
+        ]
+      }
+    }
+  }
+}

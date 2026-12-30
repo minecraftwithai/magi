@@ -1,0 +1,719 @@
+{
+  "name": "magic_icons",
+  "kind": "gui",
+  "size": 16,
+  "seed": 0,
+  "mode": "compose",
+  "reference": null,
+  "vanilla": null,
+  "compose": {
+    "legend": {
+      "w": "#ffffff",
+      "W": "#dde3ee",
+      "g": "#abb4c6",
+      "G": "#77809a",
+      "K": "#262a3a",
+      "B": "#8a5630",
+      "c": "#e4fbff",
+      "d": "#93d8f2",
+      "e": "#4a92c8",
+      "n": "#173650",
+      "1": "#f0f0f2",
+      "2": "#c6c7cd",
+      "3": "#94969f",
+      "4": "#676a74",
+      "5": "#2b2c33",
+      "r": "#c93a1c",
+      "o": "#f07d1e",
+      "y": "#ffc93a",
+      "Y": "#fff6c2",
+      "k": "#4d1410",
+      "a": "#1a5196",
+      "b": "#2a84d8",
+      "p": "#46b6f4",
+      "q": "#8fe6ff",
+      "N": "#0f2c55",
+      "t": "#b46a38",
+      "T": "#d99257",
+      "u": "#7c421f",
+      "v": "#f3e6d0",
+      "V": "#c2ab90",
+      "x": "#3a1d10",
+      "h": "#f0bf3e",
+      "H": "#ffe894",
+      "i": "#b9801f",
+      "j": "#4a2c0c",
+      "l": "#a7f05c",
+      "L": "#e8ffc4",
+      "m": "#4ea52c",
+      "z": "#6d4526",
+      "Z": "#99663a",
+      "s": "#2b170d",
+      "P": "#b06ae0",
+      "Q": "#e0b4ff",
+      "R": "#7238a8",
+      "S": "#d5e2ea",
+      "U": "#8fa3b3",
+      "X": "#262f3b",
+      "f": "#d8a673",
+      "F": "#f0cb9d",
+      "J": "#a87446",
+      "D": "#402612",
+      "%": "#a9e8ff66"
+    },
+    "materials": {},
+    "layers": [],
+    "faces": {},
+    "reference": null,
+    "model": null,
+    "version": "1.20.1"
+  },
+  "block": null,
+  "particle": null,
+  "gui": {
+    "pieces": [
+      {
+        "name": "levitate",
+        "size": [
+          16,
+          16
+        ],
+        "layers": [
+          {
+            "shape": {
+              "type": "grid",
+              "rows": [
+                "............KK..",
+                "..........KKwwK.",
+                ".........KwwWwK.",
+                "........KwWwWgK.",
+                ".......KwWwWgK..",
+                "......KwWwWWgK..",
+                ".....KwwWwWgK...",
+                ".....KwWwWggK...",
+                "....KwWwWgWK....",
+                "....KwwWWgK.....",
+                "....KwWggWK.....",
+                "....KBWggK......",
+                "...KBBKKK.......",
+                "..KBBK..........",
+                ".KBBK...........",
+                "..KK............"
+              ],
+              "x": 0,
+              "y": 0
+            },
+            "material": null,
+            "shading": "flat",
+            "mirror": "none",
+            "erase": false,
+            "part": null,
+            "face": "all",
+            "cube": null,
+            "through": false
+          }
+        ],
+        "states": {},
+        "replace": [],
+        "stretch": null,
+        "fill": null,
+        "show_at": []
+      },
+      {
+        "name": "repulse",
+        "size": [
+          16,
+          16
+        ],
+        "layers": [
+          {
+            "shape": {
+              "type": "grid",
+              "rows": [
+                "................",
+                ".......ccc......",
+                "......c...c.....",
+                "..........c.cc..",
+                ".........cdc..c.",
+                ".cccccccccd...c.",
+                ".ddddddddd...cd.",
+                ".cccccccccccccd.",
+                ".dddddddddddd...",
+                "................",
+                "...ccccccccc....",
+                "...ddddddddcc...",
+                "............c...",
+                ".......c...cd...",
+                "........cccd....",
+                "................"
+              ],
+              "x": 0,
+              "y": 0
+            },
+            "material": null,
+            "shading": "flat",
+            "mirror": "none",
+            "erase": false,
+            "part": null,
+            "face": "all",
+            "cube": null,
+            "through": false
+          }
+        ],
+        "states": {},
+        "replace": [],
+        "stretch": null,
+        "fill": null,
+        "show_at": []
+      },
+      {
+        "name": "smoke",
+        "size": [
+          16,
+          16
+        ],
+        "layers": [
+          {
+            "shape": {
+              "type": "grid",
+              "rows": [
+                "........555.....",
+                "......5511255...",
+                "....5511112235..",
+                "...511121122235.",
+                "..5112221222335.",
+                "..5122332223335.",
+                ".511223322334435",
+                ".512222333344335",
+                ".522332222344435",
+                "..5233222334435.",
+                "...53443344555..",
+                "....54333435....",
+                ".....5223345....",
+                "....5233455.....",
+                "....53455.......",
+                ".....55........."
+              ],
+              "x": 0,
+              "y": 0
+            },
+            "material": null,
+            "shading": "flat",
+            "mirror": "none",
+            "erase": false,
+            "part": null,
+            "face": "all",
+            "cube": null,
+            "through": false
+          }
+        ],
+        "states": {},
+        "replace": [],
+        "stretch": null,
+        "fill": null,
+        "show_at": []
+      },
+      {
+        "name": "fire",
+        "size": [
+          16,
+          16
+        ],
+        "layers": [
+          {
+            "shape": {
+              "type": "grid",
+              "rows": [
+                "........k.......",
+                ".......kok......",
+                "......krok......",
+                "......krook.k...",
+                "...k.kroookkrk..",
+                "..krkkrooorkrk..",
+                "..krrkroyoorrk..",
+                "..krorkoyyoork..",
+                ".krooroyyyoork..",
+                ".krooyyyyyyork..",
+                ".kroyyyYYyyork..",
+                ".krooyYYYYyork..",
+                "..kroyYYYyork...",
+                "..krooyyyoork...",
+                "...krroorrkk....",
+                "....kkkkkk......"
+              ],
+              "x": 0,
+              "y": 0
+            },
+            "material": null,
+            "shading": "flat",
+            "mirror": "none",
+            "erase": false,
+            "part": null,
+            "face": "all",
+            "cube": null,
+            "through": false
+          }
+        ],
+        "states": {},
+        "replace": [],
+        "stretch": null,
+        "fill": null,
+        "show_at": []
+      },
+      {
+        "name": "water",
+        "size": [
+          16,
+          16
+        ],
+        "layers": [
+          {
+            "shape": {
+              "type": "grid",
+              "rows": [
+                "........N.......",
+                ".......NbN......",
+                ".......NpN......",
+                "......NqpbN.....",
+                "......NqpbN.....",
+                ".....NqpppbN....",
+                ".....NqpppbN....",
+                "....NqqpppbbN...",
+                "...NqqppppbbaN..",
+                "...NqwpppbbbaN..",
+                "...NqwpppbbbaN..",
+                "...NpqppbbbaaN..",
+                "...NbppbbbaaaN..",
+                "....NbbbaaaaN...",
+                ".....NaaaaNN....",
+                "......NNNN......"
+              ],
+              "x": 0,
+              "y": 0
+            },
+            "material": null,
+            "shading": "flat",
+            "mirror": "none",
+            "erase": false,
+            "part": null,
+            "face": "all",
+            "cube": null,
+            "through": false
+          }
+        ],
+        "states": {},
+        "replace": [],
+        "stretch": null,
+        "fill": null,
+        "show_at": []
+      },
+      {
+        "name": "breathing",
+        "size": [
+          16,
+          16
+        ],
+        "layers": [
+          {
+            "shape": {
+              "type": "grid",
+              "rows": [
+                "................",
+                ".....nnnnnn.....",
+                "....nddddddn....",
+                "...nd%%%%%%dn...",
+                "..nd%ww%%%%%dn..",
+                ".nd%ww%%%%%%%en.",
+                ".nd%w%%%%%%%%en.",
+                ".nd%%%%%%%%%%en.",
+                ".nd%%%%%%%%%%en.",
+                ".nd%%%%%%%%c%en.",
+                ".nd%%%%%%%cc%en.",
+                "..nd%%%%%cc%en..",
+                "...nd%%%%%%en...",
+                "....neeeeeen....",
+                ".....nnnnnn.....",
+                "................"
+              ],
+              "x": 0,
+              "y": 0
+            },
+            "material": null,
+            "shading": "flat",
+            "mirror": "none",
+            "erase": false,
+            "part": null,
+            "face": "all",
+            "cube": null,
+            "through": false
+          }
+        ],
+        "states": {},
+        "replace": [],
+        "stretch": null,
+        "fill": null,
+        "show_at": []
+      },
+      {
+        "name": "shrink",
+        "size": [
+          16,
+          16
+        ],
+        "layers": [
+          {
+            "shape": {
+              "type": "grid",
+              "rows": [
+                "......xxxx......",
+                "....xxttttxx....",
+                "...xtTTTttttx...",
+                "..xtTTvvTtttux..",
+                ".xtTTvvvTttttux.",
+                ".xtTTTvTTtvvtux.",
+                ".xttTTTTtttvtux.",
+                ".xutttttttttuux.",
+                "..xuuuuuuuuuux..",
+                "...xxvvvVVVxx...",
+                ".....xvvVVx.....",
+                ".....xvvVVx.....",
+                ".....xvvvVx.....",
+                "....xvvvVVVx....",
+                ".....xxxxxx.....",
+                "................"
+              ],
+              "x": 0,
+              "y": 0
+            },
+            "material": null,
+            "shading": "flat",
+            "mirror": "none",
+            "erase": false,
+            "part": null,
+            "face": "all",
+            "cube": null,
+            "through": false
+          }
+        ],
+        "states": {},
+        "replace": [],
+        "stretch": null,
+        "fill": null,
+        "show_at": []
+      },
+      {
+        "name": "wind_cloud",
+        "size": [
+          16,
+          16
+        ],
+        "layers": [
+          {
+            "shape": {
+              "type": "grid",
+              "rows": [
+                ".......KKK......",
+                ".....KKwwwK.....",
+                "....KwwwwwWK....",
+                "..KKwwwwwwWWKK..",
+                ".KwwwwwwwwWWWgK.",
+                "KwwwwWWwwwwWWWgK",
+                "KwwWWWWWWWWWWggK",
+                "KgWWWWgWWWWgggGK",
+                ".KggggggggggGGK.",
+                "..KKKKKKKKKKKK..",
+                ".KdddddddddK....",
+                "..KKKKKKKKKdK...",
+                "...KeeeeeKKdK...",
+                "....KKKKKddK....",
+                ".........KK.....",
+                "................"
+              ],
+              "x": 0,
+              "y": 0
+            },
+            "material": null,
+            "shading": "flat",
+            "mirror": "none",
+            "erase": false,
+            "part": null,
+            "face": "all",
+            "cube": null,
+            "through": false
+          }
+        ],
+        "states": {},
+        "replace": [],
+        "stretch": null,
+        "fill": null,
+        "show_at": []
+      },
+      {
+        "name": "ice",
+        "size": [
+          16,
+          16
+        ],
+        "layers": [
+          {
+            "shape": {
+              "type": "grid",
+              "rows": [
+                "................",
+                ".....c.d.c......",
+                "......cdc.......",
+                "...c...d...c....",
+                "....c..d..c.....",
+                ".c...c.d.c...c..",
+                "..c...cdc...c...",
+                ".ddddddwdddddd..",
+                "..c...cdc...c...",
+                ".c...c.d.c...c..",
+                "....c..d..c.....",
+                "...c...d...c....",
+                "......cdc.......",
+                ".....c.d.c......",
+                "................",
+                "................"
+              ],
+              "x": 0,
+              "y": 0
+            },
+            "material": null,
+            "shading": "flat",
+            "mirror": "none",
+            "erase": false,
+            "part": null,
+            "face": "all",
+            "cube": null,
+            "through": false
+          }
+        ],
+        "states": {},
+        "replace": [],
+        "stretch": null,
+        "fill": null,
+        "show_at": []
+      },
+      {
+        "name": "sonic",
+        "size": [
+          16,
+          16
+        ],
+        "layers": [
+          {
+            "shape": {
+              "type": "grid",
+              "rows": [
+                ".......jj.......",
+                "......jhij......",
+                ".....jhjjij.....",
+                "......jhij......",
+                ".....jHhhij.....",
+                "....jHHhhhij....",
+                "....jHhhhKij....",
+                "....jHhhKhij....",
+                "....jHhhhKij....",
+                "...jHHhhhKiij...",
+                "...jHhhhhhKij...",
+                "..jHHhhhhhhiij..",
+                ".jHHHhhhhhhhiij.",
+                ".jiiiiiiiiiiiij.",
+                "..jjjjjhijjjjj..",
+                ".......jj......."
+              ],
+              "x": 0,
+              "y": 0
+            },
+            "material": null,
+            "shading": "flat",
+            "mirror": "none",
+            "erase": false,
+            "part": null,
+            "face": "all",
+            "cube": null,
+            "through": false
+          }
+        ],
+        "states": {},
+        "replace": [],
+        "stretch": null,
+        "fill": null,
+        "show_at": []
+      },
+      {
+        "name": "mastery_magic",
+        "size": [
+          16,
+          16
+        ],
+        "layers": [
+          {
+            "shape": {
+              "type": "grid",
+              "rows": [
+                "...........sls..",
+                "..........slLls.",
+                ".........slLwLls",
+                ".........sslLls.",
+                "........sZssls..",
+                "....s..sZzssms..",
+                "...smssZzs..s...",
+                "....s.sZzzs.....",
+                "....ssZzss......",
+                "...sZZzs........",
+                "...sZzs.........",
+                "..sZzs..........",
+                ".sZzzs..........",
+                ".sZzs...........",
+                "sZzs............",
+                ".ss............."
+              ],
+              "x": 0,
+              "y": 0
+            },
+            "material": null,
+            "shading": "flat",
+            "mirror": "none",
+            "erase": false,
+            "part": null,
+            "face": "all",
+            "cube": null,
+            "through": false
+          }
+        ],
+        "states": {},
+        "replace": [],
+        "stretch": null,
+        "fill": null,
+        "show_at": []
+      },
+      {
+        "name": "mastery_potions",
+        "size": [
+          16,
+          16
+        ],
+        "layers": [
+          {
+            "shape": {
+              "type": "grid",
+              "rows": [
+                "......XXX.......",
+                ".....XZZzX......",
+                ".....XSSUX......",
+                ".....XSwUX......",
+                ".....XSwUX......",
+                ".....XSXUX......",
+                "....XSSXUUX.....",
+                "...XSSXXXUUX....",
+                "..XSSPPPPPUUX...",
+                "..XSQQPPPPPUX...",
+                "..XSQPPPPRPUX...",
+                "..XSPPPQPRRUX...",
+                "..XSSPPPRRUUX...",
+                "...XSURRRUUX....",
+                "....XUUUUUX.....",
+                ".....XXXXX......"
+              ],
+              "x": 0,
+              "y": 0
+            },
+            "material": null,
+            "shading": "flat",
+            "mirror": "none",
+            "erase": false,
+            "part": null,
+            "face": "all",
+            "cube": null,
+            "through": false
+          }
+        ],
+        "states": {},
+        "replace": [],
+        "stretch": null,
+        "fill": null,
+        "show_at": []
+      },
+      {
+        "name": "mastery_transmutation",
+        "size": [
+          16,
+          16
+        ],
+        "layers": [
+          {
+            "shape": {
+              "type": "grid",
+              "rows": [
+                ".....DD..DD.....",
+                "....DFFDDFFD....",
+                "...DFffJFffJD...",
+                "...DFffJFffJD...",
+                ".DDDfffJfffJDD..",
+                "DFFDDfJDDfJDFFD.",
+                "FffJDDDDDDDFffJD",
+                "fffJDDFFfDDfffJD",
+                "DfJDDFffffJDfJD.",
+                ".DDDFfffffJDDD..",
+                "..DFfffffffJD...",
+                "..DffffffffJD...",
+                "..DfffJJfffJD...",
+                "...DJJDDDJJD....",
+                "....DD...DD.....",
+                "................"
+              ],
+              "x": 0,
+              "y": 0
+            },
+            "material": null,
+            "shading": "flat",
+            "mirror": "none",
+            "erase": false,
+            "part": null,
+            "face": "all",
+            "cube": null,
+            "through": false
+          }
+        ],
+        "states": {},
+        "replace": [],
+        "stretch": null,
+        "fill": null,
+        "show_at": []
+      }
+    ],
+    "sheet": null
+  },
+  "armor": null,
+  "downscale": {
+    "method": "box",
+    "preserve_edges": true
+  },
+  "palette": {
+    "preset": null,
+    "accents": [],
+    "extract": false,
+    "max_colors": null,
+    "ramp_hue_shift": 0.08
+  },
+  "post": {
+    "tiling": "none",
+    "light_direction": "top_left",
+    "max_colors": null,
+    "outline": "none",
+    "outline_color": null,
+    "remove_orphans": false,
+    "clamp": true
+  },
+  "animation": null,
+  "compare_with": null,
+  "in_hand": null,
+  "edits": {},
+  "target": {
+    "version": "1.20.1",
+    "loader": "forge"
+  },
+  "export": null
+}
