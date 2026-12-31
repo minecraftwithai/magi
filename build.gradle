@@ -22,6 +22,10 @@ configurations {
     testmodRuntimeOnly.extendsFrom runtimeOnly
 }
 
+// The self test in two parts, which may run at the same time: -Ppart=spells and -Ppart=life
+def selfTestPart = findProperty('part') ?: ''
+def selfTestFolder = 'run/selftest' + (selfTestPart ? "_$selfTestPart" : '')
+
 minecraft {
     mappings channel: 'official', version: minecraft_version
     copyIdeResources = true
@@ -39,8 +43,9 @@ minecraft {
         // Opens the game, plays through ClientSelfTest and closes it.
         clientSelfTest {
             parent runs.client
-            workingDirectory project.file('run/selftest')
+            workingDirectory project.file(selfTestFolder)
             property 'magi.selftest', 'true'
+            property 'magi.selftest.part', selfTestPart
         }
         server {
             workingDirectory project.file('run/server')
@@ -78,7 +83,7 @@ tasks.withType(JavaCompile).configureEach {
 // Each self test starts from a new folder: no old worlds, no sound, and it goes on while the window has no focus.
 tasks.matching { it.name == 'runClientSelfTest' }.configureEach {
     doFirst {
-        def folder = file('run/selftest')
+        def folder = file(selfTestFolder)
         delete new File(folder, 'saves')
         folder.mkdirs()
         new File(folder, 'options.txt').text = """\
