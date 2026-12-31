@@ -67,6 +67,7 @@ Do primeiro item até beber o suco.
 - [x] **Item:** pedra preciosa (`precious_stone`)
 - [x] **Itens do golem:** token de golem (`golem_token`), lasca de núcleo (`core_shard`), núcleo de golem (`golem_core`)
 - **Item:** lasca de pedra preciosa (`precious_shard`)
+- [x] **O caldeirão:** os líquidos (`brew_mix`, `brew_ready`, `brew_ruined`), as bolhas, o vapor e a fumaça (`brew_bubble`, `brew_gold_bubble`, `brew_steam`, `brew_smoke`)
 - **Telas:** barra da varinha com oito espaços e mana, árvore com três abas, escolha da ordem das maestrias, montar a varinha e lapidar
 - **Ícones:** Levantar itens, Repulsão, Fumaça, e os símbolos das três maestrias
 
