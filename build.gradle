@@ -22,7 +22,7 @@ configurations {
     testmodRuntimeOnly.extendsFrom runtimeOnly
 }
 
-// The self test in parts, which may run at the same time: -Ppart=spells, -Ppart=life, -Ppart=golem and -Ppart=tower (always apart)
+// The self test in parts, which may run at the same time: -Ppart=spells, -Ppart=life, -Ppart=brew, -Ppart=golem and -Ppart=tower (always apart)
 def selfTestPart = findProperty('part') ?: ''
 def selfTestFolder = 'run/selftest' + (selfTestPart ? "_$selfTestPart" : '')
 
