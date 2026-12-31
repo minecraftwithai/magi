@@ -1,6 +1,8 @@
 package io.github.minecraftwithai.magi;
 
 import io.github.minecraftwithai.magi.altar.WitchAltarBlock;
+import io.github.minecraftwithai.magi.brew.BrewCauldronBlock;
+import io.github.minecraftwithai.magi.brew.BrewCauldronEntity;
 import io.github.minecraftwithai.magi.plant.EmberMossBlock;
 import io.github.minecraftwithai.magi.plant.MoonKelpBlock;
 import io.github.minecraftwithai.magi.tower.TowerPedestalBlock;
@@ -15,6 +17,7 @@ import net.minecraft.world.level.block.SlabBlock;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.StairBlock;
 import net.minecraft.world.level.block.WallBlock;
+import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.material.MapColor;
 import net.minecraft.world.level.material.PushReaction;
@@ -24,6 +27,7 @@ import net.minecraftforge.registries.RegistryObject;
 
 public final class MagiBlocks {
     static final DeferredRegister<Block> BLOCKS = DeferredRegister.create(ForgeRegistries.BLOCKS, Magi.ID);
+    static final DeferredRegister<BlockEntityType<?>> ENTITIES = DeferredRegister.create(ForgeRegistries.BLOCK_ENTITY_TYPES, Magi.ID);
 
     public static final RegistryObject<WitchAltarBlock> WITCH_ALTAR = BLOCKS.register("witch_altar", () ->
             new WitchAltarBlock(BlockBehaviour.Properties.of().mapColor(MapColor.STONE).strength(5, 1200)
@@ -64,6 +68,12 @@ public final class MagiBlocks {
     /** The golem is made of it. */
     public static final RegistryObject<Block> REINFORCED_STONE = BLOCKS.register("reinforced_stone", () ->
             new Block(BlockBehaviour.Properties.of().mapColor(MapColor.STONE).strength(10, 1200).requiresCorrectToolForDrops()));
+
+    /** Without an item: it is the cauldron of the game, with something in it. */
+    public static final RegistryObject<BrewCauldronBlock> BREW_CAULDRON = BLOCKS.register("brew_cauldron", () ->
+            new BrewCauldronBlock(BlockBehaviour.Properties.copy(Blocks.CAULDRON)));
+    public static final RegistryObject<BlockEntityType<BrewCauldronEntity>> BREW_CAULDRON_ENTITY = ENTITIES.register("brew_cauldron", () ->
+            BlockEntityType.Builder.of(BrewCauldronEntity::new, BREW_CAULDRON.get()).build(null));
 
     private MagiBlocks() {
     }

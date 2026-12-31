@@ -26,6 +26,8 @@ A arte é feita com o [texture-gen](https://github.com/minecraftwithai/texture-g
 - A torre rachada, que nasce nas florestas: o altar quebrado, três baús com as três lascas que o consertam, página solta e o pedestal com a pedra preciosa. Para achar uma: `/locate structure magi:cracked_tower`.
 - O golem da torre: dorme enquanto a pedra preciosa está no pedestal. Bater nele, levar a pedra ou quebrar o pedestal o acorda: de perto ele bate no chão com os dois braços, de longe arremessa um pedregulho, que não quebra blocos. Devolver a pedra o acalma. Quem conserta o altar da torre ganha o token, uma vez, e ele volta a dormir.
 - O mármore: liso e em tijolos, rachados e musgosos, com escada, laje e muro. Quatro calcitas fazem quatro mármores.
+- O preparo do suco, no caldeirão do Minecraft, cheio de água e com fogo embaixo (fogueira, fogo ou bloco de magma). Um clique joga cada ingrediente, em qualquer ordem: dedo de bruxa, rabo de coelho-lunar, pena de corvo, pé de sapo-de-bruxa, osso, papoula ou rosa-de-bruxa, e açúcar. Depois, três mexidas com a colher de madeira, e um frasco vazio pega o suco. Ingrediente errado ou repetido vira caldo morto, que a colher joga fora. Com a mão vazia, dá para ver o que já entrou.
+- Com rosa-de-bruxa, quem bebe o suco começa com Magia 2.
 - O suco de bruxa: quem bebe vira bruxo, com um círculo de runas no chão, faíscas em volta e estrelas.
 - O caminho do bruxo, com as três maestrias, a mana e a barra. Só a Magia tem poderes por enquanto.
 - Quatro feitiços: Levantar itens, Repulsão, Fogo e Respiração.
@@ -37,6 +39,8 @@ A arte é feita com o [texture-gen](https://github.com/minecraftwithai/texture-g
 
 ![A torre rachada, por fora e por dentro](art/torre_no_jogo.png)
 
+![O suco no caldeirão: misturando, pronto e o caldo morto](art/suco_no_caldeirao.png)
+
 ![O golem: dormindo, acordando, batendo, arremessando, dando o token e caindo](art/golem_no_jogo.png)
 
 ![O suco, as criaturas e as plantas](art/leva_1_no_jogo.png)
@@ -47,7 +51,8 @@ Algumas peças ainda não existem, e um item do Minecraft fica no lugar delas:
 
 | Peça do Magi | Por enquanto |
 |---|---|
-| Receita do suco no caldeirão | O suco só existe no modo criativo. A colher já se monta (tigela e graveto), mas ainda não faz nada |
+| Alguém que ensine a receita do suco | Só este texto: nada no jogo a conta ainda |
+| Osso pálido, para um suco com mais mana | O osso comum |
 | Escolher a ordem das três maestrias | Sempre Magia, Poções e Transmutação |
 | Montar a varinha no altar | Bancada, na diagonal: tábua, fio e núcleo |
 | Castelo, o outro lugar da lasca de altar | Só a torre tem. O fragmento de ametista também conserta o altar |
@@ -77,6 +82,6 @@ Depois, aqui:
 | `./gradlew build` | Compila e põe o mod em `build/libs/` |
 | `./gradlew runClient` | Abre o jogo com a jAPI e o Magi |
 | `./gradlew runGameTestServer` | Testa as regras dentro de um servidor |
-| `./gradlew runClientSelfTest` | Abre o jogo, joga sozinho, tira fotos e fecha. O log termina com `SELF TEST PASSED`. Com `-Planguage=pt_br`, em português. Com `-Ppart=spells`, `-Ppart=life` ou `-Ppart=golem`, só uma parte, e elas podem rodar juntas. Com `-Ppart=tower`, sempre à parte, procura torres num mundo comum |
+| `./gradlew runClientSelfTest` | Abre o jogo, joga sozinho, tira fotos e fecha. O log termina com `SELF TEST PASSED`. Com `-Planguage=pt_br`, em português. Com `-Ppart=spells`, `-Ppart=life`, `-Ppart=brew` ou `-Ppart=golem`, só uma parte, e elas podem rodar juntas. Com `-Ppart=tower`, sempre à parte, procura torres num mundo comum |
 
 Para jogar fora daqui, ponha os dois mods na pasta `mods`: o Magi e a jAPI.

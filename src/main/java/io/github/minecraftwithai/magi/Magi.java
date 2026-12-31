@@ -31,6 +31,9 @@ public final class Magi {
         MagiItems.ITEMS.register(bus);
         MagiItems.TABS.register(bus);
         MagiEntities.ENTITIES.register(bus);
+        MagiBlocks.ENTITIES.register(bus);
+        MagiRecipes.TYPES.register(bus);
+        MagiRecipes.SERIALIZERS.register(bus);
         LOOT_MODIFIERS.register(bus);
         bus.addListener(Magi::onSetup);
         bus.addListener(MagiEntities::onAttributes);

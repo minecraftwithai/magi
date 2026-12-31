@@ -94,6 +94,8 @@ No caldeirão, com a **colher de madeira** (tigela + graveto; existe antes de se
 - Rosa (papoula serve; rosa-de-bruxa deixa o primeiro nível de Magia já em 2)
 - Açúcar
 
+O caldeirão fica cheio de água, com fogo embaixo. Os ingredientes entram em qualquer ordem; um errado ou repetido vira caldo morto. Três mexidas terminam, e um frasco vazio pega o suco: um por caldeirão.
+
 Beber o suco torna o jogador bruxo e pede a ordem das três maestrias. Não há como ter teto 20 nas três. Deixar de ser bruxo pede o altar e uma lágrima de unicórnio; os livros continuam escritos, os níveis ficam adormecidos até beber de novo.
 
 ## Itens de ofício
@@ -162,7 +164,7 @@ Ela também **engarrafa uma carga** de uma espécie com impressão completa, num
 ### Caldeirão, colher e pilão
 
 - **Caldeirão:** o do Minecraft, com fogo embaixo (fogueira, fogo ou bloco de magma).
-- **Colher de madeira:** tigela e graveto. Mexe o caldeirão e tosa o mestiço.
+- **Colher de madeira:** tigela e graveto. Mexe o caldeirão, joga fora o caldo morto e tosa o mestiço.
 - **Pilão:** tigela, pedra e graveto. Mói cristal bruto, pedra preciosa, lasca de núcleo, pepita de ouro, dente e chifre.
 
 ### Potes, frascos e ferramentas

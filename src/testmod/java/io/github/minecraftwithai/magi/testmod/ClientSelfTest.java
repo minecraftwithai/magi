@@ -13,6 +13,10 @@ import io.github.minecraftwithai.magi.MagiBlocks;
 import io.github.minecraftwithai.magi.MagiEntities;
 import io.github.minecraftwithai.magi.MagiItems;
 import io.github.minecraftwithai.magi.altar.WitchAltarBlock;
+import io.github.minecraftwithai.magi.RoseColor;
+import io.github.minecraftwithai.magi.brew.BrewCauldronBlock;
+import io.github.minecraftwithai.magi.brew.BrewCauldronEntity;
+import io.github.minecraftwithai.magi.brew.BrewStage;
 import io.github.minecraftwithai.magi.brew.RuneCircle;
 import io.github.minecraftwithai.magi.creature.MoonRabbit;
 import io.github.minecraftwithai.magi.creature.Raven;
@@ -53,6 +57,7 @@ import net.minecraft.world.Difficulty;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.entity.monster.Husk;
+import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.level.ChunkPos;
@@ -138,6 +143,9 @@ final class ClientSelfTest {
                 .is(MagiBlocks.WITCH_ALTAR.get())));
         if (part("spells")) {
             spells();
+        }
+        if (part("brew")) {
+            brew();
         }
         if (part("golem")) {
             golem();
@@ -300,6 +308,46 @@ final class ClientSelfTest {
         picture("creatures_night");
         step("they go too", commands("time set 6000", "kill @e[type=!player]"), () -> true);
         step("the bar again", () -> GAME.options.hideGui = false, () -> true);
+    }
+
+    /** The brew, from the water to the bottle, with the clicks of the player. */
+    private static void brew() {
+        BlockPos pot = new BlockPos(0, 152, 2);
+        step("a cauldron over the fire", commands("gamemode survival @a", "setblock 0 151 3 air", "setblock 0 151 2 campfire", "setblock 2 151 2 magma_block",
+                "setblock -2 151 2 magma_block", "setblock 0 152 2 water_cauldron[level=3]", "setblock 2 152 2 magi:brew_cauldron[stage=ready]",
+                "setblock -2 152 2 magi:brew_cauldron[stage=ruined]", "fill -2 152 0 2 152 0 smooth_stone", "tp @a 0.5 153 0.5 0 45"),
+                after(40, () -> GAME.level.getBlockState(pot).is(Blocks.WATER_CAULDRON)));
+        // The items do not exist yet when the steps are written.
+        List<Supplier<? extends Item>> all = List.of(MagiItems.WITCH_FINGER, MagiItems.MOON_RABBIT_TAIL, MagiItems.RAVEN_FEATHER,
+                MagiItems.WITCH_TOAD_FOOT, () -> Items.BONE, MagiItems.ROSES.get(RoseColor.VIOLET), () -> Items.SUGAR);
+        for (int i = 0; i < all.size(); i++) {
+            Supplier<? extends Item> one = all.get(i);
+            step("ingredient " + (i + 1) + " in the hand", server(player -> player.setItemInHand(InteractionHand.MAIN_HAND, new ItemStack(one.get(), 2))),
+                    after(4, () -> GAME.player.getMainHandItem().is(one.get())));
+            step("ingredient " + (i + 1) + " in the cauldron", () -> click(GAME.options.keyUse),
+                    after(4, () -> GAME.player.getMainHandItem().getCount() == 1 && GAME.level.getBlockState(pot).is(MagiBlocks.BREW_CAULDRON.get())));
+            if (i == 0) {
+                picture("brew_mix");
+            }
+        }
+        step("the spoon", server(player -> player.setItemInHand(InteractionHand.MAIN_HAND, new ItemStack(MagiItems.WOODEN_SPOON.get()))),
+                after(30, () -> GAME.player.getMainHandItem().is(MagiItems.WOODEN_SPOON.get())));
+        for (int i = 1; i < BrewCauldronEntity.STIRS; i++) {
+            step("stirring " + i, () -> click(GAME.options.keyUse), after(4, () -> !GAME.player.getCooldowns().isOnCooldown(MagiItems.WOODEN_SPOON.get())));
+        }
+        step("the last time", () -> click(GAME.options.keyUse), after(25, () -> GAME.level.getBlockState(pot).getValue(BrewCauldronBlock.STAGE) == BrewStage.READY));
+        picture("brew_ready");
+        step("a bottle", server(player -> player.setItemInHand(InteractionHand.MAIN_HAND, new ItemStack(Items.GLASS_BOTTLE))),
+                after(4, () -> GAME.player.getMainHandItem().is(Items.GLASS_BOTTLE)));
+        step("filled", () -> click(GAME.options.keyUse), after(4, () -> GAME.player.getMainHandItem().is(MagiItems.WITCH_BREW.get())
+                && GAME.level.getBlockState(pot).is(Blocks.CAULDRON)));
+        picture("brew_bottle");
+        step("the one that is ruined", commands("tp @a -1.5 153 0.6 0 50"), after(45, () -> true));
+        picture("brew_ruined");
+        step("the one that is ready", commands("tp @a 2.5 153 0.6 0 50"), after(45, () -> true));
+        picture("brew_ready_near");
+        step("the place as it was", commands("fill -2 151 0 2 152 3 air", "setblock 0 151 3 magi:witch_altar[facing=north]", "clear @a",
+                "tp @a 0.5 151 0.5 0 25"), after(20, () -> GAME.level.getBlockState(ALTAR).is(MagiBlocks.WITCH_ALTAR.get())));
     }
 
     /** The golem of the tower, with a husk that it does not like. */
