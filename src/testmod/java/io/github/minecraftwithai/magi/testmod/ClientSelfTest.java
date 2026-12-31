@@ -11,6 +11,7 @@ import io.github.minecraftwithai.japi.data.GuiScreen.Rect;
 import io.github.minecraftwithai.magi.MagiBlocks;
 import io.github.minecraftwithai.magi.MagiItems;
 import io.github.minecraftwithai.magi.altar.WitchAltarBlock;
+import io.github.minecraftwithai.magi.creature.MoonRabbit;
 import io.github.minecraftwithai.magi.spell.FireBolt;
 import io.github.minecraftwithai.magi.spell.Spells;
 import io.github.minecraftwithai.magi.wand.Wood;
@@ -148,6 +149,29 @@ final class ClientSelfTest {
                 () -> GAME.player.getInventory().countItem(Items.DIAMOND) == 1);
         step("less mana", () -> { }, () -> Reserves.get(GAME.player, Wizard.MANA).orElseThrow().value() < 60);
         picture("bar_waiting");
+        step("moon rabbits", () -> {
+            // Neither the bar nor the hand in front of them.
+            GAME.options.hideGui = true;
+            commands("kill @e[type=item]", "summon magi:moon_rabbit 1.4 151 2.6 {NoAI:1b,Silent:1b,Rotation:[150f,0f]}",
+                    "summon magi:moon_rabbit 0.4 151 2.6 {NoAI:1b,Silent:1b,Rotation:[20f,0f]}",
+                    "summon magi:moon_rabbit -0.5 151 2.4 {NoAI:1b,Silent:1b,Age:-24000,Rotation:[215f,0f]}",
+                    "tp @a 0.5 151 1.1 0 45").run();
+        }, () -> rabbits().size() == 3);
+        for (int phase : new int[] {4, 6, 0, 2}) {
+            step("the moon " + phase, commands("time set " + (phase * 24000 + 6000)), after(10, () -> GAME.level.getMoonPhase() == phase));
+            step("without the lights of the change", () -> GAME.particleEngine.setLevel(GAME.level), () -> true);
+            picture("moon_" + phase);
+            step("its night", commands("time set " + (phase * 24000 + 18000)), after(20, () -> GAME.level.getDayTime() % 24000 >= 18000));
+            picture("moon_" + phase + "_night");
+        }
+        step("they go", commands("tp @e[type=magi:moon_rabbit] 0.5 -100 0.5", "time set 6000"), after(5, () -> rabbits().isEmpty()));
+        step("one that hops, from the side", commands("gamemode creative @a",
+                "summon magi:moon_rabbit 2.5 151 2.4 {Silent:1b,Rotation:[90f,0f]}", "tp @a 0.5 151 0.1 0 28"), () -> rabbits().size() == 1);
+        step("in the middle of a hop", server(player -> player.serverLevel().getEntitiesOfClass(MoonRabbit.class,
+                player.getBoundingBox().inflate(20)).forEach(rabbit -> rabbit.getNavigation().moveTo(-6, 151, 2.4, 1.2))),
+                () -> !rabbits().isEmpty() && rabbits().get(0).getJumpCompletion(0) > 0.3f && rabbits().get(0).getX() < 2);
+        picture("moon_hop");
+        step("the bar again", () -> GAME.options.hideGui = false, () -> true);
         step("the tab of the creative mode", () -> {
             server(player -> player.setGameMode(GameType.CREATIVE)).run();
         }, after(10, () -> GAME.gameMode.hasInfiniteItems()));
@@ -212,6 +236,10 @@ final class ClientSelfTest {
             Screenshot.grab(GAME.gameDirectory, picture + ".png", GAME.getMainRenderTarget(), text -> { });
             picture = null;
         }
+    }
+
+    private static List<MoonRabbit> rabbits() {
+        return GAME.level.getEntitiesOfClass(MoonRabbit.class, GAME.player.getBoundingBox().inflate(20));
     }
 
     private static TreeScreen tree() {

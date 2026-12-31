@@ -394,7 +394,7 @@ A poção da domesticação não substitui esses itens. Neles, ela só encurta a
 | Mob | Comportamento | Drop |
 |---|---|---|
 | Sapo-de-bruxa | Vive na lagoa. Não é o sapo comum do Minecraft. | Pé de sapo (incomum), o do suco. |
-| Coelho-lunar | Sai mais à noite no bosque. Muda de cor e de cauda com a lua do céu: preto-azulado na nova, azul-acinzentado na crescente, branco na cheia, creme na minguante. É sempre o mesmo coelho: quando a lua muda, ele muda também. Não é o coelho comum; o pé de coelho vanilla não entra no suco. | Rabo de coelho (incomum). |
+| Coelho-lunar | Sai mais à noite no bosque. Muda de cor e de cauda com a lua do céu: preto-azulado na nova, azul-acinzentado na crescente, branco na cheia, creme na minguante. É sempre o mesmo coelho: quando a lua muda, ele muda também. As três fases entre a nova e a cheia são a crescente, e as três entre a cheia e a nova, a minguante. De noite, a cauda e os olhos brilham. Não é o coelho comum; o pé de coelho vanilla não entra no suco. | Rabo de coelho (incomum). |
 | Pato | Foge. Espalha campânula de uma lagoa para outra. | Pena comum, ovo. |
 | Flamingo | Recife raso. Some se o recife ficar hostil. | Pena rosa (incomum), sorte e corante. |
 | Caranguejo-das-marés | Praia. Se esconde na concha. | Concha (incomum): o frasco feito com ela não quebra quando a poção falha. |

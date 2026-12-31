@@ -25,6 +25,9 @@ A arte é feita com o [texture-gen](https://github.com/minecraftwithai/texture-g
 - O altar: rachado, pede três lascas; consertado, abre a árvore.
 - O caminho do bruxo, com as três maestrias, a mana e a barra. Só a Magia tem poderes por enquanto.
 - Quatro feitiços: Levantar itens, Repulsão, Fogo e Respiração.
+- Os coelhos-lunares, com a cor e a cauda da lua do céu. À noite, a cauda e os olhos brilham.
+
+![Os coelhos nas quatro luas, de dia e de noite](art/coelhos_no_jogo.png)
 
 Algumas peças ainda não existem, e um item do Minecraft fica no lugar delas:
 
@@ -39,6 +42,8 @@ Algumas peças ainda não existem, e um item do Minecraft fica no lugar delas:
 | Musgo-de-brasa | Pó de blaze |
 | Alga-lunar | Alga |
 | Torre com o altar | Altar no modo criativo |
+| Bosque das Criaturas | O coelho-lunar nasce na floresta florida e nas florestas de bétula |
+| Rabo de coelho-lunar | O coelho ainda não deixa nada |
 
 ## Compilar e testar
 
