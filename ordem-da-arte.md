@@ -42,7 +42,7 @@ O caldeirão não tem tela: tudo acontece no mundo. As trocas com elfo, centauro
 
 Uma peça de cada tipo. Daqui saem as cores e o jeito do mod inteiro, então é a leva para mudar de ideia à vontade.
 
-- [x] Varinha reta, 3D na mão, com um cabo para cada uma das 11 madeiras (`oak_wand`, `spruce_wand`…). A primeira versão, de galho com duas pontas, está em `art/guardado/`
+- [x] Varinha reta, 3D na mão, com um cabo para cada uma das 11 madeiras (`oak_wand`, `spruce_wand`…). Em primeira pessoa, ela se apoia no centro da palma, com a mão do jogador à mostra. A primeira versão, de galho com duas pontas, está em `art/guardado/`
 - [x] Altar dos bruxos, rachado e consertado (`witch_altar`)
 - [x] Rosa-de-bruxa, 3D no chão, em quatro cores (`violet_witch_rose`, `black_witch_rose`, `wine_witch_rose`, `ember_witch_rose`), e no vaso
 - [x] Coelho-lunar, com uma cor e uma cauda 3D para cada lua: nova, crescente, cheia e minguante (`moon_rabbit_new`, `_waxing`, `_full`, `_waning`)
