@@ -12,6 +12,7 @@ import net.minecraft.tags.TagKey;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.Item;
+import net.minecraft.world.item.Rarity;
 import net.minecraft.world.level.block.Block;
 import net.minecraftforge.common.ForgeSpawnEggItem;
 import net.minecraftforge.registries.DeferredRegister;
@@ -43,6 +44,21 @@ public final class MagiItems {
     // After the roses, in the order of the tab.
     public static final RegistryObject<BlockItem> EMBER_MOSS = block(MagiBlocks.EMBER_MOSS, new Item.Properties().fireResistant());
     public static final RegistryObject<BlockItem> MOON_KELP = block(MagiBlocks.MOON_KELP);
+    public static final RegistryObject<BlockItem> TOWER_PEDESTAL = block(MagiBlocks.TOWER_PEDESTAL);
+    public static final RegistryObject<Item> PRECIOUS_STONE = item("precious_stone");
+    public static final RegistryObject<Item> GOLEM_TOKEN = item("golem_token", Rarity.RARE);
+    public static final RegistryObject<Item> CORE_SHARD = item("core_shard", Rarity.RARE);
+    public static final RegistryObject<Item> GOLEM_CORE = item("golem_core", Rarity.EPIC);
+    public static final RegistryObject<BlockItem> REINFORCED_STONE = block(MagiBlocks.REINFORCED_STONE, new Item.Properties().rarity(Rarity.UNCOMMON));
+    public static final RegistryObject<BlockItem> MARBLE = block(MagiBlocks.MARBLE);
+    public static final RegistryObject<BlockItem> MARBLE_BRICKS = block(MagiBlocks.MARBLE_BRICKS);
+    public static final RegistryObject<BlockItem> CRACKED_MARBLE_BRICKS = block(MagiBlocks.CRACKED_MARBLE_BRICKS);
+    public static final RegistryObject<BlockItem> MOSSY_MARBLE_BRICKS = block(MagiBlocks.MOSSY_MARBLE_BRICKS);
+
+    static {
+        MagiBlocks.MARBLE_SHAPES.forEach(MagiItems::block);
+    }
+
     public static final RegistryObject<Item> WITCH_FINGER = item("witch_finger");
     public static final RegistryObject<Item> MOON_RABBIT_TAIL = item("moon_rabbit_tail");
     public static final RegistryObject<Item> RAVEN_FEATHER = item("raven_feather");
@@ -63,6 +79,9 @@ public final class MagiItems {
     public static final RegistryObject<ForgeSpawnEggItem> WITCH_TOAD_EGG = ITEMS.register("witch_toad_spawn_egg", () ->
             new ForgeSpawnEggItem(MagiEntities.WITCH_TOAD, 0x446132, 0x6b4090, new Item.Properties()));
 
+    public static final RegistryObject<ForgeSpawnEggItem> TOWER_GOLEM_EGG = ITEMS.register("tower_golem_spawn_egg", () ->
+            new ForgeSpawnEggItem(MagiEntities.TOWER_GOLEM, 0xd4d7d2, 0xffb02a, new Item.Properties()));
+
     private MagiItems() {
     }
 
@@ -76,5 +95,9 @@ public final class MagiItems {
 
     private static RegistryObject<Item> item(String name) {
         return ITEMS.register(name, () -> new Item(new Item.Properties()));
+    }
+
+    private static RegistryObject<Item> item(String name, Rarity rarity) {
+        return ITEMS.register(name, () -> new Item(new Item.Properties().rarity(rarity)));
     }
 }

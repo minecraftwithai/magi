@@ -5,6 +5,8 @@ import io.github.minecraftwithai.magi.creature.MoonRabbit;
 import io.github.minecraftwithai.magi.creature.Raven;
 import io.github.minecraftwithai.magi.creature.WitchToad;
 import io.github.minecraftwithai.magi.spell.FireBolt;
+import io.github.minecraftwithai.magi.tower.Boulder;
+import io.github.minecraftwithai.magi.tower.TowerGolem;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.MobCategory;
 import net.minecraft.world.entity.SpawnPlacements;
@@ -37,6 +39,14 @@ public final class MagiEntities {
             EntityType.Builder.<RuneCircle>of(RuneCircle::new, MobCategory.MISC).sized(3, 0.1f).clientTrackingRange(4)
                     .updateInterval(RuneCircle.END).noSummon().noSave().fireImmune().build("rune_circle"));
 
+    /** The door of the tower is three blocks wide: it goes through. */
+    public static final RegistryObject<EntityType<TowerGolem>> TOWER_GOLEM = ENTITIES.register("tower_golem", () ->
+            EntityType.Builder.of(TowerGolem::new, MobCategory.MISC).sized(1.9f, 2.9f).clientTrackingRange(10).build("tower_golem"));
+
+    public static final RegistryObject<EntityType<Boulder>> BOULDER = ENTITIES.register("boulder", () ->
+            EntityType.Builder.<Boulder>of(Boulder::new, MobCategory.MISC).sized(0.9f, 0.9f).clientTrackingRange(6)
+                    .updateInterval(2).noSummon().noSave().build("boulder"));
+
     private MagiEntities() {
     }
 
@@ -44,6 +54,7 @@ public final class MagiEntities {
         event.put(MOON_RABBIT.get(), MoonRabbit.createAttributes().build());
         event.put(RAVEN.get(), Raven.createAttributes().build());
         event.put(WITCH_TOAD.get(), WitchToad.createAttributes().build());
+        event.put(TOWER_GOLEM.get(), TowerGolem.createAttributes().build());
     }
 
     static void onSpawnPlacements(SpawnPlacementRegisterEvent event) {

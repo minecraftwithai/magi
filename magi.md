@@ -305,7 +305,7 @@ Raros no mundo. Cada um é a casa de um dragão, de um povo ou dos dois. Quem n�
 
 | Lugar | Onde | O que tem |
 |---|---|---|
-| Torre rachada | Beira de floresta e bosque | Altar quebrado, três lascas de altar, página solta. No pedestal, a **pedra preciosa**: enquanto ela está ali, o golem dorme. No pilão, ela vira quatro lascas de pedra preciosa |
+| Torre rachada | Beira de floresta e bosque | Toda de mármore, liso e em tijolos. Altar quebrado, três lascas de altar, página solta. No pedestal, a **pedra preciosa**: enquanto ela está ali, o golem dorme; devolvê-la o acalma. No pilão, ela vira quatro lascas de pedra preciosa |
 | Aldeia das fadas | Bosque | Fadas, orquídea, troca miúda. Ficar hostil se alguém colhe flor ou mata fada. |
 | Lagoa dos sapos | Pântano e bosque | Sapo-de-bruxa, campânula, slime de elixir de vez em quando |
 | Cemitério | Beira da floresta assombrada | Seiva sangrenta, sino rachado, fantasmas à noite |

@@ -18,11 +18,14 @@ import io.github.minecraftwithai.magi.creature.MoonRabbit;
 import io.github.minecraftwithai.magi.creature.Raven;
 import io.github.minecraftwithai.magi.spell.FireBolt;
 import io.github.minecraftwithai.magi.spell.Spells;
+import io.github.minecraftwithai.magi.tower.Boulder;
+import io.github.minecraftwithai.magi.tower.TowerGolem;
 import io.github.minecraftwithai.magi.wand.Wood;
 import io.github.minecraftwithai.magi.wizard.Wizard;
 import java.util.ArrayDeque;
 import java.util.Deque;
 import java.util.List;
+import java.util.Locale;
 import java.util.Optional;
 import java.util.function.BooleanSupplier;
 import java.util.function.Consumer;
@@ -36,7 +39,10 @@ import net.minecraft.client.gui.screens.TitleScreen;
 import net.minecraft.client.gui.screens.inventory.CreativeModeInventoryScreen;
 import net.minecraft.client.tutorial.TutorialSteps;
 import net.minecraft.core.BlockPos;
+import net.minecraft.core.Direction;
+import net.minecraft.core.HolderSet;
 import net.minecraft.core.RegistryAccess;
+import net.minecraft.core.SectionPos;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.resources.ResourceLocation;
@@ -46,6 +52,7 @@ import net.minecraft.tags.TagKey;
 import net.minecraft.world.Difficulty;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.effect.MobEffects;
+import net.minecraft.world.entity.monster.Husk;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.level.ChunkPos;
@@ -57,21 +64,28 @@ import net.minecraft.world.level.WorldDataConfiguration;
 import net.minecraft.world.level.biome.Biomes;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.Rotation;
 import net.minecraft.world.level.levelgen.FlatLevelSource;
+import net.minecraft.world.level.levelgen.Heightmap;
 import net.minecraft.world.level.levelgen.WorldDimensions;
 import net.minecraft.world.level.levelgen.WorldOptions;
 import net.minecraft.world.level.levelgen.flat.FlatLayerInfo;
 import net.minecraft.world.level.levelgen.flat.FlatLevelGeneratorSettings;
 import net.minecraft.world.level.levelgen.presets.WorldPresets;
+import net.minecraft.world.level.levelgen.structure.BoundingBox;
+import net.minecraft.world.level.levelgen.structure.PoolElementStructurePiece;
+import net.minecraft.world.phys.Vec3;
 import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.event.TickEvent;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
+import net.minecraftforge.registries.ForgeRegistries;
 import org.slf4j.Logger;
 
 /**
  * Plays by itself in a real client, from the brew to the spells and the creatures, and takes pictures:
- * {@code runClientSelfTest}. The two parts do not need each other: {@code -Ppart=spells} and {@code -Ppart=life}.
+ * {@code runClientSelfTest}. The parts do not need each other: {@code -Ppart=spells} and {@code -Ppart=life}.
+ * {@code -Ppart=tower} is always apart, because it looks for the towers in a common world.
  * The log ends with SELF TEST PASSED or SELF TEST FAILED.
  */
 @Mod.EventBusSubscriber(modid = TestMod.ID, value = Dist.CLIENT)
@@ -81,7 +95,8 @@ final class ClientSelfTest {
     /** Only one part of it, or all if empty. */
     private static final String PART = System.getProperty("magi.selftest.part", "");
     private static final String WORLD = "magi_selftest_" + System.currentTimeMillis();
-    private static final long PATIENCE = 45_000;
+    /** A common world takes longer to be made. */
+    private static final long PATIENCE = PART.equals("tower") ? 90_000 : 45_000;
     private static final BlockPos ALTAR = new BlockPos(0, 151, 3);
     private static final Minecraft GAME = Minecraft.getInstance();
 
@@ -93,6 +108,8 @@ final class ClientSelfTest {
     private static long started;
     private static String picture;
     private static int frames;
+    /** How the world turned the last tower. */
+    private static volatile Rotation towerTurn = Rotation.NONE;
 
     private ClientSelfTest() {
     }
@@ -102,6 +119,14 @@ final class ClientSelfTest {
                 () -> GAME.screen instanceof TitleScreen && GAME.getOverlay() == null);
         step("a new world", ClientSelfTest::createWorld, () -> GAME.player != null && GAME.getSingleplayerServer() != null
                 && !GAME.getSingleplayerServer().getPlayerList().getPlayers().isEmpty());
+        if (PART.equals("tower")) {
+            towers();
+        } else {
+            garden();
+        }
+    }
+
+    private static void garden() {
         step("a place in the sky", commands("gamemode spectator @a", "tp @a 0.5 160 0.5", "forceload add -16 -16 16 32",
                 "time set 6000", "gamerule doDaylightCycle false", "gamerule doWeatherCycle false", "gamerule doMobSpawning false"),
                 after(40, () -> true));
@@ -113,6 +138,9 @@ final class ClientSelfTest {
                 .is(MagiBlocks.WITCH_ALTAR.get())));
         if (part("spells")) {
             spells();
+        }
+        if (part("golem")) {
+            golem();
         }
         if (part("life")) {
             life();
@@ -274,6 +302,83 @@ final class ClientSelfTest {
         step("the bar again", () -> GAME.options.hideGui = false, () -> true);
     }
 
+    /** The golem of the tower, with a husk that it does not like. */
+    private static void golem() {
+        step("the golem", () -> {
+            GAME.options.hideGui = true;
+            commands("gamemode spectator @a", "fill -8 151 -4 8 153 24 air", "fill -8 150 -4 8 150 24 smooth_stone",
+                    "setblock 4 151 8 magi:tower_pedestal[stone=true]", "setblock -4 151 8 magi:reinforced_stone",
+                    "summon magi:tower_golem 0.5 151 8.5 {Rotation:[180f,0f]}", "tp @a 3.7 151.6 3.6 facing 0.5 152.6 8.5").run();
+        }, after(60, () -> theGolem().isPresent()));
+        picture("golem_asleep");
+        step("in the dark", commands("time set 18000"), after(20, () -> GAME.level.getDayTime() % 24000 >= 18000));
+        picture("golem_asleep_night");
+        step("someone hits it", () -> {
+            commands("time set 6000", "summon husk 0.5 151 5 {NoAI:1b,Silent:1b,PersistenceRequired:1b,Health:20f}").run();
+            server(player -> angry(player, 1)).run();
+        }, acting(TowerGolem.Act.WAKE, 8));
+        picture("golem_wakes_1");
+        step("on its knees", () -> { }, acting(TowerGolem.Act.WAKE, 30));
+        picture("golem_wakes_2");
+        step("the fists go up", () -> { }, acting(TowerGolem.Act.SLAM, 12));
+        picture("golem_slam_1");
+        step("the blow", () -> { }, acting(TowerGolem.Act.SLAM, 18));
+        picture("golem_slam_2");
+        step("someone far", commands("kill @e[type=husk]", "summon husk -1.5 151 -3 {NoAI:1b,Silent:1b,PersistenceRequired:1b}"), after(30, () -> true));
+        step("it is angry", server(player -> angry(player, 1)), acting(TowerGolem.Act.THROW, 11));
+        picture("golem_throw_1");
+        step("over its head", () -> { }, acting(TowerGolem.Act.THROW, 15));
+        picture("golem_throw_2");
+        step("the boulder flies", () -> { }, () -> GAME.level.getEntitiesOfClass(Boulder.class, GAME.player.getBoundingBox().inflate(20)).stream()
+                .anyMatch(one -> one.tickCount > 1));
+        picture("golem_throw_3");
+        step("it walks", commands("tp @e[type=husk] 0.5 151 20", "tp @a 7.5 151.2 13 facing 0.5 152.4 12"),
+                after(12, () -> theGolem().filter(one -> one.act() == TowerGolem.Act.AWAKE && one.getZ() > 10).isPresent()));
+        picture("golem_walks");
+        double[] walked = {0, 0};
+        step("its steps", () -> {
+            walked[0] = theGolem().orElseThrow().getZ();
+            walked[1] = GAME.level.getGameTime();
+        }, after(20, () -> true));
+        step("how fast", () -> LOGGER.info("SELF TEST golem walks {} blocks a second", (theGolem().orElseThrow().getZ() - walked[0])
+                / (GAME.level.getGameTime() - walked[1]) * 20), () -> true);
+        step("its light", commands("time set 18000"), after(10, () -> GAME.level.getDayTime() % 24000 >= 18000));
+        picture("golem_walks_night");
+        step("at peace", () -> {
+            commands("time set 6000", "kill @e[type=husk]", "tp @e[type=magi:tower_golem] 0.5 151 8.5 180 0", "tp @a 3.7 151.6 3.6 facing 0.5 152.6 8.5").run();
+            server(player -> TowerGolem.altarMended(player.level(), new BlockPos(0, 151, 8), player)).run();
+        }, acting(TowerGolem.Act.GIVE, 24));
+        picture("golem_token");
+        step("it sits down", () -> { }, acting(TowerGolem.Act.GIVE, 58));
+        picture("golem_sits");
+        step("it sleeps", () -> { }, acting(TowerGolem.Act.SLEEP, 20));
+        picture("golem_sleeps_again");
+        step("the end of it", server(player -> angry(player, 1)), acting(TowerGolem.Act.AWAKE, 5));
+        step("it falls", server(player -> angry(player, 1000)), () -> theGolem().filter(one -> one.fallingApart() >= 14).isPresent());
+        picture("golem_falls_1");
+        step("the stones", () -> { }, () -> theGolem().filter(one -> one.fallingApart() >= 32).isPresent());
+        picture("golem_falls_2");
+        step("what is left", () -> { }, () -> theGolem().isEmpty());
+        picture("golem_falls_3");
+        step("the bar after the golem", () -> GAME.options.hideGui = false, () -> true);
+    }
+
+    private static Optional<TowerGolem> theGolem() {
+        return GAME.level.getEntitiesOfClass(TowerGolem.class, GAME.player.getBoundingBox().inflate(30)).stream().findFirst();
+    }
+
+    private static BooleanSupplier acting(TowerGolem.Act act, int ticks) {
+        return () -> theGolem().filter(golem -> golem.act() == act && golem.actTicks() >= ticks).isPresent();
+    }
+
+    /** The husk hits it. */
+    private static void angry(ServerPlayer player, float damage) {
+        var around = player.getBoundingBox().inflate(40);
+        var husks = player.serverLevel().getEntitiesOfClass(Husk.class, around, Husk::isAlive);
+        var source = husks.isEmpty() ? player.damageSources().playerAttack(player) : player.damageSources().mobAttack(husks.get(0));
+        player.serverLevel().getEntitiesOfClass(TowerGolem.class, around).forEach(golem -> golem.hurt(source, damage));
+    }
+
     @SubscribeEvent
     static void onTick(TickEvent.ClientTickEvent event) {
         if (!ON || event.phase != TickEvent.Phase.END) {
@@ -357,6 +462,84 @@ final class ClientSelfTest {
         picture("wild_" + name);
     }
 
+    /** The nearest tower to each of these places, as the world itself made it. */
+    private static void towers() {
+        step("a spectator", commands("gamemode spectator @a", "time set 6000", "gamerule doDaylightCycle false", "gamerule doWeatherCycle false",
+                "gamerule doMobSpawning false"), after(5, () -> GAME.player.isSpectator()));
+        step("only the world", () -> GAME.options.hideGui = true, () -> true);
+        marbles();
+        BlockPos[] places = {BlockPos.ZERO, new BlockPos(3000, 0, 0), new BlockPos(0, 0, 3000), new BlockPos(-3000, 0, -3000)};
+        for (int i = 0; i < places.length; i++) {
+            BlockPos from = places[i];
+            BoundingBox[] box = {null};
+            step("a tower near " + from, server(player -> box[0] = tower(player.serverLevel(), from)), () -> box[0] != null);
+            if (i < 2) {
+                look("tower_" + i, box, new Vec3(20, 19, 20), new Vec3(0, 9, 0));
+            }
+            if (i == 0) {
+                look("tower_golem", box, new Vec3(1.5, 2.4, 6.5), new Vec3(-0.2, 1.6, -4));
+                look("tower_pedestal", box, new Vec3(1.6, 3, 2.4), new Vec3(-0.6, 1.8, -0.8));
+                look("tower_altar", box, new Vec3(1.8, 11.2, 2.5), new Vec3(-3.5, 9.8, -0.5));
+                look("tower_top", box, new Vec3(4.5, 19, 3.5), new Vec3(-5, 16, -2));
+            }
+        }
+    }
+
+    /** Each block of the tower by itself. */
+    private static void marbles() {
+        step("the marble", commands("tp @a 3.5 202.4 -1.6 0 32", "fill -1 200 0 8 200 5 smooth_stone", "setblock 0 201 3 magi:marble",
+                "setblock 1 201 3 magi:marble_bricks", "setblock 2 201 3 magi:cracked_marble_bricks", "setblock 3 201 3 magi:mossy_marble_bricks",
+                "setblock 5 201 3 magi:tower_pedestal", "setblock 7 201 3 magi:tower_pedestal[stone=true]",
+                "setblock 0 201 1 magi:marble_brick_stairs[facing=south]", "setblock 1 201 1 magi:marble_brick_slab",
+                "setblock 2 201 1 magi:marble_brick_wall[east=low]", "setblock 3 201 1 magi:marble_brick_wall[west=low]",
+                "setblock 4 201 1 magi:mossy_marble_brick_stairs[facing=south]", "setblock 5 201 1 magi:mossy_marble_brick_slab[type=top]",
+                "setblock 6 201 1 magi:mossy_marble_brick_wall[east=low]", "setblock 7 201 1 magi:mossy_marble_brick_wall[west=low]"),
+                after(40, () -> GAME.level.getBlockState(new BlockPos(7, 201, 3)).is(MagiBlocks.TOWER_PEDESTAL.get())));
+        picture("marble");
+    }
+
+    /** From one point to another, both from the middle of the floor of the tower. */
+    private static void look(String name, BoundingBox[] box, Vec3 from, Vec3 to) {
+        step("a place to see " + name, () -> {
+            // Turned as the tower: the drawing has the door to the south and the middle at 12, 12.
+            Vec3 eye = turned(box[0], from).subtract(0, 1.62, 0);
+            Vec3 aim = turned(box[0], to).subtract(0, 1.62, 0);
+            commands(String.format(Locale.ROOT, "tp @a %.2f %.2f %.2f facing %.2f %.2f %.2f", eye.x, eye.y, eye.z, aim.x, aim.y, aim.z)).run();
+        }, after(40, () -> GAME.levelRenderer.hasRenderedAllChunks()));
+        picture(name);
+    }
+
+    private static Vec3 turned(BoundingBox box, Vec3 at) {
+        return Vec3.atBottomCenterOf(box.getCenter().atY(box.minY())).add(at.yRot((float) -Math.toRadians(towerTurn.ordinal() * 90)));
+    }
+
+    private static BoundingBox tower(ServerLevel level, BlockPos from) {
+        var tower = level.registryAccess().registryOrThrow(Registries.STRUCTURE).getHolderOrThrow(ResourceKey.create(Registries.STRUCTURE, Magi.id("cracked_tower")));
+        var found = level.getChunkSource().getGenerator().findNearestMapStructure(level, HolderSet.direct(tower), from, 100, false);
+        BlockPos pos = found.getFirst();
+        var start = level.structureManager().getStartForStructure(SectionPos.of(new ChunkPos(pos), 0), tower.value(), level.getChunk(pos));
+        var piece = (PoolElementStructurePiece) start.getPieces().get(0);
+        towerTurn = piece.getRotation();
+        BoundingBox box = piece.getBoundingBox();
+        ChunkPos.rangeClosed(new ChunkPos(box.getCenter()), 3).forEach(chunk -> level.getChunk(chunk.x, chunk.z));
+        // What of its first layer has nothing under it, and how much the land goes up around it.
+        int hanging = 0;
+        int lowest = Integer.MAX_VALUE;
+        int highest = Integer.MIN_VALUE;
+        for (BlockPos one : BlockPos.betweenClosed(box.minX(), box.minY(), box.minZ(), box.maxX(), box.minY(), box.maxZ())) {
+            boolean marble = ForgeRegistries.BLOCKS.getKey(level.getBlockState(one).getBlock()).getNamespace().equals(Magi.ID);
+            hanging += marble && !level.getBlockState(one.below()).isFaceSturdy(level, one.below(), Direction.UP) ? 1 : 0;
+            if (one.getX() == box.minX() || one.getX() == box.maxX() || one.getZ() == box.minZ() || one.getZ() == box.maxZ()) {
+                int land = level.getHeight(Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, one.getX(), one.getZ()) - 1 - box.minY();
+                lowest = Math.min(lowest, land);
+                highest = Math.max(highest, land);
+            }
+        }
+        LOGGER.info("SELF TEST tower at {} turned {} in {}: {} blocks hanging, land from {} to {}", box, towerTurn,
+                level.getBiome(box.getCenter()).unwrapKey().orElseThrow().location(), hanging, lowest, highest);
+        return box;
+    }
+
     /** One that stays where it is put. */
     private static Raven raven(ServerPlayer player, double x, double y, double z, float yaw) {
         Raven raven = MagiEntities.RAVEN.get().create(player.level());
@@ -419,7 +602,7 @@ final class ClientSelfTest {
     private static void createWorld() {
         GAME.createWorldOpenFlows().createFreshLevel(WORLD,
                 new LevelSettings(WORLD, GameType.SURVIVAL, false, Difficulty.EASY, true, new GameRules(), WorldDataConfiguration.DEFAULT),
-                new WorldOptions(1, false, false), ClientSelfTest::sea);
+                new WorldOptions(1, PART.equals("tower"), false), PART.equals("tower") ? WorldPresets::createNormalWorldDimensions : ClientSelfTest::sea);
     }
 
     /** A flat sea with all that grows in it: much faster than the land of the game. The Nether is as always. */

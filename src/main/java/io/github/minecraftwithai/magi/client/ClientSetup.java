@@ -21,6 +21,8 @@ final class ClientSetup {
         event.registerEntityRenderer(MagiEntities.RAVEN.get(), RavenRenderer::new);
         event.registerEntityRenderer(MagiEntities.WITCH_TOAD.get(), WitchToadRenderer::new);
         event.registerEntityRenderer(MagiEntities.RUNE_CIRCLE.get(), RuneCircleRenderer::new);
+        event.registerEntityRenderer(MagiEntities.TOWER_GOLEM.get(), TowerGolemRenderer::new);
+        event.registerEntityRenderer(MagiEntities.BOULDER.get(), BoulderRenderer::new);
     }
 
     @SubscribeEvent
@@ -30,5 +32,6 @@ final class ClientSetup {
         }
         event.registerLayerDefinition(RavenModel.LAYER, RavenModel::create);
         event.registerLayerDefinition(ToadMushrooms.LAYER, ToadMushrooms::create);
+        event.registerLayerDefinition(TowerGolemModel.LAYER, TowerGolemModel::create);
     }
 }

@@ -8,7 +8,7 @@ Mod de Minecraft **1.20.1** (Forge) em que o jogador vira bruxo e sobe três mae
 - [ordem-da-arte.md](ordem-da-arte.md): o que desenhar, e em que ordem.
 - [jAPI](https://github.com/minecraftwithai/jAPI): a biblioteca que cuida de níveis, pontos, árvore e barra.
 
-A arte é feita com o [texture-gen](https://github.com/minecraftwithai/texture-gen) e o [anima3d](https://github.com/minecraftwithai/anima3d).
+A arte é feita com o [texture-gen](https://github.com/minecraftwithai/texture-gen) e o [anima3d](https://github.com/minecraftwithai/anima3d). As construções, com o [structures](https://github.com/minecraftwithai/structures).
 
 | Pasta | O que guarda |
 |---|---|
@@ -16,13 +16,16 @@ A arte é feita com o [texture-gen](https://github.com/minecraftwithai/texture-g
 | `src/main/resources/data/magi/japi/` | Os números: níveis, mana, feitiços, custos e esperas. Dá para mudar sem mexer no código |
 | `src/main/java/` | O que cada coisa faz |
 | `src/testmod/` | Os testes |
-| `art/` | O desenho de cada peça em texto (`.spec.json`), para mudar e gerar de novo, e os modelos do Blockbench. Em `art/guardado/`, versões prontas que ainda não entraram no mod |
+| `art/` | O desenho de cada peça em texto (`.spec.json`; `.structure.json` nas construções), para mudar e gerar de novo, e os modelos do Blockbench. Em `art/guardado/`, versões prontas que ainda não entraram no mod |
 
 ## O que já funciona
 
 - As 11 varinhas, cada uma com o jeito da sua madeira.
 - As quatro rosas-de-bruxa: no chão, no vaso e como corante.
 - O altar: rachado, pede três lascas; consertado, abre a árvore.
+- A torre rachada, que nasce nas florestas: o altar quebrado, três baús com as três lascas que o consertam, página solta e o pedestal com a pedra preciosa. Para achar uma: `/locate structure magi:cracked_tower`.
+- O golem da torre: dorme enquanto a pedra preciosa está no pedestal. Bater nele, levar a pedra ou quebrar o pedestal o acorda: de perto ele bate no chão com os dois braços, de longe arremessa um pedregulho, que não quebra blocos. Devolver a pedra o acalma. Quem conserta o altar da torre ganha o token, uma vez, e ele volta a dormir.
+- O mármore: liso e em tijolos, rachados e musgosos, com escada, laje e muro. Quatro calcitas fazem quatro mármores.
 - O suco de bruxa: quem bebe vira bruxo, com um círculo de runas no chão, faíscas em volta e estrelas.
 - O caminho do bruxo, com as três maestrias, a mana e a barra. Só a Magia tem poderes por enquanto.
 - Quatro feitiços: Levantar itens, Repulsão, Fogo e Respiração.
@@ -31,6 +34,10 @@ A arte é feita com o [texture-gen](https://github.com/minecraftwithai/texture-g
 - O sapo-de-bruxa: o sapo do Minecraft, maior, com pele própria e cogumelos que brilham.
 - O musgo-de-brasa e a alga-lunar, que nascem sozinhos no mundo e brilham um pouco.
 - Os ingredientes: dedo da bruxa do pântano, rabo do coelho-lunar e pé do sapo (um em cada quatro, mais com Pilhagem), e o galho do bosque, que cai das folhas.
+
+![A torre rachada, por fora e por dentro](art/torre_no_jogo.png)
+
+![O golem: dormindo, acordando, batendo, arremessando, dando o token e caindo](art/golem_no_jogo.png)
 
 ![O suco, as criaturas e as plantas](art/leva_1_no_jogo.png)
 
@@ -43,16 +50,17 @@ Algumas peças ainda não existem, e um item do Minecraft fica no lugar delas:
 | Receita do suco no caldeirão | O suco só existe no modo criativo. A colher já se monta (tigela e graveto), mas ainda não faz nada |
 | Escolher a ordem das três maestrias | Sempre Magia, Poções e Transmutação |
 | Montar a varinha no altar | Bancada, na diagonal: tábua, fio e núcleo |
-| De onde vem a lasca de altar | Só no criativo. O fragmento de ametista também conserta o altar |
+| Castelo, o outro lugar da lasca de altar | Só a torre tem. O fragmento de ametista também conserta o altar |
 | De onde vem a geleia de elixir | Só no criativo. A bola de slime também serve |
-| Torre com o altar | Altar no modo criativo |
+| O que se faz com o token, as lascas e o núcleo de golem e a pedra reforçada | Ainda sem uso |
+| Pilão, que mói a pedra preciosa | A pedra ainda não tem uso |
 | Bosque das Criaturas | Floresta florida e florestas de bétula: coelho-lunar, corvo e galho |
 | Lagoa dos sapos | Pântano e manguezal |
 | Encosta da Caldeira | Deltas de basalto, no Nether: musgo-de-brasa |
 | Recife | Oceanos quente e morno: alga-lunar |
 | Fruto-do-bosque, para o corvo | Bagas, maçã, pepitas de ouro e de ferro, ametista |
 | Voz do corvo | A do papagaio, mais grave |
-| Página solta | Existe no criativo, ainda sem uso |
+| Página solta | Nos baús da torre, ainda sem uso |
 
 ## Compilar e testar
 
@@ -69,6 +77,6 @@ Depois, aqui:
 | `./gradlew build` | Compila e põe o mod em `build/libs/` |
 | `./gradlew runClient` | Abre o jogo com a jAPI e o Magi |
 | `./gradlew runGameTestServer` | Testa as regras dentro de um servidor |
-| `./gradlew runClientSelfTest` | Abre o jogo, joga sozinho, tira fotos e fecha. O log termina com `SELF TEST PASSED`. Com `-Planguage=pt_br`, em português. Com `-Ppart=spells` ou `-Ppart=life`, só uma parte, e as duas podem rodar juntas |
+| `./gradlew runClientSelfTest` | Abre o jogo, joga sozinho, tira fotos e fecha. O log termina com `SELF TEST PASSED`. Com `-Planguage=pt_br`, em português. Com `-Ppart=spells`, `-Ppart=life` ou `-Ppart=golem`, só uma parte, e elas podem rodar juntas. Com `-Ppart=tower`, sempre à parte, procura torres num mundo comum |
 
 Para jogar fora daqui, ponha os dois mods na pasta `mods`: o Magi e a jAPI.

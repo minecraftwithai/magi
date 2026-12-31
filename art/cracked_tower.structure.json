@@ -1,0 +1,911 @@
+{
+  "name": "cracked_tower",
+  "size": [
+    25,
+    24,
+    25
+  ],
+  "version": "1.20.1",
+  "seed": 7,
+  "palette": {
+    "b": "magi:marble_bricks",
+    "m": "magi:marble",
+    "k": "magi:cracked_marble_bricks",
+    "o": "magi:mossy_marble_bricks",
+    "w": "dark_oak_planks",
+    "beam": "dark_oak_log[axis=x]",
+    "s": "magi:marble_brick_slab",
+    "t": "magi:marble_brick_slab[type=top]",
+    "n": "magi:marble_brick_stairs[facing=north]",
+    "q": "magi:marble_brick_stairs[facing=east,half=top]",
+    "p": "magi:marble_brick_stairs[facing=west,half=top]",
+    "u": "magi:marble_brick_stairs[facing=north,half=top]",
+    "rubble": {
+      "magi:marble_bricks": 3.0,
+      "magi:cracked_marble_bricks": 3.0,
+      "magi:mossy_marble_bricks": 3.0,
+      "magi:marble": 1.0
+    },
+    "bits": {
+      "magi:marble_brick_slab": 2.0,
+      "magi:marble_brick_stairs[facing=west]": 1.0,
+      "magi:marble_brick_stairs[facing=south]": 1.0,
+      "magi:cracked_marble_bricks": 1.0
+    },
+    "books": {
+      "bookshelf": 5.0,
+      "cobweb": 1.0,
+      "air": 1.5
+    },
+    "road": {
+      "gravel": 2.0,
+      "coarse_dirt": 2.0,
+      "magi:mossy_marble_bricks": 1.0
+    },
+    "vine": "vine",
+    "web": "cobweb",
+    "moss": "moss_carpet",
+    "P": "magi:tower_pedestal[stone=true]",
+    "A": "magi:witch_altar[facing=east,repaired=false]",
+    "c": "chest[facing=south]",
+    "e": "chest[facing=east]",
+    "r": "barrel[facing=up]",
+    "l": "lantern",
+    "i": "candle[candles=3,lit=true]"
+  },
+  "steps": [
+    {
+      "id": "road",
+      "chance": 0.75,
+      "type": "path",
+      "points": [
+        [
+          12.0,
+          0.0,
+          19.0
+        ],
+        [
+          12.0,
+          0.0,
+          22.0
+        ],
+        [
+          13.0,
+          0.0,
+          25.0
+        ]
+      ],
+      "radius": 1.0,
+      "flat": true,
+      "block": "road"
+    },
+    {
+      "id": "foundation",
+      "type": "cylinder",
+      "center": [
+        12.0,
+        0.0,
+        12.0
+      ],
+      "radius": 8.0,
+      "height": 1,
+      "block": "b"
+    },
+    {
+      "id": "plinth",
+      "type": "cylinder",
+      "center": [
+        12.0,
+        1.0,
+        12.0
+      ],
+      "radius": 8.0,
+      "height": 1,
+      "block": "m"
+    },
+    {
+      "id": "walls",
+      "type": "cylinder",
+      "center": [
+        12.0,
+        1.0,
+        12.0
+      ],
+      "radius": 7.0,
+      "height": 21,
+      "block": "b",
+      "wall": 1,
+      "inside": "air"
+    },
+    {
+      "id": "floor_ring",
+      "type": "cylinder",
+      "center": [
+        12.0,
+        0.0,
+        12.0
+      ],
+      "radius": 4.0,
+      "height": 1,
+      "block": "m",
+      "wall": 1
+    },
+    {
+      "id": "floor_center",
+      "type": "cylinder",
+      "center": [
+        12.0,
+        0.0,
+        12.0
+      ],
+      "radius": 1.0,
+      "height": 1,
+      "block": "m"
+    },
+    {
+      "id": "floors",
+      "repeat": [
+        {
+          "count": 2,
+          "offset": [
+            0,
+            7,
+            0
+          ]
+        }
+      ],
+      "type": "cylinder",
+      "center": [
+        12.0,
+        8.0,
+        12.0
+      ],
+      "radius": 6.0,
+      "height": 1,
+      "block": "w"
+    },
+    {
+      "id": "cornice",
+      "on": [
+        "keep"
+      ],
+      "repeat": [
+        {
+          "count": 2,
+          "offset": [
+            0,
+            7,
+            0
+          ]
+        }
+      ],
+      "type": "cylinder",
+      "center": [
+        12.0,
+        8.0,
+        12.0
+      ],
+      "radius": 8.0,
+      "height": 1,
+      "block": "t",
+      "wall": 1
+    },
+    {
+      "id": "course",
+      "repeat": [
+        {
+          "count": 2,
+          "offset": [
+            0,
+            7,
+            0
+          ]
+        }
+      ],
+      "type": "cylinder",
+      "center": [
+        12.0,
+        8.0,
+        12.0
+      ],
+      "radius": 7.0,
+      "height": 1,
+      "block": "m",
+      "wall": 1
+    },
+    {
+      "id": "corbel",
+      "type": "cylinder",
+      "center": [
+        12.0,
+        21.0,
+        12.0
+      ],
+      "radius": 8.0,
+      "height": 1,
+      "block": "m",
+      "wall": 2
+    },
+    {
+      "id": "merlons",
+      "spin": {},
+      "type": "grid",
+      "at": [
+        10,
+        22,
+        20
+      ],
+      "plane": "south",
+      "rows": [
+        "b.b.b"
+      ]
+    },
+    {
+      "id": "merlons2",
+      "spin": {},
+      "type": "grid",
+      "at": [
+        17,
+        22,
+        17
+      ],
+      "rows": [
+        ".b",
+        "b."
+      ]
+    },
+    {
+      "id": "buttress",
+      "spin": {},
+      "type": "grid",
+      "at": [
+        10,
+        1,
+        20
+      ],
+      "plane": "south",
+      "rows": [
+        "n...n",
+        "b...b",
+        "b...b",
+        "b...b",
+        "b...b",
+        "m...m"
+      ]
+    },
+    {
+      "id": "windows",
+      "repeat": [
+        {
+          "count": 3,
+          "offset": [
+            0,
+            7,
+            0
+          ]
+        }
+      ],
+      "spin": {},
+      "type": "grid",
+      "at": [
+        11,
+        3,
+        19
+      ],
+      "plane": "south",
+      "rows": [
+        "mmm",
+        "p.q",
+        "m.m",
+        "m.m",
+        "mmm"
+      ],
+      "legend": {
+        ".": "air"
+      }
+    },
+    {
+      "id": "window_holes",
+      "repeat": [
+        {
+          "count": 3,
+          "offset": [
+            0,
+            7,
+            0
+          ]
+        }
+      ],
+      "spin": {},
+      "type": "box",
+      "start": [
+        12,
+        4,
+        19
+      ],
+      "end": [
+        12,
+        6,
+        19
+      ],
+      "block": "air"
+    },
+    {
+      "id": "sills",
+      "repeat": [
+        {
+          "count": 2,
+          "offset": [
+            0,
+            7,
+            0
+          ]
+        }
+      ],
+      "spin": {},
+      "type": "box",
+      "start": [
+        11,
+        10,
+        20
+      ],
+      "end": [
+        13,
+        10,
+        20
+      ],
+      "block": "u"
+    },
+    {
+      "id": "gate",
+      "type": "grid",
+      "at": [
+        10,
+        1,
+        19
+      ],
+      "plane": "south",
+      "rows": [
+        "mmmmm",
+        "mqxpm",
+        "mxxxm",
+        "mxxxm",
+        "mxxxm"
+      ],
+      "legend": {
+        "x": "air"
+      }
+    },
+    {
+      "id": "gate_way",
+      "type": "box",
+      "start": [
+        11,
+        1,
+        20
+      ],
+      "end": [
+        13,
+        4,
+        20
+      ],
+      "block": "air"
+    },
+    {
+      "id": "porch",
+      "type": "grid",
+      "at": [
+        10,
+        5,
+        20
+      ],
+      "plane": "south",
+      "rows": [
+        "sssss",
+        "mmmmm"
+      ]
+    },
+    {
+      "id": "stair_air",
+      "repeat": [
+        {
+          "count": 4,
+          "offset": [
+            0,
+            1,
+            0
+          ]
+        }
+      ],
+      "type": "spiral",
+      "center": [
+        12.0,
+        12.0
+      ],
+      "bottom": 2,
+      "top": 16,
+      "radius": 6.0,
+      "inner": 4.0,
+      "rise": 14,
+      "start": 205.0,
+      "block": "air"
+    },
+    {
+      "id": "stair",
+      "type": "spiral",
+      "center": [
+        12.0,
+        12.0
+      ],
+      "bottom": 1,
+      "top": 15,
+      "radius": 6.0,
+      "inner": 4.0,
+      "rise": 14,
+      "start": 205.0,
+      "block": "s"
+    },
+    {
+      "id": "books",
+      "on": [
+        "air"
+      ],
+      "type": "box",
+      "start": [
+        6,
+        9,
+        10
+      ],
+      "end": [
+        6,
+        11,
+        14
+      ],
+      "block": "books"
+    },
+    {
+      "id": "altar",
+      "type": "grid",
+      "at": [
+        9,
+        9,
+        12
+      ],
+      "rows": [
+        "A"
+      ]
+    },
+    {
+      "id": "altar_side",
+      "type": "grid",
+      "at": [
+        8,
+        9,
+        9
+      ],
+      "rows": [
+        "ii"
+      ]
+    },
+    {
+      "id": "pedestal",
+      "type": "grid",
+      "at": [
+        12,
+        1,
+        12
+      ],
+      "rows": [
+        "P"
+      ]
+    },
+    {
+      "id": "chests",
+      "type": "grid",
+      "at": [
+        8,
+        1,
+        8
+      ],
+      "rows": [
+        "c"
+      ]
+    },
+    {
+      "id": "barrel",
+      "type": "grid",
+      "at": [
+        9,
+        9,
+        16
+      ],
+      "rows": [
+        "r"
+      ]
+    },
+    {
+      "id": "chest_top",
+      "type": "grid",
+      "at": [
+        7,
+        16,
+        10
+      ],
+      "rows": [
+        "e"
+      ]
+    },
+    {
+      "id": "fall",
+      "start": [
+        0,
+        13,
+        0
+      ],
+      "type": "erode",
+      "depth": 9.0,
+      "rough": 5.0,
+      "toward": "east"
+    },
+    {
+      "id": "crack_top",
+      "on": [
+        "b",
+        "m",
+        "t"
+      ],
+      "type": "path",
+      "points": [
+        [
+          17.0,
+          18.0,
+          17.0
+        ],
+        [
+          16.0,
+          15.0,
+          18.0
+        ],
+        [
+          17.0,
+          13.0,
+          17.0
+        ]
+      ],
+      "radius": 1.0,
+      "block": "air"
+    },
+    {
+      "id": "crack",
+      "on": [
+        "b",
+        "m",
+        "t"
+      ],
+      "type": "path",
+      "points": [
+        [
+          17.0,
+          13.0,
+          17.0
+        ],
+        [
+          16.0,
+          10.0,
+          18.0
+        ],
+        [
+          17.0,
+          8.0,
+          17.0
+        ],
+        [
+          16.0,
+          6.0,
+          18.0
+        ],
+        [
+          17.0,
+          4.0,
+          17.0
+        ],
+        [
+          18.0,
+          3.0,
+          16.0
+        ]
+      ],
+      "radius": 0.6,
+      "block": "air"
+    },
+    {
+      "id": "crack_thin",
+      "on": [
+        "b",
+        "m",
+        "t"
+      ],
+      "type": "path",
+      "points": [
+        [
+          17.0,
+          9.0,
+          17.0
+        ],
+        [
+          18.0,
+          7.0,
+          16.0
+        ],
+        [
+          19.0,
+          6.0,
+          14.0
+        ]
+      ],
+      "block": "air"
+    },
+    {
+      "id": "crack_loose",
+      "repeat": [
+        {
+          "count": 2,
+          "offset": [
+            0,
+            7,
+            0
+          ]
+        }
+      ],
+      "type": "box",
+      "start": [
+        18,
+        8,
+        18
+      ],
+      "end": [
+        18,
+        8,
+        18
+      ],
+      "block": "air"
+    },
+    {
+      "id": "hole_top",
+      "on": [
+        "w"
+      ],
+      "type": "ellipsoid",
+      "center": [
+        15.5,
+        15.0,
+        9.0
+      ],
+      "radius": [
+        2.4,
+        1.0,
+        2.0
+      ],
+      "block": "air"
+    },
+    {
+      "id": "hole_mid",
+      "on": [
+        "w"
+      ],
+      "type": "ellipsoid",
+      "center": [
+        15.0,
+        8.0,
+        10.0
+      ],
+      "radius": [
+        1.4,
+        1.0,
+        1.0
+      ],
+      "block": "air"
+    },
+    {
+      "id": "near_crack",
+      "start": [
+        14,
+        2,
+        13
+      ],
+      "end": [
+        20,
+        20,
+        20
+      ],
+      "type": "replace",
+      "on": [
+        "b"
+      ],
+      "block": "k",
+      "chance": 0.5
+    },
+    {
+      "id": "cracks",
+      "type": "replace",
+      "on": [
+        "b"
+      ],
+      "block": "k",
+      "chance": 0.1
+    },
+    {
+      "id": "moss_low",
+      "end": [
+        24,
+        6,
+        24
+      ],
+      "type": "replace",
+      "on": [
+        "b"
+      ],
+      "block": "o",
+      "chance": 0.35,
+      "patch": 4.0
+    },
+    {
+      "id": "moss_high",
+      "start": [
+        0,
+        7,
+        0
+      ],
+      "type": "replace",
+      "on": [
+        "b"
+      ],
+      "block": "o",
+      "chance": 0.08,
+      "patch": 3.0
+    },
+    {
+      "id": "pile",
+      "on": [
+        "keep"
+      ],
+      "chance": 0.85,
+      "type": "ellipsoid",
+      "center": [
+        21.5,
+        0.0,
+        8.5
+      ],
+      "radius": [
+        2.0,
+        2.0,
+        3.0
+      ],
+      "half": "top",
+      "block": "rubble"
+    },
+    {
+      "id": "stones",
+      "on": [
+        "keep"
+      ],
+      "chance": 0.16,
+      "type": "box",
+      "start": [
+        20,
+        1,
+        3
+      ],
+      "end": [
+        24,
+        1,
+        17
+      ],
+      "block": "bits"
+    },
+    {
+      "id": "inside_stones",
+      "start": [
+        14,
+        0,
+        8
+      ],
+      "end": [
+        17,
+        8,
+        16
+      ],
+      "type": "scatter",
+      "block": "bits",
+      "on": [
+        "w",
+        "b",
+        "m"
+      ],
+      "chance": 0.05
+    },
+    {
+      "id": "webs",
+      "type": "scatter",
+      "block": "web",
+      "on": [
+        "w"
+      ],
+      "face": "bottom",
+      "chance": 0.05
+    },
+    {
+      "id": "vines",
+      "type": "scatter",
+      "block": "vine",
+      "on": [
+        "b",
+        "o",
+        "k"
+      ],
+      "face": "side",
+      "chance": 0.035,
+      "length": [
+        2,
+        6
+      ]
+    },
+    {
+      "id": "moss",
+      "type": "scatter",
+      "block": "moss",
+      "on": [
+        "o",
+        "w"
+      ],
+      "chance": 0.12
+    }
+  ],
+  "contents": [
+    {
+      "at": [
+        8,
+        1,
+        8
+      ],
+      "loot": "magi:chests/cracked_tower"
+    },
+    {
+      "at": [
+        9,
+        9,
+        16
+      ],
+      "loot": "magi:chests/cracked_tower"
+    },
+    {
+      "at": [
+        7,
+        16,
+        10
+      ],
+      "loot": "magi:chests/cracked_tower_top"
+    }
+  ],
+  "entities": [
+    {
+      "id": "magi:tower_golem",
+      "at": [
+        12,
+        1,
+        8
+      ],
+      "yaw": 0
+    }
+  ],
+  "worldgen": {
+    "biomes": [
+      "minecraft:forest",
+      "minecraft:flower_forest",
+      "minecraft:birch_forest",
+      "minecraft:old_growth_birch_forest"
+    ],
+    "spacing": 28,
+    "separation": 10
+  }
+}

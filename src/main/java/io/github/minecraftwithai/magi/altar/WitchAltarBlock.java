@@ -4,6 +4,7 @@ import io.github.minecraftwithai.japi.api.Effects;
 import io.github.minecraftwithai.japi.api.Trees;
 import io.github.minecraftwithai.magi.Magi;
 import io.github.minecraftwithai.magi.MagiItems;
+import io.github.minecraftwithai.magi.tower.TowerGolem;
 import io.github.minecraftwithai.magi.wizard.Wizard;
 import java.util.function.Predicate;
 import net.minecraft.core.BlockPos;
@@ -104,5 +105,6 @@ public final class WitchAltarBlock extends HorizontalDirectionalBlock {
         player.level().playSound(null, pos, SoundEvents.AMETHYST_BLOCK_CHIME, SoundSource.BLOCKS, 1.5f, 0.8f);
         Effects.play(player.serverLevel(), Magi.id("grove_sparkle"), pos.getCenter().add(0, 0.8, 0), 30);
         Wizard.first(player, Wizard.MEND_ALTAR);
+        TowerGolem.altarMended(player.level(), pos, player);
     }
 }
