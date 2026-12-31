@@ -102,7 +102,7 @@ Beber o suco torna o jogador bruxo e pede a ordem das três maestrias. Não há 
 
 ### Varinha
 
-Única por bruxo. Montada no altar: um **núcleo**, uma tábua e um fio. Trocar o núcleo devolve o antigo, menos o coração de dragão, que fica preso à varinha.
+O bruxo usa uma de cada vez. Montada na bancada: um **núcleo**, uma tábua e um fio. Para melhorar, funde-se com outra varinha na bigorna de mármore.
 
 A tábua escolhe a madeira. Cada uma das 11 madeiras do jogo dá à varinha um cabo próprio e um jeito pequeno, que só vale para o bruxo e com ela na mão. A força continua sendo do núcleo, e a escola, do cristal.
 
@@ -132,7 +132,44 @@ O núcleo muda a aura e a **sintonia**, de 1 a 50.
 | Núcleo de golem | 31–40 | Âmbar | Golem, ou o baú do castelo |
 | Coração de dragão | 41–50 | Cor do elemento | Um coração, um dragão |
 
-No 50 a magia fica 25% mais forte e custa 15% mais mana. A sintonia não substitui o nível. Uma varinha 50 com Magia no teto 7 continua sem os feitiços de nível 8 ou mais.
+**A sintonia sobe com o uso.** A varinha nova começa no menor número do núcleo e vai até o maior. Só conta feitiço que fez efeito; lançar no vazio não conta. Cada ponto pede:
+
+| Núcleo | Feitiços por ponto |
+|---|---|
+| Galho do bosque | 20 |
+| Osso pálido | 30 |
+| Presa de basilisco | 40 |
+| Núcleo de golem | 50 |
+| Coração de dragão | 60 |
+
+No 50 a magia fica 25% mais forte e custa 15% mais mana, crescendo aos poucos desde o 1. Mais forte é mais dano, mais tempo nos feitiços que duram e mais impulso ao levantar. A sintonia não substitui o nível. Uma varinha 50 com Magia no teto 7 continua sem os feitiços de nível 8 ou mais.
+
+O **fio** cuida de como a mana passa pela varinha. Ele aparece enrolado logo acima do cabo.
+
+| Fio | 8 em volta | No meio | O que muda |
+|---|---|---|---|
+| Linha comum | – | – | Nada |
+| Fio lunar | Linha comum | Rabo de coelho-lunar | À noite, a mana volta 20% mais rápido |
+| Novelo de teia | Teia grossa | Bola de slime | Quem é atingido por um feitiço fica lento por 1 segundo |
+| Mecha de unicórnio | Pelo de unicórnio | Barra de ouro | Os feitiços custam 10% menos mana |
+| Seda real | Fio dourado | Carretel vazio | Um em cada 8 feitiços sai de graça, e a sintonia sobe 25% mais rápido |
+
+Fora a linha comum, todo fio de varinha é feito na bancada: 8 fios soltos em volta de um item. O carretel vazio leva 2 tábuas, 1 graveto e 2 pepitas de ouro. Teia grossa, pelo de unicórnio e fio dourado são a linha do Minecraft em outras cores.
+
+Para juntar 8 sem cansar: cada aranha gigante solta de 3 a 4 fios dourados, e cada unicórnio dá 2 pelos por dia de Minecraft quando é escovado.
+
+**Fundir varinhas.** Na bigorna de mármore, duas varinhas viram uma só, sempre com o melhor de cada:
+
+- **Madeira:** a da varinha no espaço "Fica". A do espaço "Some" é gasta. Para mudar o visual, basta trocar as duas de lugar.
+- **Núcleo:** o de maior sintonia, com todo o progresso dele.
+- **Fio:** o mais evoluído, na ordem da tabela, da linha comum à seda real.
+- **Sobras:** o outro núcleo e o outro fio voltam para o bruxo. O núcleo que volta perde a sintonia que tinha.
+
+É assim que se troca de madeira, de núcleo ou de fio: monta-se uma varinha simples com a peça nova e funde-se com a antiga. O coração de dragão também passa.
+
+A tela mostra a varinha pronta, com a sintonia e o fio, antes de fundir. A fusão só acontece quando o resultado é retirado; fechar a tela antes devolve as duas.
+
+**Bigorna de mármore.** Feita como a do Minecraft: três blocos de mármore em cima, uma barra de ouro no meio e três embaixo. Não cai, não se gasta e não pede experiência. Só funde varinhas.
 
 O núcleo é a força. O **cristal lapidado** de um veio é a escola, e a varinha leva um só. Sem cristal, ela funciona do mesmo jeito. A aura mistura a cor do núcleo com a do veio. Trocar o cristal quebra o que estava encaixado e devolve uma lasca de pedra preciosa.
 
@@ -174,7 +211,7 @@ Ela também **engarrafa uma carga** de uma espécie com impressão completa, num
 | Frasco de concha | Frasco de vidro + concha | Não quebra nem se perde quando a receita falha |
 | Pote de captura | 5 vidros + tábua | Ingrediente da poção de captura; volta vazio ao soltar o mob |
 | Rede | 5 fios + 2 gravetos | Prende a enguia por pouco tempo. Solta a enguia se ela morrer presa |
-| Arpão | Dente de monstro + seda real + graveto | Arremesso. Puxa monstro do lago e enguia para perto |
+| Arpão | Dente de monstro + fio dourado + graveto | Arremesso. Puxa monstro do lago e enguia para perto |
 | Clava do ogro | Clava quebrada + osso enorme | Arma lenta e pesada, empurra longe |
 | Adaga venenosa | Adaga de pedra + presa de aranha | Arma rápida e fraca, envenena |
 | Escudo de presas | Escudo + 2 presas de javali | Quem bate de perto leva um pouco de volta |
@@ -195,6 +232,33 @@ Páginas enchem sozinhas quando o bruxo vê a coisa de verdade. Cada livro come�
 - **Criaturas:** o mob visto de perto. A página diz se é hostil, neutro ou domesticável, e qual drop é relíquia.
 - **Poções:** a receita aprendida. Sem estar preparada, o caldeirão devolve um caldo morto.
 - **Magias:** o feitiço visto (feiticeiro, página de torre, dragão). Sem catalisador no altar, a página não vira magia usável.
+
+### Livro de Receitas e páginas soltas
+
+O **Livro de Receitas** ensina a preparar. São cinco volumes, achados em baús, cada um de uma cor. Ler um volume passa as receitas dele para o livro de poções.
+
+| Volume | Cor | O que ensina | Onde |
+|---|---|---|---|
+| I | Verde | Suco, colher, primeira varinha e altar | Uma em cada quatro casas de vila com baú. Também se faz com um livro comum e um dedo de bruxa |
+| II | Azul | Poções de nível 3 a 5 | Torre rachada, minas abandonadas |
+| III | Vinho | Poções de nível 6 a 9 | Templos, navios afundados |
+| IV | Roxo | Poções de nível 10 a 13 | Fortaleza do Nether, mansão |
+| V | Preto e ouro | Poções de nível 14 em diante e a sinistra | Castelo, cidade antiga |
+
+Um volume só entra nos baús quando as poções dele existirem. Antes disso, só no modo criativo, com a abertura escrita.
+
+A **página solta** explica um feitiço: o que faz, o nível e o catalisador. Quem ensina é o altar. Ler não gasta a página. Cada feitiço tem a sua, e ela só entra nos baús quando ele existir. Hoje a torre tem as de Levantar itens, Repulsão, Fogo e Respiração, e dois segredos: o guardião e a rosa. A cor diz o tipo:
+
+| Cor | Feitiços |
+|---|---|
+| Laranja | Fogo e explosão |
+| Azul | Água e respiração |
+| Azul-claro | Gelo |
+| Amarela | Raio, vento e tempo |
+| Verde | Criaturas e tamanho |
+| Roxa | Força, espectro, proteção e teletransporte |
+| Preta e vinho | Trevas: fumaça, sangue e morte |
+| Creme e dourada | Nenhum: conta um segredo do mundo |
 
 ### Fogueira colorida
 
@@ -311,7 +375,7 @@ Raros no mundo. Cada um é a casa de um dragão, de um povo ou dos dois. Quem n�
 | Aldeia das fadas | Bosque | Fadas, orquídea, troca miúda. Ficar hostil se alguém colhe flor ou mata fada. |
 | Lagoa dos sapos | Pântano e bosque | Sapo-de-bruxa, campânula, slime de elixir de vez em quando |
 | Cemitério | Beira da floresta assombrada | Seiva sangrenta, sino rachado, fantasmas à noite |
-| Toca da aranha | Floresta escura | Aranha gigante, chefe, seda real |
+| Toca da aranha | Floresta escura | Aranha gigante, chefe, fio dourado |
 | Ravina dos ogros | Montanha e badlands | Ogros, raiz-de-ogro, clava |
 | Casa do gigante | Planície rara | Gigante neutro, horta enorme, osso e couro só se a briga acontecer |
 | Castelo | Floresta assombrada ou ilha | Feiticeiros, páginas, relógio lunar, cinza. Baús com lasca de altar, um núcleo de golem e o **cano de feiticeiro**, um por castelo |
@@ -353,7 +417,7 @@ Mestiço **não nasce no mundo**. Nasce da poção do amor. Ele tem o corpo de u
 | Ogro | Ravina | Briga de perto, devagar, muito vida. | Dente de ogro (incomum): sobe a força. Pólvora grossa (raro). Clava quebrada (incomum): vira clava do ogro. |
 | Lobisomem | Floresta assombrada sempre; outros lugares só de noite, pior na lua cheia | Caça em grupo pequeno. De dia não está lá. | Pelo de lobisomem (incomum): visão noturna. Coração de lobisomem, só na lua cheia (raro). |
 | Basilisco | Ruína quente, raro | O olhar deixa lento. Som (a magia sonora) quebra o olhar. | Pele e olho (épicos), presa (raro). Um de cada por criatura. |
-| Aranha gigante | Toca, é o chefe | Teia grossa, filhotes hostis na toca. Não sai domesticada, não entra em pote. | Seda real (raro), presa de aranha (raro): adaga venenosa. As teias da toca dão teia grossa (incomum). |
+| Aranha gigante | Toca, é o chefe | Teia grossa, filhotes hostis na toca. Não sai domesticada, não entra em pote. | Fio dourado (3 a 4), presa de aranha (raro): adaga venenosa. As teias da toca dão teia grossa (incomum). |
 | Feiticeiro das trevas | Castelo, Véu | Aldeão das trevas com varinha. Lança fogo fraco, fumaça e comida enfeitiçada. É assim que o livro de magias vê feitiço pela primeira vez. | Dedo de bruxa (raro), página solta (raro), cinza de feiticeiro (incomum). Relógio lunar (épico, um por castelo). |
 | Esqueleto da ilha | Ilha dos esqueletos | Não queima no sol. | Osso pálido úmido (incomum), às vezes arco já gasto. |
 | Monstro do lago / da fossa | Lago fundo do bosque; a fossa, maior | Puxa barco. A magia sonora o atordoa. A versão da fossa é mini-chefe, não dragão. | Escama de lago (raro). Dente de monstro (incomum): arpão. Tinta de monstro (incomum): com papel, copia uma página solta que você já tem, para dar a alguém. A cópia não faz livro nem serve de catalisador. |
@@ -367,7 +431,7 @@ Mestiço **não nasce no mundo**. Nasce da poção do amor. Ele tem o corpo de u
 | Elfo (árvore antiga, no bosque) | Batam nele ou derrubem árvore antiga do bosque | Troca semente antiga (especialidade elfo) por fruto e página de planta | Flecha. O pó que sai da morte vem sujo e só serve para trevas. |
 | Centauro (planície) | Batam nele ou roubem o acampamento | Troca moeda de goblin por mapa completo e livro de criaturas em branco | Ferradura (incomum): numa montaria, ela corre um pouco mais. Sem item de especialidade. |
 | Fada | Batam nela ou colham orquídea sem licença | Deixa colher uma orquídea e dá pó limpo (blocos, domesticação, amor, teletransporte) | Pó sujo, só trevas. A aldeia inteira acorda. |
-| Unicórnio | Batam nele | Aceita ser escovado: pelo de unicórnio (incomum), que sobe a cura instantânea. Curar uma fada ou um animal no bosque: lágrima (raro). A lágrima troca maestria, limpa trevas e troca especialidade. | Chifre épico (frasco de chifre), bosque hostil. |
+| Unicórnio | Batam nele | Aceita ser escovado: 2 pelos de unicórnio por dia, que sobe a cura instantânea. Curar uma fada ou um animal no bosque: lágrima (raro). A lágrima troca maestria, limpa trevas e troca especialidade. | Chifre épico (frasco de chifre), bosque hostil. |
 | Gigante | Batam nele ou quebrem a casa | A horta gigante pode ser colhida uma vez, com a mão aberta, sem quebrar o canteiro. | Osso enorme (raro): clava do ogro, ou 16 farinhas de osso. Couro gigante (raro): poção do gigante. |
 | Golem (torre) | Batam nele, quebrem o pedestal ou levem a pedra preciosa | Consertar o altar da torre: ele entrega o token (raro) e volta a dormir. | Token, pedra reforçada (incomum), duas lascas de núcleo (raro), núcleo (épico). O núcleo inteiro é a briga ou o castelo. |
 | Cobra (pântano, deserto, ruína quente) | Pisarem perto ou baterem | Passa reto. | Presa de cobra e pele de cobra (incomuns). |
@@ -553,7 +617,7 @@ Ferramentas de espectro sobem com o nível de Magia e não gastam ponto de novo:
 | Respiração | 5 | 1 | 20 | Alga-lunar | Bolha de ar. | Acaba; não é a vida de peixe. |
 | Encolher | 6 | 2 | 25 | Orquídea-fada | Metade do tamanho. | 30 segundos. A poção dura bem mais. |
 | Dano | 6 | 2 | 20 | Lasca de pedra preciosa | Raio colorido. A cor pura é cosmética. | O elemento (fogo, gelo, raio, água) pede a escama daquele dragão e passa a ser aprimoramento, sem ponto novo. |
-| Pontes | 6 | 2 | 20 | Teia grossa; seda real deixa a ponte longa | Chão quase invisível. | Some depois de um tempo. |
+| Pontes | 6 | 2 | 20 | Teia grossa; fio dourado deixa a ponte longa | Chão quase invisível. | Some depois de um tempo. |
 | Nuvem de vento | 7 | 2 | 10 | Pena de grifo | Segura a queda, como uma nuvem debaixo dos pés. | Não sobe. Não é voo. |
 | Enfeitiçar comida | 7 | 2 | 15 | Seiva sangrenta | A comida passa a dar fome, veneno ou náusea. | Não muda coração de dragão nem catalisador. |
 | Expulsão de fantasmas | 8 | 2 | 25 | Lírio-do-véu | Fantasma se desfaz na forma de um animal de luz. | Só fantasma e resto de morto miúdo. |
@@ -663,8 +727,8 @@ Todo item do mod está aqui. Item sem origem ou sem uso não entra no jogo.
 | Presa de basilisco | Basilisco | Varinha |
 | Pele de basilisco | Basilisco | Armadura e ferramenta venenosas |
 | Olho de basilisco | Basilisco | Poção da mira, Possuir |
-| Seda real | Aranha gigante | Ponte longa, arpão |
-| Teia grossa | Toca da aranha | Pontes, poção da captura |
+| Fio dourado | Aranha gigante | Ponte longa, arpão, seda real da varinha |
+| Teia grossa | Toca da aranha | Pontes, poção da captura, novelo de teia da varinha |
 | Dente de ogro | Ogro | Força além do teto vanilla |
 | Pólvora grossa | Ogro | Poção bomba, Explosão |
 | Clava quebrada | Ogro | Clava do ogro |
@@ -685,7 +749,7 @@ Todo item do mod está aqui. Item sem origem ou sem uso não entra no jogo.
 | Concha | Caranguejo-das-marés | Frasco de concha |
 | Pó limpo de fada | Fada em paz | Poções do amor e da domesticação, pigmento, pó de teletransporte, especialidade fada |
 | Pó sujo | Fada ou elfo mortos | Trevas: entra no lugar da seiva sangrenta em Enfeitiçar comida. Purificado, vira pó limpo |
-| Pelo de unicórnio | Unicórnio escovado | Cura instantânea além do teto |
+| Pelo de unicórnio | Unicórnio escovado | Cura instantânea além do teto, mecha de unicórnio da varinha |
 | Lágrima de unicórnio | Curar uma fada ou um animal no bosque | Trocar maestria ou especialidade, limpar trevas, deixar de ser bruxo |
 | Chifre de unicórnio | Unicórnio morto | Frasco de chifre |
 | Semente antiga | Troca com o elfo | Especialidade elfo |

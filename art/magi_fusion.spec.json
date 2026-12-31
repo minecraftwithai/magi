@@ -1,0 +1,263 @@
+{
+  "name": "magi_fusion",
+  "kind": "gui",
+  "size": 16,
+  "seed": 0,
+  "mode": "compose",
+  "reference": null,
+  "vanilla": null,
+  "compose": {
+    "legend": {
+      "k": "#170d08",
+      "a": "#8a5a33",
+      "b": "#5b371d",
+      "e": "#3b2616",
+      "w": "#c9ffd8",
+      "g": "#4fe07f",
+      "H": "#2f7d4c",
+      "r": "#d3b08e40"
+    },
+    "materials": {},
+    "layers": [],
+    "faces": {},
+    "reference": null,
+    "model": null,
+    "version": "1.20.1"
+  },
+  "block": null,
+  "particle": null,
+  "gui": {
+    "pieces": [
+      {
+        "name": "plus",
+        "size": [
+          13,
+          13
+        ],
+        "layers": [
+          {
+            "shape": {
+              "type": "grid",
+              "rows": [
+                "....kkkkk....",
+                "....kabek....",
+                "....kabek....",
+                "....kabek....",
+                "kkkkkabekkkkk",
+                "kaaaaabbbbbek",
+                "kbbbbbbbbbbek",
+                "keeeebbeeeeek",
+                "kkkkkabekkkkk",
+                "....kabek....",
+                "....kabek....",
+                "....keeek....",
+                "....kkkkk...."
+              ],
+              "x": 0,
+              "y": 0
+            },
+            "material": null,
+            "shading": "flat",
+            "mirror": "none",
+            "erase": false,
+            "part": null,
+            "face": "all",
+            "cube": null,
+            "through": false
+          }
+        ],
+        "states": {
+          "lit": [
+            {
+              "shape": {
+                "type": "grid",
+                "rows": [
+                  "....kkkkk....",
+                  "....kwgHk....",
+                  "....kwgHk....",
+                  "....kwgHk....",
+                  "kkkkkwgHkkkkk",
+                  "kwwwwwgggggHk",
+                  "kggggggggggHk",
+                  "kHHHHggHHHHHk",
+                  "kkkkkwgHkkkkk",
+                  "....kwgHk....",
+                  "....kwgHk....",
+                  "....kHHHk....",
+                  "....kkkkk...."
+                ],
+                "x": 0,
+                "y": 0
+              },
+              "material": null,
+              "shading": "flat",
+              "mirror": "none",
+              "erase": false,
+              "part": null,
+              "face": "all",
+              "cube": null,
+              "through": false
+            }
+          ]
+        },
+        "replace": [],
+        "stretch": null,
+        "fill": null,
+        "show_at": []
+      },
+      {
+        "name": "arrow",
+        "size": [
+          20,
+          12
+        ],
+        "layers": [
+          {
+            "shape": {
+              "type": "grid",
+              "rows": [
+                ".............kk.....",
+                ".............kak....",
+                ".............kbak...",
+                "kkkkkkkkkkkkkkbbak..",
+                "kaaaaaaaaaaaaabbbak.",
+                "kbbbbbbbbbbbbbbbbbak",
+                "kbbbbbbbbbbbbbbbbbek",
+                "keeeeeeeeeeeeebbbek.",
+                "kkkkkkkkkkkkkkbbek..",
+                ".............kbek...",
+                ".............kek....",
+                ".............kk....."
+              ],
+              "x": 0,
+              "y": 0
+            },
+            "material": null,
+            "shading": "flat",
+            "mirror": "none",
+            "erase": false,
+            "part": null,
+            "face": "all",
+            "cube": null,
+            "through": false
+          }
+        ],
+        "states": {
+          "lit": [
+            {
+              "shape": {
+                "type": "grid",
+                "rows": [
+                  ".............kk.....",
+                  ".............kwk....",
+                  ".............kgwk...",
+                  "kkkkkkkkkkkkkkggwk..",
+                  "kwwwwwwwwwwwwwgggwk.",
+                  "kgggggggggggggggggwk",
+                  "kgggggggggggggggggHk",
+                  "kHHHHHHHHHHHHHgggHk.",
+                  "kkkkkkkkkkkkkkggHk..",
+                  ".............kgHk...",
+                  ".............kHk....",
+                  ".............kk....."
+                ],
+                "x": 0,
+                "y": 0
+              },
+              "material": null,
+              "shading": "flat",
+              "mirror": "none",
+              "erase": false,
+              "part": null,
+              "face": "all",
+              "cube": null,
+              "through": false
+            }
+          ]
+        },
+        "replace": [],
+        "stretch": null,
+        "fill": null,
+        "show_at": []
+      },
+      {
+        "name": "ghost_wand",
+        "size": [
+          16,
+          16
+        ],
+        "layers": [
+          {
+            "shape": {
+              "type": "grid",
+              "rows": [
+                "..............r.",
+                ".............rr.",
+                "............rr..",
+                "...........rr...",
+                "..........rr....",
+                ".........rr.....",
+                "........rr......",
+                ".......rr.......",
+                "......rr........",
+                "....rrr.........",
+                "...rrrr.........",
+                "..rrrr..........",
+                "..rrr...........",
+                ".rrr............",
+                ".rr.............",
+                "................"
+              ],
+              "x": 0,
+              "y": 0
+            },
+            "material": null,
+            "shading": "flat",
+            "mirror": "none",
+            "erase": false,
+            "part": null,
+            "face": "all",
+            "cube": null,
+            "through": false
+          }
+        ],
+        "states": {},
+        "replace": [],
+        "stretch": null,
+        "fill": null,
+        "show_at": []
+      }
+    ],
+    "sheet": null
+  },
+  "armor": null,
+  "downscale": {
+    "method": "box",
+    "preserve_edges": true
+  },
+  "palette": {
+    "preset": null,
+    "accents": [],
+    "extract": false,
+    "max_colors": null,
+    "ramp_hue_shift": 0.08
+  },
+  "post": {
+    "tiling": "none",
+    "light_direction": "top_left",
+    "max_colors": null,
+    "outline": "none",
+    "outline_color": null,
+    "remove_orphans": false,
+    "clamp": true
+  },
+  "animation": null,
+  "compare_with": null,
+  "in_hand": null,
+  "edits": {},
+  "target": {
+    "version": "1.20.1",
+    "loader": "forge"
+  },
+  "export": null
+}
