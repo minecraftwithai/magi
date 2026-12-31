@@ -61,9 +61,12 @@ Do primeiro item até beber o suco.
 
 ## Leva 2: a torre e as telas
 
-- **Mob:** golem, dormindo e acordado (`tower_golem`)
-- **Blocos:** pedestal com e sem a pedra (`tower_pedestal`), pedra reforçada (`reinforced_stone`)
-- **Itens:** pedra preciosa (`precious_stone`), lasca de pedra preciosa (`precious_shard`), token de golem (`golem_token`), lasca de núcleo (`core_shard`), núcleo de golem (`golem_core`)
+- [x] **Mob:** golem, dormindo e acordado (`tower_golem`), com as animações (`tower_golem.anim.json`)
+- [x] **Blocos da torre:** pedestal com e sem a pedra (`tower_pedestal`), mármore (`marble`), tijolos de mármore (`marble_bricks`), rachados e musgosos
+- [x] **Bloco:** pedra reforçada (`reinforced_stone`)
+- [x] **Item:** pedra preciosa (`precious_stone`)
+- [x] **Itens do golem:** token de golem (`golem_token`), lasca de núcleo (`core_shard`), núcleo de golem (`golem_core`)
+- **Item:** lasca de pedra preciosa (`precious_shard`)
 - **Telas:** barra da varinha com oito espaços e mana, árvore com três abas, escolha da ordem das maestrias, montar a varinha e lapidar
 - **Ícones:** Levantar itens, Repulsão, Fumaça, e os símbolos das três maestrias
 
