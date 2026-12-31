@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "facing=east,repaired=false": {
+      "model": "magi:block/witch_altar",
+      "y": 90
+    },
+    "facing=east,repaired=true": {
+      "model": "magi:block/witch_altar_repaired",
+      "y": 90
+    },
+    "facing=north,repaired=false": {
+      "model": "magi:block/witch_altar"
+    },
+    "facing=north,repaired=true": {
+      "model": "magi:block/witch_altar_repaired"
+    },
+    "facing=south,repaired=false": {
+      "model": "magi:block/witch_altar",
+      "y": 180
+    },
+    "facing=south,repaired=true": {
+      "model": "magi:block/witch_altar_repaired",
+      "y": 180
+    },
+    "facing=west,repaired=false": {
+      "model": "magi:block/witch_altar",
+      "y": 270
+    },
+    "facing=west,repaired=true": {
+      "model": "magi:block/witch_altar_repaired",
+      "y": 270
+    }
+  }
+}

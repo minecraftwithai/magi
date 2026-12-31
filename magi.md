@@ -102,6 +102,8 @@ Beber o suco torna o jogador bruxo e pede a ordem das três maestrias. Não há 
 
 Única por bruxo. Montada no altar: um **núcleo**, um graveto e um fio. Trocar o núcleo devolve o antigo, menos o coração de dragão, que fica preso à varinha.
 
+Cada uma das 11 madeiras do jogo dá à varinha um cabo próprio: bolota, lobo, curva, papagaio, espinhos, corvo, raízes, flor, panda, hoglin e tentáculo.
+
 O núcleo muda a aura e a **sintonia**, de 1 a 50.
 
 | Núcleo | Sintonia | Aura | De onde vem |
@@ -246,7 +248,7 @@ Comum e incomum podem ser replantadas depois que o livro de plantas registra a p
 
 | Planta | Onde | Raridade | Para que serve |
 |---|---|---|---|
-| Rosa-de-bruxa | Bosque, beira da aldeia das fadas | Incomum | Suco mais forte. Corante vermelho vivo. |
+| Rosa-de-bruxa (violeta, negra, vinho ou brasa) | Bosque, beira da aldeia das fadas | Incomum | Suco mais forte. Corante vermelho vivo. |
 | Campânula | Lagoa dos sapos | Comum | Atrai sapo-de-bruxa. Ingrediente para empurrar a poção de salto vanilla além do nível II. |
 | Fruto-do-bosque | Árvores do bosque | Comum | Comida. Domesticar coruja e corvo. |
 | Cogumelo-de-elixir | Ao redor do slime de elixir | Comum | Base fraca de poção quando falta o slime. |
@@ -376,7 +378,7 @@ A poção da domesticação não substitui esses itens. Neles, ela só encurta a
 | Mob | Comportamento | Drop |
 |---|---|---|
 | Sapo-de-bruxa | Vive na lagoa. Não é o sapo comum do Minecraft. | Pé de sapo (incomum), o do suco. |
-| Coelho-lunar | Sai mais à noite no bosque. Não é o coelho comum; o pé de coelho vanilla não entra no suco. | Rabo de coelho (incomum). |
+| Coelho-lunar | Sai mais à noite no bosque. Muda de cor e de cauda com a lua do céu: preto-azulado na nova, azul-acinzentado na crescente, branco na cheia, creme na minguante. É sempre o mesmo coelho: quando a lua muda, ele muda também. Não é o coelho comum; o pé de coelho vanilla não entra no suco. | Rabo de coelho (incomum). |
 | Pato | Foge. Espalha campânula de uma lagoa para outra. | Pena comum, ovo. |
 | Flamingo | Recife raso. Some se o recife ficar hostil. | Pena rosa (incomum), sorte e corante. |
 | Caranguejo-das-marés | Praia. Se esconde na concha. | Concha (incomum): o frasco feito com ela não quebra quando a poção falha. |

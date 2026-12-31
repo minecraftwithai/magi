@@ -1,0 +1,101 @@
+{
+  "name": "crimson_wand",
+  "kind": "item",
+  "size": 16,
+  "seed": 0,
+  "mode": "compose",
+  "reference": null,
+  "vanilla": null,
+  "compose": {
+    "legend": {
+      "o": "#4c2135",
+      "k": "#1f0c17",
+      "l": "#9a4a6a",
+      "m": "#6a344b",
+      "d": "#451f30",
+      "c": "#b8617f",
+      "L": "#e0403a",
+      "M": "#a01818",
+      "N": "#600606",
+      "w": "#f6e6c6",
+      "W": "#c9a987",
+      "e": "#ffcf3a",
+      "r": "#d22f2c",
+      "R": "#7b0f12",
+      "b": "#2a0f16"
+    },
+    "materials": {},
+    "layers": [
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "...............l",
+            "..............lk",
+            ".............lk.",
+            "............lk..",
+            "...........lmk..",
+            "..........lmk...",
+            ".........lmk....",
+            "........lmk.....",
+            "......olmk......",
+            "...rrolmk.......",
+            "..rrrmmk........",
+            ".lmmmmdk........",
+            "mbemebdk........",
+            "wmmmmwdk........",
+            "wlbblwk.........",
+            ".wddwk.........."
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": null,
+        "face": "all",
+        "cube": null,
+        "through": false
+      }
+    ],
+    "faces": {},
+    "reference": null,
+    "model": null,
+    "version": "1.20.1"
+  },
+  "block": null,
+  "particle": null,
+  "gui": null,
+  "armor": null,
+  "downscale": {
+    "method": "edge_aware",
+    "preserve_edges": true
+  },
+  "palette": {
+    "preset": null,
+    "accents": [],
+    "extract": false,
+    "max_colors": null,
+    "ramp_hue_shift": 0.08
+  },
+  "post": {
+    "tiling": "none",
+    "light_direction": "top_left",
+    "max_colors": null,
+    "outline": "none",
+    "outline_color": null,
+    "remove_orphans": false,
+    "clamp": true
+  },
+  "animation": null,
+  "compare_with": "item/stick",
+  "in_hand": null,
+  "edits": {},
+  "target": {
+    "version": "1.20.1",
+    "loader": "forge"
+  },
+  "export": null
+}

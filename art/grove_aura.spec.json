@@ -1,0 +1,222 @@
+{
+  "name": "grove_aura",
+  "kind": "particle",
+  "size": 8,
+  "seed": 0,
+  "mode": "compose",
+  "reference": null,
+  "vanilla": null,
+  "compose": {
+    "legend": {
+      "w": "#e9ffd9",
+      "l": "#93f982",
+      "g": "#48d465",
+      "d": "#2f8a4a",
+      "y": "#ffd25a"
+    },
+    "materials": {},
+    "layers": [],
+    "faces": {},
+    "reference": null,
+    "model": null,
+    "version": "1.20.1"
+  },
+  "block": null,
+  "particle": {
+    "frames": [
+      [
+        {
+          "shape": {
+            "type": "grid",
+            "rows": [
+              ".gg.",
+              "gwwg",
+              "gwwg",
+              ".gg."
+            ],
+            "x": 2,
+            "y": 2
+          },
+          "material": null,
+          "shading": "flat",
+          "mirror": "none",
+          "erase": false,
+          "part": null,
+          "face": "all",
+          "cube": null,
+          "through": false
+        }
+      ],
+      [
+        {
+          "shape": {
+            "type": "grid",
+            "rows": [
+              "...g...",
+              "...l...",
+              "..glg..",
+              "gllwllg",
+              "..glg..",
+              "...l...",
+              "...g..."
+            ],
+            "x": 0,
+            "y": 0
+          },
+          "material": null,
+          "shading": "flat",
+          "mirror": "none",
+          "erase": false,
+          "part": null,
+          "face": "all",
+          "cube": null,
+          "through": false
+        }
+      ],
+      [
+        {
+          "shape": {
+            "type": "grid",
+            "rows": [
+              "..g..",
+              ".dgd.",
+              "gglgg",
+              ".dgd.",
+              "..g.."
+            ],
+            "x": 1,
+            "y": 1
+          },
+          "material": null,
+          "shading": "flat",
+          "mirror": "none",
+          "erase": false,
+          "part": null,
+          "face": "all",
+          "cube": null,
+          "through": false
+        }
+      ],
+      [
+        {
+          "shape": {
+            "type": "grid",
+            "rows": [
+              "..d...",
+              "......",
+              "d...y.",
+              "......",
+              ".y...d",
+              "...d.."
+            ],
+            "x": 1,
+            "y": 1
+          },
+          "material": null,
+          "shading": "flat",
+          "mirror": "none",
+          "erase": false,
+          "part": null,
+          "face": "all",
+          "cube": null,
+          "through": false
+        }
+      ]
+    ],
+    "motion": {
+      "emitter": {
+        "shape": "ring",
+        "size": [
+          0.7,
+          0.2,
+          0.7
+        ],
+        "count": 1,
+        "every": 4
+      },
+      "lifetime": [
+        18,
+        28
+      ],
+      "direction": "up",
+      "velocity": null,
+      "speed": [
+        0.025,
+        0.045
+      ],
+      "spread": 0.0,
+      "gravity": 0.0,
+      "drag": 0.96,
+      "swirl": 12.0,
+      "spin": [
+        0.0,
+        0.0
+      ],
+      "scale": [
+        [
+          0.0,
+          0.4
+        ],
+        [
+          0.3,
+          0.75
+        ],
+        [
+          1.0,
+          0.5
+        ]
+      ],
+      "alpha": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.75,
+          1.0
+        ],
+        [
+          1.0,
+          0.4
+        ]
+      ],
+      "tint": [],
+      "frames": "age",
+      "frame_ticks": 2,
+      "glow": true,
+      "blend": "translucent"
+    },
+    "seed": 0
+  },
+  "gui": null,
+  "armor": null,
+  "downscale": {
+    "method": "box",
+    "preserve_edges": true
+  },
+  "palette": {
+    "preset": null,
+    "accents": [],
+    "extract": false,
+    "max_colors": null,
+    "ramp_hue_shift": 0.08
+  },
+  "post": {
+    "tiling": "none",
+    "light_direction": "top_left",
+    "max_colors": null,
+    "outline": "none",
+    "outline_color": null,
+    "remove_orphans": false,
+    "clamp": true
+  },
+  "animation": null,
+  "compare_with": null,
+  "in_hand": null,
+  "edits": {},
+  "target": {
+    "version": "1.20.1",
+    "loader": "forge"
+  },
+  "export": null
+}

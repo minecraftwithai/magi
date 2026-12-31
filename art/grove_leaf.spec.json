@@ -1,0 +1,168 @@
+{
+  "name": "grove_leaf",
+  "kind": "particle",
+  "size": 8,
+  "seed": 0,
+  "mode": "compose",
+  "reference": null,
+  "vanilla": null,
+  "compose": {
+    "legend": {
+      "l": "#a4e45c",
+      "m": "#6fb83c",
+      "d": "#3f7d2c"
+    },
+    "materials": {},
+    "layers": [],
+    "faces": {},
+    "reference": null,
+    "model": null,
+    "version": "1.20.1"
+  },
+  "block": null,
+  "particle": {
+    "frames": [
+      [
+        {
+          "shape": {
+            "type": "grid",
+            "rows": [
+              "...ll.",
+              "..lmmm",
+              ".lmdmm",
+              ".mdmm.",
+              "dmmm..",
+              "d....."
+            ],
+            "x": 1,
+            "y": 1
+          },
+          "material": null,
+          "shading": "flat",
+          "mirror": "none",
+          "erase": false,
+          "part": null,
+          "face": "all",
+          "cube": null,
+          "through": false
+        }
+      ],
+      [
+        {
+          "shape": {
+            "type": "grid",
+            "rows": [
+              "d.....",
+              ".dmd..",
+              ".mdmd.",
+              "..mdml",
+              "...mll",
+              "....l."
+            ],
+            "x": 1,
+            "y": 1
+          },
+          "material": null,
+          "shading": "flat",
+          "mirror": "none",
+          "erase": false,
+          "part": null,
+          "face": "all",
+          "cube": null,
+          "through": false
+        }
+      ]
+    ],
+    "motion": {
+      "emitter": {
+        "shape": "ring",
+        "size": [
+          0.9,
+          0.3,
+          0.9
+        ],
+        "count": 1,
+        "every": 14
+      },
+      "lifetime": [
+        26,
+        36
+      ],
+      "direction": "up",
+      "velocity": null,
+      "speed": [
+        0.02,
+        0.035
+      ],
+      "spread": 25.0,
+      "gravity": 0.0,
+      "drag": 0.97,
+      "swirl": 7.0,
+      "spin": [
+        -8.0,
+        8.0
+      ],
+      "scale": [
+        [
+          0.0,
+          0.6
+        ],
+        [
+          0.8,
+          0.6
+        ],
+        [
+          1.0,
+          0.25
+        ]
+      ],
+      "alpha": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ]
+      ],
+      "tint": [],
+      "frames": "loop",
+      "frame_ticks": 6,
+      "glow": false,
+      "blend": "translucent"
+    },
+    "seed": 0
+  },
+  "gui": null,
+  "armor": null,
+  "downscale": {
+    "method": "box",
+    "preserve_edges": true
+  },
+  "palette": {
+    "preset": null,
+    "accents": [],
+    "extract": false,
+    "max_colors": null,
+    "ramp_hue_shift": 0.08
+  },
+  "post": {
+    "tiling": "none",
+    "light_direction": "top_left",
+    "max_colors": null,
+    "outline": "none",
+    "outline_color": null,
+    "remove_orphans": false,
+    "clamp": true
+  },
+  "animation": null,
+  "compare_with": null,
+  "in_hand": null,
+  "edits": {},
+  "target": {
+    "version": "1.20.1",
+    "loader": "forge"
+  },
+  "export": null
+}
