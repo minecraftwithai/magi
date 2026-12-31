@@ -1,0 +1,12 @@
+{
+  "type": "magi:add_item",
+  "conditions": [
+    {
+      "condition": "minecraft:random_chance",
+      "chance": 0.05
+    }
+  ],
+  "item": "magi:grove_branch",
+  "from_blocks": "minecraft:leaves",
+  "in_biomes": "magi:creatures_grove"
+}

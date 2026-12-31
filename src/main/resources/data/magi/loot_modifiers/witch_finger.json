@@ -1,0 +1,15 @@
+{
+  "type": "magi:add_item",
+  "conditions": [
+    {
+      "condition": "forge:loot_table_id",
+      "loot_table_id": "minecraft:entities/witch"
+    },
+    {
+      "condition": "minecraft:random_chance_with_looting",
+      "chance": 0.25,
+      "looting_multiplier": 0.05
+    }
+  ],
+  "item": "magi:witch_finger"
+}

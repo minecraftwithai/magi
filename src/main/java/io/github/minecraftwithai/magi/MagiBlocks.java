@@ -1,6 +1,8 @@
 package io.github.minecraftwithai.magi;
 
 import io.github.minecraftwithai.magi.altar.WitchAltarBlock;
+import io.github.minecraftwithai.magi.plant.EmberMossBlock;
+import io.github.minecraftwithai.magi.plant.MoonKelpBlock;
 import java.util.EnumMap;
 import java.util.Map;
 import net.minecraft.world.level.block.Block;
@@ -21,6 +23,12 @@ public final class MagiBlocks {
     public static final RegistryObject<WitchAltarBlock> WITCH_ALTAR = BLOCKS.register("witch_altar", () ->
             new WitchAltarBlock(BlockBehaviour.Properties.of().mapColor(MapColor.STONE).strength(5, 1200)
                     .requiresCorrectToolForDrops().sound(SoundType.STONE).pushReaction(PushReaction.BLOCK).noOcclusion()));
+    public static final RegistryObject<EmberMossBlock> EMBER_MOSS = BLOCKS.register("ember_moss", () ->
+            new EmberMossBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_ORANGE).noCollission().instabreak()
+                    .lightLevel(state -> 5).sound(SoundType.MOSS).pushReaction(PushReaction.DESTROY)));
+    public static final RegistryObject<MoonKelpBlock> MOON_KELP = BLOCKS.register("moon_kelp", () ->
+            new MoonKelpBlock(BlockBehaviour.Properties.of().mapColor(MapColor.WATER).noCollission().instabreak()
+                    .lightLevel(state -> 6).sound(SoundType.WET_GRASS).pushReaction(PushReaction.DESTROY)));
     public static final Map<RoseColor, RegistryObject<FlowerBlock>> ROSES = new EnumMap<>(RoseColor.class);
     public static final Map<RoseColor, RegistryObject<FlowerPotBlock>> POTTED_ROSES = new EnumMap<>(RoseColor.class);
 
