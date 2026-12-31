@@ -12,7 +12,7 @@ import net.minecraft.client.renderer.entity.layers.RenderLayer;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.LivingEntity;
 
-/** The parts that are seen in the dark, in an image of their own. */
+/** The parts that are seen in the dark, in an image of their own, if they have one now. */
 final class Shine<T extends LivingEntity, M extends EntityModel<T>> extends RenderLayer<T, M> {
     private final Function<T, ResourceLocation> texture;
 
@@ -24,8 +24,9 @@ final class Shine<T extends LivingEntity, M extends EntityModel<T>> extends Rend
     @Override
     public void render(PoseStack pose, MultiBufferSource buffers, int light, T who, float limbSwing, float limbSwingAmount,
                        float partialTick, float age, float headYaw, float headPitch) {
-        if (!who.isInvisible()) {
-            getParentModel().renderToBuffer(pose, buffers.getBuffer(RenderType.entityTranslucentEmissive(texture.apply(who))),
+        ResourceLocation image = texture.apply(who);
+        if (image != null && !who.isInvisible()) {
+            getParentModel().renderToBuffer(pose, buffers.getBuffer(RenderType.entityTranslucentEmissive(image)),
                     LightTexture.FULL_BRIGHT, LivingEntityRenderer.getOverlayCoords(who, 0), 1, 1, 1, 1);
         }
     }
