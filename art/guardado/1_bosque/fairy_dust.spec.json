@@ -1,0 +1,94 @@
+{
+  "name": "fairy_dust",
+  "kind": "item",
+  "size": 16,
+  "seed": 0,
+  "mode": "compose",
+  "reference": null,
+  "vanilla": null,
+  "compose": {
+    "legend": {
+      "o": "#9a83c8",
+      "k": "#4b3f78",
+      "a": "#a892d6",
+      "b": "#c9b6ea",
+      "c": "#e6daf9",
+      "w": "#fffaff",
+      "p": "#f2b8e4",
+      "y": "#f5c451"
+    },
+    "materials": {},
+    "layers": [
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "................",
+            "................",
+            "................",
+            ".......oo.......",
+            "......owbo......",
+            ".....owwcak.....",
+            "....owcwycak....",
+            "...owwpwcbaak...",
+            "..obwwcwbcpbak..",
+            "..owcywcwbcaak..",
+            "..kbwwcbpcybak..",
+            "...kbcwcbabak...",
+            "....kkabaakk....",
+            "......kkkk......",
+            "................",
+            "................"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": null,
+        "face": "all",
+        "cube": null,
+        "through": false
+      }
+    ],
+    "faces": {},
+    "reference": null,
+    "model": null,
+    "version": "1.20.1"
+  },
+  "block": null,
+  "particle": null,
+  "gui": null,
+  "armor": null,
+  "downscale": {
+    "method": "edge_aware",
+    "preserve_edges": true
+  },
+  "palette": {
+    "preset": null,
+    "accents": [],
+    "extract": false,
+    "max_colors": null,
+    "ramp_hue_shift": 0.08
+  },
+  "post": {
+    "tiling": "none",
+    "light_direction": "top_left",
+    "max_colors": null,
+    "outline": "none",
+    "outline_color": null,
+    "remove_orphans": false,
+    "clamp": true
+  },
+  "animation": null,
+  "compare_with": "item/sugar",
+  "in_hand": null,
+  "edits": {},
+  "target": {
+    "version": "1.20.1",
+    "loader": "forge"
+  },
+  "export": null
+}

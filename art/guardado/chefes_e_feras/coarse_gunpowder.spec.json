@@ -1,0 +1,81 @@
+{
+  "name": "coarse_gunpowder",
+  "kind": "item",
+  "size": 16,
+  "seed": 0,
+  "mode": "compose",
+  "reference": null,
+  "vanilla": null,
+  "compose": {
+    "legend": {
+      "k": "#272326",
+      "d": "#3a3539",
+      "m": "#4f484e",
+      "l": "#6f666d",
+      "w": "#8f858c"
+    },
+    "materials": {},
+    "layers": [
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "................",
+            "................",
+            "................",
+            ".......mm.......",
+            "......mllm......",
+            ".....mlwlmd.....",
+            "...mmllllmddk...",
+            "..mllmmmdllmdk..",
+            "..mwlmddmwlmdk..",
+            "..mlldmlmmmddk..",
+            "..kmddllmddmkk..",
+            "...kdmmmddlmk...",
+            "....kkddkkkk....",
+            "......kkkk......",
+            "................",
+            "................"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": null,
+        "face": "all",
+        "cube": null
+      }
+    ],
+    "faces": {},
+    "reference": null,
+    "model": null,
+    "version": null
+  },
+  "downscale": {
+    "method": "edge_aware",
+    "preserve_edges": true
+  },
+  "palette": {
+    "preset": null,
+    "accents": [],
+    "extract": false,
+    "max_colors": null,
+    "ramp_hue_shift": 0.08
+  },
+  "post": {
+    "tiling": "none",
+    "light_direction": "top_left",
+    "max_colors": null,
+    "outline": "none",
+    "outline_color": null,
+    "remove_orphans": false,
+    "clamp": true
+  },
+  "compare_with": "item/gunpowder",
+  "in_hand": null,
+  "edits": {},
+  "export": null
+}

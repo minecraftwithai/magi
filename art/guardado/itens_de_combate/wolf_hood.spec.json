@@ -1,0 +1,97 @@
+{
+  "name": "wolf_hood",
+  "kind": "item",
+  "size": 16,
+  "seed": 0,
+  "mode": "compose",
+  "reference": null,
+  "vanilla": null,
+  "compose": {
+    "legend": {
+      "o": "#3a3d45",
+      "k": "#15161a",
+      "a": "#24262c",
+      "b": "#383b43",
+      "c": "#50545e",
+      "w": "#747984",
+      "n": "#0b0b0e",
+      "m": "#6a2b34",
+      "M": "#9a4a52",
+      "T": "#f4ecd6",
+      "Y": "#dcae66"
+    },
+    "materials": {},
+    "layers": [
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "................",
+            "..oo........oo..",
+            "..cMo......oMb..",
+            "..cMMoooooomMb..",
+            "..ocmccwwccmbk..",
+            "..occcwccwbbbk..",
+            ".occYYcwcbYYbak.",
+            ".occnYccbbYnbak.",
+            ".occccknnkbbaak.",
+            ".occTkTnnTkTaak.",
+            ".obcnnnnnnnnaak.",
+            ".obcnnnnnnnnaak.",
+            "..obnnnnnnnnak..",
+            "..obcnnnnnnbak..",
+            "...kbbknnkaak...",
+            "....kkk..kkk...."
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": null,
+        "face": "all",
+        "cube": null,
+        "through": false
+      }
+    ],
+    "faces": {},
+    "reference": null,
+    "model": null,
+    "version": "1.20.1"
+  },
+  "block": null,
+  "particle": null,
+  "gui": null,
+  "armor": null,
+  "downscale": {
+    "method": "edge_aware",
+    "preserve_edges": true
+  },
+  "palette": {
+    "preset": null,
+    "accents": [],
+    "extract": false,
+    "max_colors": null,
+    "ramp_hue_shift": 0.08
+  },
+  "post": {
+    "tiling": "none",
+    "light_direction": "top_left",
+    "max_colors": null,
+    "outline": "none",
+    "outline_color": null,
+    "remove_orphans": false,
+    "clamp": true
+  },
+  "animation": null,
+  "compare_with": "item/leather_helmet",
+  "in_hand": null,
+  "edits": {},
+  "target": {
+    "version": "1.20.1",
+    "loader": "forge"
+  },
+  "export": null
+}

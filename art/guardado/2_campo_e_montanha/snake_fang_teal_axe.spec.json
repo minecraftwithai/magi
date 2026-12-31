@@ -1,0 +1,98 @@
+{
+  "name": "snake_fang_teal_axe",
+  "kind": "item",
+  "size": 16,
+  "seed": 0,
+  "mode": "compose",
+  "reference": null,
+  "vanilla": null,
+  "compose": {
+    "legend": {
+      "3": "#27616d",
+      "4": "#367d88",
+      "5": "#5cb0b4",
+      "o": "#183e49",
+      "k": "#0b1f26",
+      "P": "#b07f1e",
+      "Q": "#e8bd4c",
+      "n": "#a08a5e",
+      "m": "#574730",
+      "b": "#cbb98d",
+      "B": "#eee4c4",
+      "w": "#fffdf0"
+    },
+    "materials": {},
+    "layers": [
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "................",
+            ".........nn.....",
+            "........nwBn....",
+            ".......nwBBn....",
+            "......nwBBBPo...",
+            "......nBBbPQk...",
+            ".......mmo5bBm..",
+            "........o4kbbm..",
+            ".......o3k.mm...",
+            "......oPk.......",
+            ".....o4k........",
+            "....o3k.........",
+            "...oPk..........",
+            "..o4k...........",
+            "..kk............",
+            "................"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": null,
+        "face": "all",
+        "cube": null,
+        "through": false
+      }
+    ],
+    "faces": {},
+    "reference": null,
+    "model": null,
+    "version": "1.20.1"
+  },
+  "block": null,
+  "particle": null,
+  "gui": null,
+  "armor": null,
+  "downscale": {
+    "method": "edge_aware",
+    "preserve_edges": true
+  },
+  "palette": {
+    "preset": null,
+    "accents": [],
+    "extract": false,
+    "max_colors": null,
+    "ramp_hue_shift": 0.08
+  },
+  "post": {
+    "tiling": "none",
+    "light_direction": "top_left",
+    "max_colors": null,
+    "outline": "none",
+    "outline_color": null,
+    "remove_orphans": false,
+    "clamp": true
+  },
+  "animation": null,
+  "compare_with": "item/iron_axe",
+  "in_hand": null,
+  "edits": {},
+  "target": {
+    "version": "1.20.1",
+    "loader": "forge"
+  },
+  "export": null
+}

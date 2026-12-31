@@ -1,0 +1,81 @@
+{
+  "name": "basilisk_eye",
+  "kind": "item",
+  "size": 16,
+  "seed": 0,
+  "mode": "compose",
+  "reference": null,
+  "vanilla": null,
+  "compose": {
+    "legend": {
+      "a": "#3c1e02",
+      "b": "#6b3f12",
+      "c": "#8f5c1b",
+      "d": "#a8721f",
+      "e": "#c9952b",
+      "f": "#e3b43c",
+      "g": "#f0cd5e",
+      "h": "#fbeeb0",
+      "i": "#ffffff"
+    },
+    "materials": {},
+    "layers": [
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "....bbb....",
+            "..bbffebb..",
+            ".bfggfffeb.",
+            ".bhigaffeb.",
+            "bfhgcacfgeb",
+            "bfggcacffeb",
+            "befgcacfgeb",
+            ".bffgagfeb.",
+            ".beeffffeb.",
+            "..bbdddbb..",
+            "....bbb...."
+          ],
+          "x": 2,
+          "y": 3
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": null,
+        "face": "all",
+        "cube": null
+      }
+    ],
+    "faces": {},
+    "reference": null,
+    "model": null,
+    "version": null
+  },
+  "downscale": {
+    "method": "edge_aware",
+    "preserve_edges": true
+  },
+  "palette": {
+    "preset": null,
+    "accents": [],
+    "extract": false,
+    "max_colors": null,
+    "ramp_hue_shift": 0.08
+  },
+  "post": {
+    "tiling": "none",
+    "light_direction": "top_left",
+    "max_colors": null,
+    "outline": "none",
+    "outline_color": null,
+    "remove_orphans": false,
+    "clamp": true
+  },
+  "animation": null,
+  "compare_with": "item/ender_eye",
+  "in_hand": "generated",
+  "edits": {},
+  "export": null
+}

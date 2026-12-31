@@ -1,0 +1,80 @@
+{
+  "name": "monster_ink",
+  "kind": "item",
+  "size": 16,
+  "seed": 0,
+  "mode": "compose",
+  "reference": null,
+  "vanilla": null,
+  "compose": {
+    "legend": {
+      "a": "#1b1a24",
+      "b": "#28262f",
+      "c": "#35323e",
+      "d": "#413f4b",
+      "e": "#51505e",
+      "f": "#66656f",
+      "g": "#8a8a94",
+      "o": "#e08a2c"
+    },
+    "materials": {},
+    "layers": [
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "........cc.",
+            ".......coda",
+            ".......beea",
+            "......beeca",
+            "..bbbbedcaa",
+            ".beeeeedcba",
+            "beffgfecbba",
+            "bdefffeddba",
+            "abdeddcba..",
+            ".abcccba...",
+            "..aaaaa...."
+          ],
+          "x": 2,
+          "y": 3
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": null,
+        "face": "all",
+        "cube": null
+      }
+    ],
+    "faces": {},
+    "reference": null,
+    "model": null,
+    "version": null
+  },
+  "downscale": {
+    "method": "edge_aware",
+    "preserve_edges": true
+  },
+  "palette": {
+    "preset": null,
+    "accents": [],
+    "extract": false,
+    "max_colors": null,
+    "ramp_hue_shift": 0.08
+  },
+  "post": {
+    "tiling": "none",
+    "light_direction": "top_left",
+    "max_colors": null,
+    "outline": "none",
+    "outline_color": null,
+    "remove_orphans": false,
+    "clamp": true
+  },
+  "animation": null,
+  "compare_with": "item/ink_sac",
+  "in_hand": "generated",
+  "edits": {},
+  "export": null
+}

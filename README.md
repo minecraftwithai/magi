@@ -16,7 +16,7 @@ A arte é feita com o [texture-gen](https://github.com/minecraftwithai/texture-g
 | `src/main/resources/data/magi/japi/` | Os números: níveis, mana, feitiços, custos e esperas. Dá para mudar sem mexer no código |
 | `src/main/java/` | O que cada coisa faz |
 | `src/testmod/` | Os testes |
-| `art/` | O desenho de cada peça em texto (`.spec.json`; `.structure.json` nas construções), para mudar e gerar de novo, e os modelos do Blockbench. Em `art/guardado/`, versões prontas que ainda não entraram no mod |
+| `art/` | O desenho de cada peça em texto (`.spec.json`; `.structure.json` nas construções), para mudar e gerar de novo, e os modelos do Blockbench. Em `art/guardado/`, desenhos prontos que ainda não entraram no mod |
 
 ## O que já funciona
 
@@ -57,13 +57,12 @@ Algumas peças ainda não existem, e um item do Minecraft fica no lugar delas:
 
 | Peça do Magi | Por enquanto |
 |---|---|
-| Alguém que ensine a receita do suco | Só este texto: nada no jogo a conta ainda |
 | Osso pálido, para um suco com mais mana | O osso comum |
 | Escolher a ordem das três maestrias | Sempre Magia, Poções e Transmutação |
 | Montar a varinha no altar | Bancada, na diagonal: tábua, fio e núcleo |
 | Castelo, o outro lugar da lasca de altar | Só a torre tem. O fragmento de ametista também conserta o altar |
 | De onde vem a geleia de elixir | Só no criativo. A bola de slime também serve |
-| O que se faz com o token, as lascas e o núcleo de golem e a pedra reforçada | Ainda sem uso |
+| O que se faz com o token, a lasca de núcleo e a pedra reforçada | Ainda sem uso |
 | Pilão, que mói a pedra preciosa | A pedra ainda não tem uso |
 | Bosque das Criaturas | Floresta florida e florestas de bétula: coelho-lunar, corvo e galho |
 | Lagoa dos sapos | Pântano e manguezal |
@@ -71,7 +70,12 @@ Algumas peças ainda não existem, e um item do Minecraft fica no lugar delas:
 | Recife | Oceanos quente e morno: alga-lunar |
 | Fruto-do-bosque, para o corvo | Bagas, maçã, pepitas de ouro e de ferro, ametista |
 | Voz do corvo | A do papagaio, mais grave |
-| Página solta | Nos baús da torre, ainda sem uso |
+
+## Já desenhado, ainda fora do jogo
+
+Todas as criaturas do [magi.md](magi.md) têm desenho, menos o mestiço, que usa o corpo de um dos pais. Com elas estão os itens que soltam, os itens de combate e as armaduras e ferramentas de cobra, enguia, salamandra e dragão. Faltam as animações e o código. As imagens de todas estão em [art/guardado](art/guardado/README.md).
+
+![Os dragões de fogo e de gelo](art/guardado/folhas/6_dragoes_1.png)
 
 ## Compilar e testar
 

@@ -1,0 +1,98 @@
+{
+  "name": "royal_scale",
+  "kind": "item",
+  "size": 16,
+  "seed": 0,
+  "mode": "compose",
+  "reference": null,
+  "vanilla": null,
+  "compose": {
+    "legend": {
+      "g": "#7a4e12",
+      "G": "#b97f22",
+      "Y": "#e6b53c",
+      "W": "#fdeb9c",
+      "k": "#120f38",
+      "a": "#1d2066",
+      "b": "#26389a",
+      "c": "#2f62b8",
+      "d": "#44a0c8",
+      "e": "#8ee0dc",
+      "w": "#f0fffb",
+      "p": "#6a4ab0"
+    },
+    "materials": {},
+    "layers": [
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            ".......WY.......",
+            "......WYYG......",
+            ".WWYYWYkkGYYGG..",
+            ".WYYYkkabkkGYGg.",
+            ".WYkkabccbakkGg.",
+            ".WYkbcdeddcbkGg.",
+            ".WYkcdwedccbkGg.",
+            ".YYkcdeddcbpkGg.",
+            ".YYkcdddccbpkGg.",
+            ".YGkbcdccbbpkGg.",
+            "..YGkbccbbpkGg..",
+            "..YGkabcbpakGg..",
+            "...YGkabpakGg...",
+            "....YGkaakGg....",
+            ".....GGkkGg.....",
+            ".......gg......."
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": null,
+        "face": "all",
+        "cube": null,
+        "through": false
+      }
+    ],
+    "faces": {},
+    "reference": null,
+    "model": null,
+    "version": "1.20.1"
+  },
+  "block": null,
+  "particle": null,
+  "gui": null,
+  "armor": null,
+  "downscale": {
+    "method": "edge_aware",
+    "preserve_edges": true
+  },
+  "palette": {
+    "preset": null,
+    "accents": [],
+    "extract": false,
+    "max_colors": null,
+    "ramp_hue_shift": 0.08
+  },
+  "post": {
+    "tiling": "none",
+    "light_direction": "top_left",
+    "max_colors": null,
+    "outline": "none",
+    "outline_color": null,
+    "remove_orphans": false,
+    "clamp": true
+  },
+  "animation": null,
+  "compare_with": "item/heart_of_the_sea",
+  "in_hand": null,
+  "edits": {},
+  "target": {
+    "version": "1.20.1",
+    "loader": "forge"
+  },
+  "export": null
+}

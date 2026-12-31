@@ -1,0 +1,98 @@
+{
+  "name": "salamander_soul_chestplate",
+  "kind": "item",
+  "size": 16,
+  "seed": 0,
+  "mode": "compose",
+  "reference": null,
+  "vanilla": null,
+  "compose": {
+    "legend": {
+      "3": "#212d3a",
+      "4": "#30404f",
+      "5": "#465a6c",
+      "o": "#18222d",
+      "k": "#070b10",
+      "r": "#14689c",
+      "R": "#34bde0",
+      "E": "#a8f4f6",
+      "h": "#5a2408",
+      "g": "#a65a12",
+      "G": "#de9626",
+      "W": "#f8cc56"
+    },
+    "materials": {},
+    "layers": [
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "................",
+            "................",
+            ".hhhhh....hhhhh.",
+            ".hGWGh....hGWgh.",
+            ".hgGGgh..hgGGgh.",
+            ".o4455ghhg5443k.",
+            ".o54r44gg44r43k.",
+            ".kkorRr44rRrokk.",
+            "...o4r4444r3k...",
+            "...o44rRRr43k...",
+            "...o44rEEr43k...",
+            "...o454rr433k...",
+            "...hgGGWWGggh...",
+            "....ko4433kk....",
+            ".....kkkkkk.....",
+            "................"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": null,
+        "face": "all",
+        "cube": null,
+        "through": false
+      }
+    ],
+    "faces": {},
+    "reference": null,
+    "model": null,
+    "version": "1.20.1"
+  },
+  "block": null,
+  "particle": null,
+  "gui": null,
+  "armor": null,
+  "downscale": {
+    "method": "edge_aware",
+    "preserve_edges": true
+  },
+  "palette": {
+    "preset": null,
+    "accents": [],
+    "extract": false,
+    "max_colors": null,
+    "ramp_hue_shift": 0.08
+  },
+  "post": {
+    "tiling": "none",
+    "light_direction": "top_left",
+    "max_colors": null,
+    "outline": "none",
+    "outline_color": null,
+    "remove_orphans": false,
+    "clamp": true
+  },
+  "animation": null,
+  "compare_with": "item/golden_chestplate",
+  "in_hand": null,
+  "edits": {},
+  "target": {
+    "version": "1.20.1",
+    "loader": "forge"
+  },
+  "export": null
+}
