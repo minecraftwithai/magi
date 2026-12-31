@@ -1,0 +1,94 @@
+{
+  "name": "grove_wand_crimson",
+  "kind": "item",
+  "size": 16,
+  "seed": 0,
+  "mode": "compose",
+  "reference": null,
+  "vanilla": null,
+  "compose": {
+    "legend": {
+      "o": "#4c2135",
+      "k": "#1f0c17",
+      "l": "#9a4a6a",
+      "m": "#6a344b",
+      "d": "#451f30",
+      "L": "#e0403a",
+      "M": "#a01818",
+      "N": "#600606"
+    },
+    "materials": {},
+    "layers": [
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "..........lm....",
+            ".........olk....",
+            "........olk.....",
+            ".......old......",
+            ".......olk.....l",
+            ".......omk...llm",
+            ".......olmdllmmk",
+            "......ollmmmdkk.",
+            ".LL...olmmkkk...",
+            "LMMN.olmdk......",
+            ".NMNolmdkol.....",
+            "...olmdkmk......",
+            "..olmdkk........",
+            ".olmdk..........",
+            ".omdk...........",
+            "..kk............"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": null,
+        "face": "all",
+        "cube": null,
+        "through": false
+      }
+    ],
+    "faces": {},
+    "reference": null,
+    "model": null,
+    "version": "1.20.1"
+  },
+  "block": null,
+  "particle": null,
+  "gui": null,
+  "armor": null,
+  "downscale": {
+    "method": "edge_aware",
+    "preserve_edges": true
+  },
+  "palette": {
+    "preset": null,
+    "accents": [],
+    "extract": false,
+    "max_colors": null,
+    "ramp_hue_shift": 0.08
+  },
+  "post": {
+    "tiling": "none",
+    "light_direction": "top_left",
+    "max_colors": null,
+    "outline": "none",
+    "outline_color": null,
+    "remove_orphans": false,
+    "clamp": true
+  },
+  "animation": null,
+  "compare_with": "item/stick",
+  "in_hand": null,
+  "edits": {},
+  "target": {
+    "version": "1.20.1",
+    "loader": "forge"
+  },
+  "export": null
+}

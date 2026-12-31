@@ -13,4 +13,4 @@ A arte é feita com o [texture-gen](https://github.com/minecraftwithai/texture-g
 | Pasta | O que guarda |
 |---|---|
 | `src/main/resources/assets/magi/` | Os arquivos que o jogo usa |
-| `art/` | O desenho de cada peça em texto (`.spec.json`), para mudar e gerar de novo, e os modelos do Blockbench |
+| `art/` | O desenho de cada peça em texto (`.spec.json`), para mudar e gerar de novo, e os modelos do Blockbench. Em `art/guardado/`, versões prontas que ainda não entraram no mod |

@@ -1,0 +1,104 @@
+{
+  "name": "jungle_wand",
+  "kind": "item",
+  "size": 16,
+  "seed": 0,
+  "mode": "compose",
+  "reference": null,
+  "vanilla": null,
+  "compose": {
+    "legend": {
+      "o": "#7a5135",
+      "k": "#372215",
+      "l": "#c4936f",
+      "m": "#9f714a",
+      "d": "#74492f",
+      "c": "#dcae88",
+      "L": "#5cc22f",
+      "M": "#3b9420",
+      "N": "#246516",
+      "r": "#d8382f",
+      "R": "#93201f",
+      "v": "#3aa53a",
+      "V": "#1f6d2c",
+      "u": "#2f6fd0",
+      "b": "#2a2326",
+      "w": "#f4efe0",
+      "e": "#14100f",
+      "y": "#f2c23a"
+    },
+    "materials": {},
+    "layers": [
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "...............l",
+            "..............lk",
+            ".............lk.",
+            "............lk..",
+            "...........lmk..",
+            "..........lmk...",
+            ".........lmk....",
+            "........lmk.....",
+            "......olmk......",
+            ".....VvMk.......",
+            "...vvuV.........",
+            "..rrrV..........",
+            ".wwerR.v........",
+            "wbwwrRvu........",
+            "b.brRR.uv.......",
+            "...RR...u......."
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": null,
+        "face": "all",
+        "cube": null,
+        "through": false
+      }
+    ],
+    "faces": {},
+    "reference": null,
+    "model": null,
+    "version": "1.20.1"
+  },
+  "block": null,
+  "particle": null,
+  "gui": null,
+  "armor": null,
+  "downscale": {
+    "method": "edge_aware",
+    "preserve_edges": true
+  },
+  "palette": {
+    "preset": null,
+    "accents": [],
+    "extract": false,
+    "max_colors": null,
+    "ramp_hue_shift": 0.08
+  },
+  "post": {
+    "tiling": "none",
+    "light_direction": "top_left",
+    "max_colors": null,
+    "outline": "none",
+    "outline_color": null,
+    "remove_orphans": false,
+    "clamp": true
+  },
+  "animation": null,
+  "compare_with": "item/stick",
+  "in_hand": null,
+  "edits": {},
+  "target": {
+    "version": "1.20.1",
+    "loader": "forge"
+  },
+  "export": null
+}

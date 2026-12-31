@@ -1,0 +1,108 @@
+{
+  "name": "potted_wine_witch_rose",
+  "kind": "block",
+  "size": 16,
+  "seed": 0,
+  "mode": "compose",
+  "reference": null,
+  "vanilla": null,
+  "compose": {
+    "legend": {
+      "k": "#26061a",
+      "d": "#500e33",
+      "m": "#7f1b4b",
+      "l": "#b0336a",
+      "h": "#dc6a93",
+      "x": "#2a0a12",
+      "c": "#f2c04e",
+      "s": "#4a3a3f",
+      "S": "#2a1f2b",
+      "t": "#6b4d58",
+      "M": "#4f7038",
+      "N": "#2f4a2c"
+    },
+    "materials": {},
+    "layers": [
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "................",
+            "................",
+            "........lk......",
+            ".......hm.k.....",
+            ".......lmk......",
+            "......hlmd......",
+            "....h.lmmd.l....",
+            "....llmmddmm....",
+            "....klkxckld....",
+            ".....kmllmk.....",
+            "......kddk......",
+            ".......sSt......",
+            "......tsS.......",
+            ".....M.sS.M.....",
+            ".....NMsSMN.....",
+            "......NsSN......"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": null,
+        "face": "all",
+        "cube": null,
+        "through": false
+      }
+    ],
+    "faces": {},
+    "reference": null,
+    "model": null,
+    "version": "1.20.1"
+  },
+  "block": {
+    "placement": "auto",
+    "states": {},
+    "render": "auto",
+    "shape": "cross",
+    "upper": [],
+    "stages": [],
+    "ages": null,
+    "potted": true,
+    "icon": null
+  },
+  "particle": null,
+  "gui": null,
+  "armor": null,
+  "downscale": {
+    "method": "box",
+    "preserve_edges": true
+  },
+  "palette": {
+    "preset": null,
+    "accents": [],
+    "extract": false,
+    "max_colors": null,
+    "ramp_hue_shift": 0.08
+  },
+  "post": {
+    "tiling": "none",
+    "light_direction": "top_left",
+    "max_colors": null,
+    "outline": "none",
+    "outline_color": null,
+    "remove_orphans": false,
+    "clamp": true
+  },
+  "animation": null,
+  "compare_with": "block/poppy",
+  "in_hand": null,
+  "edits": {},
+  "target": {
+    "version": "1.20.1",
+    "loader": "forge"
+  },
+  "export": null
+}
