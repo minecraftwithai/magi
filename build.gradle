@@ -1,0 +1,99 @@
+plugins {
+    id 'java-library'
+    id 'net.minecraftforge.gradle' version '[6.0.16,6.2)'
+}
+
+group = mod_group
+version = "$minecraft_version-$mod_version"
+base.archivesName = mod_id
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+
+// The mod the tests use. It is never in the jar.
+sourceSets {
+    testmod {
+        compileClasspath += main.output
+        runtimeClasspath += main.output
+    }
+}
+
+configurations {
+    testmodImplementation.extendsFrom implementation
+    testmodRuntimeOnly.extendsFrom runtimeOnly
+}
+
+minecraft {
+    mappings channel: 'official', version: minecraft_version
+    copyIdeResources = true
+
+    runs {
+        configureEach {
+            property 'forge.logging.console.level', 'info'
+            property 'forge.enabledGameTestNamespaces', 'magi_test'
+            mods {
+                magi { source sourceSets.main }
+                magi_test { source sourceSets.testmod }
+            }
+        }
+        client { workingDirectory project.file('run/client') }
+        // Opens the game, plays through ClientSelfTest and closes it.
+        clientSelfTest {
+            parent runs.client
+            workingDirectory project.file('run/selftest')
+            property 'magi.selftest', 'true'
+        }
+        server {
+            workingDirectory project.file('run/server')
+            args '--nogui'
+        }
+        gameTestServer { workingDirectory project.file('run/gametest') }
+    }
+}
+
+repositories {
+    mavenCentral()
+    maven {
+        name = 'jAPI'
+        url = file(japi_repo)
+        content { includeGroup 'io.github.minecraftwithai.japi' }
+    }
+}
+
+dependencies {
+    minecraft "net.minecraftforge:forge:$minecraft_version-$forge_version"
+    implementation fg.deobf("io.github.minecraftwithai.japi:jAPI:$minecraft_version-$japi_version")
+}
+
+tasks.named('processResources', ProcessResources) {
+    def values = [mod_version: mod_version, minecraft_version: minecraft_version, japi_version: japi_version]
+    inputs.properties values
+    filesMatching('META-INF/mods.toml') { expand values }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.compilerArgs << '-Xlint:all,-processing,-classfile,-serial'
+}
+
+// Each self test starts from a new folder: no old worlds, no sound, and it goes on while the window has no focus.
+tasks.matching { it.name == 'runClientSelfTest' }.configureEach {
+    doFirst {
+        def folder = file('run/selftest')
+        delete new File(folder, 'saves')
+        folder.mkdirs()
+        new File(folder, 'options.txt').text = """\
+            pauseOnLostFocus:false
+            onboardAccessibility:false
+            soundCategory_master:0.0
+            renderDistance:4
+            simulationDistance:5
+            tutorialStep:none
+            lang:${findProperty('language') ?: 'en_us'}
+        """.stripIndent()
+    }
+}
+
+tasks.named('jar') {
+    manifest.attributes('Implementation-Title': 'Magi', 'Implementation-Version': mod_version)
+    finalizedBy 'reobfJar'
+}
