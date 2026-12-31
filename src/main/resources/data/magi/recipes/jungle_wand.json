@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "magi:wand",
+  "pattern": [
+    "  C",
+    " S ",
+    "P  "
+  ],
+  "key": {
+    "C": {
+      "tag": "magi:wand_cores"
+    },
+    "S": {
+      "item": "minecraft:string"
+    },
+    "P": {
+      "item": "minecraft:jungle_planks"
+    }
+  },
+  "result": {
+    "item": "magi:jungle_wand"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "magi:fire",
+  "cost": {
+    "magi:mana": 15
+  },
+  "cooldown": 30,
+  "values": {
+    "strength": {
+      "1": 4,
+      "10": 6
+    },
+    "range": 24
+  },
+  "icon": "magi:magic_icons/fire",
+  "tags": [
+    "magi:fire"
+  ],
+  "effects": {
+    "start": "magi:grove_sparkle"
+  }
+}

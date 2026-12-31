@@ -51,6 +51,23 @@
       "state": "normal"
     },
     {
+      "id": "power_1_cooldown",
+      "type": "bar",
+      "parent": "power_1",
+      "anchor": "center",
+      "at": [
+        0,
+        0
+      ],
+      "x": 405,
+      "y": 66,
+      "width": 16,
+      "height": 16,
+      "piece": "magi_gui/cooldown",
+      "state": "normal",
+      "value": 0
+    },
+    {
       "id": "power_2",
       "type": "piece",
       "parent": "powers",
@@ -132,6 +149,23 @@
       "state": "normal"
     },
     {
+      "id": "power_3_cooldown",
+      "type": "bar",
+      "parent": "power_3",
+      "anchor": "center",
+      "at": [
+        0,
+        0
+      ],
+      "x": 405,
+      "y": 106,
+      "width": 16,
+      "height": 16,
+      "piece": "magi_gui/cooldown",
+      "state": "normal",
+      "value": 0
+    },
+    {
       "id": "power_4",
       "type": "piece",
       "parent": "powers",
@@ -164,6 +198,23 @@
       "state": "normal"
     },
     {
+      "id": "power_4_cooldown",
+      "type": "bar",
+      "parent": "power_4",
+      "anchor": "center",
+      "at": [
+        0,
+        0
+      ],
+      "x": 405,
+      "y": 126,
+      "width": 16,
+      "height": 16,
+      "piece": "magi_gui/cooldown",
+      "state": "normal",
+      "value": 0
+    },
+    {
       "id": "power_5",
       "type": "piece",
       "parent": "powers",
@@ -178,6 +229,39 @@
       "height": 22,
       "piece": "magi_gui/slot",
       "state": "normal"
+    },
+    {
+      "id": "power_5_icon",
+      "type": "piece",
+      "parent": "power_5",
+      "anchor": "center",
+      "at": [
+        0,
+        0
+      ],
+      "x": 405,
+      "y": 146,
+      "width": 16,
+      "height": 16,
+      "piece": "magic_icons/levitate",
+      "state": "normal"
+    },
+    {
+      "id": "power_5_cooldown",
+      "type": "bar",
+      "parent": "power_5",
+      "anchor": "center",
+      "at": [
+        0,
+        0
+      ],
+      "x": 405,
+      "y": 146,
+      "width": 16,
+      "height": 16,
+      "piece": "magi_gui/cooldown",
+      "state": "normal",
+      "value": 0
     },
     {
       "id": "power_6",
@@ -196,6 +280,39 @@
       "state": "normal"
     },
     {
+      "id": "power_6_icon",
+      "type": "piece",
+      "parent": "power_6",
+      "anchor": "center",
+      "at": [
+        0,
+        0
+      ],
+      "x": 405,
+      "y": 166,
+      "width": 16,
+      "height": 16,
+      "piece": "magic_icons/levitate",
+      "state": "normal"
+    },
+    {
+      "id": "power_6_cooldown",
+      "type": "bar",
+      "parent": "power_6",
+      "anchor": "center",
+      "at": [
+        0,
+        0
+      ],
+      "x": 405,
+      "y": 166,
+      "width": 16,
+      "height": 16,
+      "piece": "magi_gui/cooldown",
+      "state": "normal",
+      "value": 0
+    },
+    {
       "id": "power_7",
       "type": "piece",
       "parent": "powers",
@@ -212,6 +329,39 @@
       "state": "normal"
     },
     {
+      "id": "power_7_icon",
+      "type": "piece",
+      "parent": "power_7",
+      "anchor": "center",
+      "at": [
+        0,
+        0
+      ],
+      "x": 405,
+      "y": 186,
+      "width": 16,
+      "height": 16,
+      "piece": "magic_icons/levitate",
+      "state": "normal"
+    },
+    {
+      "id": "power_7_cooldown",
+      "type": "bar",
+      "parent": "power_7",
+      "anchor": "center",
+      "at": [
+        0,
+        0
+      ],
+      "x": 405,
+      "y": 186,
+      "width": 16,
+      "height": 16,
+      "piece": "magi_gui/cooldown",
+      "state": "normal",
+      "value": 0
+    },
+    {
       "id": "power_8",
       "type": "piece",
       "parent": "powers",
@@ -226,6 +376,39 @@
       "height": 22,
       "piece": "magi_gui/slot",
       "state": "normal"
+    },
+    {
+      "id": "power_8_icon",
+      "type": "piece",
+      "parent": "power_8",
+      "anchor": "center",
+      "at": [
+        0,
+        0
+      ],
+      "x": 405,
+      "y": 206,
+      "width": 16,
+      "height": 16,
+      "piece": "magic_icons/levitate",
+      "state": "normal"
+    },
+    {
+      "id": "power_8_cooldown",
+      "type": "bar",
+      "parent": "power_8",
+      "anchor": "center",
+      "at": [
+        0,
+        0
+      ],
+      "x": 405,
+      "y": 206,
+      "width": 16,
+      "height": 16,
+      "piece": "magi_gui/cooldown",
+      "state": "normal",
+      "value": 0
     },
     {
       "id": "selector",
