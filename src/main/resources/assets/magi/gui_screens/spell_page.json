@@ -1,0 +1,91 @@
+{
+  "format": 1,
+  "window": [
+    427,
+    240
+  ],
+  "elements": [
+    {
+      "id": "root",
+      "type": "group",
+      "anchor": "center",
+      "at": [
+        0,
+        0
+      ],
+      "width": 148,
+      "height": 188
+    },
+    {
+      "id": "page",
+      "type": "piece",
+      "parent": "root",
+      "anchor": "top_left",
+      "at": [
+        0,
+        0
+      ],
+      "width": 148,
+      "height": 188,
+      "piece": "magi_page/page",
+      "state": "normal"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "parent": "root",
+      "anchor": "top",
+      "at": [
+        0,
+        71
+      ],
+      "width": 24,
+      "height": 8,
+      "text": "Fogo",
+      "color": "#3a0f06",
+      "shadow": false
+    },
+    {
+      "id": "text",
+      "type": "text",
+      "parent": "root",
+      "anchor": "top_left",
+      "at": [
+        24,
+        85
+      ],
+      "width": 102,
+      "height": 8,
+      "text": "Atira uma bola de fogo.",
+      "color": "#3a0f06",
+      "shadow": false,
+      "wrap": 102
+    },
+    {
+      "id": "slot",
+      "type": "piece",
+      "parent": "root",
+      "anchor": "top_left",
+      "at": [
+        65,
+        149
+      ],
+      "width": 18,
+      "height": 18,
+      "piece": "magi_page/slot",
+      "state": "normal"
+    },
+    {
+      "id": "end",
+      "type": "group",
+      "parent": "root",
+      "anchor": "top_left",
+      "at": [
+        18,
+        170
+      ],
+      "width": 112,
+      "height": 1
+    }
+  ]
+}

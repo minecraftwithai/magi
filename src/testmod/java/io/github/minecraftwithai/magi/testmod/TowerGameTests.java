@@ -138,7 +138,7 @@ public final class TowerGameTests {
                 container.unpackLootTable(player);
                 containers++;
                 shards += container.countItem(MagiItems.ALTAR_SHARD.get());
-                pages += container.countItem(MagiItems.LOOSE_PAGE.get());
+                pages += MagiItems.PAGES.values().stream().mapToInt(page -> container.countItem(page.get())).sum();
             }
         }
         equal(helper, 3, containers, "chests");

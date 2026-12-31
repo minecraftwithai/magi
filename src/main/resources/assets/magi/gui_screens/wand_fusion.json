@@ -1,0 +1,343 @@
+{
+  "format": 1,
+  "window": [
+    427,
+    240
+  ],
+  "elements": [
+    {
+      "id": "root",
+      "type": "group",
+      "anchor": "center",
+      "at": [
+        0,
+        0
+      ],
+      "width": 190,
+      "height": 206
+    },
+    {
+      "id": "background",
+      "type": "piece",
+      "parent": "root",
+      "anchor": "top_left",
+      "at": [
+        8,
+        17
+      ],
+      "width": 174,
+      "height": 181,
+      "piece": "magi_gui/background",
+      "state": "normal"
+    },
+    {
+      "id": "window",
+      "type": "piece",
+      "parent": "root",
+      "anchor": "top_left",
+      "at": [
+        0,
+        0
+      ],
+      "width": 190,
+      "height": 206,
+      "piece": "magi_gui/window",
+      "state": "normal"
+    },
+    {
+      "id": "moss_1",
+      "type": "piece",
+      "parent": "window",
+      "anchor": "top_left",
+      "at": [
+        96,
+        0
+      ],
+      "width": 20,
+      "height": 8,
+      "piece": "magi_gui/moss",
+      "state": "normal"
+    },
+    {
+      "id": "moss_2",
+      "type": "piece",
+      "parent": "window",
+      "anchor": "bottom_left",
+      "at": [
+        70,
+        1
+      ],
+      "width": 20,
+      "height": 8,
+      "piece": "magi_gui/moss",
+      "state": "normal"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "parent": "window",
+      "anchor": "top_left",
+      "at": [
+        8,
+        6
+      ],
+      "width": 80,
+      "height": 8,
+      "text": "Fundir varinhas",
+      "color": "#ffdf7e",
+      "shadow": true
+    },
+    {
+      "id": "vine_left",
+      "type": "piece",
+      "parent": "root",
+      "anchor": "bottom_left",
+      "at": [
+        -7,
+        8
+      ],
+      "width": 58,
+      "height": 40,
+      "piece": "magi_gui/vine_left",
+      "state": "normal"
+    },
+    {
+      "id": "vine_right",
+      "type": "piece",
+      "parent": "root",
+      "anchor": "bottom_right",
+      "at": [
+        7,
+        8
+      ],
+      "width": 58,
+      "height": 40,
+      "piece": "magi_gui/vine_right",
+      "state": "normal"
+    },
+    {
+      "id": "inventory_title",
+      "type": "text",
+      "parent": "root",
+      "anchor": "top_left",
+      "at": [
+        14,
+        103
+      ],
+      "width": 52,
+      "height": 8,
+      "text": "Inventário",
+      "color": "#f0dcbc",
+      "shadow": true
+    },
+    {
+      "id": "inventory",
+      "type": "slots",
+      "parent": "root",
+      "anchor": "top_left",
+      "at": [
+        14,
+        114
+      ],
+      "width": 162,
+      "height": 54,
+      "piece": "magi_screens/inventory_slot",
+      "state": "normal",
+      "grid": [
+        9,
+        3
+      ]
+    },
+    {
+      "id": "hotbar",
+      "type": "slots",
+      "parent": "root",
+      "anchor": "top_left",
+      "at": [
+        14,
+        172
+      ],
+      "width": 162,
+      "height": 18,
+      "piece": "magi_screens/inventory_slot",
+      "state": "normal",
+      "grid": [
+        9,
+        1
+      ]
+    },
+    {
+      "id": "stays_slot",
+      "type": "piece",
+      "parent": "root",
+      "anchor": "top_left",
+      "at": [
+        21,
+        38
+      ],
+      "width": 22,
+      "height": 22,
+      "piece": "magi_gui/slot",
+      "state": "normal"
+    },
+    {
+      "id": "stays_ghost",
+      "type": "piece",
+      "parent": "stays_slot",
+      "anchor": "center",
+      "at": [
+        0,
+        0
+      ],
+      "width": 16,
+      "height": 16,
+      "piece": "magi_fusion/ghost_wand",
+      "state": "normal"
+    },
+    {
+      "id": "stays_label",
+      "type": "text",
+      "parent": "stays_slot",
+      "anchor": "top",
+      "at": [
+        0,
+        25
+      ],
+      "width": 20,
+      "height": 8,
+      "text": "Fica",
+      "color": "#ffdf7e",
+      "shadow": true
+    },
+    {
+      "id": "plus",
+      "type": "piece",
+      "parent": "root",
+      "anchor": "top_left",
+      "at": [
+        48,
+        43
+      ],
+      "width": 13,
+      "height": 13,
+      "piece": "magi_fusion/plus",
+      "state": "normal"
+    },
+    {
+      "id": "goes_slot",
+      "type": "piece",
+      "parent": "root",
+      "anchor": "top_left",
+      "at": [
+        66,
+        38
+      ],
+      "width": 22,
+      "height": 22,
+      "piece": "magi_gui/slot",
+      "state": "normal"
+    },
+    {
+      "id": "goes_ghost",
+      "type": "piece",
+      "parent": "goes_slot",
+      "anchor": "center",
+      "at": [
+        0,
+        0
+      ],
+      "width": 16,
+      "height": 16,
+      "piece": "magi_fusion/ghost_wand",
+      "state": "normal"
+    },
+    {
+      "id": "goes_label",
+      "type": "text",
+      "parent": "goes_slot",
+      "anchor": "top",
+      "at": [
+        0,
+        25
+      ],
+      "width": 24,
+      "height": 8,
+      "text": "Some",
+      "color": "#ffdf7e",
+      "shadow": true
+    },
+    {
+      "id": "arrow",
+      "type": "piece",
+      "parent": "root",
+      "anchor": "top_left",
+      "at": [
+        98,
+        43
+      ],
+      "width": 20,
+      "height": 12,
+      "piece": "magi_fusion/arrow",
+      "state": "normal"
+    },
+    {
+      "id": "result_slot",
+      "type": "piece",
+      "parent": "root",
+      "anchor": "top_left",
+      "at": [
+        128,
+        29
+      ],
+      "width": 40,
+      "height": 40,
+      "piece": "magi_screens/wand_slot",
+      "state": "normal"
+    },
+    {
+      "id": "core_text",
+      "type": "text",
+      "parent": "root",
+      "anchor": "top_left",
+      "at": [
+        15,
+        78
+      ],
+      "width": 143,
+      "height": 8,
+      "text": "Galho do bosque, sintonia 10",
+      "color": "#f0dcbc",
+      "shadow": true
+    },
+    {
+      "id": "thread_text",
+      "type": "text",
+      "parent": "root",
+      "anchor": "top_left",
+      "at": [
+        15,
+        89
+      ],
+      "width": 45,
+      "height": 8,
+      "text": "Fio lunar",
+      "color": "#8fe6ff",
+      "shadow": true
+    },
+    {
+      "id": "hint",
+      "type": "text",
+      "parent": "root",
+      "anchor": "top_left",
+      "at": [
+        15,
+        83
+      ],
+      "width": 110,
+      "height": 8,
+      "text": "Coloque duas varinhas",
+      "color": "#f0dcbc",
+      "shadow": true
+    }
+  ]
+}

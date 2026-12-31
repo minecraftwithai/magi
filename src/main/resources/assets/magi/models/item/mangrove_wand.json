@@ -23,5 +23,31 @@
         "layer0": "magi:item/mangrove_wand"
       }
     }
-  }
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "magi:thread": 0.25
+      },
+      "model": "magi:item/wand/mangrove_moon_thread"
+    },
+    {
+      "predicate": {
+        "magi:thread": 0.5
+      },
+      "model": "magi:item/wand/mangrove_web_ball"
+    },
+    {
+      "predicate": {
+        "magi:thread": 0.75
+      },
+      "model": "magi:item/wand/mangrove_unicorn_lock"
+    },
+    {
+      "predicate": {
+        "magi:thread": 1.0
+      },
+      "model": "magi:item/wand/mangrove_royal_silk"
+    }
+  ]
 }

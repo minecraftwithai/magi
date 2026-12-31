@@ -1,0 +1,1639 @@
+{
+  "name": "magi_screens",
+  "kind": "gui",
+  "size": 16,
+  "seed": 0,
+  "mode": "compose",
+  "reference": null,
+  "vanilla": null,
+  "compose": {
+    "legend": {
+      "$": "#f8d262",
+      "q": "#7d3fb5",
+      "p": "#a85fe0",
+      "o": "#322b27",
+      "d": "#8a5530",
+      "h": "#543623",
+      "K": "#8a5a33",
+      ":": "#4d782b",
+      "F": "#c8925c",
+      "u": "#7d5533",
+      "n": "#d79bff",
+      "~": "#2f7d4c",
+      "/": "#4c3020",
+      "`": "#3b2616",
+      "X": "#b58049",
+      "c": "#f2c79a",
+      "i": "#4a2f1e",
+      "s": "#4a4e59",
+      "a": "#7f97ad",
+      "Q": "#96653a",
+      "H": "#d99a2b",
+      "z": "#fff4cf",
+      "*": "#a86b1f",
+      "R": "#8b5b33",
+      "v": "#747a87",
+      "P": "#cf9a62",
+      "f": "#d9a06e",
+      "b": "#c9dbe8",
+      "k": "#170d08",
+      "{": "#1f3d2a",
+      "y": "#f2c65a",
+      "_": "#6b4526",
+      "W": "#5b371d",
+      "}": "#4fe07f",
+      "e": "#b87a48",
+      "t": "#24160f",
+      "w": "#aab0bb",
+      "|": "#c9ffd8",
+      "r": "#d3b08e30",
+      "x": "#f3f6fa",
+      ";": "#77a83e",
+      "m": "#4b433d",
+      "g": "#4b1f78",
+      "Z": "#ffefc4",
+      "<": "#335120",
+      "j": "#322012",
+      "%": "#dc9f32",
+      "J": "#7a4a10",
+      "G": "#ffe48a",
+      "l": "#5e554e",
+      "!": "#fff3b0"
+    },
+    "materials": {},
+    "layers": [],
+    "faces": {},
+    "reference": null,
+    "model": null,
+    "version": "1.20.1"
+  },
+  "block": null,
+  "particle": null,
+  "gui": {
+    "pieces": [
+      {
+        "name": "card",
+        "size": [
+          84,
+          90
+        ],
+        "layers": [
+          {
+            "shape": {
+              "type": "grid",
+              "rows": [
+                ".kkkkkkkkkk;kk;kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk.",
+                "kPPPPPPPPP:;;:;;:PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPk",
+                "kPQQQQQQQ<:<::<:<<QQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQWk",
+                "kPQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQWk",
+                "kPQQkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkQQWk",
+                "kPQQk$%*jjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjj*%$kQQWk",
+                "kPQQk%*hhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh*%kQQWk",
+                "kPQQk*hhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh*kQQWk",
+                "kPQQkjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhkQQWk",
+                "kPQQkjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhkQQWk",
+                "kPQQkjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhiiiiiiiiiiihhhhhhhhhhhhkQQWk",
+                "kPQQkjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhkQQWk",
+                "kPQQkjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhkQQWk",
+                "kPQQkjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhkQQWk",
+                "kPQQkjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhiiiiiihhhhhhhhhhhhkQQWk",
+                "kPQQkjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhkQQWk",
+                "kPQQkjhhhhhiiiiiiiiiihhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhiiiiiihhhhhhhhhhhhhhhhhhhkQQWk",
+                "kPQQkjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhkQQWk",
+                "kPQQkjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhkQQWk",
+                "kPQQkjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhkQQWk",
+                "kPQQkjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhkQQWk",
+                "kPQQkjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhiiiiiiiiiiihhhkQQWk",
+                "kPQQkjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhkQQWk",
+                "kPQQkjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhiiiiiihhhhhhhhhhhhhhhhkQQWk",
+                "kPQQkjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhkQQWk",
+                "kPQQkjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhkQQWk",
+                "kPQQkjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhkQQWk",
+                "kPQQkjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhkQQWk",
+                "kPQQkjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhkQQWk",
+                "kPQQkjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhkQQWk",
+                "kPQQkjhhhhhhhhhhhhhhiiiiiiiiiiihhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhkQQWk",
+                "kPQQkjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhkQQWk",
+                "kPQQkjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhkQQWk",
+                "kPQQkjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhkQQWk",
+                "kPQQkjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhkQQWk",
+                "kPQQkjhhiiiiiiihhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhkQQWk",
+                "kPQQkjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhiiiiihhhhhhhhhhhhhhhhhhhhhhkQQWk",
+                "kPQQkjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhkQQWk",
+                "kPQQkjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhkQQWk",
+                "kPQQkjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhkQQWk",
+                "kPQQkjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhkQQWk",
+                "kPQQkjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhkQQWk",
+                "kPQQkjhhhhhhhhhhhhiiiiiiiiihhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhkQQWk",
+                "kPQQkjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhkQQWk",
+                "kPQQkjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhkQQWk",
+                "kPQQkjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhkQQWk",
+                "kPQQkjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhkQQWk",
+                "kPQQkjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhkQQWk",
+                "kPQQkjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhkQQWk",
+                "kPQQkjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhkQQWk",
+                "kPQQkjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhkQQWk",
+                "kPQQkjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhkQQWk",
+                "kPQQkjiiiiiihhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhkQQWk",
+                "kPQQkjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhiiiiiiiiihhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhkQQWk",
+                "kPQQkjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhkQQWk",
+                "kPQQkjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhkQQWk",
+                "kPQQk*hhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh*kQQWk",
+                "kPQQk%*hhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh*%kQQWk",
+                "kPQQk$%*hhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh*%$kQQWk",
+                "kPQQkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkQQWk",
+                "kPQQQQQQQQQQQQQQQQQQQQQQQQRRRRRRRRRQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQWk",
+                "kPQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQWk",
+                "kPQQkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkQQWk",
+                "kPQQkPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPkQQWk",
+                "kPQQkRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRkQQWk",
+                "kPQQkRRRRRRRRRRRRRRRRRRRRRRRWWWWWWRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRkQQWk",
+                "kPQQkRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRkQQWk",
+                "kPQQkRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRQQQQQQQQQRRRRRkQQWk",
+                "kPQQkRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRkQQWk",
+                "kPQQkRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRkQQWk",
+                "kPQQkRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRkQQWk",
+                "kPQQkRRRRRRRRRRRRRRRRRRRRRRRRRRRRRQQQQQQQRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRkQQWk",
+                "kPQQkRRRRRRRRRRRRRRRRRRRQQQQQQQQRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRkQQWk",
+                "kPQQkRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRWWWWWWWWRRRRRRRRRRRRRRRRRRRkQQWk",
+                "kPQQkRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRkQQWk",
+                "kPQQkRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRkQQWk",
+                "kPQQkRRRRRRRRRRRRRRRRQQQQQQRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRkQQWk",
+                "kPQQkRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRkQQWk",
+                "kPQQkRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRkQQWk",
+                "kPQQkRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRWWWWWWWRRRkQQWk",
+                "kPQQkRQQQQQQQQQRRRRRRRRRRRRRRRRRRRRRRRRRQQQQQQQQQQQRRRRRRRRRRRRRRRRRRRRRRRRRRRRkQQWk",
+                "kPQQkRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRkQQWk",
+                "kPQQkRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRQQQQQQQQQQRRRRkQQWk",
+                "kPQQkRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRkQQWk",
+                "kPQQkWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWkQQWk",
+                "kPQQkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkQQWk",
+                "kPQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQWk",
+                "kPQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQ;QQ;QQQQQQQQQQWk",
+                "kPWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW:;;:;;:WWWWWWWWWk",
+                ".kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk<:<::<:<<kkkkkkkk."
+              ],
+              "x": 0,
+              "y": 0
+            },
+            "material": null,
+            "shading": "flat",
+            "mirror": "none",
+            "erase": false,
+            "part": null,
+            "face": "all",
+            "cube": null,
+            "through": false
+          }
+        ],
+        "states": {
+          "hover": [
+            {
+              "shape": {
+                "type": "grid",
+                "rows": [
+                  ".kkkkkkkkkk;kk;kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk.",
+                  "kGGGGGGGGG:;;:;;:GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGk",
+                  "kGyyyyyyy<:<::<:<<yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyJk",
+                  "kGy%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%yJk",
+                  "kGy%kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk%yJk",
+                  "kGy%k!G$jjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjj$G!k%yJk",
+                  "kGy%kG$hhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh$Gk%yJk",
+                  "kGy%k$hhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh$k%yJk",
+                  "kGy%kjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhk%yJk",
+                  "kGy%kjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhk%yJk",
+                  "kGy%kjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhiiiiiiiiiiihhhhhhhhhhhhk%yJk",
+                  "kGy%kjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhk%yJk",
+                  "kGy%kjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhk%yJk",
+                  "kGy%kjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhk%yJk",
+                  "kGy%kjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhiiiiiihhhhhhhhhhhhk%yJk",
+                  "kGy%kjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhk%yJk",
+                  "kGy%kjhhhhhiiiiiiiiiihhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhiiiiiihhhhhhhhhhhhhhhhhhhk%yJk",
+                  "kGy%kjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhk%yJk",
+                  "kGy%kjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhk%yJk",
+                  "kGy%kjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhk%yJk",
+                  "kGy%kjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhk%yJk",
+                  "kGy%kjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhiiiiiiiiiiihhhk%yJk",
+                  "kGy%kjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhk%yJk",
+                  "kGy%kjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhiiiiiihhhhhhhhhhhhhhhhk%yJk",
+                  "kGy%kjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhk%yJk",
+                  "kGy%kjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhk%yJk",
+                  "kGy%kjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhk%yJk",
+                  "kGy%kjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhk%yJk",
+                  "kGy%kjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhk%yJk",
+                  "kGy%kjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhk%yJk",
+                  "kGy%kjhhhhhhhhhhhhhhiiiiiiiiiiihhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhk%yJk",
+                  "kGy%kjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhk%yJk",
+                  "kGy%kjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhk%yJk",
+                  "kGy%kjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhk%yJk",
+                  "kGy%kjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhk%yJk",
+                  "kGy%kjhhiiiiiiihhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhk%yJk",
+                  "kGy%kjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhiiiiihhhhhhhhhhhhhhhhhhhhhhk%yJk",
+                  "kGy%kjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhk%yJk",
+                  "kGy%kjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhk%yJk",
+                  "kGy%kjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhk%yJk",
+                  "kGy%kjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhk%yJk",
+                  "kGy%kjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhk%yJk",
+                  "kGy%kjhhhhhhhhhhhhiiiiiiiiihhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhk%yJk",
+                  "kGy%kjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhk%yJk",
+                  "kGy%kjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhk%yJk",
+                  "kGy%kjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhk%yJk",
+                  "kGy%kjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhk%yJk",
+                  "kGy%kjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhk%yJk",
+                  "kGy%kjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhk%yJk",
+                  "kGy%kjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhk%yJk",
+                  "kGy%kjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhk%yJk",
+                  "kGy%kjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhk%yJk",
+                  "kGy%kjiiiiiihhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhk%yJk",
+                  "kGy%kjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhiiiiiiiiihhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhk%yJk",
+                  "kGy%kjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhk%yJk",
+                  "kGy%kjhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhk%yJk",
+                  "kGy%k$hhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh$k%yJk",
+                  "kGy%kG$hhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh$Gk%yJk",
+                  "kGy%k!G$hhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh$G!k%yJk",
+                  "kGy%kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk%yJk",
+                  "kGy%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%yJk",
+                  "kGy%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%yJk",
+                  "kGy%kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk%yJk",
+                  "kGy%kPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPk%yJk",
+                  "kGy%kRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRk%yJk",
+                  "kGy%kRRRRRRRRRRRRRRRRRRRRRRRWWWWWWRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRk%yJk",
+                  "kGy%kRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRk%yJk",
+                  "kGy%kRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRQQQQQQQQQRRRRRk%yJk",
+                  "kGy%kRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRk%yJk",
+                  "kGy%kRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRk%yJk",
+                  "kGy%kRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRk%yJk",
+                  "kGy%kRRRRRRRRRRRRRRRRRRRRRRRRRRRRRQQQQQQQRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRk%yJk",
+                  "kGy%kRRRRRRRRRRRRRRRRRRRQQQQQQQQRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRk%yJk",
+                  "kGy%kRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRWWWWWWWWRRRRRRRRRRRRRRRRRRRk%yJk",
+                  "kGy%kRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRk%yJk",
+                  "kGy%kRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRk%yJk",
+                  "kGy%kRRRRRRRRRRRRRRRRQQQQQQRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRk%yJk",
+                  "kGy%kRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRk%yJk",
+                  "kGy%kRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRk%yJk",
+                  "kGy%kRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRWWWWWWWRRRk%yJk",
+                  "kGy%kRQQQQQQQQQRRRRRRRRRRRRRRRRRRRRRRRRRQQQQQQQQQQQRRRRRRRRRRRRRRRRRRRRRRRRRRRRk%yJk",
+                  "kGy%kRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRk%yJk",
+                  "kGy%kRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRQQQQQQQQQQRRRRk%yJk",
+                  "kGy%kRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRk%yJk",
+                  "kGy%kWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWk%yJk",
+                  "kGy%kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk%yJk",
+                  "kGy%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%yJk",
+                  "kGyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy;yy;yyyyyyyyyyJk",
+                  "kGJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJ:;;:;;:JJJJJJJJJk",
+                  ".kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk<:<::<:<<kkkkkkkk."
+                ],
+                "x": 0,
+                "y": 0
+              },
+              "material": null,
+              "shading": "flat",
+              "mirror": "none",
+              "erase": false,
+              "part": null,
+              "face": "all",
+              "cube": null,
+              "through": false
+            }
+          ]
+        },
+        "replace": [],
+        "stretch": null,
+        "fill": null,
+        "show_at": []
+      },
+      {
+        "name": "place",
+        "size": [
+          24,
+          20
+        ],
+        "layers": [
+          {
+            "shape": {
+              "type": "grid",
+              "rows": [
+                "kkkkkkkkkkkkkkkkkkkkkkkk",
+                "kGGHk$$$$$$$$$$$$$$kGGHk",
+                "kGHHk$$$$$$$$$$$$$$kGHHk",
+                "kHHHkkkkkkkkkkkkkkkkHHHk",
+                "kkkkkJJJJJJJJJJJJJJkkkkk",
+                "k$$kJJJJJJJJJJJJJJJJk$*k",
+                "k$$kJJJJJJJJJJJJJJJJk$*k",
+                "k$$kJJJJJJJJJJJJJJJJk$*k",
+                "k$$kJJJJJJJJJJJJJJJJk$*k",
+                "k$$kJJJJJJJJJJJJJJJJk$*k",
+                "k$$kJJJJJJJJJJJJJJJJk$*k",
+                "k$$kJJJJJJJJJJJJJJJJk$*k",
+                "k$$kJJJJJJJJJJJJJJJJk$*k",
+                "k$$kJJJJJJJJJJJJJJJJk$*k",
+                "k$$kJJJJJJJJJJJJJJJJk$*k",
+                "kkkkkJJJJJJJJJJJJJJkkkkk",
+                "kGGHkkkkkkkkkkkkkkkkGGHk",
+                "kGHHk$$$$$$$$$$$$$$kGHHk",
+                "kHHHk**************kHHHk",
+                "kkkkkkkkkkkkkkkkkkkkkkkk"
+              ],
+              "x": 0,
+              "y": 0
+            },
+            "material": null,
+            "shading": "flat",
+            "mirror": "none",
+            "erase": false,
+            "part": null,
+            "face": "all",
+            "cube": null,
+            "through": false
+          }
+        ],
+        "states": {
+          "silver": [
+            {
+              "shape": {
+                "type": "grid",
+                "rows": [
+                  "kkkkkkkkkkkkkkkkkkkkkkkk",
+                  "kxxwkwwwwwwwwwwwwwwkxxwk",
+                  "kxwwkwwwwwwwwwwwwwwkxwwk",
+                  "kwwwkkkkkkkkkkkkkkkkwwwk",
+                  "kkkkksssssssssssssskkkkk",
+                  "kwwksssssssssssssssskwvk",
+                  "kwwksssssssssssssssskwvk",
+                  "kwwksssssssssssssssskwvk",
+                  "kwwksssssssssssssssskwvk",
+                  "kwwksssssssssssssssskwvk",
+                  "kwwksssssssssssssssskwvk",
+                  "kwwksssssssssssssssskwvk",
+                  "kwwksssssssssssssssskwvk",
+                  "kwwksssssssssssssssskwvk",
+                  "kwwksssssssssssssssskwvk",
+                  "kkkkksssssssssssssskkkkk",
+                  "kxxwkkkkkkkkkkkkkkkkxxwk",
+                  "kxwwkwwwwwwwwwwwwwwkxwwk",
+                  "kwwwkvvvvvvvvvvvvvvkwwwk",
+                  "kkkkkkkkkkkkkkkkkkkkkkkk"
+                ],
+                "x": 0,
+                "y": 0
+              },
+              "material": null,
+              "shading": "flat",
+              "mirror": "none",
+              "erase": false,
+              "part": null,
+              "face": "all",
+              "cube": null,
+              "through": false
+            }
+          ],
+          "wood": [
+            {
+              "shape": {
+                "type": "grid",
+                "rows": [
+                  "kkkkkkkkkkkkkkkkkkkkkkkk",
+                  "kPPRkQQQQQQQQQQQQQQkPPRk",
+                  "kPRRkQQQQQQQQQQQQQQkPRRk",
+                  "kRRRkkkkkkkkkkkkkkkkRRRk",
+                  "kkkkk``````````````kkkkk",
+                  "kQQk````````````````kQWk",
+                  "kQQk````````````````kQWk",
+                  "kQQk````````````````kQWk",
+                  "kQQk````````````````kQWk",
+                  "kQQk````````````````kQWk",
+                  "kQQk````````````````kQWk",
+                  "kQQk````````````````kQWk",
+                  "kQQk````````````````kQWk",
+                  "kQQk````````````````kQWk",
+                  "kQQk````````````````kQWk",
+                  "kkkkk``````````````kkkkk",
+                  "kPPRkkkkkkkkkkkkkkkkPPRk",
+                  "kPRRkQQQQQQQQQQQQQQkPRRk",
+                  "kRRRkWWWWWWWWWWWWWWkRRRk",
+                  "kkkkkkkkkkkkkkkkkkkkkkkk"
+                ],
+                "x": 0,
+                "y": 0
+              },
+              "material": null,
+              "shading": "flat",
+              "mirror": "none",
+              "erase": false,
+              "part": null,
+              "face": "all",
+              "cube": null,
+              "through": false
+            }
+          ]
+        },
+        "replace": [],
+        "stretch": null,
+        "fill": null,
+        "show_at": []
+      },
+      {
+        "name": "swap",
+        "size": [
+          18,
+          14
+        ],
+        "layers": [
+          {
+            "shape": {
+              "type": "grid",
+              "rows": [
+                ".kkkkkkkkkkkkkkkk.",
+                "kPPPPPPPPPPPPPPPPk",
+                "kPQQQQQQQQQQQQQQWk",
+                "kPQQQQyyQQyyQQQQWk",
+                "kPQQQyyQQQQyyQQQWk",
+                "kPQQyyQQQQQQyyQQWk",
+                "kPQyyQQQQQQQQyyQWk",
+                "kPQkyyQQQQQQyykQWk",
+                "kPQQkyyQQQQyykQQWk",
+                "kPQQQkyyQQyykQQQWk",
+                "kPQQQQkQQQQkQQQQWk",
+                "kPQQQQQQQQQQQQQQWk",
+                "kPWWWWWWWWWWWWWWWk",
+                ".kkkkkkkkkkkkkkkk."
+              ],
+              "x": 0,
+              "y": 0
+            },
+            "material": null,
+            "shading": "flat",
+            "mirror": "none",
+            "erase": false,
+            "part": null,
+            "face": "all",
+            "cube": null,
+            "through": false
+          }
+        ],
+        "states": {
+          "hover": [
+            {
+              "shape": {
+                "type": "grid",
+                "rows": [
+                  ".kkkkkkkkkkkkkkkk.",
+                  "kZZZZZZZZZZZZZZZZk",
+                  "kZXXXXXXXXXXXXXXKk",
+                  "kZXXXXzzXXzzXXXXKk",
+                  "kZXXXzzXXXXzzXXXKk",
+                  "kZXXzzXXXXXXzzXXKk",
+                  "kZXzzXXXXXXXXzzXKk",
+                  "kZXkzzXXXXXXzzkXKk",
+                  "kZXXkzzXXXXzzkXXKk",
+                  "kZXXXkzzXXzzkXXXKk",
+                  "kZXXXXkXXXXkXXXXKk",
+                  "kZXXXXXXXXXXXXXXKk",
+                  "kZKKKKKKKKKKKKKKKk",
+                  ".kkkkkkkkkkkkkkkk."
+                ],
+                "x": 0,
+                "y": 0
+              },
+              "material": null,
+              "shading": "flat",
+              "mirror": "none",
+              "erase": false,
+              "part": null,
+              "face": "all",
+              "cube": null,
+              "through": false
+            }
+          ],
+          "disabled": [
+            {
+              "shape": {
+                "type": "grid",
+                "rows": [
+                  ".kkkkkkkkkkkkkkkk.",
+                  "kllllllllllllllllk",
+                  "klmmmmmmmmmmmmmmok",
+                  "klmmmmvvmmvvmmmmok",
+                  "klmmmvvmmmmvvmmmok",
+                  "klmmvvmmmmmmvvmmok",
+                  "klmvvmmmmmmmmvvmok",
+                  "klmkvvmmmmmmvvkmok",
+                  "klmmkvvmmmmvvkmmok",
+                  "klmmmkvvmmvvkmmmok",
+                  "klmmmmkmmmmkmmmmok",
+                  "klmmmmmmmmmmmmmmok",
+                  "kloooooooooooooook",
+                  ".kkkkkkkkkkkkkkkk."
+                ],
+                "x": 0,
+                "y": 0
+              },
+              "material": null,
+              "shading": "flat",
+              "mirror": "none",
+              "erase": false,
+              "part": null,
+              "face": "all",
+              "cube": null,
+              "through": false
+            }
+          ]
+        },
+        "replace": [],
+        "stretch": null,
+        "fill": null,
+        "show_at": []
+      },
+      {
+        "name": "inventory_slot",
+        "size": [
+          18,
+          18
+        ],
+        "layers": [
+          {
+            "shape": {
+              "type": "grid",
+              "rows": [
+                "kkkkkkkkkkkkkkkkkK",
+                "khhhhhhhhhhhhhhhhF",
+                "k////////////////F",
+                "k////////////////F",
+                "k////////////////F",
+                "k////////////////F",
+                "k////////////////F",
+                "k////////////////F",
+                "k////////////////F",
+                "k////////////////F",
+                "k////////////////F",
+                "k////////////////F",
+                "k////////////////F",
+                "k////////////////F",
+                "k////////////////F",
+                "k////////////////F",
+                "k////////////////F",
+                "KFFFFFFFFFFFFFFFFF"
+              ],
+              "x": 0,
+              "y": 0
+            },
+            "material": null,
+            "shading": "flat",
+            "mirror": "none",
+            "erase": false,
+            "part": null,
+            "face": "all",
+            "cube": null,
+            "through": false
+          }
+        ],
+        "states": {},
+        "replace": [],
+        "stretch": null,
+        "fill": null,
+        "show_at": []
+      },
+      {
+        "name": "wand_slot",
+        "size": [
+          40,
+          40
+        ],
+        "layers": [
+          {
+            "shape": {
+              "type": "grid",
+              "rows": [
+                "kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+                "kPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPk",
+                "kPQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQWk",
+                "kPQkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkQWk",
+                "kPQkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkQWk",
+                "kPQkktttttttttttt{{{{{{tttttttttttttkQWk",
+                "kPQkkttttttttt{{{{tttt{{{{ttttttttttkQWk",
+                "kPQkkttttttt{{~{tttttttt{~{{ttttttttkQWk",
+                "kPQkktttttt{{t{{{tttttt{{{t{{tttttttkQWk",
+                "kPQkktttt{{ttt{t{{tttt{{t{ttt{{tttttkQWk",
+                "kPQkktttt{tttt{tt{{tt{{tt{tttt{tttttkQWk",
+                "kPQkkttt{ttttt{t{{{{{{{{t{ttttt{ttttkQWk",
+                "kPQkktt{{ttttt{{{tttttt{{{ttttt{{tttkQWk",
+                "kPQkktt{ttttt{{tttttttttt{{ttttt{tttkQWk",
+                "kPQkkt{~{{{{{{tttttttttttt{{{{{{~{ttkQWk",
+                "kPQkkt{{{ttt{tttttttttttttt{ttt{{{ttkQWk",
+                "kPQkkt{t{{t{{tttttttttttttt{{t{{t{ttkQWk",
+                "kPQkk{{tt{{{tttttttttttttttt{{{tt{{tkQWk",
+                "kPQkk{tttt{{tttttttttttttttt{{tttt{tkQWk",
+                "kPQkk{ttttt{tttttttttttttttt{ttttt{tkQWk",
+                "kPQkk{ttttt{tttttttttttttttt{ttttt{tkQWk",
+                "kPQkk{tttt{{tttttttttttttttt{{tttt{tkQWk",
+                "kPQkk{{tt{{{tttttttttttttttt{{{tt{{tkQWk",
+                "kPQkkt{t{{t{{tttttttttttttt{{t{{t{ttkQWk",
+                "kPQkkt{{{ttt{tttttttttttttt{ttt{{{ttkQWk",
+                "kPQkkt{~{{{{{{tttttttttttt{{{{{{~{ttkQWk",
+                "kPQkktt{ttttt{{tttttttttt{{ttttt{tttkQWk",
+                "kPQkktt{{ttttt{{{tttttt{{{ttttt{{tttkQWk",
+                "kPQkkttt{ttttt{t{{{{{{{{t{ttttt{ttttkQWk",
+                "kPQkktttt{tttt{tt{{tt{{tt{tttt{tttttkQWk",
+                "kPQkktttt{{ttt{t{{tttt{{t{ttt{{tttttkQWk",
+                "kPQkktttttt{{t{{{tttttt{{{t{{tttttttkQWk",
+                "kPQkkttttttt{{~{tttttttt{~{{ttttttttkQWk",
+                "kPQkkttttttttt{{{{tttt{{{{ttttttttttkQWk",
+                "kPQkktttttttttttt{{{{{{tttttttttttttkQWk",
+                "kPQkktttttttttttttttttttttttttttttttkQWk",
+                "kPQkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkQWk",
+                "kPQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQWk",
+                "kPWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWk",
+                "kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk"
+              ],
+              "x": 0,
+              "y": 0
+            },
+            "material": null,
+            "shading": "flat",
+            "mirror": "none",
+            "erase": false,
+            "part": null,
+            "face": "all",
+            "cube": null,
+            "through": false
+          }
+        ],
+        "states": {
+          "ready": [
+            {
+              "shape": {
+                "type": "grid",
+                "rows": [
+                  "kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+                  "kyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyk",
+                  "ky%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%*k",
+                  "ky%kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk%*k",
+                  "ky%kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk%*k",
+                  "ky%kktttttttttttt~~~~~~tttttttttttttk%*k",
+                  "ky%kkttttttttt~~~~tttt~~~~ttttttttttk%*k",
+                  "ky%kkttttttt~~}~tttttttt~}~~ttttttttk%*k",
+                  "ky%kktttttt~~t~~~tttttt~~~t~~tttttttk%*k",
+                  "ky%kktttt~~ttt~t~~tttt~~t~ttt~~tttttk%*k",
+                  "ky%kktttt~tttt~tt~~tt~~tt~tttt~tttttk%*k",
+                  "ky%kkttt~ttttt~t~~~~~~~~t~ttttt~ttttk%*k",
+                  "ky%kktt~~ttttt~~~tttttt~~~ttttt~~tttk%*k",
+                  "ky%kktt~ttttt~~tttttttttt~~ttttt~tttk%*k",
+                  "ky%kkt~}~~~~~~tttttttttttt~~~~~~}~ttk%*k",
+                  "ky%kkt~~~ttt~tttttttttttttt~ttt~~~ttk%*k",
+                  "ky%kkt~t~~t~~tttttttttttttt~~t~~t~ttk%*k",
+                  "ky%kk~~tt~~~tttttttttttttttt~~~tt~~tk%*k",
+                  "ky%kk~tttt~~tttttttttttttttt~~tttt~tk%*k",
+                  "ky%kk~ttttt~tttttttttttttttt~ttttt~tk%*k",
+                  "ky%kk~ttttt~tttttttttttttttt~ttttt~tk%*k",
+                  "ky%kk~tttt~~tttttttttttttttt~~tttt~tk%*k",
+                  "ky%kk~~tt~~~tttttttttttttttt~~~tt~~tk%*k",
+                  "ky%kkt~t~~t~~tttttttttttttt~~t~~t~ttk%*k",
+                  "ky%kkt~~~ttt~tttttttttttttt~ttt~~~ttk%*k",
+                  "ky%kkt~}~~~~~~tttttttttttt~~~~~~}~ttk%*k",
+                  "ky%kktt~ttttt~~tttttttttt~~ttttt~tttk%*k",
+                  "ky%kktt~~ttttt~~~tttttt~~~ttttt~~tttk%*k",
+                  "ky%kkttt~ttttt~t~~~~~~~~t~ttttt~ttttk%*k",
+                  "ky%kktttt~tttt~tt~~tt~~tt~tttt~tttttk%*k",
+                  "ky%kktttt~~ttt~t~~tttt~~t~ttt~~tttttk%*k",
+                  "ky%kktttttt~~t~~~tttttt~~~t~~tttttttk%*k",
+                  "ky%kkttttttt~~}~tttttttt~}~~ttttttttk%*k",
+                  "ky%kkttttttttt~~~~tttt~~~~ttttttttttk%*k",
+                  "ky%kktttttttttttt~~~~~~tttttttttttttk%*k",
+                  "ky%kktttttttttttttttttttttttttttttttk%*k",
+                  "ky%kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk%*k",
+                  "ky%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%*k",
+                  "ky*************************************k",
+                  "kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk"
+                ],
+                "x": 0,
+                "y": 0
+              },
+              "material": null,
+              "shading": "flat",
+              "mirror": "none",
+              "erase": false,
+              "part": null,
+              "face": "all",
+              "cube": null,
+              "through": false
+            }
+          ]
+        },
+        "replace": [],
+        "stretch": null,
+        "fill": null,
+        "show_at": []
+      },
+      {
+        "name": "crystal_slot",
+        "size": [
+          28,
+          28
+        ],
+        "layers": [
+          {
+            "shape": {
+              "type": "grid",
+              "rows": [
+                ".............kk.............",
+                "............kPPk............",
+                "...........kPQQPk...........",
+                "..........kPQkkQPk..........",
+                ".........kPQkttkQPk.........",
+                "........kPQkttttkQPk........",
+                ".......kPQkttttttkQPk.......",
+                "......kPQkttttttttkQPk......",
+                ".....kPQkttttttttttkQPk.....",
+                "....kPQkttttttttttttkQPk....",
+                "...kPQkttttttttttttttkQPk...",
+                "..kPQkttttttttttttttttkQPk..",
+                ".kPQkttttttttttttttttttkQPk.",
+                "kPQkttttttttttttttttttttkQPk",
+                "kWQkttttttttttttttttttttkQWk",
+                ".kWQkttttttttttttttttttkQWk.",
+                "..kWQkttttttttttttttttkQWk..",
+                "...kWQkttttttttttttttkQWk...",
+                "....kWQkttttttttttttkQWk....",
+                ".....kWQkttttttttttkQWk.....",
+                "......kWQkttttttttkQWk......",
+                ".......kWQkttttttkQWk.......",
+                "........kWQkttttkQWk........",
+                ".........kWQkttkQWk.........",
+                "..........kWQkkQWk..........",
+                "...........kWQQWk...........",
+                "............kWWk............",
+                ".............kk............."
+              ],
+              "x": 0,
+              "y": 0
+            },
+            "material": null,
+            "shading": "flat",
+            "mirror": "none",
+            "erase": false,
+            "part": null,
+            "face": "all",
+            "cube": null,
+            "through": false
+          }
+        ],
+        "states": {
+          "lit": [
+            {
+              "shape": {
+                "type": "grid",
+                "rows": [
+                  ".............kk.............",
+                  "............kyyk............",
+                  "...........ky%%yk...........",
+                  "..........ky%kk%yk..........",
+                  ".........ky%kttk%yk.........",
+                  "........ky%kttttk%yk........",
+                  ".......ky%kttttttk%yk.......",
+                  "......ky%kttttttttk%yk......",
+                  ".....ky%kttttttttttk%yk.....",
+                  "....ky%kttttttttttttk%yk....",
+                  "...ky%kttttttttttttttk%yk...",
+                  "..ky%kttttttttttttttttk%yk..",
+                  ".ky%kttttttttttttttttttk%yk.",
+                  "ky%kttttttttttttttttttttk%yk",
+                  "k*%kttttttttttttttttttttk%*k",
+                  ".k*%kttttttttttttttttttk%*k.",
+                  "..k*%kttttttttttttttttk%*k..",
+                  "...k*%kttttttttttttttk%*k...",
+                  "....k*%kttttttttttttk%*k....",
+                  ".....k*%kttttttttttk%*k.....",
+                  "......k*%kttttttttk%*k......",
+                  ".......k*%kttttttk%*k.......",
+                  "........k*%kttttk%*k........",
+                  ".........k*%kttk%*k.........",
+                  "..........k*%kk%*k..........",
+                  "...........k*%%*k...........",
+                  "............k**k............",
+                  ".............kk............."
+                ],
+                "x": 0,
+                "y": 0
+              },
+              "material": null,
+              "shading": "flat",
+              "mirror": "none",
+              "erase": false,
+              "part": null,
+              "face": "all",
+              "cube": null,
+              "through": false
+            }
+          ]
+        },
+        "replace": [],
+        "stretch": null,
+        "fill": null,
+        "show_at": []
+      },
+      {
+        "name": "path_main",
+        "size": [
+          88,
+          5
+        ],
+        "layers": [
+          {
+            "shape": {
+              "type": "grid",
+              "rows": [
+                "kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk.",
+                "kWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWk.",
+                "kW_////_////_////_////_////_////_////_////_////_////_////_////_////_////_////_////_//Wk.",
+                "kWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWk.",
+                "kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk."
+              ],
+              "x": 0,
+              "y": 0
+            },
+            "material": null,
+            "shading": "flat",
+            "mirror": "none",
+            "erase": false,
+            "part": null,
+            "face": "all",
+            "cube": null,
+            "through": false
+          }
+        ],
+        "states": {
+          "lit": [
+            {
+              "shape": {
+                "type": "grid",
+                "rows": [
+                  "***************************************************************************************.",
+                  "*~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~*.",
+                  "*~}}}|}}}}}}|}}}}}}|}}}}}}|}}}}}}|}}}}}}|}}}}}}|}}}}}}|}}}}}}|}}}}}}|}}}}}}|}}}}}}|}}~*.",
+                  "*~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~*.",
+                  "***************************************************************************************."
+                ],
+                "x": 0,
+                "y": 0
+              },
+              "material": null,
+              "shading": "flat",
+              "mirror": "none",
+              "erase": false,
+              "part": null,
+              "face": "all",
+              "cube": null,
+              "through": false
+            }
+          ]
+        },
+        "replace": [],
+        "stretch": null,
+        "fill": null,
+        "show_at": []
+      },
+      {
+        "name": "path_core",
+        "size": [
+          11,
+          20
+        ],
+        "layers": [
+          {
+            "shape": {
+              "type": "grid",
+              "rows": [
+                "kkkkkkkkkkk",
+                "WWWWWWWWWWk",
+                "_////_///Wk",
+                "WWWWWWWW_Wk",
+                "kkkkkkkW/Wk",
+                "......kW/Wk",
+                "......kW/Wk",
+                "......kW/Wk",
+                "......kW_Wk",
+                "......kW/Wk",
+                "......kW/Wk",
+                "......kW/Wk",
+                "......kW/Wk",
+                "......kW_Wk",
+                "......kW/Wk",
+                "......kW/Wk",
+                "......kW/Wk",
+                "......kW/Wk",
+                "......kW_Wk",
+                "......kW/Wk"
+              ],
+              "x": 0,
+              "y": 0
+            },
+            "material": null,
+            "shading": "flat",
+            "mirror": "none",
+            "erase": false,
+            "part": null,
+            "face": "all",
+            "cube": null,
+            "through": false
+          }
+        ],
+        "states": {
+          "lit": [
+            {
+              "shape": {
+                "type": "grid",
+                "rows": [
+                  "***********",
+                  "~~~~~~~~~~*",
+                  "}}}|}}}}}~*",
+                  "~~~~~~~~|~*",
+                  "*******~}~*",
+                  "......*~}~*",
+                  "......*~}~*",
+                  "......*~}~*",
+                  "......*~}~*",
+                  "......*~}~*",
+                  "......*~|~*",
+                  "......*~}~*",
+                  "......*~}~*",
+                  "......*~}~*",
+                  "......*~}~*",
+                  "......*~}~*",
+                  "......*~}~*",
+                  "......*~|~*",
+                  "......*~}~*",
+                  "......*~}~*"
+                ],
+                "x": 0,
+                "y": 0
+              },
+              "material": null,
+              "shading": "flat",
+              "mirror": "none",
+              "erase": false,
+              "part": null,
+              "face": "all",
+              "cube": null,
+              "through": false
+            }
+          ]
+        },
+        "replace": [],
+        "stretch": null,
+        "fill": null,
+        "show_at": []
+      },
+      {
+        "name": "path_string",
+        "size": [
+          11,
+          20
+        ],
+        "layers": [
+          {
+            "shape": {
+              "type": "grid",
+              "rows": [
+                "......kW/Wk",
+                "......kW_Wk",
+                "......kW/Wk",
+                "......kW/Wk",
+                "......kW/Wk",
+                "......kW/Wk",
+                "......kW_Wk",
+                "......kW/Wk",
+                "......kW/Wk",
+                "......kW/Wk",
+                "......kW/Wk",
+                "......kW_Wk",
+                "......kW/Wk",
+                "......kW/Wk",
+                "......kW/Wk",
+                "kkkkkkkW/Wk",
+                "WWWWWWWW_Wk",
+                "_////_///Wk",
+                "WWWWWWWWWWk",
+                "kkkkkkkkkkk"
+              ],
+              "x": 0,
+              "y": 0
+            },
+            "material": null,
+            "shading": "flat",
+            "mirror": "none",
+            "erase": false,
+            "part": null,
+            "face": "all",
+            "cube": null,
+            "through": false
+          }
+        ],
+        "states": {
+          "lit": [
+            {
+              "shape": {
+                "type": "grid",
+                "rows": [
+                  "......*~}~*",
+                  "......*~}~*",
+                  "......*~|~*",
+                  "......*~}~*",
+                  "......*~}~*",
+                  "......*~}~*",
+                  "......*~}~*",
+                  "......*~}~*",
+                  "......*~}~*",
+                  "......*~|~*",
+                  "......*~}~*",
+                  "......*~}~*",
+                  "......*~}~*",
+                  "......*~}~*",
+                  "......*~}~*",
+                  "*******~}~*",
+                  "~~~~~~~~|~*",
+                  "}}}|}}}}}~*",
+                  "~~~~~~~~~~*",
+                  "***********"
+                ],
+                "x": 0,
+                "y": 0
+              },
+              "material": null,
+              "shading": "flat",
+              "mirror": "none",
+              "erase": false,
+              "part": null,
+              "face": "all",
+              "cube": null,
+              "through": false
+            }
+          ]
+        },
+        "replace": [],
+        "stretch": null,
+        "fill": null,
+        "show_at": []
+      },
+      {
+        "name": "path_plank",
+        "size": [
+          5,
+          14
+        ],
+        "layers": [
+          {
+            "shape": {
+              "type": "grid",
+              "rows": [
+                "kW_Wk",
+                "kW/Wk",
+                "kW/Wk",
+                "kW/Wk",
+                "kW/Wk",
+                "kW_Wk",
+                "kW/Wk",
+                "kW/Wk",
+                "kW/Wk",
+                "kW/Wk",
+                "kW_Wk",
+                "kW/Wk",
+                "kW/Wk",
+                "kW/Wk"
+              ],
+              "x": 0,
+              "y": 0
+            },
+            "material": null,
+            "shading": "flat",
+            "mirror": "none",
+            "erase": false,
+            "part": null,
+            "face": "all",
+            "cube": null,
+            "through": false
+          }
+        ],
+        "states": {
+          "lit": [
+            {
+              "shape": {
+                "type": "grid",
+                "rows": [
+                  "*~}~*",
+                  "*~}~*",
+                  "*~}~*",
+                  "*~|~*",
+                  "*~}~*",
+                  "*~}~*",
+                  "*~}~*",
+                  "*~}~*",
+                  "*~}~*",
+                  "*~}~*",
+                  "*~|~*",
+                  "*~}~*",
+                  "*~}~*",
+                  "*~}~*"
+                ],
+                "x": 0,
+                "y": 0
+              },
+              "material": null,
+              "shading": "flat",
+              "mirror": "none",
+              "erase": false,
+              "part": null,
+              "face": "all",
+              "cube": null,
+              "through": false
+            }
+          ]
+        },
+        "replace": [],
+        "stretch": null,
+        "fill": null,
+        "show_at": []
+      },
+      {
+        "name": "path_crystal",
+        "size": [
+          5,
+          11
+        ],
+        "layers": [
+          {
+            "shape": {
+              "type": "grid",
+              "rows": [
+                "kW_Wk",
+                "kW/Wk",
+                "kW/Wk",
+                "kW/Wk",
+                "kW/Wk",
+                "kW_Wk",
+                "kW/Wk",
+                "kW/Wk",
+                "kW/Wk",
+                "kW/Wk",
+                "kW_Wk"
+              ],
+              "x": 0,
+              "y": 0
+            },
+            "material": null,
+            "shading": "flat",
+            "mirror": "none",
+            "erase": false,
+            "part": null,
+            "face": "all",
+            "cube": null,
+            "through": false
+          }
+        ],
+        "states": {
+          "lit": [
+            {
+              "shape": {
+                "type": "grid",
+                "rows": [
+                  "*~}~*",
+                  "*~}~*",
+                  "*~}~*",
+                  "*~|~*",
+                  "*~}~*",
+                  "*~}~*",
+                  "*~}~*",
+                  "*~}~*",
+                  "*~}~*",
+                  "*~}~*",
+                  "*~|~*"
+                ],
+                "x": 0,
+                "y": 0
+              },
+              "material": null,
+              "shading": "flat",
+              "mirror": "none",
+              "erase": false,
+              "part": null,
+              "face": "all",
+              "cube": null,
+              "through": false
+            }
+          ]
+        },
+        "replace": [],
+        "stretch": null,
+        "fill": null,
+        "show_at": []
+      },
+      {
+        "name": "ghost_core",
+        "size": [
+          16,
+          16
+        ],
+        "layers": [
+          {
+            "shape": {
+              "type": "grid",
+              "rows": [
+                "............rr..",
+                "......r....rrr..",
+                ".....rrr..rrr...",
+                ".....rrr.rrr....",
+                "......rrrrr.....",
+                ".......rrrr.....",
+                "......rrr.rr....",
+                ".....rrr...rr...",
+                ".....rrr........",
+                "....rrr.........",
+                "...rrr..........",
+                "...rrr..........",
+                "..rrr...........",
+                ".rrr............",
+                ".rr.............",
+                "................"
+              ],
+              "x": 0,
+              "y": 0
+            },
+            "material": null,
+            "shading": "flat",
+            "mirror": "none",
+            "erase": false,
+            "part": null,
+            "face": "all",
+            "cube": null,
+            "through": false
+          }
+        ],
+        "states": {},
+        "replace": [],
+        "stretch": null,
+        "fill": null,
+        "show_at": []
+      },
+      {
+        "name": "ghost_plank",
+        "size": [
+          16,
+          16
+        ],
+        "layers": [
+          {
+            "shape": {
+              "type": "grid",
+              "rows": [
+                "................",
+                ".rrrrrrrrrrrrrr.",
+                ".rrrrrrrrrrrrrr.",
+                ".rrrrrrrrrrrrrr.",
+                "................",
+                ".rrrrrrrrrrrrrr.",
+                ".rrrrrrrrrrrrrr.",
+                ".rrrrrrrrrrrrrr.",
+                "................",
+                ".rrrrrrrrrrrrrr.",
+                ".rrrrrrrrrrrrrr.",
+                ".rrrrrrrrrrrrrr.",
+                "................",
+                ".rrrrrrrrrrrrrr.",
+                ".rrrrrrrrrrrrrr.",
+                "................"
+              ],
+              "x": 0,
+              "y": 0
+            },
+            "material": null,
+            "shading": "flat",
+            "mirror": "none",
+            "erase": false,
+            "part": null,
+            "face": "all",
+            "cube": null,
+            "through": false
+          }
+        ],
+        "states": {},
+        "replace": [],
+        "stretch": null,
+        "fill": null,
+        "show_at": []
+      },
+      {
+        "name": "ghost_string",
+        "size": [
+          16,
+          16
+        ],
+        "layers": [
+          {
+            "shape": {
+              "type": "grid",
+              "rows": [
+                "................",
+                "...........rr...",
+                "..........r..r..",
+                "..rrrr.......r..",
+                ".r....rr....r...",
+                "r.......rrrr....",
+                "r....rrr........",
+                ".rrrr...rrr.....",
+                "......rr...r....",
+                ".....r......r...",
+                ".....r.....r....",
+                "......rrrrr.....",
+                "..........rr....",
+                "............r...",
+                "...........r....",
+                "................"
+              ],
+              "x": 0,
+              "y": 0
+            },
+            "material": null,
+            "shading": "flat",
+            "mirror": "none",
+            "erase": false,
+            "part": null,
+            "face": "all",
+            "cube": null,
+            "through": false
+          }
+        ],
+        "states": {},
+        "replace": [],
+        "stretch": null,
+        "fill": null,
+        "show_at": []
+      },
+      {
+        "name": "ghost_crystal",
+        "size": [
+          16,
+          16
+        ],
+        "layers": [
+          {
+            "shape": {
+              "type": "grid",
+              "rows": [
+                "................",
+                ".......rr.......",
+                "......rrrr......",
+                ".....rr..rr.....",
+                "....rr.rr.rr....",
+                "....r.rrrr.r....",
+                "....r.rrrr.r....",
+                "....r.rrrr.r....",
+                "....r.rrrr.r....",
+                "....r.rrrr.r....",
+                "....r.rrrr.r....",
+                "....rr.rr.rr....",
+                ".....rr..rr.....",
+                "......rrrr......",
+                ".......rr.......",
+                "................"
+              ],
+              "x": 0,
+              "y": 0
+            },
+            "material": null,
+            "shading": "flat",
+            "mirror": "none",
+            "erase": false,
+            "part": null,
+            "face": "all",
+            "cube": null,
+            "through": false
+          }
+        ],
+        "states": {},
+        "replace": [],
+        "stretch": null,
+        "fill": null,
+        "show_at": []
+      },
+      {
+        "name": "symbol_magic",
+        "size": [
+          32,
+          32
+        ],
+        "layers": [
+          {
+            "shape": {
+              "type": "grid",
+              "rows": [
+                "............................}..~",
+                "................................",
+                "........................}...}k..",
+                "...........................}|}k}",
+                "..........................kf}k..",
+                "......................~..kfek...",
+                "........................kf~k....",
+                ".......................kfek...~.",
+                "......................kfek......",
+                "....................kkfek.......",
+                "...................kcfek........",
+                "..................kcfek.........",
+                ".................kcfedk.........",
+                "................kcfedk..........",
+                "...............kcfedk...........",
+                "..............kcfedk............",
+                ".............kcfedk.............",
+                ".........kk.kcfedk..............",
+                "........kGykcfedk...............",
+                ".......kGyy%fedk................",
+                "........ky%%%dk.................",
+                ".......kPP%%**k.................",
+                "......kPQQQ**JJk................",
+                "..kk.kPQQWWWJJk.................",
+                ".kGykPQQWWukkk..................",
+                "..ky%QQWWuk.....................",
+                "..kP%%WWuk......................",
+                "..kPQ**uk.......................",
+                "...kQWJJk.......................",
+                "....kWuk........................",
+                ".....kk.........................",
+                "................................"
+              ],
+              "x": 0,
+              "y": 0
+            },
+            "material": null,
+            "shading": "flat",
+            "mirror": "none",
+            "erase": false,
+            "part": null,
+            "face": "all",
+            "cube": null,
+            "through": false
+          }
+        ],
+        "states": {},
+        "replace": [],
+        "stretch": null,
+        "fill": null,
+        "show_at": []
+      },
+      {
+        "name": "symbol_potions",
+        "size": [
+          32,
+          32
+        ],
+        "layers": [
+          {
+            "shape": {
+              "type": "grid",
+              "rows": [
+                "................................",
+                "............kkkkkkkk............",
+                "............kcccccdk............",
+                "............keeeeedk............",
+                "............keeeeedk............",
+                "..........kkkkkkkkkkkk..........",
+                "..........kbbbbbbbbbbk..........",
+                "..........kkbkkkkkkkkk..........",
+                "...........kbtbttttak...........",
+                "...........kbtbttttak...........",
+                "...........kbtbttttak...........",
+                "...........kbtbttttak...........",
+                "..........kkattttttakk..........",
+                ".........kattttttttttak.........",
+                "........kabtttttttttttak........",
+                ".......kabtttttttttttttak.......",
+                "......katbttttttttttttttak......",
+                "......kabnnnnnnnnnnnnnnnak......",
+                "......kabpppppppppqqqqqgak......",
+                "......apbpppppppppqnqqqgga......",
+                ".....kapppppppppppqqqqqggak.....",
+                ".....kapppppnnppppqqqqqggak.....",
+                "......aqppppnppppqqqqqqgga......",
+                "......kaqpppppppqqqqqqggak......",
+                "......kaqqqqqqqqqqqnqqggak......",
+                "......kaqqqqqqqqqqnqqgggak......",
+                ".......kaqqqqqqqqqqqgggak.......",
+                "........kaqqqqpqqqqgggak........",
+                ".........kaqqqqqqggggak.........",
+                "..........kaaaggggaaak..........",
+                "...........kkkaaaakkk...........",
+                "...............kk..............."
+              ],
+              "x": 0,
+              "y": 0
+            },
+            "material": null,
+            "shading": "flat",
+            "mirror": "none",
+            "erase": false,
+            "part": null,
+            "face": "all",
+            "cube": null,
+            "through": false
+          }
+        ],
+        "states": {},
+        "replace": [],
+        "stretch": null,
+        "fill": null,
+        "show_at": []
+      },
+      {
+        "name": "symbol_transmutation",
+        "size": [
+          32,
+          32
+        ],
+        "layers": [
+          {
+            "shape": {
+              "type": "grid",
+              "rows": [
+                "................................",
+                "................................",
+                "................................",
+                "..........kkk......kkkk.........",
+                ".........kccfk....kccffk........",
+                "........kccfffk..kcccfffk.......",
+                ".......kccfffffk.kccffffk.......",
+                ".......kccffffek.kcffffek.......",
+                ".......kcffffeek.kfffffek.......",
+                ".......kffffeeek.kffffeek.......",
+                "...kkkkkffffeeek.kfffeeek.kkk...",
+                "..kccffkkffeeek..kffeeeekkccfk..",
+                "..kccfffkkeeek....kfeeekkccfffk.",
+                ".kccffffk.kkk......kkkk.kcffffk.",
+                ".kcffffek....kkkkkkk...kccfffeek",
+                ".kffffeek...kccccfffk..kcffffeek",
+                ".kfffeeek..kccccfffffk..kfffeek.",
+                "..kffeeek.kccccffffffkk.kffeeek.",
+                "..kfeeek.kccccfffffffffk.keeek..",
+                "...kkkk.kcccffffffffffffk.kkk...",
+                ".......kcccffffffffffffek.......",
+                ".......kccfffffffffffffek.......",
+                ".......kcffffffffffffeeffk......",
+                "......kccfffffffffffeeeffk......",
+                "......kccffffffffffeeeeffek.....",
+                "......kcfffffffffeeeeeeeeek.....",
+                "......kfffffffffeeeeeeeeeek.....",
+                "......kffffffffeeeeeeeeeek......",
+                ".......kffeeeeeeeeffeeeeek......",
+                "........kkeekkkkkkkkeeekk.......",
+                "..........kk........kkk.........",
+                "................................"
+              ],
+              "x": 0,
+              "y": 0
+            },
+            "material": null,
+            "shading": "flat",
+            "mirror": "none",
+            "erase": false,
+            "part": null,
+            "face": "all",
+            "cube": null,
+            "through": false
+          }
+        ],
+        "states": {},
+        "replace": [],
+        "stretch": null,
+        "fill": null,
+        "show_at": []
+      }
+    ],
+    "sheet": null
+  },
+  "armor": null,
+  "downscale": {
+    "method": "box",
+    "preserve_edges": true
+  },
+  "palette": {
+    "preset": null,
+    "accents": [],
+    "extract": false,
+    "max_colors": null,
+    "ramp_hue_shift": 0.08
+  },
+  "post": {
+    "tiling": "none",
+    "light_direction": "top_left",
+    "max_colors": null,
+    "outline": "none",
+    "outline_color": null,
+    "remove_orphans": false,
+    "clamp": true
+  },
+  "animation": null,
+  "compare_with": null,
+  "in_hand": null,
+  "edits": {},
+  "target": {
+    "version": "1.20.1",
+    "loader": "forge"
+  },
+  "export": null
+}

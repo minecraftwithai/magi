@@ -1,0 +1,109 @@
+{
+  "name": "recipe_book_4",
+  "kind": "item",
+  "size": 16,
+  "seed": 0,
+  "mode": "compose",
+  "reference": null,
+  "vanilla": null,
+  "compose": {
+    "legend": {
+      "a": "#0c0416",
+      "b": "#260e42",
+      "c": "#3a185e",
+      "d": "#4c227a",
+      "e": "#5a2a8e",
+      "f": "#7038ac",
+      "g": "#6a5c44",
+      "h": "#a89878",
+      "i": "#cdbd98",
+      "j": "#ece0c0",
+      "O": "#3d3a48",
+      "H": "#77758a",
+      "K": "#17151e",
+      "N": "#ffdf70",
+      "M": "#dc9a26",
+      "m": "#845412",
+      "B": "#f0a8ff",
+      "U": "#b452ea",
+      "u": "#f8d0ff",
+      "v": "#d890ff",
+      "V": "#a04ae0",
+      "w": "#ffffff",
+      "x": "#6a22aa"
+    },
+    "materials": {},
+    "layers": [
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "................",
+            "........MNM.....",
+            "......bbdvVb....",
+            "....bbdfwvvVb...",
+            "..bbdufffvVxfb..",
+            "mNdefHBBUUOffNM.",
+            "mNNffOHOOOKffNMm",
+            "mmdffOHOOOKfccg.",
+            "bbidffOOOKcfhih.",
+            "adjideKNNKhiihbc",
+            ".adjidcMmiihbcaa",
+            "..adjihiihbcaa..",
+            "...adjihccaa....",
+            "....adccaa......",
+            ".....aaa........",
+            "................"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": null,
+        "face": "all",
+        "cube": null,
+        "through": false
+      }
+    ],
+    "faces": {},
+    "reference": null,
+    "model": null,
+    "version": "1.20.1"
+  },
+  "block": null,
+  "particle": null,
+  "gui": null,
+  "armor": null,
+  "downscale": {
+    "method": "edge_aware",
+    "preserve_edges": true
+  },
+  "palette": {
+    "preset": null,
+    "accents": [],
+    "extract": false,
+    "max_colors": null,
+    "ramp_hue_shift": 0.08
+  },
+  "post": {
+    "tiling": "none",
+    "light_direction": "top_left",
+    "max_colors": null,
+    "outline": "none",
+    "outline_color": null,
+    "remove_orphans": false,
+    "clamp": true
+  },
+  "animation": null,
+  "compare_with": "item/book",
+  "in_hand": null,
+  "edits": {},
+  "target": {
+    "version": "1.20.1",
+    "loader": "forge"
+  },
+  "export": null
+}

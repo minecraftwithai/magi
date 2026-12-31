@@ -55,7 +55,7 @@ Do primeiro item até beber o suco.
 
 - [x] **Mobs:** corvo (`raven`), sapo-de-bruxa (`witch_toad`: a pele e os cogumelos; a forma é a do sapo do Minecraft), e os ovos de invocação dos três
 - [x] **Ingredientes:** dedo de bruxa (`witch_finger`), rabo de coelho-lunar (`moon_rabbit_tail`), pena de corvo (`raven_feather`), pé de sapo-de-bruxa (`witch_toad_foot`)
-- [x] **Itens:** colher de madeira (`wooden_spoon`), suco (`witch_brew`: só o líquido; o pote é o do Minecraft), galho do bosque (`grove_branch`), lasca de altar (`altar_shard`), página solta (`loose_page`)
+- [x] **Itens:** colher de madeira (`wooden_spoon`), suco (`witch_brew`: só o líquido; o pote é o do Minecraft), galho do bosque (`grove_branch`), lasca de altar (`altar_shard`)
 - [x] **Efeito:** o momento em que vira bruxo (`witch_circle`, `witch_spark`, `witch_star`)
 - [x] **O que os feitiços pedem:** geleia de elixir (`elixir_jelly`), musgo-de-brasa (`ember_moss`) e alga-lunar (`moon_kelp`), os dois últimos em 3D no chão
 
@@ -68,6 +68,10 @@ Do primeiro item até beber o suco.
 - [x] **Itens do golem:** token de golem (`golem_token`), lasca de núcleo (`core_shard`), núcleo de golem (`golem_core`)
 - **Item:** lasca de pedra preciosa (`precious_shard`)
 - [x] **O caldeirão:** os líquidos (`brew_mix`, `brew_ready`, `brew_ruined`), as bolhas, o vapor e a fumaça (`brew_bubble`, `brew_gold_bubble`, `brew_steam`, `brew_smoke`)
+- [x] **Livros e páginas:** Livro de Receitas, volumes I a V (`recipe_book_1` a `recipe_book_5`), página solta em oito cores (`page_*`), e as telas de leitura (`magi_book`, `magi_page`). A primeira página solta está em `art/guardado/`
+- [x] **Fios:** fio lunar (`moon_thread`), novelo de teia (`web_ball`), mecha de unicórnio (`unicorn_lock`), seda real (`royal_silk`), cada um enrolado na varinha; os fios soltos (`thick_web`, `unicorn_hair`, `golden_thread`) e o carretel vazio (`empty_spool`)
+- [x] **Núcleos:** osso pálido (`pale_bone`), presa de basilisco (`basilisk_fang`), coração de dragão (`dragon_heart`)
+- [x] **Fusão:** bigorna de mármore (`marble_anvil`) e a tela dela (`magi_fusion`)
 - **Telas:** barra da varinha com oito espaços e mana, árvore com três abas, escolha da ordem das maestrias, montar a varinha e lapidar
 - **Ícones:** Levantar itens, Repulsão, Fumaça, e os símbolos das três maestrias
 

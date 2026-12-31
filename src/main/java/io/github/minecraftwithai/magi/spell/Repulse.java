@@ -2,7 +2,9 @@ package io.github.minecraftwithai.magi.spell;
 
 import io.github.minecraftwithai.japi.api.PowerType;
 import io.github.minecraftwithai.japi.api.PowerUse;
+import io.github.minecraftwithai.magi.wand.WandEffects;
 import io.github.minecraftwithai.magi.wand.WoodEffects;
+import java.util.List;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.sounds.SoundEvents;
@@ -20,13 +22,18 @@ final class Repulse implements PowerType {
         double range = use.value("range", 5);
         float damage = (float) use.value("strength", 1);
         double push = use.value("push", 1.2) * WoodEffects.push(player);
-        for (LivingEntity target : use.level().getEntitiesOfClass(LivingEntity.class, player.getBoundingBox().inflate(range),
-                one -> Spells.canHit(player, one) && reaches(player, one, range))) {
+        List<LivingEntity> targets = use.level().getEntitiesOfClass(LivingEntity.class, player.getBoundingBox().inflate(range),
+                one -> Spells.canHit(player, one) && reaches(player, one, range));
+        for (LivingEntity target : targets) {
             target.hurt(player.damageSources().indirectMagic(player, player), damage);
             Vec3 from = player.position().subtract(target.position());
             target.knockback(push, from.x, from.z);
             target.hurtMarked = true;
+            WandEffects.touch(player, target);
             use.hit(target);
+        }
+        if (!targets.isEmpty()) {
+            WandEffects.worked(player);
         }
         Vec3 front = player.getEyePosition().add(player.getLookAngle().scale(2.5));
         use.level().sendParticles(ParticleTypes.POOF, front.x, front.y - 0.8, front.z, 7, 0.6, 0.2, 0.6, 0.05);

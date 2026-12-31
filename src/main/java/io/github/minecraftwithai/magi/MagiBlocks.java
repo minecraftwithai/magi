@@ -1,6 +1,7 @@
 package io.github.minecraftwithai.magi;
 
 import io.github.minecraftwithai.magi.altar.WitchAltarBlock;
+import io.github.minecraftwithai.magi.anvil.MarbleAnvilBlock;
 import io.github.minecraftwithai.magi.brew.BrewCauldronBlock;
 import io.github.minecraftwithai.magi.brew.BrewCauldronEntity;
 import io.github.minecraftwithai.magi.plant.EmberMossBlock;
@@ -63,6 +64,10 @@ public final class MagiBlocks {
             stairs("mossy_marble_brick_stairs", MOSSY_MARBLE_BRICKS), slab("mossy_marble_brick_slab"), wall("mossy_marble_brick_wall"));
     public static final RegistryObject<TowerPedestalBlock> TOWER_PEDESTAL = BLOCKS.register("tower_pedestal", () ->
             new TowerPedestalBlock(BlockBehaviour.Properties.of().mapColor(MapColor.QUARTZ).strength(3, 1200)
+                    .requiresCorrectToolForDrops().sound(SoundType.STONE).pushReaction(PushReaction.BLOCK).noOcclusion()));
+
+    public static final RegistryObject<MarbleAnvilBlock> MARBLE_ANVIL = BLOCKS.register("marble_anvil", () ->
+            new MarbleAnvilBlock(BlockBehaviour.Properties.of().mapColor(MapColor.QUARTZ).strength(5, 1200)
                     .requiresCorrectToolForDrops().sound(SoundType.STONE).pushReaction(PushReaction.BLOCK).noOcclusion()));
 
     /** The golem is made of it. */

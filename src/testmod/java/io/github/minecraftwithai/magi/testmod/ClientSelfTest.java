@@ -13,20 +13,32 @@ import io.github.minecraftwithai.magi.MagiBlocks;
 import io.github.minecraftwithai.magi.MagiEntities;
 import io.github.minecraftwithai.magi.MagiItems;
 import io.github.minecraftwithai.magi.altar.WitchAltarBlock;
+import io.github.minecraftwithai.magi.anvil.FusionMenu;
+import io.github.minecraftwithai.magi.book.Page;
+import io.github.minecraftwithai.magi.book.Volume;
 import io.github.minecraftwithai.magi.RoseColor;
 import io.github.minecraftwithai.magi.brew.BrewCauldronBlock;
 import io.github.minecraftwithai.magi.brew.BrewCauldronEntity;
 import io.github.minecraftwithai.magi.brew.BrewStage;
 import io.github.minecraftwithai.magi.brew.RuneCircle;
+import io.github.minecraftwithai.magi.client.FusionScreen;
+import io.github.minecraftwithai.magi.client.PageScreen;
+import io.github.minecraftwithai.magi.client.ReadingScreens;
+import io.github.minecraftwithai.magi.client.RecipeBookScreen;
 import io.github.minecraftwithai.magi.creature.MoonRabbit;
 import io.github.minecraftwithai.magi.creature.Raven;
 import io.github.minecraftwithai.magi.spell.FireBolt;
 import io.github.minecraftwithai.magi.spell.Spells;
 import io.github.minecraftwithai.magi.tower.Boulder;
 import io.github.minecraftwithai.magi.tower.TowerGolem;
+import io.github.minecraftwithai.magi.wand.Core;
+import io.github.minecraftwithai.magi.wand.Wand;
+import io.github.minecraftwithai.magi.wand.WandItem;
+import io.github.minecraftwithai.magi.wand.WandThread;
 import io.github.minecraftwithai.magi.wand.Wood;
 import io.github.minecraftwithai.magi.wizard.Wizard;
 import java.util.ArrayDeque;
+import java.util.ArrayList;
 import java.util.Deque;
 import java.util.List;
 import java.util.Locale;
@@ -57,6 +69,7 @@ import net.minecraft.world.Difficulty;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.entity.monster.Husk;
+import net.minecraft.world.inventory.ClickType;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
@@ -89,7 +102,8 @@ import org.slf4j.Logger;
 
 /**
  * Plays by itself in a real client, from the brew to the spells and the creatures, and takes pictures:
- * {@code runClientSelfTest}. The parts do not need each other: {@code -Ppart=spells} and {@code -Ppart=life}.
+ * {@code runClientSelfTest}. The parts do not need each other: {@code -Ppart=spells}, {@code -Ppart=wand}
+ * and so on.
  * {@code -Ppart=tower} is always apart, because it looks for the towers in a common world.
  * The log ends with SELF TEST PASSED or SELF TEST FAILED.
  */
@@ -149,6 +163,9 @@ final class ClientSelfTest {
         }
         if (part("golem")) {
             golem();
+        }
+        if (part("wand")) {
+            wand();
         }
         if (part("life")) {
             life();
@@ -255,6 +272,117 @@ final class ClientSelfTest {
             screen.mouseReleased(screen.getGuiLeft() + 13, screen.getGuiTop() - 12, 0);
         }, after(5, () -> true));
         picture("inventory");
+    }
+
+    private static ItemStack wand(Wood wood, Core core, WandThread thread, int attunement) {
+        return new Wand(core, thread, attunement, 0, 0).putIn(new ItemStack(MagiItems.WANDS.get(wood).get()));
+    }
+
+    private static String standWith(WandThread thread, double x) {
+        return String.format(Locale.ROOT, "summon armor_stand %.1f 151 2.6 {ShowArms:1b,NoGravity:1b,Rotation:[180f,0f],Pose:{RightArm:[-90f,0f,0f]},"
+                + "HandItems:[{id:\"magi:oak_wand\",Count:1b,tag:{wand:{core:\"grove_branch\",thread:\"%s\",attunement:3}}},{}]}", x,
+                thread.name().toLowerCase(Locale.ROOT));
+    }
+
+    /** The threads and the cores, the marble anvil, the books and the pages. */
+    private static void wand() {
+        WandThread[] threads = WandThread.values();
+        step("a wand of each thread", commands("setblock 0 151 3 air", standWith(threads[0], 2.7), standWith(threads[1], 1.6), standWith(threads[2], 0.5),
+                standWith(threads[3], -0.6), standWith(threads[4], -1.7), "tp @a 0.5 151 -0.6 0 12"), after(30, () -> true));
+        step("only them", () -> GAME.options.hideGui = true, () -> true);
+        picture("wand_threads");
+        step("the anvil", () -> {
+            GAME.options.hideGui = false;
+            commands("kill @e[type=armor_stand]", "setblock 0 151 3 magi:marble_anvil[facing=east]", "setblock 2 151 3 magi:marble_anvil[facing=north]",
+                    "tp @a 0.5 151 0.5 0 25").run();
+        }, after(30, () -> GAME.level.getBlockState(ALTAR).is(MagiBlocks.MARBLE_ANVIL.get())));
+        for (WandThread thread : threads) {
+            step("a hand with " + thread, server(player -> player.setItemInHand(InteractionHand.MAIN_HAND, wand(Wood.CHERRY, Core.GROVE_BRANCH, thread, 4))),
+                    after(20, () -> Wand.in(GAME.player.getMainHandItem()).thread() == thread));
+            picture("wand_hand_" + thread.name().toLowerCase(Locale.ROOT));
+        }
+        step("two wands", server(player -> {
+            player.getInventory().clearContent();
+            player.getInventory().setItem(0, wand(Wood.CHERRY, Core.GROVE_BRANCH, WandThread.STRING, 1));
+            player.getInventory().setItem(1, wand(Wood.OAK, Core.GOLEM_CORE, WandThread.ROYAL_SILK, 34));
+        }), after(10, () -> GAME.player.getInventory().getItem(1).getItem() instanceof WandItem));
+        step("the anvil opens with a click", () -> click(GAME.options.keyUse), after(5, () -> GAME.screen instanceof FusionScreen));
+        picture("fusion_empty");
+        for (int hotbar = 0; hotbar < 2; hotbar++) {
+            int slot = FusionMenu.RESULT + 1 + 27 + hotbar;
+            step("the wand " + hotbar, () -> GAME.gameMode.handleInventoryMouseClick(fusion().getMenu().containerId, slot, 0, ClickType.QUICK_MOVE, GAME.player),
+                    after(5, () -> !fusion().getMenu().getSlot(slot).hasItem()));
+        }
+        step("the result is shown", () -> { }, () -> fusion().getMenu().getSlot(FusionMenu.RESULT).hasItem());
+        picture("fusion_ready");
+        step("a click on the large result", () -> {
+            Rect place = fusion().placeOf("result_slot");
+            fusion().mouseClicked(place.centerX(), place.centerY(), 0);
+            fusion().mouseReleased(place.centerX(), place.centerY(), 0);
+        }, after(10, () -> Wand.in(fusion().getMenu().getCarried()).equals(new Wand(Core.GOLEM_CORE, WandThread.ROYAL_SILK, 34, 0, 0))));
+        picture("fusion_taken");
+        step("closing it", () -> GAME.player.closeContainer(), after(5, () -> GAME.screen == null
+                && GAME.player.getInventory().countItem(MagiItems.GROVE_BRANCH.get()) == 1 && GAME.player.getInventory().countItem(Items.STRING) == 1));
+        step("a book in the hand", server(player -> {
+            player.getInventory().clearContent();
+            player.setItemInHand(InteractionHand.MAIN_HAND, new ItemStack(MagiItems.RECIPE_BOOKS.get(Volume.I).get()));
+        }), after(20, () -> GAME.player.getMainHandItem().is(MagiItems.RECIPE_BOOKS.get(Volume.I).get())));
+        step("looking up", commands("tp @a 0.5 151 0.5 180 0"), after(5, () -> true));
+        step("it opens with a click", () -> click(GAME.options.keyUse), () -> GAME.screen instanceof RecipeBookScreen);
+        for (Volume volume : Volume.values()) {
+            if (volume != Volume.I) {
+                step("the volume " + volume, () -> ReadingScreens.open(volume), () -> true);
+            }
+            for (int i = 0; i < volume.leaves().size(); i++) {
+                Volume.Leaf leaf = volume.leaves().get(i);
+                boolean first = i == 0;
+                step("the page " + leaf.name() + " of " + volume, () -> {
+                    if (!first) {
+                        book().keyPressed(262, 0, 0);
+                    }
+                }, after(3, () -> book().leaf() == leaf));
+                picture("book_" + volume.number() + "_" + i);
+                step(leaf.name() + " of " + volume + " fits", () -> { }, () -> book().fits());
+            }
+            step("the end of " + volume, () -> { }, () -> !book().turn(1));
+        }
+        for (Page page : Page.values()) {
+            step("the loose page " + page, () -> ReadingScreens.open(page), after(2, () -> true));
+            picture("page_" + page.id());
+            step(page + " fits", () -> { }, () -> ((PageScreen) GAME.screen).fits());
+        }
+        step("everything new", () -> {
+            List<ItemStack> items = new ArrayList<>();
+            for (WandThread thread : threads) {
+                items.add(wand(Wood.OAK, Core.GROVE_BRANCH, thread, 1));
+            }
+            MagiItems.RECIPE_BOOKS.values().forEach(book -> items.add(new ItemStack(book.get())));
+            items.add(new ItemStack(MagiItems.MARBLE_ANVIL.get()));
+            for (Core core : Core.values()) {
+                items.add(new ItemStack(core.item()));
+            }
+            for (var loose : List.of(MagiItems.THICK_WEB, MagiItems.UNICORN_HAIR, MagiItems.GOLDEN_THREAD, MagiItems.EMPTY_SPOOL)) {
+                items.add(new ItemStack(loose.get()));
+            }
+            for (int i = 1; i < threads.length; i++) {
+                items.add(new ItemStack(threads[i].item()));
+            }
+            for (Page page : List.of(Page.FIRE, Page.WATER, Page.ICE, Page.THUNDER, Page.SHRINK, Page.LEVITATE, Page.DEATH, Page.ROSE_SECRET)) {
+                items.add(new ItemStack(MagiItems.PAGES.get(page).get()));
+            }
+            GAME.setScreen(new ShowcaseScreen(items, List.of(wand(Wood.OAK, Core.GOLEM_CORE, WandThread.MOON_THREAD, 34),
+                    new ItemStack(MagiItems.WEB_BALL.get()))));
+        }, after(3, () -> true));
+        picture("new_items");
+        step("done with the screens", () -> GAME.setScreen(null), after(3, () -> GAME.screen == null));
+    }
+
+    private static FusionScreen fusion() {
+        return (FusionScreen) GAME.screen;
+    }
+
+    private static RecipeBookScreen book() {
+        return (RecipeBookScreen) GAME.screen;
     }
 
     /** The creatures and the plants. */

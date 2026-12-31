@@ -2,6 +2,7 @@ package io.github.minecraftwithai.magi.spell;
 
 import io.github.minecraftwithai.japi.api.PowerType;
 import io.github.minecraftwithai.japi.api.PowerUse;
+import io.github.minecraftwithai.magi.wand.WandEffects;
 import io.github.minecraftwithai.magi.wand.WoodEffects;
 import java.util.List;
 import java.util.Optional;
@@ -34,11 +35,17 @@ final class Levitate implements PowerType {
             // Items that lie together come together.
             List<? extends Entity> moved = target instanceof ItemEntity
                     ? use.level().getEntitiesOfClass(ItemEntity.class, target.getBoundingBox().inflate(1)) : List.of(target);
+            Vec3 away = away(use.player());
+            double strength = use.value("strength", 1);
             for (Entity one : moved) {
-                one.setDeltaMovement(use.player().isShiftKeyDown() ? away(use.player()) : towards(use.player(), one));
+                one.setDeltaMovement((use.player().isShiftKeyDown() ? away : towards(use.player(), one)).scale(strength));
                 one.hasImpulse = true;
                 one.hurtMarked = true;
             }
+            if (target instanceof LivingEntity living) {
+                WandEffects.touch(use.player(), living);
+            }
+            WandEffects.worked(use.player());
             use.hit(target);
             Spells.sound(use, SoundEvents.ALLAY_ITEM_GIVEN, 1);
         });

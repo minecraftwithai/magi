@@ -1,0 +1,158 @@
+{
+  "format": 1,
+  "window": [
+    427,
+    240
+  ],
+  "elements": [
+    {
+      "id": "root",
+      "type": "group",
+      "anchor": "center",
+      "at": [
+        0,
+        0
+      ],
+      "width": 154,
+      "height": 190
+    },
+    {
+      "id": "book",
+      "type": "piece",
+      "parent": "root",
+      "anchor": "top_left",
+      "at": [
+        0,
+        0
+      ],
+      "width": 154,
+      "height": 190,
+      "piece": "magi_book/book",
+      "state": "normal"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "parent": "root",
+      "anchor": "top_left",
+      "at": [
+        28,
+        26
+      ],
+      "width": 102,
+      "height": 8,
+      "text": "Suco de bruxa",
+      "color": "#8a5a24",
+      "shadow": false
+    },
+    {
+      "id": "text",
+      "type": "text",
+      "parent": "root",
+      "anchor": "top_left",
+      "at": [
+        28,
+        40
+      ],
+      "width": 102,
+      "height": 8,
+      "text": "Caldeirão com água e fogo embaixo.",
+      "color": "#4a3418",
+      "shadow": false,
+      "wrap": 102
+    },
+    {
+      "id": "items",
+      "type": "group",
+      "parent": "root",
+      "anchor": "top_left",
+      "at": [
+        30,
+        60
+      ],
+      "width": 90,
+      "height": 88
+    },
+    {
+      "id": "grid",
+      "type": "group",
+      "parent": "root",
+      "anchor": "top_left",
+      "at": [
+        28,
+        92
+      ],
+      "width": 54,
+      "height": 54
+    },
+    {
+      "id": "arrow",
+      "type": "piece",
+      "parent": "root",
+      "anchor": "top_left",
+      "at": [
+        86,
+        113
+      ],
+      "width": 20,
+      "height": 12,
+      "piece": "magi_fusion/arrow",
+      "state": "normal"
+    },
+    {
+      "id": "result",
+      "type": "group",
+      "parent": "root",
+      "anchor": "top_left",
+      "at": [
+        109,
+        110
+      ],
+      "width": 18,
+      "height": 18
+    },
+    {
+      "id": "number",
+      "type": "text",
+      "parent": "root",
+      "anchor": "top",
+      "at": [
+        0,
+        153
+      ],
+      "width": 6,
+      "height": 8,
+      "text": "1",
+      "color": "#8a5a24",
+      "shadow": false
+    },
+    {
+      "id": "back",
+      "type": "piece",
+      "parent": "root",
+      "anchor": "top_left",
+      "at": [
+        32,
+        152
+      ],
+      "width": 18,
+      "height": 10,
+      "piece": "magi_book/back",
+      "state": "normal"
+    },
+    {
+      "id": "next",
+      "type": "piece",
+      "parent": "root",
+      "anchor": "top_left",
+      "at": [
+        108,
+        152
+      ],
+      "width": 18,
+      "height": 10,
+      "piece": "magi_book/next",
+      "state": "normal"
+    }
+  ]
+}

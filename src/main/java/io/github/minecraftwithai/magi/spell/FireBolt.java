@@ -2,6 +2,7 @@ package io.github.minecraftwithai.magi.spell;
 
 import io.github.minecraftwithai.japi.api.WorldRules;
 import io.github.minecraftwithai.magi.MagiEntities;
+import io.github.minecraftwithai.magi.wand.WandEffects;
 import io.github.minecraftwithai.magi.wand.Wood;
 import io.github.minecraftwithai.magi.wand.WoodEffects;
 import java.util.Comparator;
@@ -116,7 +117,9 @@ public final class FireBolt extends ThrowableItemProjectile {
                 if (target instanceof LivingEntity living) {
                     Vec3 way = getDeltaMovement();
                     living.knockback(0.4 * WoodEffects.push(wizard), -way.x, -way.z);
+                    WandEffects.touch(wizard, living);
                 }
+                WandEffects.worked(wizard);
             }
         }
     }
@@ -126,8 +129,9 @@ public final class FireBolt extends ThrowableItemProjectile {
         super.onHitBlock(hit);
         if (getOwner() instanceof ServerPlayer wizard && WorldRules.canGrief(wizard)) {
             BlockPos beside = hit.getBlockPos().relative(hit.getDirection());
-            if (BaseFireBlock.canBePlacedAt(level(), beside, hit.getDirection())) {
-                WorldRules.placeBlock(wizard, beside, BaseFireBlock.getState(level(), beside));
+            if (BaseFireBlock.canBePlacedAt(level(), beside, hit.getDirection())
+                    && WorldRules.placeBlock(wizard, beside, BaseFireBlock.getState(level(), beside))) {
+                WandEffects.worked(wizard);
             }
         }
     }
