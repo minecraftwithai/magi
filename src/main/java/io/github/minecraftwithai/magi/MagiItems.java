@@ -12,6 +12,7 @@ import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
+import net.minecraftforge.common.ForgeSpawnEggItem;
 import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.ForgeRegistries;
 import net.minecraftforge.registries.RegistryObject;
@@ -37,6 +38,10 @@ public final class MagiItems {
                 .displayItems((parameters, output) -> ITEMS.getEntries().forEach(item -> output.accept(item.get())))
                 .build());
     }
+
+    // After the others, to be the last one of the tab.
+    public static final RegistryObject<ForgeSpawnEggItem> MOON_RABBIT_EGG = ITEMS.register("moon_rabbit_spawn_egg", () ->
+            new ForgeSpawnEggItem(MagiEntities.MOON_RABBIT, 0x2a3050, 0xf3dc8c, new Item.Properties()));
 
     private MagiItems() {
     }

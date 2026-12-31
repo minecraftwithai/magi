@@ -2,6 +2,7 @@ package io.github.minecraftwithai.magi.client;
 
 import io.github.minecraftwithai.magi.Magi;
 import io.github.minecraftwithai.magi.MagiEntities;
+import io.github.minecraftwithai.magi.creature.Moon;
 import net.minecraft.client.renderer.entity.ThrownItemRenderer;
 import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.client.event.EntityRenderersEvent;
@@ -16,5 +17,13 @@ final class ClientSetup {
     @SubscribeEvent
     static void onRenderers(EntityRenderersEvent.RegisterRenderers event) {
         event.registerEntityRenderer(MagiEntities.FIRE_BOLT.get(), context -> new ThrownItemRenderer<>(context, 0.75f, true));
+        event.registerEntityRenderer(MagiEntities.MOON_RABBIT.get(), MoonRabbitRenderer::new);
+    }
+
+    @SubscribeEvent
+    static void onLayers(EntityRenderersEvent.RegisterLayerDefinitions event) {
+        for (Moon moon : Moon.values()) {
+            event.registerLayerDefinition(MoonRabbitRenderer.layer(moon), () -> MoonRabbitModel.create(moon));
+        }
     }
 }

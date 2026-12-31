@@ -20,6 +20,8 @@ public final class Magi {
         MagiItems.TABS.register(bus);
         MagiEntities.ENTITIES.register(bus);
         bus.addListener(Magi::onSetup);
+        bus.addListener(MagiEntities::onAttributes);
+        bus.addListener(MagiEntities::onSpawnPlacements);
         Spells.register();
     }
 
