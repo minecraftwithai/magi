@@ -1,0 +1,34 @@
+modLoader = "javafml"
+loaderVersion = "[47,)"
+license = "All Rights Reserved"
+
+[[mods]]
+modId = "magi"
+version = "${mod_version}"
+displayName = "Magi"
+authors = "minecraftwithai"
+displayURL = "https://github.com/minecraftwithai/magi"
+description = '''
+Become a wizard: magic, potions and transmutation.
+'''
+
+[[dependencies.magi]]
+modId = "forge"
+mandatory = true
+versionRange = "[47.4.0,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.magi]]
+modId = "minecraft"
+mandatory = true
+versionRange = "[${minecraft_version}]"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.magi]]
+modId = "japi"
+mandatory = true
+versionRange = "[${japi_version},)"
+ordering = "AFTER"
+side = "BOTH"

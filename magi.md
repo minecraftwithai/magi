@@ -44,7 +44,7 @@ O suco deixa as três maestrias no nível 1. O primeiro poder de cada uma vem um
 
 ### Na mão e na tela
 
-A varinha na mão mostra as oito magias preparadas e a mana. Cima e baixo trocam a que está ativa. Não há roda.
+A varinha na mão mostra as oito magias preparadas e a mana. Cima e baixo trocam a que está ativa. O botão direito com a varinha, ou a tecla R, usa. Não há roda.
 
 O altar abre a árvore, com uma aba para cada maestria. As cores são amarelo (aberto), verde (preparado), branco (aprendido) e cinza (lacrado).
 
@@ -100,9 +100,25 @@ Beber o suco torna o jogador bruxo e pede a ordem das três maestrias. Não há 
 
 ### Varinha
 
-Única por bruxo. Montada no altar: um **núcleo**, um graveto e um fio. Trocar o núcleo devolve o antigo, menos o coração de dragão, que fica preso à varinha.
+Única por bruxo. Montada no altar: um **núcleo**, uma tábua e um fio. Trocar o núcleo devolve o antigo, menos o coração de dragão, que fica preso à varinha.
 
-Cada uma das 11 madeiras do jogo dá à varinha um cabo próprio: bolota, lobo, curva, papagaio, espinhos, corvo, raízes, flor, panda, hoglin e tentáculo.
+A tábua escolhe a madeira. Cada uma das 11 madeiras do jogo dá à varinha um cabo próprio e um jeito pequeno, que só vale para o bruxo e com ela na mão. A força continua sendo do núcleo, e a escola, do cristal.
+
+| Madeira | Cabo | O jeito dela |
+|---|---|---|
+| Carvalho | Bolota | +10 de mana máxima |
+| Abeto | Lobo | Seus lobos a até 16 blocos mordem com +1 de dano |
+| Bétula | Curva | O feitiço atirado faz uma curva leve na direção do alvo |
+| Selva | Papagaio | Um papagaio avisa, do lado do monstro, quando um chega a 12 blocos. Espera 10 segundos entre os avisos |
+| Acácia | Espinhos | Quem bate de perto leva 1 de dano. Não vale para magia nem explosão |
+| Carvalho-escuro | Corvo | À noite, os feitiços alcançam 10% mais longe |
+| Mangue | Raízes | Você é empurrado 30% menos |
+| Cerejeira | Flor | Os feitiços que duram, duram 10% mais |
+| Bambu | Panda | A espera dos feitiços é 5% menor |
+| Carmesim | Hoglin | Os feitiços empurram 25% mais |
+| Distorcida | Tentáculo | Levantar itens alcança 2 blocos a mais |
+
+Com uma varinha em cada mão, vale a da mão principal.
 
 O núcleo muda a aura e a **sintonia**, de 1 a 50.
 
@@ -248,7 +264,7 @@ Comum e incomum podem ser replantadas depois que o livro de plantas registra a p
 
 | Planta | Onde | Raridade | Para que serve |
 |---|---|---|---|
-| Rosa-de-bruxa (violeta, negra, vinho ou brasa) | Bosque, beira da aldeia das fadas | Incomum | Suco mais forte. Corante vermelho vivo. |
+| Rosa-de-bruxa (violeta, negra, vinho ou brasa) | Bosque, beira da aldeia das fadas | Incomum | Suco mais forte. Cada uma dá o corante da sua cor: roxo, preto, vermelho ou laranja. |
 | Campânula | Lagoa dos sapos | Comum | Atrai sapo-de-bruxa. Ingrediente para empurrar a poção de salto vanilla além do nível II. |
 | Fruto-do-bosque | Árvores do bosque | Comum | Comida. Domesticar coruja e corvo. |
 | Cogumelo-de-elixir | Ao redor do slime de elixir | Comum | Base fraca de poção quando falta o slime. |
@@ -725,7 +741,7 @@ As plantas estão na tabela de Plantas, com lugar e uso.
 
 ## Ordem para dar vida sem construir tudo de uma vez
 
-1. Bosque, com corvo, coelho-lunar e sapo-de-bruxa. Suco, colher, torre rachada com o golem dormindo, conserto do altar, varinha de galho, mana, pontos, três tetos.
+1. Bosque, com corvo, coelho-lunar e sapo-de-bruxa. Suco, colher, torre rachada com o golem dormindo, conserto do altar, primeira varinha, mana, pontos, três tetos.
 2. Plantas comuns e incomuns, slime de elixir, coruja, fogueira, os quatro livros, pilão. Veio de seiva no bosque, primeira varinha com cristal.
 3. Um punhado de magias até o nível 8 e um punhado de poções até o nível 6.
 4. Recife, sereia, mar raso, poção do peixe. Pilha de poções assim que Poções chega a 5.

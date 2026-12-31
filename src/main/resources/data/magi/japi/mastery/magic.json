@@ -1,0 +1,41 @@
+{
+  "caps": [
+    20,
+    14,
+    7
+  ],
+  "curve": {
+    "base": 100,
+    "growth": 1.15
+  },
+  "repeat": {
+    "drop": 0.2,
+    "minimum": 0.1,
+    "recover": 1200
+  },
+  "sources": {
+    "magi:mend_altar": {
+      "amount": 60
+    },
+    "magi:first_wand": {
+      "amount": 60
+    },
+    "magi:levitate": {
+      "amount": 8,
+      "per_day": 200
+    },
+    "magi:repulse": {
+      "amount": 8,
+      "per_day": 200
+    },
+    "magi:fire": {
+      "amount": 12,
+      "per_day": 300
+    },
+    "magi:breathing": {
+      "amount": 15,
+      "per_day": 300
+    }
+  },
+  "icon": "magi:magic_icons/mastery_magic"
+}

@@ -1,0 +1,19 @@
+{
+  "path": "magi:wizard",
+  "max": {
+    "base": 30,
+    "per_level": {
+      "magi:magic": 10
+    }
+  },
+  "recovery": [
+    {
+      "amount": 1,
+      "when": "japi:calm"
+    },
+    {
+      "amount": 0.25,
+      "when": "japi:combat"
+    }
+  ]
+}

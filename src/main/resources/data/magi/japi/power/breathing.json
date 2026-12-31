@@ -1,0 +1,17 @@
+{
+  "type": "magi:breathing",
+  "cost": {
+    "magi:mana": 20
+  },
+  "cooldown": 100,
+  "values": {
+    "duration": {
+      "1": 600,
+      "10": 1200
+    }
+  },
+  "icon": "magi:magic_icons/breathing",
+  "effects": {
+    "start": "magi:grove_sparkle"
+  }
+}
