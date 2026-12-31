@@ -11,7 +11,7 @@ O que desenhar, e em que ordem. Segue a "Ordem para dar vida" do [magi.md](magi.
 
 **O que não entra aqui:** construções (torre, castelo) esperam a ferramenta de estruturas. Animação dos mobs é feita no anima3d depois do desenho aprovado, e entra no mod quando ele exportar para o GeckoLib.
 
-`[x]` já tem desenho pronto, só falta você confirmar se vale para o mod.
+`[x]` já tem desenho pronto e aprovado. O que ainda não está no jogo fica em [`art/guardado/`](art/guardado/README.md).
 
 ## As telas do mod
 
@@ -66,7 +66,7 @@ Do primeiro item até beber o suco.
 - [x] **Bloco:** pedra reforçada (`reinforced_stone`)
 - [x] **Item:** pedra preciosa (`precious_stone`)
 - [x] **Itens do golem:** token de golem (`golem_token`), lasca de núcleo (`core_shard`), núcleo de golem (`golem_core`)
-- **Item:** lasca de pedra preciosa (`precious_shard`)
+- [x] **Item:** lasca de pedra preciosa (`precious_shard`)
 - [x] **O caldeirão:** os líquidos (`brew_mix`, `brew_ready`, `brew_ruined`), as bolhas, o vapor e a fumaça (`brew_bubble`, `brew_gold_bubble`, `brew_steam`, `brew_smoke`)
 - [x] **Livros e páginas:** Livro de Receitas, volumes I a V (`recipe_book_1` a `recipe_book_5`), página solta em oito cores (`page_*`), e as telas de leitura (`magi_book`, `magi_page`). A primeira página solta está em `art/guardado/`
 - [x] **Fios:** fio lunar (`moon_thread`), novelo de teia (`web_ball`), mecha de unicórnio (`unicorn_lock`), seda real (`royal_silk`), cada um enrolado na varinha; os fios soltos (`thick_web`, `unicorn_hair`, `golden_thread`) e o carretel vazio (`empty_spool`)
@@ -77,7 +77,7 @@ Do primeiro item até beber o suco.
 
 ## Leva 3: o bosque vivo
 
-- **Mobs:** slime de elixir, coruja, pato
+- [x] **Mobs:** slime de elixir, coruja, pato
 - **Plantas:** campânula, fruto-do-bosque, cogumelo-de-elixir, orquídea-fada, trevo-de-quatro-folhas
 - **Veio de seiva:** minério, cristal bruto, cristal lapidado, pó, bloco de luz, lanterna de seiva, varinha de galho com o cristal
 - **Itens:** geleia de elixir, frasco de elixir, pilão, pó de ouro, livro de plantas, livro de criaturas, livro de poções, livro de magias
@@ -86,42 +86,53 @@ Do primeiro item até beber o suco.
 
 ## Leva 4: os primeiros poderes
 
-- **Mobs:** fada, elfo, unicórnio
+- [x] **Mobs:** fada, elfo, unicórnio
 - **Ícones e efeitos:** Fogo, Água, Respiração, Encolher, Dano, Pontes, Nuvem de vento, Enfeitiçar comida, Expulsão de fantasmas, Gelo, Sonora
 - **Poções:** Crescimento, Mineração, Peixe, Velocidade, Encolhimento, Captura, Amor, e a tela da pilha
 - **Plantas:** videira-de-névoa, flor-de-geada, lírio-do-véu, salgueiro-sangrento e a seiva sangrenta, raiz-de-ogro
-- **Itens:** pó limpo, pó sujo, pelo de unicórnio, lágrima de unicórnio, chifre de unicórnio, pó de chifre, frasco de chifre, semente antiga, pigmento de fada, teia grossa, sino rachado, pena de grifo, pote de captura
+- [x] **Itens:** pó limpo, pó sujo, pelo de unicórnio, lágrima de unicórnio, chifre de unicórnio, semente antiga, teia grossa, pena de grifo
+- **Itens, por desenhar:** pó de chifre, frasco de chifre, pigmento de fada, sino rachado, pote de captura
 
 ## Leva 5: o mar
 
-- **Mobs:** sereia, flamingo, cavalo-marinho luminoso, caranguejo-das-marés, enguia-de-tempestade
+- [x] **Mobs:** sereia, flamingo, cavalo-marinho luminoso, caranguejo-das-marés, enguia-de-tempestade
 - [x] Monstro do lago
 - **Plantas:** junco-de-correio, urtiga-invertida, lótus-abissal
 - **Veio de maré:** minério, cristal bruto, cristal lapidado, pó, bloco de luz, frasco de maré
-- **Itens:** concha, frasco de concha, escama de sereia, lágrima de mar, pena rosa, barbatana elétrica, rede, arpão, balde do cavalo-marinho
+- [x] **Itens:** concha, escama de sereia, pena rosa, barbatana elétrica, pele de enguia, dente de enguia
+- **Itens, por desenhar:** frasco de concha, lágrima de mar, rede, arpão, balde do cavalo-marinho
+- [x] **Armadura e ferramentas de enguia**
 - [x] Escama de lago, dente de monstro, tinta de monstro
 - **Blocos:** coral do santuário, altar de coral, correio
 - **Telas:** envio do correio
 
 ## Leva 6: transmutação e criaturas
 
-- **Mobs:** goblin, centauro, gigante, cobra, rato, javali, grifo, lobisomem, aranha gigante, salamandra, espectro de alma
+- [x] **Mobs:** goblin, centauro, gigante, cobra, rato, javali, grifo, lobisomem, aranha gigante, salamandra, espectro de alma
 - [x] Ogro
-- **Itens dos mobs:** moeda, mapa rasgado, adaga de pedra, adaga venenosa, ferradura, osso enorme, couro gigante, couro raro, pele de rato, presa de javali, escudo de presas, presa de aranha, seda real, presa de cobra, pele de cobra, pelo de lobisomem, coração de lobisomem, pele de salamandra, cinza de alma
+- [x] **Itens dos mobs:** moeda, mapa rasgado, adaga de pedra, ferradura, osso enorme, couro gigante, pele de rato, presa de javali, presa de aranha, seda real, presa de cobra, pele de cobra, pelo de lobisomem, coração de lobisomem, pele de salamandra, ouro reforçado, cinza de alma
+- **Itens dos mobs, por desenhar:** adaga venenosa, couro raro, escudo de presas
+- [x] **Armadura e ferramentas de salamandra**
 - [x] Dente de ogro, pólvora grossa, clava quebrada, clava do ogro
+- [x] **Armadura e ferramentas de cobra**
+- [x] **Itens de combate:** lança de cobra, luvas da aranha, escudo do gigante, flecha de grifo, flecha fantasma, estilingue, capuz do lobo
 - **Plantas do Nether:** brasa-de-alma, fungo-ácido
-- **Blocos e itens de ofício:** mesa de coleta, carga engarrafada, capa de invisibilidade, armadura de couro raro
+- [x] Capa de invisibilidade
+- **Blocos e itens de ofício:** mesa de coleta, carga engarrafada, armadura de couro raro
 - **Poções:** Inversão, Domesticação, Asas, Sorte, Azar, Transmutação, Encantamento, Gigante
 - **Telas:** mesa de coleta, escolha de forma, aceite do rosto, escolha do encantamento, barras de fôlego e de calor
 - **Formas do jogador:** elfo, cobra, golem, lobisomem, fada, peixe
 
 ## Leva 7: dragões e grandes guardiãs
 
-- **Mobs:** dragão de fogo, dragão de gelo, dragão do raio, dragão d'água, salamandra-mãe, mãe das marés
-- **Itens, um de cada elemento:** escama de dragão, pele de dragão, coração de dragão
-- **Itens únicos:** crista, presa de dragão, pérola, pele-real, escama-real, manto de espuma
+- [x] **Mobs:** dragão de fogo, dragão de gelo, dragão do raio, dragão d'água, salamandra-mãe, mãe das marés
+- [x] **Itens, um de cada elemento:** escama de dragão, pele de dragão, coração de dragão
+- [x] **Itens únicos:** crista, presa de dragão, pérola, pele-real, escama-real
+- **Itens únicos, por desenhar:** manto de espuma
 - **Veios de brasa, geada e tempestade:** minério, cristal bruto, cristal lapidado, pó e bloco de luz de cada; bloco que não queima, bloco que não derrete
-- **Armaduras:** quatro de dragão, seis de cristal de veio, manto da salamandra-mãe, manto da mãe das marés
+- [x] **Armaduras:** quatro de dragão
+- **Armaduras, por desenhar:** seis de cristal de veio, manto da salamandra-mãe, manto da mãe das marés
+- [x] **Ferramentas, uma família de cada elemento:** espada, picareta, machado, pá e enxada de dragão
 - **Blocos e plantas:** pedra da oferta, ovos do ninho, erva-do-trovão
 - **Itens:** varinha de coração de dragão, vassoura
 - **Telas:** espera do clique dos mantos
@@ -129,9 +140,10 @@ Do primeiro item até beber o suco.
 
 ## Leva 8: trevas e o Véu
 
-- **Mobs:** fantasma, fantasma antigo, feiticeiro das trevas, esqueleto da ilha
+- [x] **Mobs:** fantasma, fantasma antigo, feiticeiro das trevas, esqueleto da ilha
 - [x] Basilisco, monstro da fossa
-- **Itens:** ectoplasma, ectoplasma espesso, cinza de feiticeiro, osso pálido (úmido e seco), presa de basilisco, relógio lunar, cano de feiticeiro, pistola mágica, frasco de sangue, pó de teletransporte e a marca dele no chão, fragmento de vazio
+- [x] **Itens:** ectoplasma, ectoplasma espesso, cinza de feiticeiro, presa de basilisco
+- **Itens, por desenhar:** osso pálido (úmido e seco), relógio lunar, cano de feiticeiro, pistola mágica, frasco de sangue, pó de teletransporte e a marca dele no chão, fragmento de vazio
 - [x] Olho de basilisco, pele de basilisco
 - **Varinhas:** osso pálido, presa de basilisco, núcleo de golem
 - **Armadura e ferramentas de basilisco**
