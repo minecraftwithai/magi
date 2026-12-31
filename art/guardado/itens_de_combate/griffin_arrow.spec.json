@@ -1,0 +1,99 @@
+{
+  "name": "griffin_arrow",
+  "kind": "item",
+  "size": 16,
+  "seed": 0,
+  "mode": "compose",
+  "reference": null,
+  "vanilla": null,
+  "compose": {
+    "legend": {
+      "T": "#6b432a",
+      "U": "#8f6038",
+      "1": "#4a4a4a",
+      "2": "#7d7d7d",
+      "3": "#b4b4b4",
+      "4": "#e8e8e8",
+      "v": "#74a3c8",
+      "V": "#46749f",
+      "s": "#2f5276",
+      "k": "#1f3450",
+      "b": "#c08f34",
+      "c": "#e3b957",
+      "W": "#fbe6a4"
+    },
+    "materials": {},
+    "layers": [
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "............444.",
+            "...........4332.",
+            "..........43321.",
+            "..........2321..",
+            ".........UT21...",
+            "........UT1.....",
+            ".......UT.......",
+            "......UT........",
+            ".....UT.........",
+            ".WcbUT..........",
+            ".cbVTs..........",
+            "WbvVsvs.........",
+            "cvVsvVk.........",
+            "vVsvVsk.........",
+            ".s.Vsk..........",
+            "...kk..........."
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": null,
+        "face": "all",
+        "cube": null,
+        "through": false
+      }
+    ],
+    "faces": {},
+    "reference": null,
+    "model": null,
+    "version": "1.20.1"
+  },
+  "block": null,
+  "particle": null,
+  "gui": null,
+  "armor": null,
+  "downscale": {
+    "method": "edge_aware",
+    "preserve_edges": true
+  },
+  "palette": {
+    "preset": null,
+    "accents": [],
+    "extract": false,
+    "max_colors": null,
+    "ramp_hue_shift": 0.08
+  },
+  "post": {
+    "tiling": "none",
+    "light_direction": "top_left",
+    "max_colors": null,
+    "outline": "none",
+    "outline_color": null,
+    "remove_orphans": false,
+    "clamp": true
+  },
+  "animation": null,
+  "compare_with": "item/arrow",
+  "in_hand": null,
+  "edits": {},
+  "target": {
+    "version": "1.20.1",
+    "loader": "forge"
+  },
+  "export": null
+}
