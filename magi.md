@@ -215,6 +215,13 @@ Ela também **engarrafa uma carga** de uma espécie com impressão completa, num
 | Clava do ogro | Clava quebrada + osso enorme | Arma lenta e pesada, empurra longe |
 | Adaga venenosa | Adaga de pedra + presa de aranha | Arma rápida e fraca, envenena |
 | Escudo de presas | Escudo + 2 presas de javali | Quem bate de perto leva um pouco de volta |
+| Lança de cobra | Presa de cobra + 2 gravetos | Alcança 1 bloco a mais, bate mais devagar que a espada e envenena por 3 segundos |
+| Luvas da aranha | 2 presas de aranha + couro + fio dourado | Na mão, escalam paredes. 6 de dano, igual à espada de ferro |
+| Escudo do gigante | Couro gigante + escudo + 2 ossos | Dura muito mais, e machado não derruba a defesa. Quem defende anda mais devagar |
+| Flecha de grifo (8) | Pena de grifo + 8 flechas | Voa reto e mais longe, sem cair |
+| Flecha fantasma (4) | Ectoplasma + 4 flechas | Atravessa escudo e uma parede de 1 bloco |
+| Estilingue | Pele de rato + galho do bosque + linha | Arma fraca de começo de jogo. Atira pedrinhas |
+| Capuz do lobo | Pelo de lobisomem | Na cabeça, defesa de couro. De noite corre um pouco mais; na lua cheia, bate mais forte |
 | Frasco de chifre | Pó de chifre + frasco de elixir | Limpa todos os efeitos e enche a vida, uma vez. O preço é o bosque |
 
 ### Livros
@@ -277,7 +284,7 @@ Corante troca a cor. Uma área de 8 blocos, um efeito.
 
 - **Correio:** junco-de-correio + pena de corvo. Marca um pouso. A coruja leva um stack, devagar, e pode ser derrubada no caminho. Não teleporta gente.
 - **Pó de teletransporte:** pó limpo, pérola do ender e redstone. Rende dois marcos. É um marco no chão. A magia só salta entre pós **seus**. A distância puxa mais mana. O pó sozinho não transporta.
-- **Capa de invisibilidade:** couro + membrana de phantom. Agachar some com o bruxo para mobs distantes. Atacar, levar dano ou ficar perto demais quebra o efeito. A versão de couro raro, de qualquer traço, dura mais.
+- **Capa de invisibilidade:** couro raro, de qualquer traço, + ectoplasma espesso. Agachar some com o bruxo para mobs distantes. Atacar, levar dano ou ficar perto demais quebra o efeito.
 
 ### Armaduras que pagam a raridade
 
@@ -287,17 +294,26 @@ Corante troca a cor. Uma área de 8 blocos, um efeito.
   - Unicórnio: protege um pouco contra magia
   - Cobra: o primeiro veneno do dia não entra
   - Maré (couro raro simples curtido com escama de sereia trocada, não de morte): respira um pouco mais debaixo d'água
+- **Pele de cobra:** quatro peças, entre o ferro e o diamante, sem efeito especial. A defesa do conjunto é 17 (capacete 2, peitoral 7, calça 6, botas 2; o ferro dá 15 e o diamante, 20), com resistência 1 por peça. O peitoral aguenta 352 golpes (ferro 240, diamante 528). A receita é a das armaduras do jogo, com pele de cobra. Vestida, tem escamas em relevo na cabeça, nas costas e nos ombros, só visuais. A pele vem na cor da cobra (verde, areia, preta e vermelha, azul e dourada), e a peça sai na cor das peles usadas; misturar cores dá a verde. A cor é só visual: os números são os mesmos, e qualquer cor serve nas outras receitas.
+- **Presa de cobra:** espada, picareta, machado, pá e enxada, também entre o ferro e o diamante: 500 usos, velocidade 7 e 6,5 de dano na espada. A picareta quebra o mesmo que a de ferro, então não pega obsidiana. A receita tem a forma das ferramentas do jogo, com presa de cobra no lugar do minério e pele de cobra no lugar do graveto. A lâmina é sempre clara, e o cabo sai na cor da pele usada; misturar cores dá a verde. A cor é só visual. Elas não envenenam; isso é do basilisco. A exceção é a lança de cobra, com um veneno mais curto que o dele.
+- **Pele de enguia:** quatro peças com os mesmos números da pele de cobra: defesa 17 (2, 7, 6, 2), resistência 1 por peça, peitoral de 352 golpes. O que muda é a água. Cada peça vestida dá 10% de velocidade ao nadar e 30 segundos de fôlego. Com as quatro, são 40% a mais e 2 minutos e 15 segundos, contra os 15 segundos de sempre. Em terra não faz nada. O manto da mãe das marés continua melhor no mar, com defesa de diamante, respiração e passo fundo. Vestida, a armadura tem escamas em relevo: espinhos e placas na cabeça e nas costas, barbatanas nos lados do capacete e placas nos ombros. São só visuais.
+- **Dente de enguia:** espada, picareta, machado, pá e enxada, com os mesmos números das de presa de cobra e sem efeito extra. A receita tem a forma das ferramentas do jogo, com dente de enguia no lugar do minério e pele de enguia no lugar do graveto. A lâmina é sempre clara, e o cabo sai na cor da pele usada. A pele vem na cor da enguia (azul, violeta, vermelha, abissal), e a armadura também sai nessa cor; misturar cores dá a azul. A cor é só visual.
+- **Ouro reforçado:** 1 barra de ouro e 2 pós de brasa na bancada dão 1 barra de ouro reforçado.
+- **Pele de salamandra:** quatro peças com os mesmos números da pele de cobra: defesa 17 (2, 7, 6, 2), resistência 1 por peça, peitoral de 352 golpes. A receita tem a forma das armaduras do jogo, com pele de salamandra, e 1 barra de ouro reforçado no espaço vazio do meio. Cada peça vestida corta 20% do dano de fogo e lava. Com as quatro, o fogo e a lava não machucam: dá para nadar na lava como na água e enxergar dentro dela. O manto da salamandra-mãe continua melhor, com defesa de diamante, mais velocidade na lava e o sumiço no clique. Vestida, a armadura tem olhos e plumas de fogo no capacete, crista na cabeça e nas costas e ombreiras de ouro. São só visuais.
+- **Ferramentas de salamandra:** espada, picareta, machado, pá e enxada, com os mesmos números das de presa de cobra e sem efeito extra. A receita tem a forma das ferramentas do jogo, com ouro reforçado no lugar do minério e pele de salamandra no lugar do graveto. A lâmina é sempre de ouro, e o cabo sai na cor da pele usada. A pele vem na cor da salamandra (brasa, alma, carmesim, distorcida), e a armadura também sai nessa cor; misturar cores dá a de brasa. A cor é só visual.
 - **Pele de basilisco:** conjunto imune a veneno. Ferramenta feita dela envenena. Pele é épica; um basilisco não veste um servidor inteiro.
 - **Pele e escamas de dragão:** quatro escamas curtidas numa fornalha viram uma pele de dragão. Cada peça pede duas peles do mesmo elemento. O coração não entra na armadura; ele é varinha, especialidade ou aprimoramento.
   - Fogo: não queima
   - Gelo: não congela; quem bate de perto fica lento por um instante
   - Raio: raio não acerta; quem bate toma um estalo
   - Água: respiração e passo fundo enquanto o conjunto está completo
+  - Os números são os do diamante, com mais durabilidade: defesa 20 (capacete 3, peitoral 8, calça 6, botas 3), resistência 2 por peça, peitoral de 592 golpes (diamante 528, netherita 592). Vestida, tem em relevo o que cada dragão tem: chifres e placas de pedra no fogo, cristais no gelo, crista dourada no raio, pérola, chifres e barbatanas na água. São só visuais.
+- **Ferramentas de dragão:** espada, picareta, machado, pá e enxada, uma família por elemento. A receita tem a forma das ferramentas do jogo, com escama de dragão no lugar do minério e pele de dragão no lugar do graveto, tudo do mesmo elemento. Os números ficam entre o diamante e a netherita: 1.800 usos, velocidade 8 e 7,5 de dano na espada (diamante 1.561, 8 e 7; netherita 2.031, 9 e 8). Pegam obsidiana, como as de diamante. Sem efeito extra. A lâmina é clara e discreta, só puxando para o tom do dragão, e o cabo sai na cor da pele.
 - **Cristal de veio:** quatro peças, defesa de ferro, para quem ainda não tem escama de dragão. O bônus é o mesmo desconto da escola do cristal, e não soma com a varinha.
 - **Manto da salamandra-mãe:** quatro peças de pele-real, defesa de diamante, não queima. O peito registra um poder enquanto está vestido. Um clique some com o bruxo e com a armadura por 8 segundos, num tremor de calor. Correr deixa um rastro. Atacar, apanhar ou entrar na água corta o efeito. A espera é de 45 segundos e anda mais rápido dentro da lava. Na água o clique não responde.
 - **Manto da mãe das marés:** quatro peças de escama-real. Na água, defesa de diamante, respiração e passo fundo. Em terra, defesa de ferro. O clique dentro d'água some com o bruxo para os mobs e acelera o nado por 10 segundos. Em terra, o mesmo clique empurra o que está na frente, sem sumir. A espera é de 30 segundos e anda mais rápido debaixo d'água ou na chuva.
 
-A capa de couro continua sendo agachar para sumir de longe. Os mantos são o clique, mais curtos, e escondem a própria armadura.
+A capa de invisibilidade continua sendo agachar para sumir de longe. Os mantos são o clique, mais curtos, e escondem a própria armadura.
 
 ## Minérios
 
@@ -421,7 +437,7 @@ Mestiço **não nasce no mundo**. Nasce da poção do amor. Ele tem o corpo de u
 | Feiticeiro das trevas | Castelo, Véu | Aldeão das trevas com varinha. Lança fogo fraco, fumaça e comida enfeitiçada. É assim que o livro de magias vê feitiço pela primeira vez. | Dedo de bruxa (raro), página solta (raro), cinza de feiticeiro (incomum). Relógio lunar (épico, um por castelo). |
 | Esqueleto da ilha | Ilha dos esqueletos | Não queima no sol. | Osso pálido úmido (incomum), às vezes arco já gasto. |
 | Monstro do lago / da fossa | Lago fundo do bosque; a fossa, maior | Puxa barco. A magia sonora o atordoa. A versão da fossa é mini-chefe, não dragão. | Escama de lago (raro). Dente de monstro (incomum): arpão. Tinta de monstro (incomum): com papel, copia uma página solta que você já tem, para dar a alguém. A cópia não faz livro nem serve de catalisador. |
-| Enguia-de-tempestade | Triângulo, com chuva ou raio | Explode num estalo na água se morrer presa na rede. | Barbatana elétrica (raro). |
+| Enguia-de-tempestade | Triângulo, com chuva ou raio | Explode num estalo na água se morrer presa na rede. | Pele de enguia (comum, 1 a 3). Dente de enguia (comum, 1 a 2). Barbatana elétrica (raro). |
 | Espectro de alma | Vale das almas | Agarra como o fantasma e queima no lugar de sugar. | Cinza de alma (incomum): ensina Fumaça no lugar da videira, e Voo de fumaça no lugar da cinza de feiticeiro. |
 
 ### Neutros
@@ -438,7 +454,7 @@ Mestiço **não nasce no mundo**. Nasce da poção do amor. Ele tem o corpo de u
 | Slime de elixir | Baterem com arma | Enxada + frasco vazio suga um elixir e ele segue vivo, menor. | Geleia de elixir (incomum) se morrer. O elixir no frasco é a base das poções. |
 | Sereia | Baterem nela ou quebrarem o coral do santuário | O canto dá graça do golfinho a quem não feriu o recife. Um favor (recuperar um junco roubado na nau) paga a lágrima de mar. | Escama de sereia (comum). A lágrima some do santuário se houver briga. |
 | Dragões | Entrarem no ninho, baterem, ou levarem o ovo | Oferta na pedra do ninho: uma escama solta, e ele continua neutro. | Escama épica, peça de armadura, e um coração lendário. O coração não volta. Sem coração, o dragão reaparece em 7 dias. Com o coração levado, aquele ninho fica vazio. |
-| Salamandra | Baterem nela ou mexerem no ninho de magma, nos deltas de basalto | Passa reto no lago de lava. | Pele de salamandra (incomum): resistência ao fogo sem creme de magma. Pó de brasa (incomum), o mesmo do veio: aprende a versão fraca de Fogo sem o musgo da Caldeira. |
+| Salamandra | Baterem nela ou mexerem no ninho de magma, nos deltas de basalto | Passa reto no lago de lava. | Pele de salamandra (incomum): resistência ao fogo sem creme de magma. Pó de brasa (incomum), o mesmo do veio: aprende a versão fraca de Fogo sem o musgo da Caldeira e, com ouro, faz o ouro reforçado. |
 | Salamandra-mãe | Baterem nela, minerarem o veio de brasa do ninho, ou matarem várias filhas ali | Uma salamandra comum passa. Ela não oferece o manto. | Manto e três placas de pele-real (épicos). Um ninho veste uma pessoa. Sem o manto levado, ela volta em 7 dias. Com o manto levado, aquele ninho fica vazio. |
 | Mãe das marés | Baterem nela ou colherem lótus-abissal sem oferta | Oferta de cristal de maré e algas: uma escama-real, e ela continua no fundo. | Manto de espuma e três escamas-reais (épicos). A mesma regra dos 7 dias e do ninho vazio. |
 
@@ -467,7 +483,7 @@ A poção da domesticação não substitui esses itens. Neles, ela só encurta a
 
 ## Dragões
 
-Quatro. Menores que o dragão do End, presos ao ninho, neutros até alguém invadir. Nenhum é chefe de dimensão. Nenhum entra em pote, ovo de invocação ou poção da domesticação.
+Quatro, com o corpo no formato do dragão do End e cada um com os traços do seu elemento. Menores que ele, presos ao ninho, neutros até alguém invadir. Nenhum é chefe de dimensão. Nenhum entra em pote, ovo de invocação ou poção da domesticação.
 
 | Dragão | Casa | Oferta para uma escama | Coração serve para |
 |---|---|---|---|
@@ -715,19 +731,19 @@ Todo item do mod está aqui. Item sem origem ou sem uso não entra no jogo.
 | Pé de sapo-de-bruxa | Sapo-de-bruxa | Suco, poção do peixe |
 | Pena de corvo | Perto dos ninhos; corvo domesticado, uma por dia | Suco, correio, Levantar itens, livro de criaturas |
 | Pena rosa | Flamingo | Poção da sorte, corante |
-| Pena de grifo | Ninho do grifo | Nuvem de vento, poção das asas, vassoura |
+| Pena de grifo | Ninho do grifo | Nuvem de vento, poção das asas, vassoura, flecha de grifo |
 | Osso pálido | Esqueleto da ilha | Suco mais forte, varinha, mesa de coleta, especialidade morto-vivo |
 | Osso enorme | Gigante | Clava do ogro, farinha de osso |
-| Couro gigante | Gigante | Poção do gigante |
-| Couro raro | Tosa do mestiço | Armadura de traço, capa melhor |
-| Pele de rato | Rato selvagem | Couro comum |
+| Couro gigante | Gigante | Poção do gigante, escudo do gigante |
+| Couro raro | Tosa do mestiço | Armadura de traço, capa de invisibilidade |
+| Pele de rato | Rato selvagem | Couro comum, estilingue |
 | Presa de javali | Javali | Escudo de presas |
-| Presa de aranha | Aranha gigante | Adaga venenosa |
-| Presa de cobra e pele de cobra | Cobra | Especialidade cobra |
+| Presa de aranha | Aranha gigante | Adaga venenosa, luvas da aranha |
+| Presa de cobra e pele de cobra | Cobra | Especialidade cobra; lâmina das ferramentas e lança (presa); armadura e cabo das ferramentas (pele) |
 | Presa de basilisco | Basilisco | Varinha |
 | Pele de basilisco | Basilisco | Armadura e ferramenta venenosas |
 | Olho de basilisco | Basilisco | Poção da mira, Possuir |
-| Fio dourado | Aranha gigante | Ponte longa, arpão, seda real da varinha |
+| Fio dourado | Aranha gigante | Ponte longa, arpão, seda real da varinha, luvas da aranha |
 | Teia grossa | Toca da aranha | Pontes, poção da captura, novelo de teia da varinha |
 | Dente de ogro | Ogro | Força além do teto vanilla |
 | Pólvora grossa | Ogro | Poção bomba, Explosão |
@@ -735,16 +751,18 @@ Todo item do mod está aqui. Item sem origem ou sem uso não entra no jogo.
 | Adaga de pedra | Goblin | Adaga venenosa |
 | Moeda e mapa rasgado | Goblin | Troca com o centauro; o mapa leva a uma torre ou ravina |
 | Ferradura | Centauro | Montaria mais rápida |
-| Pelo de lobisomem | Lobisomem | Visão noturna |
+| Pelo de lobisomem | Lobisomem | Visão noturna, capuz do lobo |
 | Coração de lobisomem | Lobisomem, na lua cheia | Especialidade lobisomem, Morte maior |
-| Ectoplasma | Fantasma | Poção da captura, Voo de fumaça, munição da pistola |
-| Ectoplasma espesso | Fantasma antigo, no cemitério e no Véu | Morte, Morte maior, portal do Véu, especialidades morto-vivo e fantasma |
+| Ectoplasma | Fantasma | Poção da captura, Voo de fumaça, munição da pistola, flecha fantasma |
+| Ectoplasma espesso | Fantasma antigo, no cemitério e no Véu | Morte, Morte maior, portal do Véu, especialidades morto-vivo e fantasma, capa de invisibilidade |
 | Cinza de feiticeiro | Feiticeiro das trevas, castelo | Voo de fumaça |
 | Cinza de alma | Espectro de alma | Fumaça, Voo de fumaça |
 | Escama de lago | Monstro do lago e da fossa | Proteção, poção do peixe |
 | Dente de monstro | Monstro do lago e da fossa | Arpão |
 | Tinta de monstro | Monstro do lago e da fossa | Copiar página |
 | Barbatana elétrica | Enguia-de-tempestade | Trovão |
+| Pele de enguia | Enguia-de-tempestade | Armadura e cabo das ferramentas de enguia |
+| Dente de enguia | Enguia-de-tempestade | Lâmina das ferramentas de enguia |
 | Escama de sereia | Sereia, por troca ou briga | Poção do peixe; a trocada curte o traço de maré |
 | Concha | Caranguejo-das-marés | Frasco de concha |
 | Pó limpo de fada | Fada em paz | Poções do amor e da domesticação, pigmento, pó de teletransporte, especialidade fada |
@@ -759,7 +777,8 @@ Todo item do mod está aqui. Item sem origem ou sem uso não entra no jogo.
 | Pedra reforçada | Golem | Segundo altar |
 | Lasca de núcleo | Golem; um núcleo quebrado no altar dá quatro | Poções da mineração e do encantamento |
 | Núcleo de golem | Golem, castelo | Varinha, segundo altar, Munição de mana, encantamento de tesouro |
-| Pele de salamandra | Salamandra | Resistência ao fogo |
+| Pele de salamandra | Salamandra | Resistência ao fogo; armadura e cabo das ferramentas de salamandra |
+| Ouro reforçado | Ouro e pó de brasa | Armadura e lâmina das ferramentas de salamandra |
 | Pele-real e manto | Salamandra-mãe | Manto da salamandra-mãe |
 | Escama-real e manto de espuma | Mãe das marés | Manto da mãe das marés |
 
@@ -767,8 +786,8 @@ Todo item do mod está aqui. Item sem origem ou sem uso não entra no jogo.
 
 | Item | De onde vem | Para que serve |
 |---|---|---|
-| Escama de dragão | Oferta ou briga | Pele de dragão, aprimoramentos, elemento da magia Dano, bomba maior |
-| Pele de dragão | Quatro escamas na fornalha | Armadura |
+| Escama de dragão | Oferta ou briga | Pele de dragão, lâmina das ferramentas de dragão, aprimoramentos, elemento da magia Dano, bomba maior |
+| Pele de dragão | Quatro escamas na fornalha | Armadura e cabo das ferramentas de dragão |
 | Coração de dragão | Briga, uma vez | Varinha, especialidade, aprimoramentos |
 | Crista | Dragão do raio | Vassoura |
 | Presa de dragão | Dragão do raio | Aprimorar Trovão |
