@@ -1,0 +1,96 @@
+{
+  "name": "fire_dragon_boots",
+  "kind": "item",
+  "size": 16,
+  "seed": 0,
+  "mode": "compose",
+  "reference": null,
+  "vanilla": null,
+  "compose": {
+    "legend": {
+      "o": "#3e1014",
+      "k": "#1e0709",
+      "3": "#731e1f",
+      "4": "#9a2f2a",
+      "5": "#bd5440",
+      "2": "#581719",
+      "h": "#1c1a1e",
+      "G": "#4a474e",
+      "W": "#605c64",
+      "Z": "#5c5860"
+    },
+    "materials": {},
+    "layers": [
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "................",
+            "................",
+            "................",
+            "....hhh..hhh....",
+            "...hGWh..hWGh...",
+            "...o54k..o43k...",
+            "...o43k..o33k...",
+            "...o54k..o43k...",
+            "...o43k..o33k...",
+            "..o543k..o433k..",
+            ".o5hG3k..o3Gh4k.",
+            ".ZkZk2k..k2kZkZ.",
+            ".kkkkkk..kkkkkk.",
+            "................",
+            "................",
+            "................"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": null,
+        "face": "all",
+        "cube": null,
+        "through": false
+      }
+    ],
+    "faces": {},
+    "reference": null,
+    "model": null,
+    "version": "1.20.1"
+  },
+  "block": null,
+  "particle": null,
+  "gui": null,
+  "armor": null,
+  "downscale": {
+    "method": "edge_aware",
+    "preserve_edges": true
+  },
+  "palette": {
+    "preset": null,
+    "accents": [],
+    "extract": false,
+    "max_colors": null,
+    "ramp_hue_shift": 0.08
+  },
+  "post": {
+    "tiling": "none",
+    "light_direction": "top_left",
+    "max_colors": null,
+    "outline": "none",
+    "outline_color": null,
+    "remove_orphans": false,
+    "clamp": true
+  },
+  "animation": null,
+  "compare_with": "item/diamond_boots",
+  "in_hand": null,
+  "edits": {},
+  "target": {
+    "version": "1.20.1",
+    "loader": "forge"
+  },
+  "export": null
+}

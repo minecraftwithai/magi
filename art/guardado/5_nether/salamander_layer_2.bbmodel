@@ -1,0 +1,354 @@
+{
+  "elements": [
+    {
+      "box_uv": true,
+      "faces": {
+        "down": {
+          "texture": 0,
+          "uv": [
+            36.0,
+            16.0,
+            28.0,
+            20.0
+          ]
+        },
+        "east": {
+          "texture": 0,
+          "uv": [
+            16.0,
+            20.0,
+            20.0,
+            32.0
+          ]
+        },
+        "north": {
+          "texture": 0,
+          "uv": [
+            20.0,
+            20.0,
+            28.0,
+            32.0
+          ]
+        },
+        "south": {
+          "texture": 0,
+          "uv": [
+            32.0,
+            20.0,
+            40.0,
+            32.0
+          ]
+        },
+        "up": {
+          "texture": 0,
+          "uv": [
+            28.0,
+            20.0,
+            20.0,
+            16.0
+          ]
+        },
+        "west": {
+          "texture": 0,
+          "uv": [
+            28.0,
+            20.0,
+            32.0,
+            32.0
+          ]
+        }
+      },
+      "from": [
+        -4.0,
+        12.0,
+        -2.0
+      ],
+      "inflate": 0.5,
+      "mirror_uv": false,
+      "name": "belt",
+      "origin": [
+        -0.0,
+        24.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        4.0,
+        24.0,
+        2.0
+      ],
+      "type": "cube",
+      "uuid": "c06d3fee-5c5a-58ac-b4ea-a572b8f5481a",
+      "uv_offset": [
+        16,
+        16
+      ]
+    },
+    {
+      "box_uv": true,
+      "faces": {
+        "down": {
+          "texture": 0,
+          "uv": [
+            12.0,
+            16.0,
+            8.0,
+            20.0
+          ]
+        },
+        "east": {
+          "texture": 0,
+          "uv": [
+            0.0,
+            20.0,
+            4.0,
+            32.0
+          ]
+        },
+        "north": {
+          "texture": 0,
+          "uv": [
+            4.0,
+            20.0,
+            8.0,
+            32.0
+          ]
+        },
+        "south": {
+          "texture": 0,
+          "uv": [
+            12.0,
+            20.0,
+            16.0,
+            32.0
+          ]
+        },
+        "up": {
+          "texture": 0,
+          "uv": [
+            8.0,
+            20.0,
+            4.0,
+            16.0
+          ]
+        },
+        "west": {
+          "texture": 0,
+          "uv": [
+            8.0,
+            20.0,
+            12.0,
+            32.0
+          ]
+        }
+      },
+      "from": [
+        -0.10000000000000009,
+        0.0,
+        -2.0
+      ],
+      "inflate": 0.4,
+      "mirror_uv": false,
+      "name": "right_legging",
+      "origin": [
+        1.9,
+        12.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        3.9,
+        12.0,
+        2.0
+      ],
+      "type": "cube",
+      "uuid": "45797c97-f1f4-504e-96a3-0a16f928400a",
+      "uv_offset": [
+        0,
+        16
+      ]
+    },
+    {
+      "box_uv": true,
+      "faces": {
+        "down": {
+          "texture": 0,
+          "uv": [
+            8.0,
+            16.0,
+            12.0,
+            20.0
+          ]
+        },
+        "east": {
+          "texture": 0,
+          "uv": [
+            12.0,
+            20.0,
+            8.0,
+            32.0
+          ]
+        },
+        "north": {
+          "texture": 0,
+          "uv": [
+            8.0,
+            20.0,
+            4.0,
+            32.0
+          ]
+        },
+        "south": {
+          "texture": 0,
+          "uv": [
+            16.0,
+            20.0,
+            12.0,
+            32.0
+          ]
+        },
+        "up": {
+          "texture": 0,
+          "uv": [
+            4.0,
+            20.0,
+            8.0,
+            16.0
+          ]
+        },
+        "west": {
+          "texture": 0,
+          "uv": [
+            4.0,
+            20.0,
+            0.0,
+            32.0
+          ]
+        }
+      },
+      "from": [
+        -3.9,
+        0.0,
+        -2.0
+      ],
+      "inflate": 0.4,
+      "mirror_uv": true,
+      "name": "left_legging",
+      "origin": [
+        -1.9,
+        12.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        0.10000000000000009,
+        12.0,
+        2.0
+      ],
+      "type": "cube",
+      "uuid": "4e42fe3c-884a-5e35-af8b-ad2bb6a98fea",
+      "uv_offset": [
+        0,
+        16
+      ]
+    }
+  ],
+  "meta": {
+    "box_uv": true,
+    "format_version": "5.0",
+    "model_format": "modded_entity"
+  },
+  "model_identifier": "salamander_layer_2",
+  "name": "salamander_layer_2",
+  "outliner": [
+    {
+      "children": [
+        "c06d3fee-5c5a-58ac-b4ea-a572b8f5481a"
+      ],
+      "export": true,
+      "isOpen": true,
+      "name": "belt",
+      "origin": [
+        -0.0,
+        24.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "uuid": "55d00c34-9016-5043-bc16-16c15ab2cb12",
+      "visibility": true
+    },
+    {
+      "children": [
+        "45797c97-f1f4-504e-96a3-0a16f928400a"
+      ],
+      "export": true,
+      "isOpen": true,
+      "name": "right_legging",
+      "origin": [
+        1.9,
+        12.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "uuid": "30ed00cb-b132-5161-8f19-a4f7d3f62941",
+      "visibility": true
+    },
+    {
+      "children": [
+        "4e42fe3c-884a-5e35-af8b-ad2bb6a98fea"
+      ],
+      "export": true,
+      "isOpen": true,
+      "name": "left_legging",
+      "origin": [
+        -1.9,
+        12.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "uuid": "dbb10440-ff1f-54a6-b0bf-ecd4d1df7c9c",
+      "visibility": true
+    }
+  ],
+  "resolution": {
+    "height": 32,
+    "width": 64
+  },
+  "textures": [
+    {
+      "height": 32,
+      "id": "0",
+      "name": "salamander_layer_2.png",
+      "render_mode": "default",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAAAgCAYAAACinX6EAAABSUlEQVR42u2XMUvDQBTH/9dJhBBIwEA5wRNdAkKmQifBUfwE/QCCfgKnDJ38EEI2P4Gz4FRxqjgIRshgkVZIoBQat3Ow74hQobRkOPJ+cNz93wsP7uW9uwRgGIZhGIZhGIZhGIZhGKZJiN7xmd4kwO3DnbA5AS0AGLw+g2Yay+z/2axOwLjIoQKJc/EIFUgzSJM/CUuzHhc5krCECqT9CQCA2E/RPfUQ+ynW0VafASdHXU2b6ueHxrGqvn8ZCOsTkE1GUIFENhkZB+mqfZkt+/qw/xBMwtJskPqdNPlprQKJ2E/Ns9afAU3ufwAQamdXU0m72w48x/0t7YWezmfmTVfLn2w3FznanQifT0MTlHS7EwHAH1/Vv4rev3yrtcVE72BL1xX8OvIAAFfDYv0PrffvehOwaYBoL9Se46KYTVHHXPct02r6v8APm2zMU1BNarsAAAAASUVORK5CYII=",
+      "uuid": "d7ef4d82-ba37-58a4-a5d2-971c107e5106",
+      "uv_height": 32,
+      "uv_width": 64,
+      "width": 64
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "name": "snake_skin_leggings",
+  "kind": "item",
+  "size": 16,
+  "seed": 0,
+  "mode": "compose",
+  "reference": null,
+  "vanilla": null,
+  "compose": {
+    "legend": {
+      "2": "#363f18",
+      "3": "#4c5722",
+      "4": "#64702d",
+      "5": "#8f9c45",
+      "o": "#2f3815",
+      "k": "#181d0a",
+      "p": "#3f2350",
+      "P": "#61377a",
+      "Q": "#a06cbb",
+      "C": "#cdbb84",
+      "D": "#ece0b4",
+      "t": "#3d2517",
+      "T": "#6b432a"
+    },
+    "materials": {},
+    "layers": [
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "................",
+            "................",
+            "...tttttttttt...",
+            "...tTTPQQPTTt...",
+            "...o44pPPp33k...",
+            "...o54433433k...",
+            "...o543kk343k...",
+            "...o43k..k33k...",
+            "...o54k..k43k...",
+            "...oPQk..kQPk...",
+            "...o43k..k33k...",
+            "...o34k..k32k...",
+            "...oCDk..kDCk...",
+            "...kkkk..kkkk...",
+            "................",
+            "................"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": null,
+        "face": "all",
+        "cube": null,
+        "through": false
+      }
+    ],
+    "faces": {},
+    "reference": null,
+    "model": null,
+    "version": "1.20.1"
+  },
+  "block": null,
+  "particle": null,
+  "gui": null,
+  "armor": null,
+  "downscale": {
+    "method": "edge_aware",
+    "preserve_edges": true
+  },
+  "palette": {
+    "preset": null,
+    "accents": [],
+    "extract": false,
+    "max_colors": null,
+    "ramp_hue_shift": 0.08
+  },
+  "post": {
+    "tiling": "none",
+    "light_direction": "top_left",
+    "max_colors": null,
+    "outline": "none",
+    "outline_color": null,
+    "remove_orphans": false,
+    "clamp": true
+  },
+  "animation": null,
+  "compare_with": "item/iron_leggings",
+  "in_hand": null,
+  "edits": {},
+  "target": {
+    "version": "1.20.1",
+    "loader": "forge"
+  },
+  "export": null
+}

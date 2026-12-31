@@ -1,0 +1,95 @@
+{
+  "name": "eel_skin_red_helmet",
+  "kind": "item",
+  "size": 16,
+  "seed": 0,
+  "mode": "compose",
+  "reference": null,
+  "vanilla": null,
+  "compose": {
+    "legend": {
+      "3": "#3a161c",
+      "4": "#4c2026",
+      "5": "#6a3036",
+      "o": "#1e0a0e",
+      "k": "#0d0305",
+      "f": "#7c2c1e",
+      "F": "#a84c2a",
+      "y": "#c8661e",
+      "Y": "#e88e34"
+    },
+    "materials": {},
+    "layers": [
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "................",
+            "................",
+            ".......yy.......",
+            ".....yofFoy.....",
+            "....o5kfFk4k....",
+            "...oy4kfFk3yk...",
+            "...okkkffkkkk...",
+            "...okYYkkYYkk...",
+            "...okkkkkkkkk...",
+            "...oy4kkkk3yk...",
+            "...o4ykkkky3k...",
+            "...ofFkkkkFfk...",
+            "....kk....kk....",
+            "................",
+            "................",
+            "................"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": null,
+        "face": "all",
+        "cube": null,
+        "through": false
+      }
+    ],
+    "faces": {},
+    "reference": null,
+    "model": null,
+    "version": "1.20.1"
+  },
+  "block": null,
+  "particle": null,
+  "gui": null,
+  "armor": null,
+  "downscale": {
+    "method": "edge_aware",
+    "preserve_edges": true
+  },
+  "palette": {
+    "preset": null,
+    "accents": [],
+    "extract": false,
+    "max_colors": null,
+    "ramp_hue_shift": 0.08
+  },
+  "post": {
+    "tiling": "none",
+    "light_direction": "top_left",
+    "max_colors": null,
+    "outline": "none",
+    "outline_color": null,
+    "remove_orphans": false,
+    "clamp": true
+  },
+  "animation": null,
+  "compare_with": "item/iron_helmet",
+  "in_hand": null,
+  "edits": {},
+  "target": {
+    "version": "1.20.1",
+    "loader": "forge"
+  },
+  "export": null
+}

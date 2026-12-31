@@ -1,0 +1,4902 @@
+{
+  "name": "plains_centaur",
+  "kind": "entity",
+  "size": 16,
+  "seed": 0,
+  "mode": "compose",
+  "reference": null,
+  "vanilla": null,
+  "compose": {
+    "legend": {
+      "1": "#1f120d",
+      "2": "#321e15",
+      "3": "#48291b",
+      "4": "#5b3523",
+      "5": "#70442e",
+      "6": "#86573c",
+      "a": "#9a6547",
+      "b": "#b97f5b",
+      "c": "#d09a73",
+      "C": "#e2b48c",
+      "h": "#1b1311",
+      "H": "#2b1f1a",
+      "i": "#3d2d25",
+      "j": "#54402f",
+      "l": "#4d2a17",
+      "m": "#6e3d1f",
+      "n": "#8d5229",
+      "o": "#ab6c38",
+      "g": "#8a5a1c",
+      "G": "#c08a30",
+      "Y": "#ecc45c",
+      "u": "#2f6fb0",
+      "U": "#5aa2dc",
+      "w": "#f3eee0",
+      "k": "#17100d",
+      "E": "#5b3a1c",
+      "p": "#e3d3a2",
+      "P": "#c0a86f",
+      "q": "#8d7a4a",
+      "r": "#4a8fa8",
+      "s": "#565c62",
+      "S": "#7e858b",
+      "t": "#a7aeb3",
+      "T": "#d3d8da",
+      "x": "#4b3420",
+      "X": "#69492c",
+      "z": "#86613c"
+    },
+    "materials": {},
+    "layers": [
+      {
+        "shape": {
+          "type": "coat",
+          "pattern": "gradient",
+          "tones": "655443",
+          "toward": "down",
+          "size": 4.0,
+          "spacing": null,
+          "edge": "jagged",
+          "area": {
+            "x": [
+              0.0,
+              1.0
+            ],
+            "y": [
+              0.0,
+              1.0
+            ],
+            "z": [
+              0.0,
+              1.0
+            ]
+          },
+          "span": "part"
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "body",
+        "face": "all",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "..........",
+            "..........",
+            "..........",
+            "......5555",
+            ".....555..",
+            "......55..",
+            "..........",
+            "55........",
+            ".555......",
+            "555......."
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "body",
+        "face": "front",
+        "cube": 0,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "..........",
+            "..........",
+            "..........",
+            "....5555.5",
+            ".....55..5",
+            "..........",
+            "..........",
+            "..........",
+            "..........",
+            "...5555..."
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "body",
+        "face": "back",
+        "cube": 0,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "......................",
+            "......................",
+            "...................555",
+            "....................55",
+            ".....................5",
+            "..55............55....",
+            "5555...........55.....",
+            ".555................55",
+            ".....................5",
+            ".55..................."
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "body",
+        "face": "left",
+        "cube": 0,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "555...................",
+            "......................",
+            ".....................5",
+            "......................",
+            "......................",
+            "......................",
+            "............55........",
+            "55........555555......",
+            ".55.......5.....555...",
+            "..........5..........."
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "body",
+        "face": "right",
+        "cube": 0,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "..........",
+            "..........",
+            "55........",
+            "5.........",
+            "..........",
+            "..........",
+            ".........5",
+            "......555.",
+            "....5555.5",
+            "......55..",
+            "..........",
+            "..........",
+            "..........",
+            "..........",
+            "..........",
+            "..........",
+            "..........",
+            "..........",
+            "..........",
+            "..........",
+            ".555......",
+            "5...55...."
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "body",
+        "face": "top",
+        "cube": 0,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "..........",
+            "..........",
+            "..........",
+            "..........",
+            "..........",
+            "...55555..",
+            "......55..",
+            "..........",
+            "..........",
+            "...5555...",
+            "....55....",
+            "..........",
+            "..........",
+            ".........5",
+            ".....55...",
+            ".....5555.",
+            "......555.",
+            "..........",
+            "..........",
+            "..........",
+            "..........",
+            ".........."
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "body",
+        "face": "bottom",
+        "cube": 0,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "..........",
+            ".....3333.",
+            "......3..3",
+            "........33",
+            ".........3",
+            "..........",
+            "..........",
+            "..........",
+            "..........",
+            ".3333....."
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "body",
+        "face": "front",
+        "cube": 0,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            ".....333..",
+            "..........",
+            "..........",
+            "..........",
+            "..........",
+            ".33.......",
+            ".3.......3",
+            "..333.....",
+            "..........",
+            ".........."
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "body",
+        "face": "back",
+        "cube": 0,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "......................",
+            "............333.......",
+            "......................",
+            "......................",
+            "..............33......",
+            "......333......3......",
+            ".333..333.....33......",
+            ".33.................33",
+            "3....................3",
+            "..................3333"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "body",
+        "face": "left",
+        "cube": 0,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "...33.................",
+            "....333...............",
+            "............333.......",
+            ".............3........",
+            "......................",
+            "..........33.......33.",
+            "..........333333333.33",
+            "...............333...3",
+            "...............333....",
+            "......................"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "body",
+        "face": "right",
+        "cube": 0,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "..........",
+            "..........",
+            "......3333",
+            ".......3..",
+            "......3333",
+            "........3.",
+            "........33",
+            "..........",
+            "..........",
+            "..........",
+            "..........",
+            "........33",
+            "........33",
+            "........3.",
+            "..........",
+            "3333......",
+            "33333.....",
+            "3333......",
+            "..........",
+            "..........",
+            "..........",
+            ".........."
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "body",
+        "face": "top",
+        "cube": 0,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "..........",
+            "..........",
+            "..........",
+            "..........",
+            "..........",
+            ".3333.....",
+            "..........",
+            "..........",
+            ".....33...",
+            "..........",
+            "..........",
+            "..........",
+            "..........",
+            "..........",
+            "..........",
+            ".....33...",
+            "....3....3",
+            ".........3",
+            "...33.....",
+            "...333....",
+            "..........",
+            ".....333.."
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "body",
+        "face": "bottom",
+        "cube": 0,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "coat",
+          "pattern": "gradient",
+          "tones": "m",
+          "toward": "down",
+          "size": 4.0,
+          "spacing": null,
+          "edge": "jagged",
+          "area": {
+            "x": [
+              0.0,
+              1.0
+            ],
+            "y": [
+              0.0,
+              1.0
+            ],
+            "z": [
+              0.0,
+              1.0
+            ]
+          },
+          "span": "part"
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "girth",
+        "face": "all",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "coat",
+          "pattern": "spots",
+          "tones": "n",
+          "toward": "down",
+          "size": 1.4,
+          "spacing": 4.0,
+          "edge": "jagged",
+          "area": {
+            "x": [
+              0.0,
+              1.0
+            ],
+            "y": [
+              0.0,
+              1.0
+            ],
+            "z": [
+              0.0,
+              1.0
+            ]
+          },
+          "span": "part"
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "girth",
+        "face": "all",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "lnl",
+            "lnl",
+            "lnl",
+            "lnl",
+            "GYG",
+            "GkG",
+            "GGG",
+            "lnl",
+            "lml",
+            "lml"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "girth",
+        "face": "left",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "lnl",
+            "lnl",
+            "lnl",
+            "lnl",
+            "GYG",
+            "GkG",
+            "GGG",
+            "lnl",
+            "lml",
+            "lml"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "girth",
+        "face": "right",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "coat",
+          "pattern": "gradient",
+          "tones": "m",
+          "toward": "down",
+          "size": 4.0,
+          "spacing": null,
+          "edge": "jagged",
+          "area": {
+            "x": [
+              0.0,
+              1.0
+            ],
+            "y": [
+              0.0,
+              1.0
+            ],
+            "z": [
+              0.0,
+              1.0
+            ]
+          },
+          "span": "part"
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "blanket",
+        "face": "top",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "coat",
+          "pattern": "gradient",
+          "tones": "m",
+          "toward": "down",
+          "size": 4.0,
+          "spacing": null,
+          "edge": "jagged",
+          "area": {
+            "x": [
+              0.0,
+              1.0
+            ],
+            "y": [
+              0.0,
+              1.0
+            ],
+            "z": [
+              0.0,
+              1.0
+            ]
+          },
+          "span": "part"
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "blanket",
+        "face": "left",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "coat",
+          "pattern": "gradient",
+          "tones": "m",
+          "toward": "down",
+          "size": 4.0,
+          "spacing": null,
+          "edge": "jagged",
+          "area": {
+            "x": [
+              0.0,
+              1.0
+            ],
+            "y": [
+              0.0,
+              1.0
+            ],
+            "z": [
+              0.0,
+              1.0
+            ]
+          },
+          "span": "part"
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "blanket",
+        "face": "right",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "coat",
+          "pattern": "gradient",
+          "tones": "l",
+          "toward": "down",
+          "size": 4.0,
+          "spacing": null,
+          "edge": "jagged",
+          "area": {
+            "x": [
+              0.0,
+              1.0
+            ],
+            "y": [
+              0.0,
+              1.0
+            ],
+            "z": [
+              0.0,
+              1.0
+            ]
+          },
+          "span": "part"
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "blanket",
+        "face": "front",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "coat",
+          "pattern": "gradient",
+          "tones": "m",
+          "toward": "down",
+          "size": 4.0,
+          "spacing": null,
+          "edge": "jagged",
+          "area": {
+            "x": [
+              0.0,
+              1.0
+            ],
+            "y": [
+              0.0,
+              1.0
+            ],
+            "z": [
+              0.0,
+              1.0
+            ]
+          },
+          "span": "part"
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "blanket",
+        "face": "back",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "GGGGGGGGGG",
+            "mnmmnnmmnm",
+            "nommuummon",
+            "nmmuUUumnm",
+            "mmuUwwUumm",
+            "nmmuUUumnm",
+            "nommuummon",
+            "mnmmnnmmnm",
+            "GGGGGGGGGG"
+          ],
+          "x": 0,
+          "y": 2
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "blanket",
+        "face": "top",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "mnmmnmmnmmnmm",
+            "nmuuUmmuuUmnm",
+            "GGGGGGGGGGGGG",
+            "g.g.g.g.g.g.g"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "blanket",
+        "face": "left",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "mnmmnmmnmmnmm",
+            "nmuuUmmuuUmnm",
+            "GGGGGGGGGGGGG",
+            "g.g.g.g.g.g.g"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "blanket",
+        "face": "right",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "coat",
+          "pattern": "gradient",
+          "tones": "Ccbb",
+          "toward": "down",
+          "size": 4.0,
+          "spacing": null,
+          "edge": "jagged",
+          "area": {
+            "x": [
+              0.0,
+              1.0
+            ],
+            "y": [
+              0.0,
+              1.0
+            ],
+            "z": [
+              0.0,
+              1.0
+            ]
+          },
+          "span": "part"
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "torso",
+        "face": "all",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "bcCbbCcb",
+            "cCCccCCc",
+            "bcCccCcb",
+            "abcbbcba"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "torso",
+        "face": "front",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "nn....nn",
+            "nonmmnon",
+            "nGYnnGYn",
+            "nogmmgon",
+            "mnnoonnm",
+            "lmnoonml",
+            "lmnnnnml",
+            "gggGGggg",
+            "GYGYYGYG",
+            "gggGGggg",
+            "mnmnnmnm"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "cuirass",
+        "face": "front",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "nn.nn.nn",
+            "nonnnnon",
+            "mnnmmnnm",
+            "mnnllnnm",
+            "mnnmmnnm",
+            "lmnmmnml",
+            "lmnmmnml",
+            "gggggggg",
+            "GYGYYGYG",
+            "gggggggg",
+            "mnmnnmnm"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "cuirass",
+        "face": "back",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "nmmn",
+            "n..n",
+            "nmmn",
+            "mnnm",
+            "mnnm",
+            "lmml",
+            "lmml",
+            "gggg",
+            "GYYG",
+            "gggg",
+            "mnnm"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "cuirass",
+        "face": "left",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "nmmn",
+            "n..n",
+            "nmmn",
+            "mnnm",
+            "mnnm",
+            "lmml",
+            "lmml",
+            "gggg",
+            "GYYG",
+            "gggg",
+            "mnnm"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "cuirass",
+        "face": "right",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "nn....nn",
+            "nn....nn",
+            "nn....nn",
+            "nn....nn"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "cuirass",
+        "face": "top",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "mnmnmnmnmnmnmnmnmnmnmnmn",
+            "nomonomonomonomonomonomo",
+            "lnlmlnlmlnlmlnlmlnlmlnlm",
+            "G.G.G.G.G.G.G.G.G.G.G.G."
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "strips",
+        "face": "sides",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "coat",
+          "pattern": "gradient",
+          "tones": "Ccc",
+          "toward": "down",
+          "size": 4.0,
+          "spacing": null,
+          "edge": "jagged",
+          "area": {
+            "x": [
+              0.0,
+              1.0
+            ],
+            "y": [
+              0.0,
+              1.0
+            ],
+            "z": [
+              0.0,
+              1.0
+            ]
+          },
+          "span": "part"
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "head",
+        "face": "all",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "HHiHHiHH",
+            "HcCCCCcH",
+            "cCcccCCc",
+            "iiibbiii",
+            "bwEccEwb",
+            "bcCbbCcb",
+            "HabaabaH",
+            "HHhaahHH"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "head",
+        "face": "front",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "HHHHHHHH",
+            "HHHHHHHH",
+            "HHHHHHHH",
+            "cccbHHHH",
+            "cccbcHHH",
+            "ccbabHHH",
+            "HHHbbHHH",
+            "HHHHbHHH"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "head",
+        "face": "left",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "HHHHHHHH",
+            "HHHHHHHH",
+            "HHHHHHHH",
+            "HHHHbccc",
+            "HHHcbccc",
+            "HHHbabcc",
+            "HHHbbHHH",
+            "HHHbHHHH"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "head",
+        "face": "right",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "coat",
+          "pattern": "gradient",
+          "tones": "H",
+          "toward": "down",
+          "size": 4.0,
+          "spacing": null,
+          "edge": "jagged",
+          "area": {
+            "x": [
+              0.0,
+              1.0
+            ],
+            "y": [
+              0.0,
+              1.0
+            ],
+            "z": [
+              0.0,
+              1.0
+            ]
+          },
+          "span": "part"
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "head",
+        "face": "top",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "coat",
+          "pattern": "gradient",
+          "tones": "H",
+          "toward": "down",
+          "size": 4.0,
+          "spacing": null,
+          "edge": "jagged",
+          "area": {
+            "x": [
+              0.0,
+              1.0
+            ],
+            "y": [
+              0.0,
+              1.0
+            ],
+            "z": [
+              0.0,
+              1.0
+            ]
+          },
+          "span": "part"
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "head",
+        "face": "back",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "iHjiHijH",
+            "HijHiHij",
+            "jHiHjiHi",
+            "iHjiHiHj",
+            "HiHjiHjH",
+            "jHiHiHiH",
+            "iHjHijHi",
+            "HiHijHiH"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "hair",
+        "face": "top",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "ijHiiHji",
+            "Hi....iH",
+            "i......i"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "hair",
+        "face": "front",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "jiHjiHij",
+            "iHijHiHj",
+            "ijHiHjHi",
+            ".jiHiHiH",
+            "..HiHjHi",
+            "..iHiHih",
+            "...HiHih",
+            "...hHihh"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "hair",
+        "face": "left",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "jiHijHij",
+            "jHiHjiHi",
+            "iHjHiHji",
+            "HiHiHij.",
+            "iHjHiH..",
+            "hiHiHi..",
+            "hiHiH...",
+            "hhiHh..."
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "hair",
+        "face": "right",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "iHiijiii",
+            "iHiijiii",
+            "iHiijiii",
+            "iiiiiiij",
+            "jiiiijjj",
+            "jijjijjj",
+            "jijjijjj",
+            "jijjjjii"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "hair",
+        "face": "back",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "coat",
+          "pattern": "gradient",
+          "tones": "H",
+          "toward": "down",
+          "size": 4.0,
+          "spacing": null,
+          "edge": "jagged",
+          "area": {
+            "x": [
+              0.0,
+              1.0
+            ],
+            "y": [
+              0.0,
+              1.0
+            ],
+            "z": [
+              0.0,
+              1.0
+            ]
+          },
+          "span": "part"
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "long_hair",
+        "face": "top",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "ijhjiHhH",
+            "ijhjiHhH",
+            "ijhjiHhH",
+            "Hhjiiihi",
+            "HhjijiHi",
+            "HhjijiHi",
+            "HHjijiHi",
+            "HHjijiHi",
+            "i.hjjH.j",
+            "..h.i..j",
+            ".......j"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "long_hair",
+        "face": "back",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "hHhHhHhH",
+            "hHhHhHhH",
+            "hHhHhHhH",
+            "HHHhhhhH",
+            "HHHhhhhh",
+            "HhHhHhHh",
+            "HhHHHhHh",
+            "HhHHHhHh",
+            "h..HHHHh",
+            "...HHHH.",
+            "....h.h."
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "long_hair",
+        "face": "front",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "Hi",
+            "Hi",
+            "Hi",
+            "Hi",
+            "Hi",
+            "Hi",
+            "Hi",
+            "Hi"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "long_hair",
+        "face": "left",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "iH",
+            "iH",
+            "iH",
+            "iH",
+            "iH",
+            "iH",
+            "iH",
+            "iH"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "long_hair",
+        "face": "right",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "coat",
+          "pattern": "gradient",
+          "tones": "H",
+          "toward": "down",
+          "size": 4.0,
+          "spacing": null,
+          "edge": "jagged",
+          "area": {
+            "x": [
+              0.0,
+              1.0
+            ],
+            "y": [
+              0.0,
+              1.0
+            ],
+            "z": [
+              0.0,
+              1.0
+            ]
+          },
+          "span": "part"
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "beard",
+        "face": "all",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "HabbaH",
+            "iHhhHi",
+            "HijiHH",
+            "hHiHjh"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "beard",
+        "face": "front",
+        "cube": 0,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "ijH",
+            "HhH"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "beard",
+        "face": "front",
+        "cube": 1,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "coat",
+          "pattern": "gradient",
+          "tones": "H",
+          "toward": "down",
+          "size": 4.0,
+          "spacing": null,
+          "edge": "jagged",
+          "area": {
+            "x": [
+              0.0,
+              1.0
+            ],
+            "y": [
+              0.0,
+              1.0
+            ],
+            "z": [
+              0.0,
+              1.0
+            ]
+          },
+          "span": "part"
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "braid",
+        "face": "all",
+        "cube": 0,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "iHiHiHiH",
+            "HjHjHjHj",
+            "iHiHiHiH"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "braid",
+        "face": "sides",
+        "cube": 0,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "coat",
+          "pattern": "gradient",
+          "tones": "H",
+          "toward": "down",
+          "size": 4.0,
+          "spacing": null,
+          "edge": "jagged",
+          "area": {
+            "x": [
+              0.0,
+              1.0
+            ],
+            "y": [
+              0.0,
+              1.0
+            ],
+            "z": [
+              0.0,
+              1.0
+            ]
+          },
+          "span": "part"
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "braid",
+        "face": "all",
+        "cube": 2,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "iHiHiHiH",
+            "HjHjHjHj",
+            "iHiHiHiH"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "braid",
+        "face": "sides",
+        "cube": 2,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "coat",
+          "pattern": "gradient",
+          "tones": "Y",
+          "toward": "down",
+          "size": 4.0,
+          "spacing": null,
+          "edge": "jagged",
+          "area": {
+            "x": [
+              0.0,
+              1.0
+            ],
+            "y": [
+              0.0,
+              1.0
+            ],
+            "z": [
+              0.0,
+              1.0
+            ]
+          },
+          "span": "part"
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "braid",
+        "face": "all",
+        "cube": 1,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "coat",
+          "pattern": "gradient",
+          "tones": "i",
+          "toward": "down",
+          "size": 4.0,
+          "spacing": null,
+          "edge": "jagged",
+          "area": {
+            "x": [
+              0.0,
+              1.0
+            ],
+            "y": [
+              0.0,
+              1.0
+            ],
+            "z": [
+              0.0,
+              1.0
+            ]
+          },
+          "span": "part"
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "braid",
+        "face": "all",
+        "cube": 3,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "coat",
+          "pattern": "gradient",
+          "tones": "Ccbb",
+          "toward": "down",
+          "size": 4.0,
+          "spacing": null,
+          "edge": "jagged",
+          "area": {
+            "x": [
+              0.0,
+              1.0
+            ],
+            "y": [
+              0.0,
+              1.0
+            ],
+            "z": [
+              0.0,
+              1.0
+            ]
+          },
+          "span": "part"
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "right_arm",
+        "face": "all",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "cUcUccUUcUcUccUc",
+            "UuUccUuUUccUuccU",
+            "cUuUcccUuUccUuUc",
+            "uccUuUcccUuUccuU"
+          ],
+          "x": 0,
+          "y": 3
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "right_arm",
+        "face": "sides",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "bacb",
+            "acba"
+          ],
+          "x": 0,
+          "y": 10
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "right_arm",
+        "face": "front",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "coat",
+          "pattern": "gradient",
+          "tones": "n",
+          "toward": "down",
+          "size": 4.0,
+          "spacing": null,
+          "edge": "jagged",
+          "area": {
+            "x": [
+              0.0,
+              1.0
+            ],
+            "y": [
+              0.0,
+              1.0
+            ],
+            "z": [
+              0.0,
+              1.0
+            ]
+          },
+          "span": "part"
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "right_pad",
+        "face": "all",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "onnoonnoonnoonno",
+            "nmonnomnnmonnomn",
+            "mnnmmnnmmnnmmnnm",
+            "GYGGYGGYGGYGGYGG"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "right_pad",
+        "face": "sides",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "nono",
+            "oYno",
+            "noon",
+            "mnon"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "right_pad",
+        "face": "top",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "coat",
+          "pattern": "gradient",
+          "tones": "m",
+          "toward": "down",
+          "size": 4.0,
+          "spacing": null,
+          "edge": "jagged",
+          "area": {
+            "x": [
+              0.0,
+              1.0
+            ],
+            "y": [
+              0.0,
+              1.0
+            ],
+            "z": [
+              0.0,
+              1.0
+            ]
+          },
+          "span": "part"
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "right_bracer",
+        "face": "all",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "GGGGGGGGGGGGGGGG",
+            "mnomnnmomnomnnmo",
+            "gggggggggggggggg"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "right_bracer",
+        "face": "sides",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "coat",
+          "pattern": "gradient",
+          "tones": "Ccbb",
+          "toward": "down",
+          "size": 4.0,
+          "spacing": null,
+          "edge": "jagged",
+          "area": {
+            "x": [
+              0.0,
+              1.0
+            ],
+            "y": [
+              0.0,
+              1.0
+            ],
+            "z": [
+              0.0,
+              1.0
+            ]
+          },
+          "span": "part"
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "left_arm",
+        "face": "all",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "cUcUccUUcUcUccUc",
+            "UuUccUuUUccUuccU",
+            "cUuUcccUuUccUuUc",
+            "uccUuUcccUuUccuU"
+          ],
+          "x": 0,
+          "y": 3
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "left_arm",
+        "face": "sides",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "bacb",
+            "acba"
+          ],
+          "x": 0,
+          "y": 10
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "left_arm",
+        "face": "front",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "coat",
+          "pattern": "gradient",
+          "tones": "n",
+          "toward": "down",
+          "size": 4.0,
+          "spacing": null,
+          "edge": "jagged",
+          "area": {
+            "x": [
+              0.0,
+              1.0
+            ],
+            "y": [
+              0.0,
+              1.0
+            ],
+            "z": [
+              0.0,
+              1.0
+            ]
+          },
+          "span": "part"
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "left_pad",
+        "face": "all",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "onnoonnoonnoonno",
+            "nmonnomnnmonnomn",
+            "mnnmmnnmmnnmmnnm",
+            "GYGGYGGYGGYGGYGG"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "left_pad",
+        "face": "sides",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "nono",
+            "oYno",
+            "noon",
+            "mnon"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "left_pad",
+        "face": "top",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "coat",
+          "pattern": "gradient",
+          "tones": "m",
+          "toward": "down",
+          "size": 4.0,
+          "spacing": null,
+          "edge": "jagged",
+          "area": {
+            "x": [
+              0.0,
+              1.0
+            ],
+            "y": [
+              0.0,
+              1.0
+            ],
+            "z": [
+              0.0,
+              1.0
+            ]
+          },
+          "span": "part"
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "left_bracer",
+        "face": "all",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "GGGGGGGGGGGGGGGG",
+            "mnomnnmomnomnnmo",
+            "gggggggggggggggg"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "left_bracer",
+        "face": "sides",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "coat",
+          "pattern": "gradient",
+          "tones": "X",
+          "toward": "down",
+          "size": 4.0,
+          "spacing": null,
+          "edge": "jagged",
+          "area": {
+            "x": [
+              0.0,
+              1.0
+            ],
+            "y": [
+              0.0,
+              1.0
+            ],
+            "z": [
+              0.0,
+              1.0
+            ]
+          },
+          "span": "part"
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "spear",
+        "face": "all",
+        "cube": 0,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "XzXx",
+            "zXxX",
+            "XzxX",
+            "XXxz",
+            "XzXx",
+            "zXxX",
+            "XzxX",
+            "XXxz",
+            "XzXx",
+            "zXxX",
+            "XzxX",
+            "XXxz",
+            "XzXx",
+            "zXxX",
+            "XzxX",
+            "XXxz",
+            "XzXx",
+            "zXxX",
+            "XzxX",
+            "XXxz",
+            "XzXx",
+            "zXxX",
+            "XzxX",
+            "XXxz",
+            "XzXx",
+            "zXxX",
+            "XzxX",
+            "XXxz",
+            "XzXx",
+            "zXxX",
+            "XzxX",
+            "XXxz",
+            "XzXx",
+            "zXxX",
+            "XzxX",
+            "XXxz",
+            "XzXx",
+            "zXxX"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "spear",
+        "face": "sides",
+        "cube": 0,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "coat",
+          "pattern": "gradient",
+          "tones": "n",
+          "toward": "down",
+          "size": 4.0,
+          "spacing": null,
+          "edge": "jagged",
+          "area": {
+            "x": [
+              0.0,
+              1.0
+            ],
+            "y": [
+              0.0,
+              1.0
+            ],
+            "z": [
+              0.0,
+              1.0
+            ]
+          },
+          "span": "part"
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "spear",
+        "face": "all",
+        "cube": 1,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "onmnonmn",
+            "mnlmmnlm",
+            "onmnonmn"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "spear",
+        "face": "sides",
+        "cube": 1,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            ".T..",
+            ".Tt.",
+            "TTtS",
+            "Ttss",
+            "TtSs",
+            "TtSs",
+            "tTSs",
+            "tSss",
+            ".Ss."
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "spear_head",
+        "face": "left",
+        "cube": null,
+        "through": true
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "T",
+            "T",
+            "t",
+            "t",
+            "t",
+            "S",
+            "S",
+            "s",
+            "s"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "spear_head",
+        "face": "front",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "S",
+            "S",
+            "S",
+            "s",
+            "s",
+            "s",
+            "s",
+            "s",
+            "s"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "spear_head",
+        "face": "back",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "nm",
+            "n.",
+            "Uu",
+            "U.",
+            "U."
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "spear_tie",
+        "face": "left",
+        "cube": null,
+        "through": true
+      },
+      {
+        "shape": {
+          "type": "coat",
+          "pattern": "gradient",
+          "tones": "nnm",
+          "toward": "down",
+          "size": 4.0,
+          "spacing": null,
+          "edge": "jagged",
+          "area": {
+            "x": [
+              0.0,
+              1.0
+            ],
+            "y": [
+              0.0,
+              1.0
+            ],
+            "z": [
+              0.0,
+              1.0
+            ]
+          },
+          "span": "part"
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "right_bag",
+        "face": "all",
+        "cube": 0,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "coat",
+          "pattern": "spots",
+          "tones": "l",
+          "toward": "down",
+          "size": 1.3,
+          "spacing": 4.0,
+          "edge": "jagged",
+          "area": {
+            "x": [
+              0.0,
+              1.0
+            ],
+            "y": [
+              0.0,
+              1.0
+            ],
+            "z": [
+              0.0,
+              1.0
+            ]
+          },
+          "span": "part"
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "right_bag",
+        "face": "all",
+        "cube": 0,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "coat",
+          "pattern": "gradient",
+          "tones": "n",
+          "toward": "down",
+          "size": 4.0,
+          "spacing": null,
+          "edge": "jagged",
+          "area": {
+            "x": [
+              0.0,
+              1.0
+            ],
+            "y": [
+              0.0,
+              1.0
+            ],
+            "z": [
+              0.0,
+              1.0
+            ]
+          },
+          "span": "part"
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "right_bag",
+        "face": "all",
+        "cube": 1,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "coat",
+          "pattern": "gradient",
+          "tones": "o",
+          "toward": "down",
+          "size": 4.0,
+          "spacing": null,
+          "edge": "jagged",
+          "area": {
+            "x": [
+              0.0,
+              1.0
+            ],
+            "y": [
+              0.0,
+              1.0
+            ],
+            "z": [
+              0.0,
+              1.0
+            ]
+          },
+          "span": "part"
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "right_bag",
+        "face": "top",
+        "cube": 1,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "onnnonno",
+            "lllllmll"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "right_bag",
+        "face": "right",
+        "cube": 1,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "coat",
+          "pattern": "gradient",
+          "tones": "p",
+          "toward": "down",
+          "size": 4.0,
+          "spacing": null,
+          "edge": "jagged",
+          "area": {
+            "x": [
+              0.0,
+              1.0
+            ],
+            "y": [
+              0.0,
+              1.0
+            ],
+            "z": [
+              0.0,
+              1.0
+            ]
+          },
+          "span": "part"
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "right_bag",
+        "face": "all",
+        "cube": 2,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "pUppP",
+            "PuPPq"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "right_bag",
+        "face": "right",
+        "cube": 2,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "pP",
+            "UU",
+            "pp",
+            "pP",
+            "pp"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "right_bag",
+        "face": "top",
+        "cube": 2,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "coat",
+          "pattern": "gradient",
+          "tones": "G",
+          "toward": "down",
+          "size": 4.0,
+          "spacing": null,
+          "edge": "jagged",
+          "area": {
+            "x": [
+              0.0,
+              1.0
+            ],
+            "y": [
+              0.0,
+              1.0
+            ],
+            "z": [
+              0.0,
+              1.0
+            ]
+          },
+          "span": "part"
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "right_bag",
+        "face": "all",
+        "cube": 3,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "coat",
+          "pattern": "gradient",
+          "tones": "H",
+          "toward": "down",
+          "size": 4.0,
+          "spacing": null,
+          "edge": "jagged",
+          "area": {
+            "x": [
+              0.0,
+              1.0
+            ],
+            "y": [
+              0.0,
+              1.0
+            ],
+            "z": [
+              0.0,
+              1.0
+            ]
+          },
+          "span": "part"
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "tail",
+        "face": "all",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "jhjijHiHihjh",
+            "jhjijHiHihjh",
+            "jhjijHiHihjh",
+            "jjjjjHiHHhjH",
+            "ijjjjhHHHhhH",
+            "ijijihHhHHhH",
+            "iiijihHhiHhi"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "tail",
+        "face": "sides",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "coat",
+          "pattern": "gradient",
+          "tones": "H",
+          "toward": "down",
+          "size": 4.0,
+          "spacing": null,
+          "edge": "jagged",
+          "area": {
+            "x": [
+              0.0,
+              1.0
+            ],
+            "y": [
+              0.0,
+              1.0
+            ],
+            "z": [
+              0.0,
+              1.0
+            ]
+          },
+          "span": "part"
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "tail_low",
+        "face": "all",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "iHHHHHiHHHhihiHi",
+            "iHHHHHiHHHhihiHi",
+            "iHHHHHiHHHhihiHi",
+            "HiHhihHHhhHHhiHi",
+            "HiHhihHHhhHHHHHi",
+            "HihhihHihhHHHHhH",
+            "HihhHHHihHhHHHhH",
+            "hHhhHHhihHhhiHhH",
+            "hHhHHHhHHHhhiHhi",
+            "hHhHHhhHHHHhihhi"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "tail_low",
+        "face": "sides",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "hihH",
+            "..hH",
+            "..hH",
+            "....",
+            "...."
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "tail_ends",
+        "face": "front",
+        "cube": 0,
+        "through": true
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "hHiH",
+            "hHiH",
+            ".Hi.",
+            ".ih.",
+            ".i.."
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "tail_ends",
+        "face": "left",
+        "cube": 1,
+        "through": true
+      },
+      {
+        "shape": {
+          "type": "coat",
+          "pattern": "gradient",
+          "tones": "54433",
+          "toward": "down",
+          "size": 4.0,
+          "spacing": null,
+          "edge": "jagged",
+          "area": {
+            "x": [
+              0.0,
+              1.0
+            ],
+            "y": [
+              0.0,
+              1.0
+            ],
+            "z": [
+              0.0,
+              1.0
+            ]
+          },
+          "span": "part"
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "right_front_leg",
+        "face": "all",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "....",
+            "....",
+            "....",
+            "....",
+            "...3",
+            "...3",
+            "....",
+            "..33",
+            ".333",
+            "....",
+            "...."
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "right_front_leg",
+        "face": "front",
+        "cube": 0,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "..33",
+            "33..",
+            "..3.",
+            "....",
+            "....",
+            "....",
+            "....",
+            "....",
+            "....",
+            "....",
+            "...."
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "right_front_leg",
+        "face": "back",
+        "cube": 0,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "....",
+            "....",
+            "..33",
+            "....",
+            "....",
+            "....",
+            "....",
+            "....",
+            "....",
+            "....",
+            "..33"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "right_front_leg",
+        "face": "left",
+        "cube": 0,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "3333",
+            ".33.",
+            "....",
+            "....",
+            "....",
+            "....",
+            "....",
+            "..33",
+            ".33.",
+            "33..",
+            "...."
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "right_front_leg",
+        "face": "right",
+        "cube": 0,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "....",
+            "...3",
+            "..33",
+            "...."
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "right_front_leg",
+        "face": "top",
+        "cube": 0,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "....",
+            "....",
+            "...3",
+            "...."
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "right_front_leg",
+        "face": "bottom",
+        "cube": 0,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "i.HiH.iHi.HiH.iH",
+            "HhHhHhHhHhHhHhHh",
+            "hkhkhkhkhkhkhkhk"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "right_front_hoof",
+        "face": "sides",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "coat",
+          "pattern": "gradient",
+          "tones": "k",
+          "toward": "down",
+          "size": 4.0,
+          "spacing": null,
+          "edge": "jagged",
+          "area": {
+            "x": [
+              0.0,
+              1.0
+            ],
+            "y": [
+              0.0,
+              1.0
+            ],
+            "z": [
+              0.0,
+              1.0
+            ]
+          },
+          "span": "part"
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "right_front_hoof",
+        "face": "bottom",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "coat",
+          "pattern": "gradient",
+          "tones": "54433",
+          "toward": "down",
+          "size": 4.0,
+          "spacing": null,
+          "edge": "jagged",
+          "area": {
+            "x": [
+              0.0,
+              1.0
+            ],
+            "y": [
+              0.0,
+              1.0
+            ],
+            "z": [
+              0.0,
+              1.0
+            ]
+          },
+          "span": "part"
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "right_hind_leg",
+        "face": "all",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "....",
+            "....",
+            "....",
+            "3333",
+            "3333",
+            "333.",
+            "....",
+            "....",
+            "....",
+            "....",
+            "...."
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "right_hind_leg",
+        "face": "front",
+        "cube": 0,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "....",
+            "....",
+            "....",
+            "....",
+            "....",
+            "....",
+            "....",
+            "...3",
+            "....",
+            "..33",
+            ".3.."
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "right_hind_leg",
+        "face": "back",
+        "cube": 0,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "....",
+            "....",
+            "....",
+            "....",
+            "333.",
+            ".333",
+            "..33",
+            "....",
+            "....",
+            "....",
+            "...."
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "right_hind_leg",
+        "face": "left",
+        "cube": 0,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "....",
+            "....",
+            "....",
+            "....",
+            "....",
+            "....",
+            "....",
+            "...3",
+            "..33",
+            "....",
+            "...."
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "right_hind_leg",
+        "face": "right",
+        "cube": 0,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "....",
+            "....",
+            "....",
+            "..33"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "right_hind_leg",
+        "face": "top",
+        "cube": 0,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "....",
+            "....",
+            "..33",
+            "...."
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "right_hind_leg",
+        "face": "bottom",
+        "cube": 0,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "i.HiH.iHi.HiH.iH",
+            "HhHhHhHhHhHhHhHh",
+            "hkhkhkhkhkhkhkhk"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "right_hind_hoof",
+        "face": "sides",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "coat",
+          "pattern": "gradient",
+          "tones": "k",
+          "toward": "down",
+          "size": 4.0,
+          "spacing": null,
+          "edge": "jagged",
+          "area": {
+            "x": [
+              0.0,
+              1.0
+            ],
+            "y": [
+              0.0,
+              1.0
+            ],
+            "z": [
+              0.0,
+              1.0
+            ]
+          },
+          "span": "part"
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "right_hind_hoof",
+        "face": "bottom",
+        "cube": null,
+        "through": false
+      }
+    ],
+    "faces": {},
+    "reference": null,
+    "model": {
+      "texture_width": 128,
+      "texture_height": 128,
+      "parts": [
+        {
+          "name": "body",
+          "pivot": [
+            0.0,
+            13.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -5.0,
+                11.0,
+                -11.0
+              ],
+              "size": [
+                10,
+                10,
+                22
+              ],
+              "faces": null,
+              "uv": [
+                4,
+                0
+              ],
+              "mirror": false,
+              "inflate": 0.0
+            }
+          ],
+          "overlay": false,
+          "parent": null,
+          "at": null,
+          "repeat": null,
+          "mirror_as": null,
+          "texture_from": null,
+          "copy_of": null
+        },
+        {
+          "name": "girth",
+          "pivot": [
+            0.0,
+            13.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -5.0,
+                11.0,
+                -3.0
+              ],
+              "size": [
+                10,
+                10,
+                3
+              ],
+              "faces": null,
+              "uv": [
+                94,
+                55
+              ],
+              "mirror": false,
+              "inflate": 0.35
+            }
+          ],
+          "overlay": true,
+          "parent": "body",
+          "at": null,
+          "repeat": null,
+          "mirror_as": null,
+          "texture_from": null,
+          "copy_of": null
+        },
+        {
+          "name": "blanket",
+          "pivot": [
+            0.0,
+            13.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -5.0,
+                17.0,
+                -5.0
+              ],
+              "size": [
+                10,
+                4,
+                13
+              ],
+              "faces": null,
+              "uv": [
+                68,
+                0
+              ],
+              "mirror": false,
+              "inflate": 0.25
+            }
+          ],
+          "overlay": true,
+          "parent": "body",
+          "at": null,
+          "repeat": null,
+          "mirror_as": null,
+          "texture_from": null,
+          "copy_of": null
+        },
+        {
+          "name": "torso",
+          "pivot": [
+            0.0,
+            21.0,
+            -8.5
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -4.0,
+                19.0,
+                -10.5
+              ],
+              "size": [
+                8,
+                12,
+                4
+              ],
+              "faces": null,
+              "uv": [
+                0,
+                39
+              ],
+              "mirror": false,
+              "inflate": 0.0
+            }
+          ],
+          "overlay": false,
+          "parent": "body",
+          "at": null,
+          "repeat": null,
+          "mirror_as": null,
+          "texture_from": null,
+          "copy_of": null
+        },
+        {
+          "name": "cuirass",
+          "pivot": [
+            0.0,
+            21.0,
+            -8.5
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -4.0,
+                20.0,
+                -10.5
+              ],
+              "size": [
+                8,
+                11,
+                4
+              ],
+              "faces": null,
+              "uv": [
+                0,
+                55
+              ],
+              "mirror": false,
+              "inflate": 0.4
+            }
+          ],
+          "overlay": true,
+          "parent": "torso",
+          "at": null,
+          "repeat": null,
+          "mirror_as": null,
+          "texture_from": null,
+          "copy_of": null
+        },
+        {
+          "name": "strips",
+          "pivot": [
+            0.0,
+            21.0,
+            -8.5
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -4.0,
+                16.0,
+                -10.5
+              ],
+              "size": [
+                8,
+                4,
+                4
+              ],
+              "faces": null,
+              "uv": [
+                72,
+                70
+              ],
+              "mirror": false,
+              "inflate": 0.55
+            }
+          ],
+          "overlay": true,
+          "parent": "torso",
+          "at": null,
+          "repeat": null,
+          "mirror_as": null,
+          "texture_from": null,
+          "copy_of": null
+        },
+        {
+          "name": "head",
+          "pivot": [
+            0.0,
+            31.0,
+            -8.5
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -4.0,
+                31.0,
+                -12.5
+              ],
+              "size": [
+                8,
+                8,
+                8
+              ],
+              "faces": null,
+              "uv": [
+                24,
+                39
+              ],
+              "mirror": false,
+              "inflate": 0.0
+            }
+          ],
+          "overlay": false,
+          "parent": "torso",
+          "at": null,
+          "repeat": null,
+          "mirror_as": null,
+          "texture_from": null,
+          "copy_of": null
+        },
+        {
+          "name": "hair",
+          "pivot": [
+            0.0,
+            31.0,
+            -8.5
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -4.0,
+                31.0,
+                -12.5
+              ],
+              "size": [
+                8,
+                8,
+                8
+              ],
+              "faces": null,
+              "uv": [
+                56,
+                39
+              ],
+              "mirror": false,
+              "inflate": 0.4
+            }
+          ],
+          "overlay": true,
+          "parent": "head",
+          "at": null,
+          "repeat": null,
+          "mirror_as": null,
+          "texture_from": null,
+          "copy_of": null
+        },
+        {
+          "name": "long_hair",
+          "pivot": [
+            0.0,
+            32.0,
+            -4.5
+          ],
+          "rotation": [
+            -7.0,
+            0.0,
+            0.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -4.0,
+                22.0,
+                -5.5
+              ],
+              "size": [
+                8,
+                11,
+                2
+              ],
+              "faces": null,
+              "uv": [
+                0,
+                70
+              ],
+              "mirror": false,
+              "inflate": 0.0
+            }
+          ],
+          "overlay": true,
+          "parent": "head",
+          "at": null,
+          "repeat": null,
+          "mirror_as": null,
+          "texture_from": null,
+          "copy_of": null
+        },
+        {
+          "name": "beard",
+          "pivot": [
+            0.0,
+            31.5,
+            -12.5
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -3.0,
+                29.0,
+                -13.5
+              ],
+              "size": [
+                6,
+                4,
+                2
+              ],
+              "faces": null,
+              "uv": [
+                82,
+                83
+              ],
+              "mirror": false,
+              "inflate": 0.0
+            },
+            {
+              "origin": [
+                -1.5,
+                27.5,
+                -13.3
+              ],
+              "size": [
+                3,
+                2,
+                1.5
+              ],
+              "faces": null,
+              "uv": [
+                14,
+                90
+              ],
+              "mirror": false,
+              "inflate": 0.0
+            }
+          ],
+          "overlay": false,
+          "parent": "head",
+          "at": null,
+          "repeat": null,
+          "mirror_as": null,
+          "texture_from": null,
+          "copy_of": null
+        },
+        {
+          "name": "braid",
+          "pivot": [
+            -4.0,
+            32.0,
+            -11.1
+          ],
+          "rotation": [
+            4.0,
+            0.0,
+            4.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -5.0,
+                29.0,
+                -12.1
+              ],
+              "size": [
+                2,
+                3,
+                2
+              ],
+              "faces": null,
+              "uv": [
+                98,
+                83
+              ],
+              "mirror": false,
+              "inflate": 0.0
+            },
+            {
+              "origin": [
+                -4.75,
+                28.0,
+                -11.85
+              ],
+              "size": [
+                1.5,
+                1,
+                1.5
+              ],
+              "faces": null,
+              "uv": [
+                26,
+                90
+              ],
+              "mirror": false,
+              "inflate": 0.0
+            },
+            {
+              "origin": [
+                -5.0,
+                25.0,
+                -12.1
+              ],
+              "size": [
+                2,
+                3,
+                2
+              ],
+              "faces": null,
+              "uv": [
+                106,
+                83
+              ],
+              "mirror": false,
+              "inflate": 0.0
+            },
+            {
+              "origin": [
+                -4.5,
+                23.0,
+                -11.6
+              ],
+              "size": [
+                1,
+                2,
+                1
+              ],
+              "faces": null,
+              "uv": [
+                22,
+                90
+              ],
+              "mirror": false,
+              "inflate": 0.0
+            }
+          ],
+          "overlay": false,
+          "parent": "head",
+          "at": null,
+          "repeat": null,
+          "mirror_as": null,
+          "texture_from": null,
+          "copy_of": null
+        },
+        {
+          "name": "right_arm",
+          "pivot": [
+            4.0,
+            29.0,
+            -8.5
+          ],
+          "rotation": [
+            38.0,
+            0.0,
+            4.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                4.0,
+                19.0,
+                -10.5
+              ],
+              "size": [
+                4,
+                12,
+                4
+              ],
+              "faces": null,
+              "uv": [
+                88,
+                39
+              ],
+              "mirror": false,
+              "inflate": 0.0
+            }
+          ],
+          "overlay": false,
+          "parent": "torso",
+          "at": null,
+          "repeat": null,
+          "mirror_as": null,
+          "texture_from": null,
+          "copy_of": null
+        },
+        {
+          "name": "left_arm",
+          "pivot": [
+            -4.0,
+            29.0,
+            -8.5
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            -4.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -8.0,
+                19.0,
+                -10.5
+              ],
+              "size": [
+                4,
+                12,
+                4
+              ],
+              "faces": null,
+              "uv": [
+                104,
+                39
+              ],
+              "mirror": false,
+              "inflate": 0.0
+            }
+          ],
+          "overlay": false,
+          "parent": "torso",
+          "at": null,
+          "repeat": null,
+          "mirror_as": null,
+          "texture_from": null,
+          "copy_of": null
+        },
+        {
+          "name": "left_pad",
+          "pivot": [
+            -4.0,
+            29.0,
+            -8.5
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -8.0,
+                27.0,
+                -10.5
+              ],
+              "size": [
+                4,
+                4,
+                4
+              ],
+              "faces": null,
+              "uv": [
+                96,
+                70
+              ],
+              "mirror": false,
+              "inflate": 0.55
+            }
+          ],
+          "overlay": true,
+          "parent": "left_arm",
+          "at": null,
+          "repeat": null,
+          "mirror_as": null,
+          "texture_from": null,
+          "copy_of": null
+        },
+        {
+          "name": "right_bracer",
+          "pivot": [
+            4.0,
+            29.0,
+            -8.5
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                4.0,
+                20.5,
+                -10.5
+              ],
+              "size": [
+                4,
+                3,
+                4
+              ],
+              "faces": null,
+              "uv": [
+                0,
+                83
+              ],
+              "mirror": false,
+              "inflate": 0.3
+            }
+          ],
+          "overlay": true,
+          "parent": "right_arm",
+          "at": null,
+          "repeat": null,
+          "mirror_as": null,
+          "texture_from": null,
+          "copy_of": null
+        },
+        {
+          "name": "left_bracer",
+          "pivot": [
+            -4.0,
+            29.0,
+            -8.5
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -8.0,
+                20.5,
+                -10.5
+              ],
+              "size": [
+                4,
+                3,
+                4
+              ],
+              "faces": null,
+              "uv": [
+                16,
+                83
+              ],
+              "mirror": false,
+              "inflate": 0.3
+            }
+          ],
+          "overlay": true,
+          "parent": "left_arm",
+          "at": null,
+          "repeat": null,
+          "mirror_as": null,
+          "texture_from": null,
+          "copy_of": null
+        },
+        {
+          "name": "spear",
+          "pivot": [
+            6.0,
+            20.0,
+            -10.7
+          ],
+          "rotation": [
+            -38.0,
+            0.0,
+            -4.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                5.5,
+                -1.0,
+                -11.2
+              ],
+              "size": [
+                1,
+                38,
+                1
+              ],
+              "faces": null,
+              "uv": [
+                0,
+                0
+              ],
+              "mirror": false,
+              "inflate": 0.0
+            },
+            {
+              "origin": [
+                5.0,
+                34.0,
+                -11.7
+              ],
+              "size": [
+                2,
+                3,
+                2
+              ],
+              "faces": null,
+              "uv": [
+                114,
+                83
+              ],
+              "mirror": false,
+              "inflate": 0.0
+            }
+          ],
+          "overlay": false,
+          "parent": "right_arm",
+          "at": null,
+          "repeat": null,
+          "mirror_as": null,
+          "texture_from": null,
+          "copy_of": null
+        },
+        {
+          "name": "spear_head",
+          "pivot": [
+            6.0,
+            36.5,
+            -10.7
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                5.5,
+                36.5,
+                -12.7
+              ],
+              "size": [
+                1,
+                9,
+                4
+              ],
+              "faces": null,
+              "uv": [
+                20,
+                70
+              ],
+              "mirror": false,
+              "inflate": 0.0
+            }
+          ],
+          "overlay": true,
+          "parent": "spear",
+          "at": null,
+          "repeat": null,
+          "mirror_as": null,
+          "texture_from": null,
+          "copy_of": null
+        },
+        {
+          "name": "spear_tie",
+          "pivot": [
+            6.0,
+            35.0,
+            -9.7
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                6.0,
+                30.0,
+                -9.7
+              ],
+              "size": [
+                0,
+                5,
+                2
+              ],
+              "faces": null,
+              "uv": [
+                32,
+                83
+              ],
+              "mirror": false,
+              "inflate": 0.0
+            }
+          ],
+          "overlay": true,
+          "parent": "spear",
+          "at": null,
+          "repeat": null,
+          "mirror_as": null,
+          "texture_from": null,
+          "copy_of": null
+        },
+        {
+          "name": "right_bag",
+          "pivot": [
+            0.0,
+            16.0,
+            1.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                5.0,
+                13.0,
+                0.0
+              ],
+              "size": [
+                3,
+                7,
+                8
+              ],
+              "faces": null,
+              "uv": [
+                24,
+                55
+              ],
+              "mirror": false,
+              "inflate": 0.0
+            },
+            {
+              "origin": [
+                5.2,
+                18.5,
+                -0.3
+              ],
+              "size": [
+                3.2,
+                2,
+                8.6
+              ],
+              "faces": null,
+              "uv": [
+                30,
+                70
+              ],
+              "mirror": false,
+              "inflate": 0.0
+            },
+            {
+              "origin": [
+                5.6,
+                20.0,
+                2.0
+              ],
+              "size": [
+                2,
+                2,
+                5
+              ],
+              "faces": null,
+              "uv": [
+                36,
+                83
+              ],
+              "mirror": false,
+              "inflate": 0.0
+            },
+            {
+              "origin": [
+                7.9,
+                16.0,
+                3.0
+              ],
+              "size": [
+                0.6,
+                2,
+                2
+              ],
+              "faces": null,
+              "uv": [
+                8,
+                90
+              ],
+              "mirror": false,
+              "inflate": 0.0
+            }
+          ],
+          "overlay": false,
+          "parent": "body",
+          "at": null,
+          "repeat": null,
+          "mirror_as": null,
+          "texture_from": null,
+          "copy_of": null
+        },
+        {
+          "name": "left_bag",
+          "pivot": [
+            0.0,
+            16.0,
+            1.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -8.0,
+                13.0,
+                0.0
+              ],
+              "size": [
+                3,
+                7,
+                8
+              ],
+              "faces": null,
+              "uv": [
+                24,
+                55
+              ],
+              "mirror": true,
+              "inflate": 0.0
+            },
+            {
+              "origin": [
+                -8.4,
+                18.5,
+                -0.3
+              ],
+              "size": [
+                3.2,
+                2,
+                8.6
+              ],
+              "faces": null,
+              "uv": [
+                30,
+                70
+              ],
+              "mirror": true,
+              "inflate": 0.0
+            },
+            {
+              "origin": [
+                -7.6,
+                20.0,
+                2.0
+              ],
+              "size": [
+                2,
+                2,
+                5
+              ],
+              "faces": null,
+              "uv": [
+                36,
+                83
+              ],
+              "mirror": true,
+              "inflate": 0.0
+            },
+            {
+              "origin": [
+                -8.5,
+                16.0,
+                3.0
+              ],
+              "size": [
+                0.6,
+                2,
+                2
+              ],
+              "faces": null,
+              "uv": [
+                8,
+                90
+              ],
+              "mirror": true,
+              "inflate": 0.0
+            }
+          ],
+          "overlay": false,
+          "parent": "body",
+          "at": null,
+          "repeat": null,
+          "mirror_as": null,
+          "texture_from": "right_bag",
+          "copy_of": null
+        },
+        {
+          "name": "tail",
+          "pivot": [
+            0.0,
+            20.0,
+            10.5
+          ],
+          "rotation": [
+            -24.0,
+            0.0,
+            0.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -1.5,
+                13.0,
+                10.5
+              ],
+              "size": [
+                3,
+                7,
+                3
+              ],
+              "faces": null,
+              "uv": [
+                52,
+                70
+              ],
+              "mirror": false,
+              "inflate": 0.0
+            }
+          ],
+          "overlay": false,
+          "parent": "body",
+          "at": null,
+          "repeat": null,
+          "mirror_as": null,
+          "texture_from": null,
+          "copy_of": null
+        },
+        {
+          "name": "tail_low",
+          "pivot": [
+            0.0,
+            14.0,
+            10.5
+          ],
+          "rotation": [
+            -4.0,
+            0.0,
+            0.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -2.0,
+                5.0,
+                10.0
+              ],
+              "size": [
+                4,
+                10,
+                4
+              ],
+              "faces": null,
+              "uv": [
+                78,
+                55
+              ],
+              "mirror": false,
+              "inflate": 0.0
+            }
+          ],
+          "overlay": false,
+          "parent": "tail",
+          "at": null,
+          "repeat": null,
+          "mirror_as": null,
+          "texture_from": null,
+          "copy_of": null
+        },
+        {
+          "name": "tail_ends",
+          "pivot": [
+            0.0,
+            5.5,
+            12.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -2.0,
+                0.5,
+                12.0
+              ],
+              "size": [
+                4,
+                5,
+                0
+              ],
+              "faces": null,
+              "uv": [
+                0,
+                90
+              ],
+              "mirror": false,
+              "inflate": 0.0
+            },
+            {
+              "origin": [
+                0.0,
+                0.5,
+                10.0
+              ],
+              "size": [
+                0,
+                5,
+                4
+              ],
+              "faces": null,
+              "uv": [
+                64,
+                70
+              ],
+              "mirror": false,
+              "inflate": 0.0
+            }
+          ],
+          "overlay": true,
+          "parent": "tail_low",
+          "at": null,
+          "repeat": null,
+          "mirror_as": null,
+          "texture_from": null,
+          "copy_of": null
+        },
+        {
+          "name": "right_pad",
+          "pivot": [
+            4.0,
+            29.0,
+            -8.5
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                4.0,
+                27.0,
+                -10.5
+              ],
+              "size": [
+                4,
+                4,
+                4
+              ],
+              "faces": null,
+              "uv": [
+                112,
+                70
+              ],
+              "mirror": false,
+              "inflate": 0.55
+            }
+          ],
+          "overlay": true,
+          "parent": "right_arm",
+          "at": null,
+          "repeat": null,
+          "mirror_as": null,
+          "texture_from": null,
+          "copy_of": null
+        },
+        {
+          "name": "right_front_leg",
+          "pivot": [
+            4.0,
+            10.0,
+            -7.9
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                1.0,
+                0.0,
+                -9.9
+              ],
+              "size": [
+                4,
+                11,
+                4
+              ],
+              "faces": null,
+              "uv": [
+                46,
+                55
+              ],
+              "mirror": false,
+              "inflate": 0.0
+            }
+          ],
+          "overlay": false,
+          "parent": null,
+          "at": null,
+          "repeat": null,
+          "mirror_as": null,
+          "texture_from": null,
+          "copy_of": null
+        },
+        {
+          "name": "left_front_leg",
+          "pivot": [
+            -4.0,
+            10.0,
+            -7.9
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -5.0,
+                0.0,
+                -9.9
+              ],
+              "size": [
+                4,
+                11,
+                4
+              ],
+              "faces": null,
+              "uv": [
+                46,
+                55
+              ],
+              "mirror": true,
+              "inflate": 0.0
+            }
+          ],
+          "overlay": false,
+          "parent": null,
+          "at": null,
+          "repeat": null,
+          "mirror_as": null,
+          "texture_from": "right_front_leg",
+          "copy_of": null
+        },
+        {
+          "name": "right_front_hoof",
+          "pivot": [
+            4.0,
+            10.0,
+            -7.9
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                1.0,
+                0.0,
+                -9.9
+              ],
+              "size": [
+                4,
+                3,
+                4
+              ],
+              "faces": null,
+              "uv": [
+                50,
+                83
+              ],
+              "mirror": false,
+              "inflate": 0.35
+            }
+          ],
+          "overlay": true,
+          "parent": "right_front_leg",
+          "at": null,
+          "repeat": null,
+          "mirror_as": null,
+          "texture_from": null,
+          "copy_of": null
+        },
+        {
+          "name": "left_front_hoof",
+          "pivot": [
+            -4.0,
+            10.0,
+            -7.9
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -5.0,
+                0.0,
+                -9.9
+              ],
+              "size": [
+                4,
+                3,
+                4
+              ],
+              "faces": null,
+              "uv": [
+                50,
+                83
+              ],
+              "mirror": true,
+              "inflate": 0.35
+            }
+          ],
+          "overlay": true,
+          "parent": "left_front_leg",
+          "at": null,
+          "repeat": null,
+          "mirror_as": null,
+          "texture_from": "right_front_hoof",
+          "copy_of": null
+        },
+        {
+          "name": "right_hind_leg",
+          "pivot": [
+            4.0,
+            10.0,
+            8.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                1.0,
+                0.0,
+                6.0
+              ],
+              "size": [
+                4,
+                11,
+                4
+              ],
+              "faces": null,
+              "uv": [
+                62,
+                55
+              ],
+              "mirror": false,
+              "inflate": 0.0
+            }
+          ],
+          "overlay": false,
+          "parent": null,
+          "at": null,
+          "repeat": null,
+          "mirror_as": null,
+          "texture_from": null,
+          "copy_of": null
+        },
+        {
+          "name": "left_hind_leg",
+          "pivot": [
+            -4.0,
+            10.0,
+            8.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -5.0,
+                0.0,
+                6.0
+              ],
+              "size": [
+                4,
+                11,
+                4
+              ],
+              "faces": null,
+              "uv": [
+                62,
+                55
+              ],
+              "mirror": true,
+              "inflate": 0.0
+            }
+          ],
+          "overlay": false,
+          "parent": null,
+          "at": null,
+          "repeat": null,
+          "mirror_as": null,
+          "texture_from": "right_hind_leg",
+          "copy_of": null
+        },
+        {
+          "name": "right_hind_hoof",
+          "pivot": [
+            4.0,
+            10.0,
+            8.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                1.0,
+                0.0,
+                6.0
+              ],
+              "size": [
+                4,
+                3,
+                4
+              ],
+              "faces": null,
+              "uv": [
+                66,
+                83
+              ],
+              "mirror": false,
+              "inflate": 0.35
+            }
+          ],
+          "overlay": true,
+          "parent": "right_hind_leg",
+          "at": null,
+          "repeat": null,
+          "mirror_as": null,
+          "texture_from": null,
+          "copy_of": null
+        },
+        {
+          "name": "left_hind_hoof",
+          "pivot": [
+            -4.0,
+            10.0,
+            8.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -5.0,
+                0.0,
+                6.0
+              ],
+              "size": [
+                4,
+                3,
+                4
+              ],
+              "faces": null,
+              "uv": [
+                66,
+                83
+              ],
+              "mirror": true,
+              "inflate": 0.35
+            }
+          ],
+          "overlay": true,
+          "parent": "left_hind_leg",
+          "at": null,
+          "repeat": null,
+          "mirror_as": null,
+          "texture_from": "right_hind_hoof",
+          "copy_of": null
+        }
+      ],
+      "shared_uv": false,
+      "source": null
+    },
+    "version": "1.20.1"
+  },
+  "block": null,
+  "particle": null,
+  "gui": null,
+  "armor": null,
+  "downscale": {
+    "method": "box",
+    "preserve_edges": true
+  },
+  "palette": {
+    "preset": null,
+    "accents": [],
+    "extract": false,
+    "max_colors": null,
+    "ramp_hue_shift": 0.08
+  },
+  "post": {
+    "tiling": "none",
+    "light_direction": "top_left",
+    "max_colors": null,
+    "outline": "none",
+    "outline_color": null,
+    "remove_orphans": false,
+    "clamp": true
+  },
+  "animation": null,
+  "compare_with": null,
+  "in_hand": null,
+  "edits": {},
+  "target": {
+    "version": "1.20.1",
+    "loader": "forge"
+  },
+  "export": null
+}

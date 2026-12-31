@@ -1,0 +1,88 @@
+{
+  "name": "ogre_club",
+  "kind": "item",
+  "size": 16,
+  "seed": 0,
+  "mode": "compose",
+  "reference": null,
+  "vanilla": null,
+  "compose": {
+    "legend": {
+      "K": "#1d120a",
+      "k": "#33210f",
+      "m": "#46301a",
+      "f": "#5c3f20",
+      "h": "#6f4d28",
+      "i": "#855f33",
+      "j": "#a07a45",
+      "w": "#fcfbed",
+      "c": "#cbc6a5",
+      "s": "#7b7e6b",
+      "P": "#4d3b45",
+      "p": "#33262e"
+    },
+    "materials": {},
+    "layers": [
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "................",
+            ".......wc..kkK..",
+            ".......cskkiihK.",
+            "........kjiwchK.",
+            "....wc.kjficsfK.",
+            "....cskjfihhmfK.",
+            "......kiwchmfmK.",
+            "......kicsffmwc.",
+            ".....kihmffmKcs.",
+            ".....khhfmKK....",
+            "....kPPpKKwc....",
+            "...kjfKK..cs....",
+            "..kPpK..........",
+            "kkjfK...........",
+            "kjfK............",
+            "KKK............."
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": null,
+        "face": "all",
+        "cube": null
+      }
+    ],
+    "faces": {},
+    "reference": null,
+    "model": null,
+    "version": null
+  },
+  "downscale": {
+    "method": "edge_aware",
+    "preserve_edges": true
+  },
+  "palette": {
+    "preset": null,
+    "accents": [],
+    "extract": false,
+    "max_colors": null,
+    "ramp_hue_shift": 0.08
+  },
+  "post": {
+    "tiling": "none",
+    "light_direction": "top_left",
+    "max_colors": null,
+    "outline": "none",
+    "outline_color": null,
+    "remove_orphans": false,
+    "clamp": true
+  },
+  "compare_with": "item/wooden_axe",
+  "in_hand": "handheld",
+  "edits": {},
+  "export": null
+}

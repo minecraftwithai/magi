@@ -1,0 +1,667 @@
+{
+  "name": "magma_egg",
+  "kind": "entity",
+  "size": 16,
+  "seed": 0,
+  "mode": "compose",
+  "reference": null,
+  "vanilla": null,
+  "compose": {
+    "legend": {
+      "1": "#1f1c21",
+      "2": "#2f2b31",
+      "3": "#3f3a42",
+      "4": "#504a53",
+      "5": "#635c65",
+      "6": "#7a737b",
+      "s": "#57544f",
+      "t": "#6f6b63",
+      "u": "#88837a",
+      "v": "#a39e93",
+      "w": "#c0bbae",
+      "R": "#5e0c14",
+      "S": "#941620",
+      "T": "#c8252c",
+      "U": "#e8433f",
+      "V": "#ff8272",
+      "k": "#0b090c",
+      "a": "fo0",
+      "b": "fo1",
+      "c": "fo2",
+      "d": "fo3",
+      "e": "fo4"
+    },
+    "materials": {
+      "fo0": {
+        "color": "#a82e0e",
+        "shades": 1,
+        "hue_shift": 0.08,
+        "contrast": 1.0,
+        "pattern": "flat",
+        "pattern_strength": 1.0,
+        "emissive": true
+      },
+      "fo1": {
+        "color": "#e85a12",
+        "shades": 1,
+        "hue_shift": 0.08,
+        "contrast": 1.0,
+        "pattern": "flat",
+        "pattern_strength": 1.0,
+        "emissive": true
+      },
+      "fo2": {
+        "color": "#ff9222",
+        "shades": 1,
+        "hue_shift": 0.08,
+        "contrast": 1.0,
+        "pattern": "flat",
+        "pattern_strength": 1.0,
+        "emissive": true
+      },
+      "fo3": {
+        "color": "#ffcb4c",
+        "shades": 1,
+        "hue_shift": 0.08,
+        "contrast": 1.0,
+        "pattern": "flat",
+        "pattern_strength": 1.0,
+        "emissive": true
+      },
+      "fo4": {
+        "color": "#fff2b0",
+        "shades": 1,
+        "hue_shift": 0.08,
+        "contrast": 1.0,
+        "pattern": "flat",
+        "pattern_strength": 1.0,
+        "emissive": true
+      }
+    },
+    "layers": [
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "111212b21",
+            "1122bcc11",
+            "112c12111",
+            "11c121111",
+            "12bbc222c",
+            "1221c1211",
+            "1b11c22b2"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "egg",
+        "face": "front",
+        "cube": 0,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "112211122",
+            "12c1111cb",
+            "1c22b1121",
+            "c122cc121",
+            "1c11cccc1",
+            "b1cb1cb11",
+            "1c22bbc21"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "egg",
+        "face": "back",
+        "cube": 0,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "121112212",
+            "122212212",
+            "cb221112c",
+            "1b1121211",
+            "c22111121",
+            "b2111c111",
+            "11211cb22"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "egg",
+        "face": "left",
+        "cube": 0,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "112121b21",
+            "112221212",
+            "222212222",
+            "112221111",
+            "12c211111",
+            "12212c111",
+            "1b12c2221"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "egg",
+        "face": "right",
+        "cube": 0,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "c21111b11",
+            "cc21c2b21",
+            "2c1211221",
+            "2b2221221",
+            "121b11221",
+            "111111121",
+            "112112b11",
+            "c1221bc12",
+            "1212212c2"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "egg",
+        "face": "top",
+        "cube": 0,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "1c222cbb1",
+            "1122c1111",
+            "112111222",
+            "11bc212b2",
+            "11c1bc1bc",
+            "2b22111b1",
+            "bb22b1212",
+            "1cc1c1c22",
+            "2cb2c2222"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "egg",
+        "face": "bottom",
+        "cube": 0,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "c112112",
+            "11bb222",
+            "1212212",
+            "2b1cb21",
+            "bc22c1b",
+            "221122c",
+            "2222121",
+            "1221111",
+            "2121111",
+            "bbc1111"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "egg",
+        "face": "front",
+        "cube": 1,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "2c21c12",
+            "1b11212",
+            "b112c22",
+            "c111122",
+            "1bb1112",
+            "11c211c",
+            "21c2221",
+            "12b1212",
+            "111b111",
+            "22b1222"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "egg",
+        "face": "back",
+        "cube": 1,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "1111b11",
+            "1111b11",
+            "1222b11",
+            "1222b22",
+            "21121bb",
+            "111121b",
+            "11112bb",
+            "121bb22",
+            "12c1211",
+            "1222b22"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "egg",
+        "face": "left",
+        "cube": 1,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "11b2212",
+            "11bb11b",
+            "1122111",
+            "1112111",
+            "2221111",
+            "c212111",
+            "cb21121",
+            "1222b2b",
+            "2212111",
+            "111b1b2"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "egg",
+        "face": "right",
+        "cube": 1,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "1b21111",
+            "b222112",
+            "1112c2c",
+            "2111b21",
+            "2c2121b",
+            "11221b2",
+            "2122212"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "egg",
+        "face": "top",
+        "cube": 1,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "2111111",
+            "2b22221",
+            "2211c11",
+            "1111121",
+            "c21122b",
+            "1b11111",
+            "2111112"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "egg",
+        "face": "bottom",
+        "cube": 1,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "bb122",
+            "c1221",
+            "1c221",
+            "b1211",
+            "1221b",
+            "11112",
+            "11112",
+            "22111",
+            "11111",
+            "11212",
+            "11122"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "egg",
+        "face": "front",
+        "cube": 2,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "12211",
+            "11bb1",
+            "11112",
+            "11112",
+            "bcccc",
+            "22111",
+            "21212",
+            "21222",
+            "12211",
+            "12b12",
+            "12c1b"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "egg",
+        "face": "back",
+        "cube": 2,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "11221",
+            "2211b",
+            "1b1bc",
+            "211c2",
+            "1b12c",
+            "b1111",
+            "cb211",
+            "b1221",
+            "c2112",
+            "1b221",
+            "2222c"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "egg",
+        "face": "left",
+        "cube": 2,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "12222",
+            "22122",
+            "22222",
+            "21222",
+            "22ccb",
+            "cccb2",
+            "1cb11",
+            "1221c",
+            "1221b",
+            "2c212",
+            "12211"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "egg",
+        "face": "right",
+        "cube": 2,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "2211b",
+            "22221",
+            "1c21b",
+            "1c11c",
+            "21c12"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "egg",
+        "face": "top",
+        "cube": 2,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "11c21",
+            "c1121",
+            "12122",
+            "11122",
+            "11111"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "egg",
+        "face": "bottom",
+        "cube": 2,
+        "through": false
+      }
+    ],
+    "faces": {},
+    "reference": null,
+    "model": {
+      "texture_width": 64,
+      "texture_height": 64,
+      "parts": [
+        {
+          "name": "egg",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -4.5,
+                1.0,
+                -4.5
+              ],
+              "size": [
+                9,
+                7,
+                9
+              ],
+              "faces": null,
+              "uv": [
+                28,
+                0
+              ],
+              "mirror": false,
+              "inflate": 0.0
+            },
+            {
+              "origin": [
+                -3.8,
+                0.2,
+                -3.8
+              ],
+              "size": [
+                7.6,
+                10,
+                7.6
+              ],
+              "faces": null,
+              "uv": [
+                0,
+                0
+              ],
+              "mirror": false,
+              "inflate": 0.0
+            },
+            {
+              "origin": [
+                -2.5,
+                0.0,
+                -2.5
+              ],
+              "size": [
+                5,
+                11.4,
+                5
+              ],
+              "faces": null,
+              "uv": [
+                0,
+                17
+              ],
+              "mirror": false,
+              "inflate": 0.0
+            }
+          ],
+          "overlay": false,
+          "parent": null,
+          "at": null,
+          "repeat": null,
+          "mirror_as": null,
+          "texture_from": null,
+          "copy_of": null
+        }
+      ],
+      "shared_uv": false,
+      "source": null
+    },
+    "version": "1.20.1"
+  },
+  "block": null,
+  "particle": null,
+  "gui": null,
+  "armor": null,
+  "downscale": {
+    "method": "box",
+    "preserve_edges": true
+  },
+  "palette": {
+    "preset": null,
+    "accents": [],
+    "extract": false,
+    "max_colors": null,
+    "ramp_hue_shift": 0.08
+  },
+  "post": {
+    "tiling": "none",
+    "light_direction": "top_left",
+    "max_colors": null,
+    "outline": "none",
+    "outline_color": null,
+    "remove_orphans": false,
+    "clamp": true
+  },
+  "animation": null,
+  "compare_with": null,
+  "in_hand": null,
+  "edits": {},
+  "target": {
+    "version": "1.20.1",
+    "loader": "forge"
+  },
+  "export": null
+}

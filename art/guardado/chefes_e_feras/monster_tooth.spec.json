@@ -1,0 +1,80 @@
+{
+  "name": "monster_tooth",
+  "kind": "item",
+  "size": 16,
+  "seed": 0,
+  "mode": "compose",
+  "reference": null,
+  "vanilla": null,
+  "compose": {
+    "legend": {
+      "a": "#665845",
+      "b": "#8a7c61",
+      "c": "#baaf8f",
+      "d": "#d3c9a9",
+      "e": "#eae5ca",
+      "f": "#fbfaf1"
+    },
+    "materials": {},
+    "layers": [
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            ".......aa..",
+            "......afea.",
+            "......affca",
+            ".....bffeca",
+            ".....bffeda",
+            ".....bffdca",
+            "....bffedca",
+            "...bffedca.",
+            "...bfedca..",
+            "..beedcca..",
+            ".bddcca....",
+            "adccaa.....",
+            "aaaa......."
+          ],
+          "x": 2,
+          "y": 2
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": null,
+        "face": "all",
+        "cube": null
+      }
+    ],
+    "faces": {},
+    "reference": null,
+    "model": null,
+    "version": null
+  },
+  "downscale": {
+    "method": "edge_aware",
+    "preserve_edges": true
+  },
+  "palette": {
+    "preset": null,
+    "accents": [],
+    "extract": false,
+    "max_colors": null,
+    "ramp_hue_shift": 0.08
+  },
+  "post": {
+    "tiling": "none",
+    "light_direction": "top_left",
+    "max_colors": null,
+    "outline": "none",
+    "outline_color": null,
+    "remove_orphans": false,
+    "clamp": true
+  },
+  "animation": null,
+  "compare_with": "item/bone",
+  "in_hand": "generated",
+  "edits": {},
+  "export": null
+}

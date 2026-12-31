@@ -1,0 +1,97 @@
+{
+  "name": "salamander_warped_shovel",
+  "kind": "item",
+  "size": 16,
+  "seed": 0,
+  "mode": "compose",
+  "reference": null,
+  "vanilla": null,
+  "compose": {
+    "legend": {
+      "n": "#8f4a10",
+      "m": "#541f07",
+      "b": "#d57a1a",
+      "B": "#f4b638",
+      "w": "#fff0a0",
+      "o": "#0f3937",
+      "k": "#041413",
+      "3": "#154844",
+      "4": "#378a80",
+      "P": "#96226e",
+      "Q": "#e84ab8"
+    },
+    "materials": {},
+    "layers": [
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "................",
+            "................",
+            "...........nnn..",
+            "..........nwBBm.",
+            ".........nwBBbm.",
+            "........nwBBbbm.",
+            ".........nBBbm..",
+            "........oPQbm...",
+            ".......o4k.m....",
+            "......o3k.......",
+            ".....oPk........",
+            "....o4k.........",
+            "...o3k..........",
+            "..oPk...........",
+            "..kk............",
+            "................"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": null,
+        "face": "all",
+        "cube": null,
+        "through": false
+      }
+    ],
+    "faces": {},
+    "reference": null,
+    "model": null,
+    "version": "1.20.1"
+  },
+  "block": null,
+  "particle": null,
+  "gui": null,
+  "armor": null,
+  "downscale": {
+    "method": "edge_aware",
+    "preserve_edges": true
+  },
+  "palette": {
+    "preset": null,
+    "accents": [],
+    "extract": false,
+    "max_colors": null,
+    "ramp_hue_shift": 0.08
+  },
+  "post": {
+    "tiling": "none",
+    "light_direction": "top_left",
+    "max_colors": null,
+    "outline": "none",
+    "outline_color": null,
+    "remove_orphans": false,
+    "clamp": true
+  },
+  "animation": null,
+  "compare_with": "item/golden_shovel",
+  "in_hand": null,
+  "edits": {},
+  "target": {
+    "version": "1.20.1",
+    "loader": "forge"
+  },
+  "export": null
+}

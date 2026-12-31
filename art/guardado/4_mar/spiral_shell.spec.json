@@ -1,0 +1,95 @@
+{
+  "name": "spiral_shell",
+  "kind": "item",
+  "size": 16,
+  "seed": 0,
+  "mode": "compose",
+  "reference": null,
+  "vanilla": null,
+  "compose": {
+    "legend": {
+      "k": "#6b5a44",
+      "o": "#97815e",
+      "a": "#c2ad82",
+      "b": "#e0d2ab",
+      "c": "#f3ead0",
+      "w": "#fffdf2",
+      "s": "#2f6a86",
+      "S": "#5fa3ba",
+      "p": "#e8c8d6"
+    },
+    "materials": {},
+    "layers": [
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "................",
+            ".....ooooo......",
+            "...ooccSbboo....",
+            "..owwcSSbbSak...",
+            "..owccSbbSSbak..",
+            ".oSScbbssssbak..",
+            ".oSwbbsbbbasSak.",
+            ".owcbsbbssbasSk.",
+            ".occbsbsassasak.",
+            ".obcbsbsaaasSak.",
+            ".obccbsssssbaak.",
+            "..obcSbbbbbSak..",
+            "..kbpSSbbSSaak..",
+            "..kaabkaSSaak...",
+            "...kkkkkkkkk....",
+            "................"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": null,
+        "face": "all",
+        "cube": null,
+        "through": false
+      }
+    ],
+    "faces": {},
+    "reference": null,
+    "model": null,
+    "version": "1.20.1"
+  },
+  "block": null,
+  "particle": null,
+  "gui": null,
+  "armor": null,
+  "downscale": {
+    "method": "edge_aware",
+    "preserve_edges": true
+  },
+  "palette": {
+    "preset": null,
+    "accents": [],
+    "extract": false,
+    "max_colors": null,
+    "ramp_hue_shift": 0.08
+  },
+  "post": {
+    "tiling": "none",
+    "light_direction": "top_left",
+    "max_colors": null,
+    "outline": "none",
+    "outline_color": null,
+    "remove_orphans": false,
+    "clamp": true
+  },
+  "animation": null,
+  "compare_with": "item/nautilus_shell",
+  "in_hand": null,
+  "edits": {},
+  "target": {
+    "version": "1.20.1",
+    "loader": "forge"
+  },
+  "export": null
+}

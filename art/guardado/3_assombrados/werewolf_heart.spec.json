@@ -1,0 +1,95 @@
+{
+  "name": "werewolf_heart",
+  "kind": "item",
+  "size": 16,
+  "seed": 0,
+  "mode": "compose",
+  "reference": null,
+  "vanilla": null,
+  "compose": {
+    "legend": {
+      "f": "#3c3f47",
+      "F": "#6a6e78",
+      "k": "#3f0a10",
+      "d": "#74121c",
+      "r": "#a81d28",
+      "R": "#e0525a",
+      "m": "#d9cfa6",
+      "M": "#f0e8c4",
+      "W": "#fffbe6"
+    },
+    "materials": {},
+    "layers": [
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "................",
+            "..ff.f....f.ff..",
+            ".fFfkkk..kkkfFf.",
+            "..fkrrRkkrrrkf..",
+            ".fkrRRMMMMrrdkf.",
+            "..kRRMWWWMmrdk..",
+            ".fkRrMWWMWmrdkf.",
+            "..krrMWMWMmrdk..",
+            "..kdrMMWMmmddk..",
+            ".ffkdrmmmmrdkff.",
+            "..ffkdrrrrdkff..",
+            "....fkdrrdkf....",
+            "......kddk......",
+            ".......kk.......",
+            "................",
+            "................"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": null,
+        "face": "all",
+        "cube": null,
+        "through": false
+      }
+    ],
+    "faces": {},
+    "reference": null,
+    "model": null,
+    "version": "1.20.1"
+  },
+  "block": null,
+  "particle": null,
+  "gui": null,
+  "armor": null,
+  "downscale": {
+    "method": "edge_aware",
+    "preserve_edges": true
+  },
+  "palette": {
+    "preset": null,
+    "accents": [],
+    "extract": false,
+    "max_colors": null,
+    "ramp_hue_shift": 0.08
+  },
+  "post": {
+    "tiling": "none",
+    "light_direction": "top_left",
+    "max_colors": null,
+    "outline": "none",
+    "outline_color": null,
+    "remove_orphans": false,
+    "clamp": true
+  },
+  "animation": null,
+  "compare_with": "item/apple",
+  "in_hand": null,
+  "edits": {},
+  "target": {
+    "version": "1.20.1",
+    "loader": "forge"
+  },
+  "export": null
+}

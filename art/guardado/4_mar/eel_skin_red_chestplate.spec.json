@@ -1,0 +1,99 @@
+{
+  "name": "eel_skin_red_chestplate",
+  "kind": "item",
+  "size": 16,
+  "seed": 0,
+  "mode": "compose",
+  "reference": null,
+  "vanilla": null,
+  "compose": {
+    "legend": {
+      "2": "#280e14",
+      "3": "#3a161c",
+      "4": "#4c2026",
+      "5": "#6a3036",
+      "o": "#1e0a0e",
+      "k": "#0d0305",
+      "f": "#7c2c1e",
+      "F": "#a84c2a",
+      "y": "#c8661e",
+      "Y": "#e88e34",
+      "C": "#4c262a",
+      "D": "#643638",
+      "e": "#28100f"
+    },
+    "materials": {},
+    "layers": [
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "................",
+            "................",
+            ".ooooo....ooooo.",
+            ".o544o....o443k.",
+            ".o5y43o..o34y3k.",
+            ".oy4Y32oo23Y4yk.",
+            ".ofF43CCCC34Ffk.",
+            ".kko3yCDDCy3kkk.",
+            "...oy3eCCe3yk...",
+            "...o3yCDDCy2k...",
+            "...oy3eCCe3yk...",
+            "...o33yCCy22k...",
+            "...oo33YY32kk...",
+            "....ko3332kk....",
+            ".....kkkkkk.....",
+            "................"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": null,
+        "face": "all",
+        "cube": null,
+        "through": false
+      }
+    ],
+    "faces": {},
+    "reference": null,
+    "model": null,
+    "version": "1.20.1"
+  },
+  "block": null,
+  "particle": null,
+  "gui": null,
+  "armor": null,
+  "downscale": {
+    "method": "edge_aware",
+    "preserve_edges": true
+  },
+  "palette": {
+    "preset": null,
+    "accents": [],
+    "extract": false,
+    "max_colors": null,
+    "ramp_hue_shift": 0.08
+  },
+  "post": {
+    "tiling": "none",
+    "light_direction": "top_left",
+    "max_colors": null,
+    "outline": "none",
+    "outline_color": null,
+    "remove_orphans": false,
+    "clamp": true
+  },
+  "animation": null,
+  "compare_with": "item/iron_chestplate",
+  "in_hand": null,
+  "edits": {},
+  "target": {
+    "version": "1.20.1",
+    "loader": "forge"
+  },
+  "export": null
+}

@@ -1,0 +1,96 @@
+{
+  "name": "eel_skin_abyss_leggings",
+  "kind": "item",
+  "size": 16,
+  "seed": 0,
+  "mode": "compose",
+  "reference": null,
+  "vanilla": null,
+  "compose": {
+    "legend": {
+      "2": "#0c201a",
+      "3": "#123027",
+      "4": "#1b4236",
+      "5": "#2a5e4e",
+      "o": "#081a15",
+      "k": "#030b08",
+      "f": "#15604f",
+      "F": "#23876c",
+      "y": "#3cb468",
+      "Y": "#6cdc8c"
+    },
+    "materials": {},
+    "layers": [
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "................",
+            "................",
+            "...oooooooooo...",
+            "...ofFyYYyFfk...",
+            "...o44yffy33k...",
+            "...o54433433k...",
+            "...oy43kk34yk...",
+            "...o4yk..ky3k...",
+            "...oY4k..k3Yk...",
+            "...o4yk..ky3k...",
+            "...oy3k..k3yk...",
+            "...o43k..k32k...",
+            "...ofFk..kFfk...",
+            "...kkkk..kkkk...",
+            "................",
+            "................"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": null,
+        "face": "all",
+        "cube": null,
+        "through": false
+      }
+    ],
+    "faces": {},
+    "reference": null,
+    "model": null,
+    "version": "1.20.1"
+  },
+  "block": null,
+  "particle": null,
+  "gui": null,
+  "armor": null,
+  "downscale": {
+    "method": "edge_aware",
+    "preserve_edges": true
+  },
+  "palette": {
+    "preset": null,
+    "accents": [],
+    "extract": false,
+    "max_colors": null,
+    "ramp_hue_shift": 0.08
+  },
+  "post": {
+    "tiling": "none",
+    "light_direction": "top_left",
+    "max_colors": null,
+    "outline": "none",
+    "outline_color": null,
+    "remove_orphans": false,
+    "clamp": true
+  },
+  "animation": null,
+  "compare_with": "item/iron_leggings",
+  "in_hand": null,
+  "edits": {},
+  "target": {
+    "version": "1.20.1",
+    "loader": "forge"
+  },
+  "export": null
+}
