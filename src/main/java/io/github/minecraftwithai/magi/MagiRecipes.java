@@ -1,6 +1,7 @@
 package io.github.minecraftwithai.magi;
 
 import io.github.minecraftwithai.magi.brew.CauldronRecipe;
+import io.github.minecraftwithai.magi.wand.WandRecipe;
 import net.minecraft.world.item.crafting.RecipeSerializer;
 import net.minecraft.world.item.crafting.RecipeType;
 import net.minecraftforge.registries.DeferredRegister;
@@ -15,6 +16,8 @@ public final class MagiRecipes {
             RecipeType.simple(Magi.id("cauldron")));
     public static final RegistryObject<CauldronRecipe.Serializer> CAULDRON_SERIALIZER = SERIALIZERS.register("cauldron",
             CauldronRecipe.Serializer::new);
+
+    public static final RegistryObject<WandRecipe.Serializer> WAND_SERIALIZER = SERIALIZERS.register("wand", WandRecipe.Serializer::new);
 
     private MagiRecipes() {
     }

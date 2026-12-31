@@ -1,6 +1,11 @@
 package io.github.minecraftwithai.magi;
 
+import io.github.minecraftwithai.magi.book.Page;
+import io.github.minecraftwithai.magi.book.PageItem;
+import io.github.minecraftwithai.magi.book.RecipeBookItem;
+import io.github.minecraftwithai.magi.book.Volume;
 import io.github.minecraftwithai.magi.brew.WitchBrewItem;
+import io.github.minecraftwithai.magi.wand.PartItem;
 import io.github.minecraftwithai.magi.wand.WandItem;
 import io.github.minecraftwithai.magi.wand.Wood;
 import java.util.EnumMap;
@@ -48,7 +53,7 @@ public final class MagiItems {
     public static final RegistryObject<Item> PRECIOUS_STONE = item("precious_stone");
     public static final RegistryObject<Item> GOLEM_TOKEN = item("golem_token", Rarity.RARE);
     public static final RegistryObject<Item> CORE_SHARD = item("core_shard", Rarity.RARE);
-    public static final RegistryObject<Item> GOLEM_CORE = item("golem_core", Rarity.EPIC);
+    public static final RegistryObject<Item> GOLEM_CORE = part("golem_core", Rarity.EPIC);
     public static final RegistryObject<BlockItem> REINFORCED_STONE = block(MagiBlocks.REINFORCED_STONE, new Item.Properties().rarity(Rarity.UNCOMMON));
     public static final RegistryObject<BlockItem> MARBLE = block(MagiBlocks.MARBLE);
     public static final RegistryObject<BlockItem> MARBLE_BRICKS = block(MagiBlocks.MARBLE_BRICKS);
@@ -64,13 +69,38 @@ public final class MagiItems {
     public static final RegistryObject<Item> RAVEN_FEATHER = item("raven_feather");
     public static final RegistryObject<Item> WITCH_TOAD_FOOT = item("witch_toad_foot");
     public static final RegistryObject<Item> ELIXIR_JELLY = item("elixir_jelly");
-    public static final RegistryObject<Item> GROVE_BRANCH = item("grove_branch");
+    public static final RegistryObject<Item> GROVE_BRANCH = part("grove_branch", Rarity.COMMON);
     public static final RegistryObject<Item> ALTAR_SHARD = item("altar_shard");
-    public static final RegistryObject<Item> LOOSE_PAGE = item("loose_page");
     public static final RegistryObject<Item> WOODEN_SPOON = ITEMS.register("wooden_spoon", () ->
             new Item(new Item.Properties().stacksTo(1)));
     public static final RegistryObject<WitchBrewItem> WITCH_BREW = ITEMS.register("witch_brew", () ->
             new WitchBrewItem(new Item.Properties().stacksTo(1)));
+
+    public static final RegistryObject<BlockItem> MARBLE_ANVIL = block(MagiBlocks.MARBLE_ANVIL);
+    // From creatures that are still to come: they only have to drop them.
+    public static final RegistryObject<Item> PALE_BONE = part("pale_bone", Rarity.UNCOMMON);
+    public static final RegistryObject<Item> BASILISK_FANG = part("basilisk_fang", Rarity.RARE);
+    public static final RegistryObject<Item> DRAGON_HEART = part("dragon_heart", Rarity.EPIC);
+    public static final RegistryObject<Item> THICK_WEB = item("thick_web");
+    public static final RegistryObject<Item> UNICORN_HAIR = item("unicorn_hair");
+    public static final RegistryObject<Item> GOLDEN_THREAD = item("golden_thread");
+    public static final RegistryObject<Item> EMPTY_SPOOL = item("empty_spool");
+    public static final RegistryObject<Item> MOON_THREAD = part("moon_thread", Rarity.COMMON);
+    public static final RegistryObject<Item> WEB_BALL = part("web_ball", Rarity.UNCOMMON);
+    public static final RegistryObject<Item> UNICORN_LOCK = part("unicorn_lock", Rarity.RARE);
+    public static final RegistryObject<Item> ROYAL_SILK = part("royal_silk", Rarity.EPIC);
+
+    public static final Map<Volume, RegistryObject<RecipeBookItem>> RECIPE_BOOKS = new EnumMap<>(Volume.class);
+    public static final Map<Page, RegistryObject<PageItem>> PAGES = new EnumMap<>(Page.class);
+
+    static {
+        for (Volume volume : Volume.values()) {
+            RECIPE_BOOKS.put(volume, ITEMS.register(volume.itemName(), () -> new RecipeBookItem(volume, new Item.Properties().stacksTo(1))));
+        }
+        for (Page page : Page.values()) {
+            PAGES.put(page, ITEMS.register(page.itemName(), () -> new PageItem(page, new Item.Properties())));
+        }
+    }
 
     public static final RegistryObject<ForgeSpawnEggItem> MOON_RABBIT_EGG = ITEMS.register("moon_rabbit_spawn_egg", () ->
             new ForgeSpawnEggItem(MagiEntities.MOON_RABBIT, 0x2a3050, 0xf3dc8c, new Item.Properties()));
@@ -91,6 +121,11 @@ public final class MagiItems {
 
     private static RegistryObject<BlockItem> block(RegistryObject<? extends Block> block, Item.Properties properties) {
         return ITEMS.register(block.getId().getPath(), () -> new BlockItem(block.get(), properties));
+    }
+
+    /** Of a wand. */
+    private static RegistryObject<Item> part(String name, Rarity rarity) {
+        return ITEMS.register(name, () -> new PartItem(new Item.Properties().rarity(rarity)));
     }
 
     private static RegistryObject<Item> item(String name) {

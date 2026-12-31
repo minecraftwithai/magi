@@ -1,0 +1,39 @@
+{
+  "loader": "forge:separate_transforms",
+  "gui_light": "front",
+  "base": {
+    "parent": "magi:item/acacia_wand_in_hand",
+    "loader": "forge:composite",
+    "children": {
+      "wand": {
+        "parent": "magi:item/acacia_wand_in_hand"
+      },
+      "thread": {
+        "parent": "magi:item/wand_web_ball_in_hand"
+      }
+    }
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "magi:item/acacia_wand",
+        "layer1": "magi:item/wand_web_ball"
+      }
+    },
+    "ground": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "magi:item/acacia_wand",
+        "layer1": "magi:item/wand_web_ball"
+      }
+    },
+    "fixed": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "magi:item/acacia_wand",
+        "layer1": "magi:item/wand_web_ball"
+      }
+    }
+  }
+}

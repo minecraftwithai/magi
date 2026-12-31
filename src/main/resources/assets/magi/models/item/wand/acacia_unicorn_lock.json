@@ -1,0 +1,39 @@
+{
+  "loader": "forge:separate_transforms",
+  "gui_light": "front",
+  "base": {
+    "parent": "magi:item/acacia_wand_in_hand",
+    "loader": "forge:composite",
+    "children": {
+      "wand": {
+        "parent": "magi:item/acacia_wand_in_hand"
+      },
+      "thread": {
+        "parent": "magi:item/wand_unicorn_lock_in_hand"
+      }
+    }
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "magi:item/acacia_wand",
+        "layer1": "magi:item/wand_unicorn_lock"
+      }
+    },
+    "ground": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "magi:item/acacia_wand",
+        "layer1": "magi:item/wand_unicorn_lock"
+      }
+    },
+    "fixed": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "magi:item/acacia_wand",
+        "layer1": "magi:item/wand_unicorn_lock"
+      }
+    }
+  }
+}

@@ -23,5 +23,31 @@
         "layer0": "magi:item/warped_wand"
       }
     }
-  }
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "magi:thread": 0.25
+      },
+      "model": "magi:item/wand/warped_moon_thread"
+    },
+    {
+      "predicate": {
+        "magi:thread": 0.5
+      },
+      "model": "magi:item/wand/warped_web_ball"
+    },
+    {
+      "predicate": {
+        "magi:thread": 0.75
+      },
+      "model": "magi:item/wand/warped_unicorn_lock"
+    },
+    {
+      "predicate": {
+        "magi:thread": 1.0
+      },
+      "model": "magi:item/wand/warped_royal_silk"
+    }
+  ]
 }
