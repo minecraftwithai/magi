@@ -53,10 +53,11 @@ Uma peça de cada tipo. Daqui saem as cores e o jeito do mod inteiro, então é 
 
 Do primeiro item até beber o suco.
 
-- **Mobs:** corvo (`raven`), sapo-de-bruxa (`witch_toad`), e os ovos de invocação dos três
-- **Ingredientes:** dedo de bruxa (`witch_finger`), rabo de coelho-lunar (`moon_rabbit_tail`), pena de corvo (`raven_feather`), pé de sapo-de-bruxa (`witch_toad_foot`)
-- **Itens:** colher de madeira (`wooden_spoon`), suco (`witch_brew`), galho do bosque (`grove_branch`), lasca de altar (`altar_shard`), página solta (`loose_page`)
-- **Efeito:** o momento em que vira bruxo
+- [x] **Mobs:** corvo (`raven`), sapo-de-bruxa (`witch_toad`: a pele e os cogumelos; a forma é a do sapo do Minecraft), e os ovos de invocação dos três
+- [x] **Ingredientes:** dedo de bruxa (`witch_finger`), rabo de coelho-lunar (`moon_rabbit_tail`), pena de corvo (`raven_feather`), pé de sapo-de-bruxa (`witch_toad_foot`)
+- [x] **Itens:** colher de madeira (`wooden_spoon`), suco (`witch_brew`: só o líquido; o pote é o do Minecraft), galho do bosque (`grove_branch`), lasca de altar (`altar_shard`), página solta (`loose_page`)
+- [x] **Efeito:** o momento em que vira bruxo (`witch_circle`, `witch_spark`, `witch_star`)
+- [x] **O que os feitiços pedem:** geleia de elixir (`elixir_jelly`), musgo-de-brasa (`ember_moss`) e alga-lunar (`moon_kelp`), os dois últimos em 3D no chão
 
 ## Leva 2: a torre e as telas
 
@@ -80,14 +81,14 @@ Do primeiro item até beber o suco.
 - **Mobs:** fada, elfo, unicórnio
 - **Ícones e efeitos:** Fogo, Água, Respiração, Encolher, Dano, Pontes, Nuvem de vento, Enfeitiçar comida, Expulsão de fantasmas, Gelo, Sonora
 - **Poções:** Crescimento, Mineração, Peixe, Velocidade, Encolhimento, Captura, Amor, e a tela da pilha
-- **Plantas:** musgo-de-brasa, videira-de-névoa, flor-de-geada, lírio-do-véu, salgueiro-sangrento e a seiva sangrenta, raiz-de-ogro
+- **Plantas:** videira-de-névoa, flor-de-geada, lírio-do-véu, salgueiro-sangrento e a seiva sangrenta, raiz-de-ogro
 - **Itens:** pó limpo, pó sujo, pelo de unicórnio, lágrima de unicórnio, chifre de unicórnio, pó de chifre, frasco de chifre, semente antiga, pigmento de fada, teia grossa, sino rachado, pena de grifo, pote de captura
 
 ## Leva 5: o mar
 
 - **Mobs:** sereia, flamingo, cavalo-marinho luminoso, caranguejo-das-marés, enguia-de-tempestade
 - [x] Monstro do lago
-- **Plantas:** alga-lunar, junco-de-correio, urtiga-invertida, lótus-abissal
+- **Plantas:** junco-de-correio, urtiga-invertida, lótus-abissal
 - **Veio de maré:** minério, cristal bruto, cristal lapidado, pó, bloco de luz, frasco de maré
 - **Itens:** concha, frasco de concha, escama de sereia, lágrima de mar, pena rosa, barbatana elétrica, rede, arpão, balde do cavalo-marinho
 - [x] Escama de lago, dente de monstro, tinta de monstro

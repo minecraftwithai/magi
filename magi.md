@@ -269,7 +269,7 @@ Comum e incomum podem ser replantadas depois que o livro de plantas registra a p
 | Fruto-do-bosque | Árvores do bosque | Comum | Comida. Domesticar coruja e corvo. |
 | Cogumelo-de-elixir | Ao redor do slime de elixir | Comum | Base fraca de poção quando falta o slime. |
 | Junco-de-correio | Praia do recife | Comum | Craft do correio. |
-| Musgo-de-brasa | Encosta da Caldeira | Incomum | Aprender Fogo. Resistência ao calor. |
+| Musgo-de-brasa | Encosta da Caldeira, sobre basalto, pedra-negra ou bloco de magma | Incomum | Aprender Fogo. Resistência ao calor. |
 | Flor-de-geada | Cume da Geada | Incomum | Aprender Gelo. Não derrete no inventário. |
 | Alga-lunar | Recife, boca da fossa | Incomum | Aprender Água e Respiração. Poção do peixe. Domesticar cavalo-marinho. |
 | Urtiga-invertida | Margem do Triângulo | Incomum | Poção da inversão. |

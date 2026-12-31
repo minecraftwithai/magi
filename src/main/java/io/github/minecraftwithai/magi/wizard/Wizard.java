@@ -29,6 +29,11 @@ public final class Wizard {
         return Progression.isIn(player, PATH);
     }
 
+    /** With the three masteries in the order of the file, until there is a screen to choose it. */
+    public static boolean become(ServerPlayer player) {
+        return Progression.enter(player, PATH).done();
+    }
+
     /** Experience in Magic for something that only counts once for each wizard. */
     public static void first(ServerPlayer player, ResourceLocation source) {
         if (!is(player)) {

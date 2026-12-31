@@ -23,9 +23,16 @@ A arte é feita com o [texture-gen](https://github.com/minecraftwithai/texture-g
 - As 11 varinhas, cada uma com o jeito da sua madeira.
 - As quatro rosas-de-bruxa: no chão, no vaso e como corante.
 - O altar: rachado, pede três lascas; consertado, abre a árvore.
+- O suco de bruxa: quem bebe vira bruxo, com um círculo de runas no chão, faíscas em volta e estrelas.
 - O caminho do bruxo, com as três maestrias, a mana e a barra. Só a Magia tem poderes por enquanto.
 - Quatro feitiços: Levantar itens, Repulsão, Fogo e Respiração.
 - Os coelhos-lunares, com a cor e a cauda da lua do céu. À noite, a cauda e os olhos brilham.
+- O corvo: solta uma pena de tempos em tempos. Um fruto ou algo que brilha pode ganhar a confiança dele; aí ele dá uma pena por dia e, uma vez por dia, traz um item largado no chão.
+- O sapo-de-bruxa: o sapo do Minecraft, maior, com pele própria e cogumelos que brilham.
+- O musgo-de-brasa e a alga-lunar, que nascem sozinhos no mundo e brilham um pouco.
+- Os ingredientes: dedo da bruxa do pântano, rabo do coelho-lunar e pé do sapo (um em cada quatro, mais com Pilhagem), e o galho do bosque, que cai das folhas.
+
+![O suco, as criaturas e as plantas](art/leva_1_no_jogo.png)
 
 ![Os coelhos nas quatro luas, de dia e de noite](art/coelhos_no_jogo.png)
 
@@ -33,17 +40,19 @@ Algumas peças ainda não existem, e um item do Minecraft fica no lugar delas:
 
 | Peça do Magi | Por enquanto |
 |---|---|
-| Virar bruxo com o suco | `/japi enter @s magi:wizard` |
+| Receita do suco no caldeirão | O suco só existe no modo criativo. A colher já se monta (tigela e graveto), mas ainda não faz nada |
+| Escolher a ordem das três maestrias | Sempre Magia, Poções e Transmutação |
 | Montar a varinha no altar | Bancada, na diagonal: tábua, fio e núcleo |
-| Núcleo da varinha | Graveto |
-| Lasca de altar | Fragmento de ametista |
-| Pena de corvo | Pena |
-| Geleia de elixir | Bola de slime |
-| Musgo-de-brasa | Pó de blaze |
-| Alga-lunar | Alga |
+| De onde vem a lasca de altar | Só no criativo. O fragmento de ametista também conserta o altar |
+| De onde vem a geleia de elixir | Só no criativo. A bola de slime também serve |
 | Torre com o altar | Altar no modo criativo |
-| Bosque das Criaturas | O coelho-lunar nasce na floresta florida e nas florestas de bétula |
-| Rabo de coelho-lunar | O coelho ainda não deixa nada |
+| Bosque das Criaturas | Floresta florida e florestas de bétula: coelho-lunar, corvo e galho |
+| Lagoa dos sapos | Pântano e manguezal |
+| Encosta da Caldeira | Deltas de basalto, no Nether: musgo-de-brasa |
+| Recife | Oceanos quente e morno: alga-lunar |
+| Fruto-do-bosque, para o corvo | Bagas, maçã, pepitas de ouro e de ferro, ametista |
+| Voz do corvo | A do papagaio, mais grave |
+| Página solta | Existe no criativo, ainda sem uso |
 
 ## Compilar e testar
 
@@ -60,6 +69,6 @@ Depois, aqui:
 | `./gradlew build` | Compila e põe o mod em `build/libs/` |
 | `./gradlew runClient` | Abre o jogo com a jAPI e o Magi |
 | `./gradlew runGameTestServer` | Testa as regras dentro de um servidor |
-| `./gradlew runClientSelfTest` | Abre o jogo, joga sozinho, tira fotos e fecha. O log termina com `SELF TEST PASSED`. Com `-Planguage=pt_br`, em português |
+| `./gradlew runClientSelfTest` | Abre o jogo, joga sozinho, tira fotos e fecha. O log termina com `SELF TEST PASSED`. Com `-Planguage=pt_br`, em português. Com `-Ppart=spells` ou `-Ppart=life`, só uma parte, e as duas podem rodar juntas |
 
 Para jogar fora daqui, ponha os dois mods na pasta `mods`: o Magi e a jAPI.

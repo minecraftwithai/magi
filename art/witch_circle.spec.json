@@ -1,0 +1,121 @@
+{
+  "name": "witch_circle",
+  "kind": "particle",
+  "size": 48,
+  "seed": 0,
+  "mode": "compose",
+  "reference": null,
+  "vanilla": null,
+  "compose": {
+    "legend": {
+      "c": "#7dffa0",
+      "g": "#48d465",
+      "w": "#e9ffd9"
+    },
+    "materials": {},
+    "layers": [
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "....................cccccccc....................",
+            "................ccccc......ccccc................",
+            "..............ccc..............ccc..............",
+            "............ccc.......c.c........ccc............",
+            "..........ccc..c......cwc......cc..ccc..........",
+            ".........cc....ccc.....c......c......cc.........",
+            "........cc.......c.............cc.....cc........",
+            ".......cc..............................cc.......",
+            "......cc..........gggggggggggg..........cc......",
+            ".....cc..cc.....ggg...gggg...ggg....c.c..cc.....",
+            "....cc....cc..ggg....gg..gg....ggg...c....cc....",
+            "....c....c...gg.....gg....gg.....gg.c.c....c....",
+            "...cc.......gg.....gg......gg.....gg.......cc...",
+            "...c.......gg.....gg........gg.....gg.......c...",
+            "..cc......gg...cccg..........gccc...gg......cc..",
+            "..c..c....g...c...c.cccccccc.c...c...g....c..c..",
+            ".cc.ccc..gg...c.w.ccc......ccc.w.c...gg..ccc.cc.",
+            ".c...c...g....c...c..........c...c....g...c...c.",
+            ".c......gg...ggccc............cccgg...gg......c.",
+            ".c......g...gg..c..............c..gg...g......c.",
+            "cc......g..gg..cc..............cc..gg..g......cc",
+            "c.......g.gg...c................c...gg.g.......c",
+            "c.......ggg....c................c....ggg..c.c..c",
+            "c..c.c..gg.....c................c.....gg.......c",
+            "c...w...gg.....c................c.....ggg.ccc..c",
+            "c..c.c..ggg....c................c....ggg.......c",
+            "c.......g.gg...c................c...gg.g.......c",
+            "cc......g..gg..cc..............cc..gg..g......cc",
+            ".c......g...gg..c..............c..gg...g......c.",
+            ".c......gg...ggccc............cccgg...gg......c.",
+            ".c...cc..g....c...c..........c...c....g...cc..c.",
+            ".cc.c....gg...c.w.ccc......ccc.w.c...gg..c...cc.",
+            "..c..cc...g...c...c.cccccccc.c...c...g....cc.c..",
+            "..cc......gg...cccg..........gccc...gg......cc..",
+            "...c.......gg.....gg........gg.....gg.......c...",
+            "...cc.......gg.....gg......gg.....gg.......cc...",
+            "....c....c.c.gg.....gg....gg.....gg.c.c....c....",
+            "....cc...ccc..ggg....gg..gg....ggg...c....cc....",
+            ".....cc...c.....ggg...gggg...ggg....c.c..cc.....",
+            "......cc..........gggggggggggg..........cc......",
+            ".......cc...............g..............cc.......",
+            "........cc.....c...............c......cc........",
+            ".........cc....ccc....c.c.....ccc....cc.........",
+            "..........ccc....c......c......c...ccc..........",
+            "............ccc.......c..........ccc............",
+            "..............ccc..............ccc..............",
+            "................ccccc......ccccc................",
+            "....................cccccccc...................."
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": null,
+        "face": "all",
+        "cube": null,
+        "through": false
+      }
+    ],
+    "faces": {},
+    "reference": null,
+    "model": null,
+    "version": "1.20.1"
+  },
+  "block": null,
+  "particle": null,
+  "gui": null,
+  "armor": null,
+  "downscale": {
+    "method": "box",
+    "preserve_edges": true
+  },
+  "palette": {
+    "preset": null,
+    "accents": [],
+    "extract": false,
+    "max_colors": null,
+    "ramp_hue_shift": 0.08
+  },
+  "post": {
+    "tiling": "none",
+    "light_direction": "top_left",
+    "max_colors": null,
+    "outline": "none",
+    "outline_color": null,
+    "remove_orphans": false,
+    "clamp": true
+  },
+  "animation": null,
+  "compare_with": null,
+  "in_hand": null,
+  "edits": {},
+  "target": {
+    "version": "1.20.1",
+    "loader": "forge"
+  },
+  "export": null
+}

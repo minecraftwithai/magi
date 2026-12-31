@@ -18,6 +18,9 @@ final class ClientSetup {
     static void onRenderers(EntityRenderersEvent.RegisterRenderers event) {
         event.registerEntityRenderer(MagiEntities.FIRE_BOLT.get(), context -> new ThrownItemRenderer<>(context, 0.75f, true));
         event.registerEntityRenderer(MagiEntities.MOON_RABBIT.get(), MoonRabbitRenderer::new);
+        event.registerEntityRenderer(MagiEntities.RAVEN.get(), RavenRenderer::new);
+        event.registerEntityRenderer(MagiEntities.WITCH_TOAD.get(), WitchToadRenderer::new);
+        event.registerEntityRenderer(MagiEntities.RUNE_CIRCLE.get(), RuneCircleRenderer::new);
     }
 
     @SubscribeEvent
@@ -25,5 +28,7 @@ final class ClientSetup {
         for (Moon moon : Moon.values()) {
             event.registerLayerDefinition(MoonRabbitRenderer.layer(moon), () -> MoonRabbitModel.create(moon));
         }
+        event.registerLayerDefinition(RavenModel.LAYER, RavenModel::create);
+        event.registerLayerDefinition(ToadMushrooms.LAYER, ToadMushrooms::create);
     }
 }

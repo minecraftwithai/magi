@@ -7,14 +7,9 @@ import io.github.minecraftwithai.magi.creature.MoonRabbit;
 import java.util.EnumMap;
 import java.util.Map;
 import net.minecraft.client.model.geom.ModelLayerLocation;
-import net.minecraft.client.renderer.LightTexture;
 import net.minecraft.client.renderer.MultiBufferSource;
-import net.minecraft.client.renderer.RenderType;
 import net.minecraft.client.renderer.entity.EntityRendererProvider;
-import net.minecraft.client.renderer.entity.LivingEntityRenderer;
 import net.minecraft.client.renderer.entity.MobRenderer;
-import net.minecraft.client.renderer.entity.RenderLayerParent;
-import net.minecraft.client.renderer.entity.layers.RenderLayer;
 import net.minecraft.resources.ResourceLocation;
 
 /** One model and two images for each moon: the fur, and what shines in the dark. */
@@ -29,7 +24,7 @@ final class MoonRabbitRenderer extends MobRenderer<MoonRabbit, MoonRabbitModel> 
         for (Moon moon : Moon.values()) {
             models.put(moon, new MoonRabbitModel(context.bakeLayer(layer(moon))));
         }
-        addLayer(new Shine(this));
+        addLayer(new Shine<>(this, rabbit -> texture(rabbit.moon(), "_emissive")));
     }
 
     static ModelLayerLocation layer(Moon moon) {
@@ -54,20 +49,5 @@ final class MoonRabbitRenderer extends MobRenderer<MoonRabbit, MoonRabbitModel> 
     @Override
     public ResourceLocation getTextureLocation(MoonRabbit rabbit) {
         return texture(rabbit.moon(), "");
-    }
-
-    private static final class Shine extends RenderLayer<MoonRabbit, MoonRabbitModel> {
-        Shine(RenderLayerParent<MoonRabbit, MoonRabbitModel> parent) {
-            super(parent);
-        }
-
-        @Override
-        public void render(PoseStack pose, MultiBufferSource buffers, int light, MoonRabbit rabbit, float limbSwing,
-                           float limbSwingAmount, float partialTick, float age, float headYaw, float headPitch) {
-            if (!rabbit.isInvisible()) {
-                getParentModel().renderToBuffer(pose, buffers.getBuffer(RenderType.entityTranslucentEmissive(texture(rabbit.moon(), "_emissive"))),
-                        LightTexture.FULL_BRIGHT, LivingEntityRenderer.getOverlayCoords(rabbit, 0), 1, 1, 1, 1);
-            }
-        }
     }
 }

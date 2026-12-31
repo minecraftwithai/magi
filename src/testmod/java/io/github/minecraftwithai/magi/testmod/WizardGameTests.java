@@ -12,6 +12,7 @@ import io.github.minecraftwithai.magi.MagiBlocks;
 import io.github.minecraftwithai.magi.MagiItems;
 import io.github.minecraftwithai.magi.RoseColor;
 import io.github.minecraftwithai.magi.altar.WitchAltarBlock;
+import io.github.minecraftwithai.magi.brew.RuneCircle;
 import io.github.minecraftwithai.magi.spell.Spells;
 import io.github.minecraftwithai.magi.wand.Wood;
 import io.github.minecraftwithai.magi.wizard.Wizard;
@@ -73,7 +74,7 @@ public final class WizardGameTests {
     public static void thePlankChoosesTheWand(GameTestHelper helper) {
         for (Wood wood : Wood.values()) {
             Item plank = ForgeRegistries.ITEMS.getValue(ResourceLocation.withDefaultNamespace(wood.name().toLowerCase(Locale.ROOT) + "_planks"));
-            equal(helper, MagiItems.WANDS.get(wood).get(), craft(helper, Items.AIR, Items.AIR, Items.STICK, Items.AIR, Items.STRING,
+            equal(helper, MagiItems.WANDS.get(wood).get(), craft(helper, Items.AIR, Items.AIR, MagiItems.GROVE_BRANCH.get(), Items.AIR, Items.STRING,
                     Items.AIR, plank), wood.wandName());
         }
         helper.succeed();
@@ -123,11 +124,41 @@ public final class WizardGameTests {
         return Progression.mastery(player, Wizard.MAGIC).orElseThrow().experience();
     }
 
+    @GameTest(template = "empty", timeoutTicks = 200)
+    public static void theBrewMakesAWizard(GameTestHelper helper) {
+        ServerPlayer player = join(helper);
+        ItemStack brew = new ItemStack(MagiItems.WITCH_BREW.get());
+        player.setItemInHand(InteractionHand.MAIN_HAND, brew);
+        equal(helper, true, brew.use(helper.getLevel(), player, InteractionHand.MAIN_HAND).getResult().consumesAction(), "drinking");
+        equal(helper, false, Wizard.is(player), "before the last gulp");
+        equal(helper, Items.GLASS_BOTTLE, brew.finishUsingItem(helper.getLevel(), player).getItem(), "what is left");
+        equal(helper, true, Wizard.is(player), "after it");
+        player.stopUsingItem();
+        ItemStack another = new ItemStack(MagiItems.WITCH_BREW.get());
+        player.setItemInHand(InteractionHand.MAIN_HAND, another);
+        equal(helper, false, another.use(helper.getLevel(), player, InteractionHand.MAIN_HAND).getResult().consumesAction(), "again");
+        equal(helper, 1, circles(player), "the runes");
+        helper.runAfterDelay(RuneCircle.END + 20, () -> {
+            equal(helper, 0, circles(player), "the runes, later");
+            helper.succeed();
+        });
+    }
+
+    private static int circles(ServerPlayer player) {
+        return player.serverLevel().getEntitiesOfClass(RuneCircle.class, player.getBoundingBox().inflate(3)).size();
+    }
+
+    @GameTest(template = "empty")
+    public static void aBowlAndAStickMakeTheSpoon(GameTestHelper helper) {
+        equal(helper, MagiItems.WOODEN_SPOON.get(), craft(helper, Items.BOWL, Items.STICK), "the spoon");
+        helper.succeed();
+    }
+
     @GameTest(template = "empty")
     public static void threeShardsMendTheAltar(GameTestHelper helper) {
         ServerPlayer player = join(helper);
         helper.setBlock(PLACE, MagiBlocks.WITCH_ALTAR.get());
-        ItemStack shards = new ItemStack(Items.AMETHYST_SHARD, 2);
+        ItemStack shards = new ItemStack(MagiItems.ALTAR_SHARD.get(), 2);
         use(helper, player, shards);
         equal(helper, false, repaired(helper), "with two");
         equal(helper, 2, shards.getCount(), "the two");
@@ -172,7 +203,7 @@ public final class WizardGameTests {
         ForgeEventFactory.firePlayerCraftingEvent(player, wand, player.getInventory());
         equal(helper, 2, Progression.activeLevel(player, Wizard.MAGIC), "the level");
         near(helper, 20, experience(player), "the experience");
-        player.getInventory().add(new ItemStack(Items.FEATHER));
+        player.getInventory().add(new ItemStack(MagiItems.RAVEN_FEATHER.get()));
         equal(helper, true, Nodes.learn(player, Spells.LEVITATE).done(), "learning");
         equal(helper, true, Nodes.prepare(player, Spells.LEVITATE).done(), "preparing");
         equal(helper, false, Powers.hasFocus(player, Wizard.PATH), "with no wand");
