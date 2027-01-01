@@ -1,0 +1,93 @@
+{
+  "name": "crystal_lamp_tide",
+  "kind": "block",
+  "size": 16,
+  "seed": 0,
+  "mode": "compose",
+  "reference": null,
+  "vanilla": null,
+  "compose": {
+    "legend": {
+      "d": "#26958b",
+      "m": "#2fae9f",
+      "l": "#5fd8c2",
+      "h": "#aef4e0",
+      "w": "#f2fff8",
+      "k": "#73dfca",
+      "K": "#c6f8e8"
+    },
+    "materials": {},
+    "layers": [
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "kkkkkkkkkkkkkkkk",
+            "kKllmkKKKKkmllKk",
+            "klhmdkkkkkkdmhlk",
+            "klmdkdwwwwdkdmlk",
+            "kmdkdwhwwhwdkdmk",
+            "kkkdwhwhhwhwdkkk",
+            "kKkdwhwhhwhwdkKk",
+            "kKkdlhwhhwhldkKk",
+            "kKkdlhhwwhhldkKk",
+            "kKkdmlhwwhlmdkKk",
+            "kkkdmmlwwlmmdkkk",
+            "kmdkdhwwwwhdkdmk",
+            "klmdkddddddkdmlk",
+            "klhmdkkkkkkdmhlk",
+            "kKllmkKKKKkmllKk",
+            "kkkkkkkkkkkkkkkk"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": null,
+        "face": "all",
+        "cube": null,
+        "through": false
+      }
+    ],
+    "faces": {},
+    "reference": null,
+    "model": null,
+    "version": "1.20.1"
+  },
+  "block": null,
+  "particle": null,
+  "gui": null,
+  "armor": null,
+  "downscale": {
+    "method": "box",
+    "preserve_edges": true
+  },
+  "palette": {
+    "preset": null,
+    "accents": [],
+    "extract": false,
+    "max_colors": null,
+    "ramp_hue_shift": 0.08
+  },
+  "post": {
+    "tiling": "none",
+    "light_direction": "top_left",
+    "max_colors": null,
+    "outline": "none",
+    "outline_color": null,
+    "remove_orphans": false,
+    "clamp": true
+  },
+  "animation": null,
+  "compare_with": "block/sea_lantern",
+  "in_hand": null,
+  "edits": {},
+  "target": {
+    "version": "1.20.1",
+    "loader": "forge"
+  },
+  "export": null
+}

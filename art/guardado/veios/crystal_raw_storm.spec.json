@@ -1,0 +1,100 @@
+{
+  "name": "crystal_raw_storm",
+  "kind": "item",
+  "size": 16,
+  "seed": 0,
+  "mode": "compose",
+  "reference": null,
+  "vanilla": null,
+  "compose": {
+    "legend": {
+      "a": "#fbd615",
+      "b": "#ecc00f",
+      "c": "#fef58c",
+      "d": "#bd8c10",
+      "e": "#fef370",
+      "f": "#d09e0b",
+      "g": "#fee12b",
+      "h": "#b38412",
+      "i": "#244169",
+      "j": "#98711e",
+      "k": "#7a7a7a",
+      "l": "#484848",
+      "m": "#606060",
+      "n": "#323234"
+    },
+    "materials": {},
+    "layers": [
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "..........aa....",
+            "...a.....bca....",
+            "..a....dacd.....",
+            "..de..fcdcd.....",
+            "...dgdchib....a.",
+            "..hebbiieh..hef.",
+            "..hadiihcaddde..",
+            "...hadiidacccd..",
+            "aa..hadiiifgd...",
+            ".hahhebjidah....",
+            ".heacdiiheahhh..",
+            "..dgfiiiijcah...",
+            "..klbajidebjkl..",
+            ".kmmlfmlkfhmmkll",
+            ".mllmllmmllmllln",
+            "..nnllnnnllnnn.."
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": null,
+        "face": "all",
+        "cube": null,
+        "through": false
+      }
+    ],
+    "faces": {},
+    "reference": null,
+    "model": null,
+    "version": "1.20.1"
+  },
+  "block": null,
+  "particle": null,
+  "gui": null,
+  "armor": null,
+  "downscale": {
+    "method": "edge_aware",
+    "preserve_edges": true
+  },
+  "palette": {
+    "preset": null,
+    "accents": [],
+    "extract": false,
+    "max_colors": null,
+    "ramp_hue_shift": 0.08
+  },
+  "post": {
+    "tiling": "none",
+    "light_direction": "top_left",
+    "max_colors": null,
+    "outline": "none",
+    "outline_color": null,
+    "remove_orphans": false,
+    "clamp": true
+  },
+  "animation": null,
+  "compare_with": "item/emerald",
+  "in_hand": null,
+  "edits": {},
+  "target": {
+    "version": "1.20.1",
+    "loader": "forge"
+  },
+  "export": null
+}

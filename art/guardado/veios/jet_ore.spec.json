@@ -1,0 +1,102 @@
+{
+  "name": "jet_ore",
+  "kind": "block",
+  "size": 16,
+  "seed": 0,
+  "mode": "compose",
+  "reference": null,
+  "vanilla": null,
+  "compose": {
+    "legend": {
+      "K": "#0e0916",
+      "k": "#241a36",
+      "G": "#4c3a78",
+      "L": "#9478d4",
+      "w": "#f0e4ff",
+      "o": "#413b4c"
+    },
+    "materials": {},
+    "layers": [
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "................",
+            "..oo......oo....",
+            ".ooL.....ooL....",
+            "..LK..o...LK....",
+            ".....oo.........",
+            ".....wwko.......",
+            "...owoKko....oo.",
+            ".ooowKkGoo..ooL.",
+            "ooL.Gk.......LK.",
+            ".LK.......oo....",
+            ".........wwo....",
+            "........KwoKk...",
+            "....oo..KGKkG...",
+            "...ooL...ok.....",
+            "....LK..........",
+            "................"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": null,
+        "face": "all",
+        "cube": null,
+        "through": false
+      }
+    ],
+    "faces": {},
+    "reference": null,
+    "model": null,
+    "version": "1.20.1"
+  },
+  "block": {
+    "placement": "auto",
+    "states": {},
+    "render": "cutout",
+    "shape": null,
+    "upper": [],
+    "stages": [],
+    "ages": null,
+    "potted": false,
+    "icon": null
+  },
+  "particle": null,
+  "gui": null,
+  "armor": null,
+  "downscale": {
+    "method": "box",
+    "preserve_edges": true
+  },
+  "palette": {
+    "preset": null,
+    "accents": [],
+    "extract": false,
+    "max_colors": null,
+    "ramp_hue_shift": 0.08
+  },
+  "post": {
+    "tiling": "none",
+    "light_direction": "top_left",
+    "max_colors": null,
+    "outline": "none",
+    "outline_color": null,
+    "remove_orphans": false,
+    "clamp": true
+  },
+  "animation": null,
+  "compare_with": "block/emerald_ore",
+  "in_hand": null,
+  "edits": {},
+  "target": {
+    "version": "1.20.1",
+    "loader": "forge"
+  },
+  "export": null
+}
