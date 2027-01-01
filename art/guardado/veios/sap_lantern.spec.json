@@ -1,0 +1,99 @@
+{
+  "name": "sap_lantern",
+  "kind": "item",
+  "size": 16,
+  "seed": 0,
+  "mode": "compose",
+  "reference": null,
+  "vanilla": null,
+  "compose": {
+    "legend": {
+      "k": "#22130e",
+      "d": "#3a2318",
+      "b": "#52352a",
+      "m": "#6b4838",
+      "M": "#465a22",
+      "N": "#6f8a36",
+      "T": "#93a94c",
+      "L": "#8fc63e",
+      "G": "#5a9a2a",
+      "1": "#6f8a14",
+      "2": "#a9cc1e",
+      "3": "#d3ec46",
+      "4": "#fbffc0"
+    },
+    "materials": {},
+    "layers": [
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "................",
+            "....L..kk..L....",
+            "....LGk..kGL....",
+            ".....Gk..kG.....",
+            "....kTNNmbdk....",
+            "..kTNNNMmmNTNk..",
+            "..kNMNMddddNMk..",
+            "...kM.d11d.Mk...",
+            "...kbd.12.ddk...",
+            "...kb..32..dk...",
+            "...kb.2432.dk...",
+            "...kb.3322.dk...",
+            "...kbd1221ddk...",
+            "..kTNmbbbbmTNk..",
+            "..kNMMddddNMMk..",
+            "................"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": null,
+        "face": "all",
+        "cube": null,
+        "through": false
+      }
+    ],
+    "faces": {},
+    "reference": null,
+    "model": null,
+    "version": "1.20.1"
+  },
+  "block": null,
+  "particle": null,
+  "gui": null,
+  "armor": null,
+  "downscale": {
+    "method": "edge_aware",
+    "preserve_edges": true
+  },
+  "palette": {
+    "preset": null,
+    "accents": [],
+    "extract": false,
+    "max_colors": null,
+    "ramp_hue_shift": 0.08
+  },
+  "post": {
+    "tiling": "none",
+    "light_direction": "top_left",
+    "max_colors": null,
+    "outline": "none",
+    "outline_color": null,
+    "remove_orphans": false,
+    "clamp": true
+  },
+  "animation": null,
+  "compare_with": "item/lantern",
+  "in_hand": null,
+  "edits": {},
+  "target": {
+    "version": "1.20.1",
+    "loader": "forge"
+  },
+  "export": null
+}

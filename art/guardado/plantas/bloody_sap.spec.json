@@ -1,0 +1,97 @@
+{
+  "name": "bloody_sap",
+  "kind": "item",
+  "size": 16,
+  "seed": 0,
+  "mode": "compose",
+  "reference": null,
+  "vanilla": null,
+  "compose": {
+    "legend": {
+      "k": "#131116",
+      "d": "#211d25",
+      "m": "#302a34",
+      "l": "#443c49",
+      "h": "#5a5160",
+      "r": "#6e1020",
+      "R": "#a01c30",
+      "s": "#d8485a",
+      "K": "#3c0610",
+      "D": "#5c0a1a",
+      "S": "#f08a90"
+    },
+    "materials": {},
+    "layers": [
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "................",
+            "..kkkkkk........",
+            ".khlmlmdkkkk....",
+            ".klmkdmlmlmdk...",
+            ".kmdmlkdmkdmk...",
+            "..kkmrRRmdlkk...",
+            "....kRRRrmkk....",
+            "....DRsRrk......",
+            "...DRRsRRr......",
+            "...DRsSRRrK.....",
+            "..DRRsRRRrrK....",
+            "..DRRsRRRRrK....",
+            "..DRRRRRRrrK....",
+            "..KrRRRRrrKK....",
+            "...KrrrrrKK.....",
+            "....KKKKK......."
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": null,
+        "face": "all",
+        "cube": null,
+        "through": false
+      }
+    ],
+    "faces": {},
+    "reference": null,
+    "model": null,
+    "version": "1.20.1"
+  },
+  "block": null,
+  "particle": null,
+  "gui": null,
+  "armor": null,
+  "downscale": {
+    "method": "edge_aware",
+    "preserve_edges": true
+  },
+  "palette": {
+    "preset": null,
+    "accents": [],
+    "extract": false,
+    "max_colors": null,
+    "ramp_hue_shift": 0.08
+  },
+  "post": {
+    "tiling": "none",
+    "light_direction": "top_left",
+    "max_colors": null,
+    "outline": "none",
+    "outline_color": null,
+    "remove_orphans": false,
+    "clamp": true
+  },
+  "animation": null,
+  "compare_with": null,
+  "in_hand": null,
+  "edits": {},
+  "target": {
+    "version": "1.20.1",
+    "loader": "forge"
+  },
+  "export": null
+}

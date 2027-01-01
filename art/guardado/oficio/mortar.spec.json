@@ -1,0 +1,99 @@
+{
+  "name": "mortar",
+  "kind": "item",
+  "size": 16,
+  "seed": 0,
+  "mode": "compose",
+  "reference": null,
+  "vanilla": null,
+  "compose": {
+    "legend": {
+      "k": "#26262a",
+      "d": "#4a4a50",
+      "m": "#6b6b72",
+      "l": "#8f8f96",
+      "w": "#b4b4ba",
+      "o": "#323238",
+      "s": "#3c3c44",
+      "H": "#c08a50",
+      "W": "#9a6434",
+      "D": "#5e3818",
+      "p": "#b45ae0",
+      "g": "#8fe070",
+      "v": "#d98af4"
+    },
+    "materials": {},
+    "layers": [
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "................",
+            "...........HH...",
+            "..........HWWD..",
+            "..........HWD...",
+            ".....lwwwHWD....",
+            "...lwsooHWDwl...",
+            "..wsooooHWDoswk.",
+            "..wopgvpWDgooldk",
+            "..mwlopgvpolwmdk",
+            "..mmmwwwwwwmddk.",
+            "...mlmmmmmmddk..",
+            "...dmmmmmmdddk..",
+            "....dmmmmdddk...",
+            ".....dddddkk....",
+            ".....kkkkkk.....",
+            "................"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": null,
+        "face": "all",
+        "cube": null,
+        "through": false
+      }
+    ],
+    "faces": {},
+    "reference": null,
+    "model": null,
+    "version": "1.20.1"
+  },
+  "block": null,
+  "particle": null,
+  "gui": null,
+  "armor": null,
+  "downscale": {
+    "method": "edge_aware",
+    "preserve_edges": true
+  },
+  "palette": {
+    "preset": null,
+    "accents": [],
+    "extract": false,
+    "max_colors": null,
+    "ramp_hue_shift": 0.08
+  },
+  "post": {
+    "tiling": "none",
+    "light_direction": "top_left",
+    "max_colors": null,
+    "outline": "none",
+    "outline_color": null,
+    "remove_orphans": false,
+    "clamp": true
+  },
+  "animation": null,
+  "compare_with": "item/bowl",
+  "in_hand": null,
+  "edits": {},
+  "target": {
+    "version": "1.20.1",
+    "loader": "forge"
+  },
+  "export": null
+}

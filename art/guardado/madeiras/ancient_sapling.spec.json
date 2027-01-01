@@ -1,0 +1,107 @@
+{
+  "name": "ancient_sapling",
+  "kind": "block",
+  "size": 16,
+  "seed": 0,
+  "mode": "compose",
+  "reference": null,
+  "vanilla": null,
+  "compose": {
+    "legend": {
+      "a": "#98a544",
+      "b": "#778630",
+      "c": "#88963a",
+      "d": "#919f40",
+      "e": "#657328",
+      "f": "#515e20",
+      "g": "#783221",
+      "h": "#5a2418",
+      "i": "#6c2c1d",
+      "j": "#62271a",
+      "k": "#522016"
+    },
+    "materials": {},
+    "layers": [
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "................",
+            "..........aa....",
+            ".......a.aba....",
+            "...cd.ad.ceaff..",
+            "...fcbfaffcggh..",
+            ".acaihfafgghja..",
+            "...bjiggkgieaca.",
+            "...aaaiijjaaaaa.",
+            "....affgaabbaaa.",
+            "..bcebeaaehgjf..",
+            "..afhikgbigkkaa.",
+            ".abe.fdbhih..ea.",
+            ".aaa.aaiica...d.",
+            ".....dajgaa.....",
+            ".......gjja.....",
+            ".......jgk......"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": null,
+        "face": "all",
+        "cube": null,
+        "through": false
+      }
+    ],
+    "faces": {},
+    "reference": null,
+    "model": null,
+    "version": "1.20.1"
+  },
+  "block": {
+    "placement": "auto",
+    "states": {},
+    "render": "auto",
+    "shape": "cross",
+    "upper": [],
+    "stages": [],
+    "ages": null,
+    "potted": false,
+    "icon": null
+  },
+  "particle": null,
+  "gui": null,
+  "armor": null,
+  "downscale": {
+    "method": "box",
+    "preserve_edges": true
+  },
+  "palette": {
+    "preset": null,
+    "accents": [],
+    "extract": false,
+    "max_colors": null,
+    "ramp_hue_shift": 0.08
+  },
+  "post": {
+    "tiling": "none",
+    "light_direction": "top_left",
+    "max_colors": null,
+    "outline": "none",
+    "outline_color": null,
+    "remove_orphans": false,
+    "clamp": true
+  },
+  "animation": null,
+  "compare_with": "block/cherry_sapling",
+  "in_hand": null,
+  "edits": {},
+  "target": {
+    "version": "1.20.1",
+    "loader": "forge"
+  },
+  "export": null
+}

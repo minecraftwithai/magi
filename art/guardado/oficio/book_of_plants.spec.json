@@ -1,0 +1,136 @@
+{
+  "name": "book_of_plants",
+  "kind": "item",
+  "size": 16,
+  "seed": 0,
+  "mode": "compose",
+  "reference": null,
+  "vanilla": null,
+  "compose": {
+    "legend": {
+      "b": "#3f6fe0",
+      "B": "#2f52b8",
+      "c": "#7fc4ff",
+      "w": "#cfe8ff",
+      "g": "#8fd04e",
+      "Z": "#f7d060",
+      "X": "#c98a1e",
+      "a": "#0c1a0c",
+      "d": "#1a3314",
+      "e": "#26461c",
+      "f": "#2f5724",
+      "h": "#36652a",
+      "i": "#417a33",
+      "j": "#8a7a5c",
+      "k": "#c9b58c",
+      "l": "#e6d7ae",
+      "m": "#f7edcc"
+    },
+    "materials": {},
+    "layers": [
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "................",
+            "........ddd.....",
+            "......ddfihd....",
+            "....ddfiiiiid...",
+            "..ddfiiieiiiid..",
+            "ddfhiiiiieiiihd.",
+            "dfhiieiiiieiiied",
+            "ddfiiieiiiiieej.",
+            "ddlfiiiiiieeklk.",
+            "afmlfhiieekllkde",
+            ".afmlfeekllkdeaa",
+            "..afmlkllkdeaa..",
+            "...afmlkeeaa....",
+            "....afeeaa......",
+            ".....aaa........",
+            "................"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": null,
+        "face": "all",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "................",
+            ".........ZX.....",
+            "..........X.....",
+            "......gg........",
+            ".....g..BB......",
+            ".....g.cBBb..ZX.",
+            ".....g.wBBb..X..",
+            ".Z....gcb.b.....",
+            "..X........Z....",
+            "..........ZX....",
+            "..........X.....",
+            ".......X........",
+            "................",
+            "................",
+            "................",
+            "................"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": null,
+        "face": "all",
+        "cube": null,
+        "through": false
+      }
+    ],
+    "faces": {},
+    "reference": null,
+    "model": null,
+    "version": "1.20.1"
+  },
+  "block": null,
+  "particle": null,
+  "gui": null,
+  "armor": null,
+  "downscale": {
+    "method": "edge_aware",
+    "preserve_edges": true
+  },
+  "palette": {
+    "preset": null,
+    "accents": [],
+    "extract": false,
+    "max_colors": null,
+    "ramp_hue_shift": 0.08
+  },
+  "post": {
+    "tiling": "none",
+    "light_direction": "top_left",
+    "max_colors": null,
+    "outline": "none",
+    "outline_color": null,
+    "remove_orphans": false,
+    "clamp": true
+  },
+  "animation": null,
+  "compare_with": "item/book",
+  "in_hand": null,
+  "edits": {},
+  "target": {
+    "version": "1.20.1",
+    "loader": "forge"
+  },
+  "export": null
+}

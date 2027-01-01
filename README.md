@@ -16,7 +16,7 @@ A arte é feita com o [texture-gen](https://github.com/minecraftwithai/texture-g
 | `src/main/resources/data/magi/japi/` | Os números: níveis, mana, feitiços, custos e esperas. Dá para mudar sem mexer no código |
 | `src/main/java/` | O que cada coisa faz |
 | `src/testmod/` | Os testes |
-| `art/` | O desenho de cada peça em texto (`.spec.json`; `.structure.json` nas construções), para mudar e gerar de novo, e os modelos do Blockbench. Em `art/criaturas/`, as criaturas e os movimentos delas. Em `art/equipamentos/`, as armaduras, ferramentas e armas. Em `art/guardado/`, desenhos prontos que ainda não entraram no mod |
+| `art/` | O desenho de cada peça em texto (`.spec.json`; `.structure.json` nas construções), para mudar e gerar de novo, e os modelos do Blockbench. Em `art/criaturas/`, as criaturas e os movimentos delas. Em `art/equipamentos/`, as armaduras, ferramentas e armas. Em [`art/guardado/`](art/guardado/README.md), desenhos prontos que ainda não entraram no mod: minérios, cristais, cajados, madeiras, plantas e ofício |
 
 ## O que já funciona
 

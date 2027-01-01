@@ -1,0 +1,100 @@
+{
+  "name": "ember_bricks",
+  "kind": "block",
+  "size": 16,
+  "seed": 0,
+  "mode": "compose",
+  "reference": null,
+  "vanilla": null,
+  "compose": {
+    "legend": {
+      "a": "#ac4120",
+      "b": "#d56922",
+      "c": "#5a4a52",
+      "d": "#7c2618",
+      "e": "#24171a",
+      "f": "#3d3942",
+      "g": "#343039",
+      "h": "#413d47",
+      "i": "#2a2121",
+      "j": "#312d34",
+      "k": "#4a1818",
+      "l": "#2b2629",
+      "m": "#1f151a",
+      "n": "#2d1619"
+    },
+    "materials": {},
+    "layers": [
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "abbabbabbabbccde",
+            "afghgchhgiigjgfk",
+            "ahchhhlgiifflffk",
+            "bghjfjghhjfjimid",
+            "ahgggjhjgggimmid",
+            "ijhheijjimiimijk",
+            "ilfgijiiimmjijjk",
+            "nnnneimmmmnnnnkd",
+            "babbaadekdabbbab",
+            "gjhjhgfmahghhcfh",
+            "ljhchhhmdghchhhj",
+            "hfghjflmbhjffggh",
+            "hjhjijemachgljlg",
+            "jlgilmmeahglmiml",
+            "immiminndliimmme",
+            "eneeenkkkknnneee"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": null,
+        "face": "all",
+        "cube": null,
+        "through": false
+      }
+    ],
+    "faces": {},
+    "reference": null,
+    "model": null,
+    "version": "1.20.1"
+  },
+  "block": null,
+  "particle": null,
+  "gui": null,
+  "armor": null,
+  "downscale": {
+    "method": "box",
+    "preserve_edges": true
+  },
+  "palette": {
+    "preset": null,
+    "accents": [],
+    "extract": false,
+    "max_colors": null,
+    "ramp_hue_shift": 0.08
+  },
+  "post": {
+    "tiling": "none",
+    "light_direction": "top_left",
+    "max_colors": null,
+    "outline": "none",
+    "outline_color": null,
+    "remove_orphans": false,
+    "clamp": true
+  },
+  "animation": null,
+  "compare_with": "block/stone_bricks",
+  "in_hand": null,
+  "edits": {},
+  "target": {
+    "version": "1.20.1",
+    "loader": "forge"
+  },
+  "export": null
+}

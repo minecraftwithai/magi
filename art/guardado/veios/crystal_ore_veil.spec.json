@@ -1,0 +1,102 @@
+{
+  "name": "crystal_ore_veil",
+  "kind": "block",
+  "size": 16,
+  "seed": 0,
+  "mode": "compose",
+  "reference": null,
+  "vanilla": null,
+  "compose": {
+    "legend": {
+      "o": "#241f2e",
+      "d": "#1a0a26",
+      "e": "#35154a",
+      "a": "#7a3fb0",
+      "b": "#b566e6",
+      "c": "#eeb4ff"
+    },
+    "materials": {},
+    "layers": [
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "................",
+            "....bbo.....bo..",
+            "..bcbbao...cdbo.",
+            "..cdddbao..bdao.",
+            "..cdeddao..obao.",
+            "..bdeddbo...oo..",
+            "..oaddcbo.......",
+            "...obcao........",
+            "....ooo.....cbo.",
+            "...........cdbo.",
+            "..cbo.....bddao.",
+            "..bdao...bdedao.",
+            "..obdbo..cddcao.",
+            "...obao..obbao..",
+            "....oo....ooo...",
+            "................"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": null,
+        "face": "all",
+        "cube": null,
+        "through": false
+      }
+    ],
+    "faces": {},
+    "reference": null,
+    "model": null,
+    "version": "1.20.1"
+  },
+  "block": {
+    "placement": "auto",
+    "states": {},
+    "render": "cutout",
+    "shape": null,
+    "upper": [],
+    "stages": [],
+    "ages": null,
+    "potted": false,
+    "icon": null
+  },
+  "particle": null,
+  "gui": null,
+  "armor": null,
+  "downscale": {
+    "method": "box",
+    "preserve_edges": true
+  },
+  "palette": {
+    "preset": null,
+    "accents": [],
+    "extract": false,
+    "max_colors": null,
+    "ramp_hue_shift": 0.08
+  },
+  "post": {
+    "tiling": "none",
+    "light_direction": "top_left",
+    "max_colors": null,
+    "outline": "none",
+    "outline_color": null,
+    "remove_orphans": false,
+    "clamp": true
+  },
+  "animation": null,
+  "compare_with": "block/emerald_ore",
+  "in_hand": null,
+  "edits": {},
+  "target": {
+    "version": "1.20.1",
+    "loader": "forge"
+  },
+  "export": null
+}
