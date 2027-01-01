@@ -9,9 +9,9 @@ O que desenhar, e em que ordem. Segue a "Ordem para dar vida" do [magi.md](magi.
 3. Cada peça aprovada vai para `src/main/resources/assets/magi/`, e o desenho em texto dela para `art/`.
 4. A PR mostra a prévia de cada peça. Merge quer dizer aprovado.
 
-**O que não entra aqui:** construções (torre, castelo) esperam a ferramenta de estruturas. Animação dos mobs é feita no anima3d depois do desenho aprovado. As das criaturas já desenhadas estão prontas, listadas em [MOVIMENTOS.md](art/guardado/MOVIMENTOS.md), e entram no mod junto com o código de cada uma.
+**O que não entra aqui:** construções (torre, castelo) esperam a ferramenta de estruturas. Animação dos mobs é feita no anima3d depois do desenho aprovado. As das criaturas estão prontas e no jogo, listadas em [MOVIMENTOS.md](art/criaturas/MOVIMENTOS.md).
 
-`[x]` já tem desenho pronto e aprovado. O que ainda não está no jogo fica em [`art/guardado/`](art/guardado/README.md).
+`[x]` já tem desenho pronto e aprovado. O que ainda não está no jogo fica em [`art/guardado/`](art/guardado/README.md); as criaturas, em [`art/criaturas/`](art/criaturas/README.md); as armaduras, ferramentas e armas, em [`art/equipamentos/`](art/equipamentos/README.md).
 
 ## As telas do mod
 
@@ -31,7 +31,6 @@ Todas usam a mesma família de peças: painel, aba, botão, espaço de item, nó
 | Aceite do rosto de outro jogador | Altar | 6 |
 | Escolha do encantamento * | Ao usar a poção | 6 |
 | Barras de fôlego e de calor | Sobre o jogo | 6 |
-| Espera do clique dos mantos * | Sobre o jogo | 7 |
 | Destino do teletransporte * | Ao lançar a magia | 8 |
 
 `*` o `magi.md` descreve a ação, mas não diz que há uma tela. É proposta.
@@ -100,7 +99,7 @@ Do primeiro item até beber o suco.
 - **Plantas:** junco-de-correio, urtiga-invertida, lótus-abissal
 - **Veio de maré:** minério, cristal bruto, cristal lapidado, pó, bloco de luz, frasco de maré
 - [x] **Itens:** concha, escama de sereia, pena rosa, barbatana elétrica, pele de enguia, dente de enguia
-- **Itens, por desenhar:** frasco de concha, lágrima de mar, rede, arpão, balde do cavalo-marinho
+- **Itens, por desenhar:** frasco de concha, lágrima de mar, rede, balde do cavalo-marinho
 - [x] **Armadura e ferramentas de enguia**
 - [x] Escama de lago, dente de monstro, tinta de monstro
 - **Blocos:** coral do santuário, altar de coral, correio
@@ -111,7 +110,9 @@ Do primeiro item até beber o suco.
 - [x] **Mobs:** goblin, centauro, gigante, cobra, rato, javali, grifo, lobisomem, aranha gigante, salamandra, espectro de alma
 - [x] Ogro
 - [x] **Itens dos mobs:** moeda, mapa rasgado, adaga de pedra, ferradura, osso enorme, couro gigante, pele de rato, presa de javali, presa de aranha, seda real, presa de cobra, pele de cobra, pelo de lobisomem, coração de lobisomem, pele de salamandra, ouro reforçado, cinza de alma
-- **Itens dos mobs, por desenhar:** adaga venenosa, couro raro, escudo de presas
+- [x] Adaga venenosa, escudo de presas
+- [x] **Vaca-do-sol**, com o pelo que sai na tosa, e o couro raro
+- [x] Tesoura e bloco de ouro reforçado
 - [x] **Armadura e ferramentas de salamandra**
 - [x] Dente de ogro, pólvora grossa, clava quebrada, clava do ogro
 - [x] **Armadura e ferramentas de cobra**
@@ -128,14 +129,12 @@ Do primeiro item até beber o suco.
 - [x] **Mobs:** dragão de fogo, dragão de gelo, dragão do raio, dragão d'água, salamandra-mãe, mãe das marés
 - [x] **Itens, um de cada elemento:** escama de dragão, pele de dragão, coração de dragão
 - [x] **Itens únicos:** crista, presa de dragão, pérola, pele-real, escama-real
-- **Itens únicos, por desenhar:** manto de espuma
 - **Veios de brasa, geada e tempestade:** minério, cristal bruto, cristal lapidado, pó e bloco de luz de cada; bloco que não queima, bloco que não derrete
 - [x] **Armaduras:** quatro de dragão
-- **Armaduras, por desenhar:** seis de cristal de veio, manto da salamandra-mãe, manto da mãe das marés
+- **Armaduras, por desenhar:** seis de cristal de veio
 - [x] **Ferramentas, uma família de cada elemento:** espada, picareta, machado, pá e enxada de dragão
 - **Blocos e plantas:** pedra da oferta, ovos do ninho, erva-do-trovão
 - **Itens:** varinha de coração de dragão, vassoura
-- **Telas:** espera do clique dos mantos
 - **Formas do jogador:** dragão
 
 ## Leva 8: trevas e o Véu
@@ -146,7 +145,8 @@ Do primeiro item até beber o suco.
 - **Itens, por desenhar:** osso pálido (úmido e seco), relógio lunar, cano de feiticeiro, pistola mágica, frasco de sangue, pó de teletransporte e a marca dele no chão, fragmento de vazio
 - [x] Olho de basilisco, pele de basilisco
 - **Varinhas:** osso pálido, presa de basilisco, núcleo de golem
-- **Armadura e ferramentas de basilisco**
+- [x] **Armadura e ferramentas de basilisco**
+- [x] **Armas dos chefes:** âncora da fossa, espada vigia, cajado da salamandra-mãe (vermelho e azul), arraia de cristal, cetro da rainha, foice do fantasma e manopla do golem
 - **Plantas:** cacto-de-sal, dedaleira
 - **Veio do Véu:** minério, cristal bruto, cristal lapidado, pó, bloco de luz
 - **Blocos:** altar do Véu e o portal, blocos de espectro

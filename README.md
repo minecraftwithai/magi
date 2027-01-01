@@ -16,7 +16,7 @@ A arte é feita com o [texture-gen](https://github.com/minecraftwithai/texture-g
 | `src/main/resources/data/magi/japi/` | Os números: níveis, mana, feitiços, custos e esperas. Dá para mudar sem mexer no código |
 | `src/main/java/` | O que cada coisa faz |
 | `src/testmod/` | Os testes |
-| `art/` | O desenho de cada peça em texto (`.spec.json`; `.structure.json` nas construções), para mudar e gerar de novo, e os modelos do Blockbench. Em `art/guardado/`, desenhos prontos que ainda não entraram no mod |
+| `art/` | O desenho de cada peça em texto (`.spec.json`; `.structure.json` nas construções), para mudar e gerar de novo, e os modelos do Blockbench. Em `art/criaturas/`, as criaturas e os movimentos delas. Em `art/equipamentos/`, as armaduras, ferramentas e armas. Em `art/guardado/`, desenhos prontos que ainda não entraram no mod |
 
 ## O que já funciona
 
@@ -39,7 +39,12 @@ A arte é feita com o [texture-gen](https://github.com/minecraftwithai/texture-g
 - O sapo-de-bruxa: o sapo do Minecraft, maior, com pele própria e cogumelos que brilham.
 - O musgo-de-brasa e a alga-lunar, que nascem sozinhos no mundo e brilham um pouco.
 - Os ingredientes: dedo da bruxa do pântano, rabo do coelho-lunar e pé do sapo (um em cada quatro, mais com Pilhagem), e o galho do bosque, que cai das folhas.
-- Já prontos, à espera das criaturas que os soltam (por enquanto, só no modo criativo): teia grossa, pelo de unicórnio, fio dourado, osso pálido, presa de basilisco e coração de dragão. Os efeitos deles na varinha já funcionam.
+- A vaca-do-sol, dos campos de girassóis: brilha de dia, ao contrário do coelho. Debaixo do sol, a tesoura de ouro reforçado tira dela dois couros raros, e o pelo volta depois de quatro dias de sol. Com quatro couros e um ectoplasma espesso se faz a capa de invisibilidade.
+- As 36 criaturas do bosque, do campo, dos lugares assombrados, do mar, do Nether, os quatro dragões e as feras. Cada uma tem seus movimentos, seu jeito de viver ou de lutar, o que solta e um ovo no modo criativo. Os números e o que cada uma ainda espera estão no [magi.md](magi.md#em-números).
+- Montarias: o javali, no chão, e o grifo, que voa com fôlego. De ombro: o rato, que avisa de perigo, e o cavalo-marinho, que devolve mana mais rápido dentro d'água.
+- Trocas, uma vez por dia: pó da fada, semente do elfo, pelo do unicórnio e escama do dragão. O centauro vende o mapa da torre por cinco moedas de goblin.
+- As armaduras e ferramentas de cobra, enguia, salamandra, basilisco e dos quatro dragões. Cada conjunto tem o seu efeito: quem veste o de salamandra nada na lava e enxerga dentro dela, e as ferramentas dela já dão tudo assado.
+- Os itens de combate (clava, adaga, lança, luvas, escudos, estilingue, flechas, capuz e capa) e as sete armas dos chefes. As receitas e os números estão no [magi.md](magi.md#armas-dos-chefes).
 
 ![As varinhas com cada fio, a fusão, o Livro de Receitas e uma página solta](art/varinhas_e_livros.png)
 
@@ -53,6 +58,14 @@ A arte é feita com o [texture-gen](https://github.com/minecraftwithai/texture-g
 
 ![Os coelhos nas quatro luas, de dia e de noite](art/coelhos_no_jogo.png)
 
+![As criaturas](art/criaturas_no_jogo.png)
+
+![A vaca-do-sol: de dia, tosquiada e de noite](art/vaca_do_sol_no_jogo.png)
+
+![As armaduras](art/armaduras_no_jogo.png)
+
+![As armas](art/armas_no_jogo.png)
+
 Algumas peças ainda não existem, e um item do Minecraft fica no lugar delas:
 
 | Peça do Magi | Por enquanto |
@@ -61,21 +74,17 @@ Algumas peças ainda não existem, e um item do Minecraft fica no lugar delas:
 | Escolher a ordem das três maestrias | Sempre Magia, Poções e Transmutação |
 | Montar a varinha no altar | Bancada, na diagonal: tábua, fio e núcleo |
 | Castelo, o outro lugar da lasca de altar | Só a torre tem. O fragmento de ametista também conserta o altar |
-| De onde vem a geleia de elixir | Só no criativo. A bola de slime também serve |
 | O que se faz com o token, a lasca de núcleo e a pedra reforçada | Ainda sem uso |
 | Pilão, que mói a pedra preciosa | A pedra ainda não tem uso |
-| Bosque das Criaturas | Floresta florida e florestas de bétula: coelho-lunar, corvo e galho |
+| Bosque das Criaturas | Floresta florida e florestas de bétula: coelho-lunar, corvo, galho, slime, coruja, pato, fada, elfo e unicórnio |
+| Floresta assombrada | Floresta escura: fantasmas, feiticeiro e lobisomem |
+| Ninhos, toca, fossa e lago fundo | Ainda não há: dragões, as duas mães, a aranha e os dois monstros da água só aparecem por ovo ou comando |
+| Erva-do-trovão, flor-de-geada e lótus-abissal, nas ofertas | Uma coisa só: barra de cobre, bacalhau e alga |
 | Lagoa dos sapos | Pântano e manguezal |
 | Encosta da Caldeira | Deltas de basalto, no Nether: musgo-de-brasa |
 | Recife | Oceanos quente e morno: alga-lunar |
 | Fruto-do-bosque, para o corvo | Bagas, maçã, pepitas de ouro e de ferro, ametista |
 | Voz do corvo | A do papagaio, mais grave |
-
-## Já desenhado, ainda fora do jogo
-
-Todas as criaturas do [magi.md](magi.md) têm desenho, menos o mestiço, que usa o corpo de um dos pais. Com elas estão os itens que soltam, os itens de combate e as armaduras e ferramentas de cobra, enguia, salamandra e dragão. As criaturas já têm também todos os [movimentos](art/guardado/MOVIMENTOS.md). Falta o código. As imagens de todas estão em [art/guardado](art/guardado/README.md).
-
-![Os dragões de fogo e de gelo](art/guardado/folhas/6_dragoes_1.png)
 
 ## Compilar e testar
 
@@ -92,6 +101,6 @@ Depois, aqui:
 | `./gradlew build` | Compila e põe o mod em `build/libs/` |
 | `./gradlew runClient` | Abre o jogo com a jAPI e o Magi |
 | `./gradlew runGameTestServer` | Testa as regras dentro de um servidor |
-| `./gradlew runClientSelfTest` | Abre o jogo, joga sozinho, tira fotos e fecha. O log termina com `SELF TEST PASSED`. Com `-Planguage=pt_br`, em português. Com `-Ppart=spells`, `-Ppart=life`, `-Ppart=brew` ou `-Ppart=golem`, só uma parte, e elas podem rodar juntas. Com `-Ppart=tower`, sempre à parte, procura torres num mundo comum |
+| `./gradlew runClientSelfTest` | Abre o jogo, joga sozinho, tira fotos e fecha. O log termina com `SELF TEST PASSED`. Com `-Planguage=pt_br`, em português. Com `-Ppart=spells`, `-Ppart=life`, `-Ppart=brew`, `-Ppart=golem` ou `-Ppart=wand`, só uma parte, e elas podem rodar juntas. As criaturas estão em `grove`, `field`, `haunted`, `sea` e `fire`; as armaduras, em `gear`, e as armas, em `arms`; a vaca-do-sol, em `sun`. Com `-Ppart=tower`, sempre à parte, procura torres num mundo comum |
 
 Para jogar fora daqui, ponha os dois mods na pasta `mods`: o Magi e a jAPI.
