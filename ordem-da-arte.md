@@ -9,7 +9,7 @@ O que desenhar, e em que ordem. Segue a "Ordem para dar vida" do [magi.md](magi.
 3. Cada peça aprovada vai para `src/main/resources/assets/magi/`, e o desenho em texto dela para `art/`.
 4. A PR mostra a prévia de cada peça. Merge quer dizer aprovado.
 
-**O que não entra aqui:** construções (torre, castelo) esperam a ferramenta de estruturas. Animação dos mobs é feita no anima3d depois do desenho aprovado, e entra no mod quando ele exportar para o GeckoLib.
+**O que não entra aqui:** construções (torre, castelo) esperam a ferramenta de estruturas. Animação dos mobs é feita no anima3d depois do desenho aprovado. As das criaturas já desenhadas estão prontas, listadas em [MOVIMENTOS.md](art/guardado/MOVIMENTOS.md), e entram no mod junto com o código de cada uma.
 
 `[x]` já tem desenho pronto e aprovado. O que ainda não está no jogo fica em [`art/guardado/`](art/guardado/README.md).
 
