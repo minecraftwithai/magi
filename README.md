@@ -73,7 +73,7 @@ Algumas peças ainda não existem, e um item do Minecraft fica no lugar delas:
 
 ## Já desenhado, ainda fora do jogo
 
-Todas as criaturas do [magi.md](magi.md) têm desenho, menos o mestiço, que usa o corpo de um dos pais. Com elas estão os itens que soltam, os itens de combate e as armaduras e ferramentas de cobra, enguia, salamandra e dragão. Faltam as animações e o código. As imagens de todas estão em [art/guardado](art/guardado/README.md).
+Todas as criaturas do [magi.md](magi.md) têm desenho, menos o mestiço, que usa o corpo de um dos pais. Com elas estão os itens que soltam, os itens de combate e as armaduras e ferramentas de cobra, enguia, salamandra e dragão. As criaturas já têm também todos os [movimentos](art/guardado/MOVIMENTOS.md). Falta o código. As imagens de todas estão em [art/guardado](art/guardado/README.md).
 
 ![Os dragões de fogo e de gelo](art/guardado/folhas/6_dragoes_1.png)
 

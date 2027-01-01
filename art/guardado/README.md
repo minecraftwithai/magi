@@ -1,8 +1,10 @@
 # Desenhos guardados
 
-Peças prontas que ainda não entraram no jogo. Faltam as animações das criaturas e o código. Quando uma entra no mod, o desenho dela sai daqui e vai para `art/`.
+Peças prontas que ainda não entraram no jogo. Falta o código. Quando uma entra no mod, o desenho dela sai daqui e vai para `art/`.
 
 Cada peça tem um `.spec.json`, o desenho em texto do [texture-gen](https://github.com/minecraftwithai/texture-gen): com ele a ferramenta gera a imagem de novo. As criaturas e as peças em 3D têm também o `.bbmodel`, que abre no Blockbench.
+
+Cada criatura tem ainda o `.anim.json`, com todos os movimentos dela, feito com o [anima3d](https://github.com/minecraftwithai/anima3d). A lista completa está em [MOVIMENTOS.md](MOVIMENTOS.md).
 
 | Pasta | O que tem |
 |---|---|
@@ -22,7 +24,7 @@ Os itens que cada criatura solta estão na pasta dela. Os arquivos `grove_wand_*
 ## Como ler os nomes
 
 - **Cor:** `marsh_cobra_sand`, `salamander_soul`. Muda só a aparência.
-- **Pose ou humor:** `_flying`, `_sleeping`, `_attack`, `_angry`. É a mesma criatura parada em outra posição, e serve de guia para animar.
+- **Pose ou humor:** `_flying`, `_sleeping`, `_attack`, `_angry`. É a mesma criatura parada em outra posição, e alguns movimentos usam esse corpo.
 - **Armadura vestida:** `_layer_1` e `_layer_2` são a pele da armadura. `_scales`, `_plumes` e `_relief` são as peças em relevo.
 
 ## Tamanho no jogo
@@ -33,6 +35,10 @@ O desenho sai no tamanho certo, 16 pixels por bloco, menos nestes, que o código
 |---|---|
 | Gigante, mãe das marés, salamandra-mãe | 1,5 vez |
 | Aranha gigante, fantasma antigo | 1,25 vez |
+
+## Cuidado ao passar para o código
+
+Muitas caixas têm medida quebrada, como 3,6 pixels, mas a pintura delas tem sempre pixels inteiros (3). O `addBox` do jogo lê a pintura pela medida quebrada e pegaria pixels vazios. A caixa precisa ser criada com a medida inteira e esticada até o tamanho certo.
 
 ## As imagens
 
