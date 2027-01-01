@@ -1,5 +1,7 @@
 package io.github.minecraftwithai.magi;
 
+import io.github.minecraftwithai.magi.book.FieldBook;
+import io.github.minecraftwithai.magi.book.FieldBookItem;
 import io.github.minecraftwithai.magi.book.Page;
 import io.github.minecraftwithai.magi.book.PageItem;
 import io.github.minecraftwithai.magi.book.RecipeBookItem;
@@ -162,11 +164,15 @@ public final class MagiItems {
     public static final RegistryObject<Item> MONSTER_INK = item("monster_ink", Rarity.UNCOMMON);
 
     public static final Map<Volume, RegistryObject<RecipeBookItem>> RECIPE_BOOKS = new EnumMap<>(Volume.class);
+    public static final Map<FieldBook, RegistryObject<FieldBookItem>> FIELD_BOOKS = new EnumMap<>(FieldBook.class);
     public static final Map<Page, RegistryObject<PageItem>> PAGES = new EnumMap<>(Page.class);
 
     static {
         for (Volume volume : Volume.values()) {
             RECIPE_BOOKS.put(volume, ITEMS.register(volume.itemName(), () -> new RecipeBookItem(volume, new Item.Properties().stacksTo(1))));
+        }
+        for (FieldBook book : FieldBook.values()) {
+            FIELD_BOOKS.put(book, ITEMS.register(book.itemName(), () -> new FieldBookItem(book, new Item.Properties().stacksTo(1))));
         }
         for (Page page : Page.values()) {
             PAGES.put(page, ITEMS.register(page.itemName(), () -> new PageItem(page, new Item.Properties())));

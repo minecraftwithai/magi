@@ -1,0 +1,176 @@
+{
+  "format": 1,
+  "window": [
+    427,
+    240
+  ],
+  "elements": [
+    {
+      "id": "root",
+      "type": "group",
+      "anchor": "center",
+      "at": [
+        0,
+        0
+      ],
+      "width": 151,
+      "height": 180
+    },
+    {
+      "id": "book",
+      "type": "piece",
+      "parent": "root",
+      "anchor": "top_left",
+      "at": [
+        0,
+        0
+      ],
+      "width": 151,
+      "height": 180,
+      "piece": "field_books/book",
+      "state": "normal"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "parent": "root",
+      "anchor": "top",
+      "at": [
+        4,
+        14
+      ],
+      "width": 40,
+      "height": 8,
+      "text": "Campânula",
+      "color": "#3a2a18",
+      "shadow": false
+    },
+    {
+      "id": "frame",
+      "type": "piece",
+      "parent": "root",
+      "anchor": "top_left",
+      "at": [
+        54,
+        25
+      ],
+      "width": 50,
+      "height": 50,
+      "piece": "field_books/frame",
+      "state": "normal"
+    },
+    {
+      "id": "one",
+      "type": "piece",
+      "parent": "root",
+      "anchor": "top_left",
+      "at": [
+        27,
+        79
+      ],
+      "width": 26,
+      "height": 26,
+      "piece": "field_books/small_frame",
+      "state": "normal"
+    },
+    {
+      "id": "two",
+      "type": "piece",
+      "parent": "root",
+      "anchor": "top_left",
+      "at": [
+        66,
+        79
+      ],
+      "width": 26,
+      "height": 26,
+      "piece": "field_books/small_frame",
+      "state": "normal"
+    },
+    {
+      "id": "three",
+      "type": "piece",
+      "parent": "root",
+      "anchor": "top_left",
+      "at": [
+        105,
+        79
+      ],
+      "width": 26,
+      "height": 26,
+      "piece": "field_books/small_frame",
+      "state": "normal"
+    },
+    {
+      "id": "text",
+      "type": "text",
+      "parent": "root",
+      "anchor": "top_left",
+      "at": [
+        23,
+        112
+      ],
+      "width": 112,
+      "height": 8,
+      "text": "Ainda não vi.",
+      "color": "#4a3418",
+      "shadow": false,
+      "wrap": 112
+    },
+    {
+      "id": "back",
+      "type": "piece",
+      "parent": "root",
+      "anchor": "top_left",
+      "at": [
+        23,
+        159
+      ],
+      "width": 13,
+      "height": 9,
+      "piece": "field_books/back",
+      "state": "normal"
+    },
+    {
+      "id": "next",
+      "type": "piece",
+      "parent": "root",
+      "anchor": "top_left",
+      "at": [
+        122,
+        159
+      ],
+      "width": 13,
+      "height": 9,
+      "piece": "field_books/next",
+      "state": "normal"
+    },
+    {
+      "id": "number",
+      "type": "text",
+      "parent": "root",
+      "anchor": "top",
+      "at": [
+        4,
+        160
+      ],
+      "width": 40,
+      "height": 8,
+      "text": "3 / 42",
+      "color": "#8a6a3c",
+      "shadow": false
+    },
+    {
+      "id": "end",
+      "type": "group",
+      "parent": "root",
+      "anchor": "top_left",
+      "at": [
+        23,
+        158
+      ],
+      "width": 112,
+      "height": 1
+    }
+  ]
+}

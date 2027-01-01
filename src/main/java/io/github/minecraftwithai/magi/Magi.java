@@ -49,6 +49,7 @@ public final class Magi {
         bus.addListener(MagiEntities::onAttributes);
         bus.addListener(MagiEntities::onSpawnPlacements);
         MinecraftForge.EVENT_BUS.addListener(Magi::onMissing);
+        MagiNetwork.register();
         Spells.register();
     }
 

@@ -60,6 +60,10 @@ public final class DarkSorcerer extends Beast implements Enemy {
         Hunter.hunts(this);
     }
 
+    public boolean castsFire() {
+        return mover().isDoing(FIRE);
+    }
+
     private void vanish(Mob me, LivingEntity target) {
         ServerLevel level = (ServerLevel) level();
         level.sendParticles(ParticleTypes.LARGE_SMOKE, getX(), getY(0.5), getZ(), 60, 0.6, 0.9, 0.6, 0.04);
