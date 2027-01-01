@@ -1,0 +1,112 @@
+{
+  "name": "blood_willow_trapdoor",
+  "kind": "block",
+  "size": 16,
+  "seed": 0,
+  "mode": "compose",
+  "reference": null,
+  "vanilla": null,
+  "compose": {
+    "legend": {
+      "a": "#36181f",
+      "b": "#31151c",
+      "c": "#3b1a21",
+      "d": "#401c24",
+      "e": "#4d242b",
+      "f": "#562930",
+      "g": "#5c2c32",
+      "h": "#54272e",
+      "i": "#1e0c12",
+      "j": "#b02034",
+      "k": "#3f1b22",
+      "l": "#935250",
+      "m": "#98182c",
+      "n": "#5e0d1e",
+      "o": "#51262d",
+      "p": "#ec6a66"
+    },
+    "materials": {},
+    "layers": [
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "abccccdcccccccaa",
+            "aefgggghffgfggeb",
+            "deiiiiijjiiiiifa",
+            "ahikkkkjjkkkklfc",
+            "cfikkkjmmnkkkloc",
+            "cfikkkpmmnkkkloa",
+            "cfikkjpmmmnkklga",
+            "cfikjppmmmmnklga",
+            "afikjpmmmmmnklga",
+            "chikjmmmmmmnklha",
+            "cfiknmmmmmnnklfc",
+            "dhikknnmmnnkklfa",
+            "dfikkkknnkkkkloa",
+            "aolllllllllllleb",
+            "aeeefheohhheoeeb",
+            "bbbbbbbbbbaabbbb"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": null,
+        "face": "all",
+        "cube": null,
+        "through": false
+      }
+    ],
+    "faces": {},
+    "reference": null,
+    "model": null,
+    "version": "1.20.1"
+  },
+  "block": {
+    "placement": "auto",
+    "states": {},
+    "render": "cutout",
+    "shape": null,
+    "upper": [],
+    "stages": [],
+    "ages": null,
+    "potted": false,
+    "icon": null
+  },
+  "particle": null,
+  "gui": null,
+  "armor": null,
+  "downscale": {
+    "method": "box",
+    "preserve_edges": true
+  },
+  "palette": {
+    "preset": null,
+    "accents": [],
+    "extract": false,
+    "max_colors": null,
+    "ramp_hue_shift": 0.08
+  },
+  "post": {
+    "tiling": "none",
+    "light_direction": "top_left",
+    "max_colors": null,
+    "outline": "none",
+    "outline_color": null,
+    "remove_orphans": false,
+    "clamp": true
+  },
+  "animation": null,
+  "compare_with": "block/crimson_trapdoor",
+  "in_hand": null,
+  "edits": {},
+  "target": {
+    "version": "1.20.1",
+    "loader": "forge"
+  },
+  "export": null
+}

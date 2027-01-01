@@ -1,5 +1,5 @@
 {
-  "name": "fairy_orchid",
+  "name": "blood_willow_planks",
   "kind": "block",
   "size": 16,
   "seed": 0,
@@ -8,14 +8,17 @@
   "vanilla": null,
   "compose": {
     "legend": {
-      "p": "#e979c9",
-      "P": "#ffb6ea",
-      "q": "#b0459c",
-      "Q": "#fff0fb",
-      "y": "#ffd95a",
-      "g": "#5fa83a",
-      "G": "#3a7428",
-      "l": "#8fd45a"
+      "a": "#6c373c",
+      "b": "#643137",
+      "c": "#7d4446",
+      "d": "#492129",
+      "e": "#53272e",
+      "f": "#371820",
+      "g": "#4a0b18",
+      "h": "#7c1226",
+      "i": "#a81c30",
+      "j": "#2a1219",
+      "k": "#d23a42"
     },
     "materials": {},
     "layers": [
@@ -23,22 +26,22 @@
         "shape": {
           "type": "grid",
           "rows": [
-            "................",
-            "....PP..........",
-            "...PpppP........",
-            "..PpQypq........",
-            "...pqqq..PP.....",
-            "....q.gPpPpp....",
-            ".......gQypq....",
-            "...PP..gqpqq....",
-            "..PpQp.g.q......",
-            "..pqyqgg........",
-            "...qq..g........",
-            ".......g........",
-            "...ll..gG.ll....",
-            "....lgGgGlg.....",
-            ".....lggglG.....",
-            "......gGgG......"
+            "abacccccacccccad",
+            "aabbdebaaabbaaee",
+            "baaababeeeebbaad",
+            "dfghhiiihhggjjfj",
+            "aceccccecccabbea",
+            "baabebedebbaaaab",
+            "eebabbbdaaabbeee",
+            "jjffdfjjjjfffdfj",
+            "accabbccccccccae",
+            "abaaaabeeebebeed",
+            "cabbeeeebbbbeeae",
+            "ihhggfjjjghhiiki",
+            "ceaccaaecccecacc",
+            "bbaaeebeeaababbb",
+            "beebabedaabeeeee",
+            "jffjjfdddfjfjjjj"
           ],
           "x": 0,
           "y": 0
@@ -58,17 +61,7 @@
     "model": null,
     "version": "1.20.1"
   },
-  "block": {
-    "placement": "auto",
-    "states": {},
-    "render": "auto",
-    "shape": "cross",
-    "upper": [],
-    "stages": [],
-    "ages": null,
-    "potted": false,
-    "icon": null
-  },
+  "block": null,
   "particle": null,
   "gui": null,
   "armor": null,
@@ -93,7 +86,7 @@
     "clamp": true
   },
   "animation": null,
-  "compare_with": null,
+  "compare_with": "block/crimson_planks",
   "in_hand": null,
   "edits": {},
   "target": {

@@ -1,0 +1,404 @@
+"""Takes the ores, crystals, woods, plants and craft items of art/bosque to the game.
+
+    python art/blocks_to_game.py <images>
+
+<images> has one folder for each drawing, as texture-gen leaves them: <name>.png and, if it is in 3D, the model beside it
+(<name>.block.json or <name>.item.json). It writes the textures, the models and the blockstates. It needs Pillow.
+"""
+
+import json
+import sys
+from pathlib import Path
+
+from PIL import Image
+
+ASSETS = Path(__file__).parent.parent / "src/main/resources/assets/magi"
+VEINS = ("sap", "ember", "frost", "storm", "tide", "veil")
+WOODS = ("fairy", "ancient", "blood_willow")
+FIRES = ("white", "blue", "red", "black", "green", "yellow")
+THREADS = ("moon_thread", "web_ball", "unicorn_lock", "royal_silk")
+ARMOR = ("helmet", "chestplate", "leggings", "boots")
+CUTOUT = "minecraft:cutout"
+SIDES = ("north", "east", "south", "west")
+TURNS = {"north": 0, "east": 90, "south": 180, "west": 270}
+
+images = Path()
+
+
+def write(path, data):
+    target = ASSETS / f"{path}.json"
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_text(json.dumps(data, indent=2) + "\n")
+
+
+def picture(name, to, file=None, animation=None):
+    """``to`` is the path under textures."""
+    target = ASSETS / "textures" / f"{to}.png"
+    target.parent.mkdir(parents=True, exist_ok=True)
+    Image.open(images / name / f"{file or name}.png").convert("RGBA").save(target, optimize=True)
+    if animation:
+        target.with_suffix(".png.mcmeta").write_text(json.dumps({"animation": animation}, indent=2) + "\n")
+
+
+def block_model(name, parent, textures, render=None, **more):
+    model = {"parent": parent}
+    if render:
+        model["render_type"] = render
+    write(f"models/block/{name}", model | {"textures": textures} | more)
+
+
+def states(name, variants):
+    write(f"blockstates/{name}", {"variants": variants})
+
+
+def one(name, model=None):
+    states(name, {"": {"model": f"magi:block/{model or name}"}})
+
+
+def of_block(name, model=None):
+    write(f"models/item/{name}", {"parent": f"magi:block/{model or name}"})
+
+
+def flat(name, texture=None, parent="minecraft:item/generated"):
+    write(f"models/item/{name}", {"parent": parent, "textures": {"layer0": f"magi:{texture or 'item/' + name}"}})
+
+
+def icon(name, drawing=None, parent="minecraft:item/generated"):
+    picture(drawing or name, f"item/{name}")
+    flat(name, parent=parent)
+
+
+def solid(name, drawing=None, kind="block"):
+    """A piece in 3D, from the model that texture-gen made."""
+    drawing = drawing or name
+    model = json.loads((images / drawing / f"{drawing}.{kind}.json").read_text())
+    for key, texture in model["textures"].items():
+        if texture.startswith("modid:"):
+            model["textures"][key] = texture.replace(f"modid:{kind}/{drawing}", f"magi:{kind}/{name}")
+    picture(drawing, f"{kind}/{name}")
+    if (images / drawing / f"{drawing}_particle.png").is_file():
+        picture(drawing, f"{kind}/{name}_particle", f"{drawing}_particle")
+    write(f"models/{kind}/{name}", model)
+
+
+def cube(name, drawing=None):
+    picture(drawing or name, f"block/{name}")
+    block_model(name, "minecraft:block/cube_all", {"all": f"magi:block/{name}"})
+    one(name)
+    of_block(name)
+
+
+def cross(name, drawing=None, file=None):
+    picture(drawing or name, f"block/{name}", file)
+    block_model(name, "minecraft:block/cross", {"cross": f"magi:block/{name}"}, CUTOUT)
+
+
+def in_hand(name, overrides=None):
+    """Flat in the inventory and on the ground, in 3D in the hand."""
+    picture(name, f"item/{name}")
+    solid(f"{name}_in_hand", kind="item")
+    flat_one = {"parent": "minecraft:item/generated", "textures": {"layer0": f"magi:item/{name}"}}
+    model = {"loader": "forge:separate_transforms", "gui_light": "front", "base": {"parent": f"magi:item/{name}_in_hand"},
+             "perspectives": {where: flat_one for where in ("gui", "ground", "fixed")}}
+    write(f"models/item/{name}", model | (overrides or {}))
+
+
+# ------------------------------------------------------------------ the veins
+
+def ore(name, drawing, side, top=None):
+    """The crystal over the stone of the game itself."""
+    def box(texture, ends):
+        return {"from": [0, 0, 0], "to": [16, 16, 16],
+                "faces": {face: {"uv": [0, 0, 16, 16], "texture": ends if face in ("up", "down") else texture, "cullface": face}
+                          for face in (*SIDES, "up", "down")}}
+    block_model(name, "minecraft:block/block", {"side": side, "end": top or side, "ore": f"magi:block/{drawing}", "particle": side}, CUTOUT,
+                elements=[box("#side", "#end"), box("#ore", "#ore")])
+    one(name)
+    of_block(name)
+
+
+def veins():
+    for vein in VEINS:
+        drawing = f"crystal_ore_{vein}"
+        picture(drawing, f"block/{drawing}")
+        if vein == "ember":
+            ore(drawing, drawing, "minecraft:block/basalt_side", "minecraft:block/basalt_top")
+        else:
+            ore(drawing, drawing, "minecraft:block/stone")
+            ore(f"deepslate_{drawing}", drawing, "minecraft:block/deepslate", "minecraft:block/deepslate_top")
+        cube(f"crystal_lamp_{vein}")
+        for name in (f"crystal_raw_{vein}", f"crystal_{vein}"):
+            icon(name)
+        icon(f"{vein}_dust", "ember_dust_novo" if vein == "ember" else None)
+        in_hand(f"crystal_staff_{vein}")
+        for piece in ARMOR:
+            icon(f"crystal_{vein}_{piece}")
+        for layer in ("layer_1", "layer_2"):
+            picture(f"crystal_{vein}_{layer}", f"models/armor/crystal_{vein}_{layer}")
+    picture("jet_ore", "block/jet_ore")
+    ore("jet_ore", "jet_ore", "minecraft:block/stone")
+    ore("deepslate_jet_ore", "jet_ore", "minecraft:block/deepslate", "minecraft:block/deepslate_top")
+    for name in ("jet", "reinforced_handle"):
+        icon(name)
+    for name in ("ember_bricks", "frost_bricks"):
+        cube(name)
+    icon("sap_lantern")
+    solid("sap_lantern", "sap_lantern_block")
+    solid("sap_lantern_hanging")
+    states("sap_lantern", {"hanging=false": {"model": "magi:block/sap_lantern"}, "hanging=true": {"model": "magi:block/sap_lantern_hanging"}})
+
+
+# ------------------------------------------------------------------ the woods
+
+def pillar(name, side, end):
+    textures = {"side": f"magi:block/{side}", "end": f"magi:block/{end}"}
+    block_model(name, "minecraft:block/cube_column", textures)
+    block_model(f"{name}_horizontal", "minecraft:block/cube_column_horizontal", textures)
+    states(name, {"axis=x": {"model": f"magi:block/{name}_horizontal", "x": 90, "y": 90}, "axis=y": {"model": f"magi:block/{name}"},
+                  "axis=z": {"model": f"magi:block/{name}_horizontal", "x": 90}})
+    of_block(name)
+
+
+def stairs(name, texture):
+    textures = {key: f"magi:block/{texture}" for key in ("bottom", "top", "side")}
+    for end, parent in (("", "stairs"), ("_inner", "inner_stairs"), ("_outer", "outer_stairs")):
+        block_model(name + end, f"minecraft:block/{parent}", textures)
+    variants = {}
+    for facing, turn in (("east", 0), ("north", 270), ("south", 90), ("west", 180)):
+        for half in ("bottom", "top"):
+            for shape in ("inner_left", "inner_right", "outer_left", "outer_right", "straight"):
+                y = turn
+                if shape.endswith("_left") and half == "bottom":
+                    y -= 90
+                elif shape.endswith("_right") and half == "top":
+                    y += 90
+                variant = {"model": f"magi:block/{name}{'' if shape == 'straight' else '_' + shape.split('_')[0]}"}
+                if half == "top":
+                    variant["x"] = 180
+                if y % 360:
+                    variant["y"] = y % 360
+                if len(variant) > 1:
+                    variant["uvlock"] = True
+                variants[f"facing={facing},half={half},shape={shape}"] = variant
+    states(name, variants)
+    of_block(name)
+
+
+def slab(name, texture):
+    textures = {key: f"magi:block/{texture}" for key in ("bottom", "top", "side")}
+    block_model(name, "minecraft:block/slab", textures)
+    block_model(f"{name}_top", "minecraft:block/slab_top", textures)
+    states(name, {"type=bottom": {"model": f"magi:block/{name}"}, "type=double": {"model": f"magi:block/{texture}"},
+                  "type=top": {"model": f"magi:block/{name}_top"}})
+    of_block(name)
+
+
+def fence(name, texture):
+    textures = {"texture": f"magi:block/{texture}"}
+    for end in ("post", "side", "inventory"):
+        block_model(f"{name}_{end}", f"minecraft:block/fence_{end}", textures)
+    parts = [{"apply": {"model": f"magi:block/{name}_post"}}]
+    for side in SIDES:
+        apply = {"model": f"magi:block/{name}_side", "uvlock": True}
+        if TURNS[side]:
+            apply["y"] = TURNS[side]
+        parts.append({"when": {side: "true"}, "apply": apply})
+    write(f"blockstates/{name}", {"multipart": parts})
+    of_block(name, f"{name}_inventory")
+
+
+def fence_gate(name, texture):
+    for end, parent in (("", ""), ("_open", "_open"), ("_wall", "_wall"), ("_wall_open", "_wall_open")):
+        block_model(name + end, f"minecraft:block/template_fence_gate{parent}", {"texture": f"magi:block/{texture}"})
+    variants = {}
+    for facing, turn in (("east", 270), ("north", 180), ("south", 0), ("west", 90)):
+        for wall in (False, True):
+            for opened in (False, True):
+                variant = {"model": f"magi:block/{name}{'_wall' * wall}{'_open' * opened}", "uvlock": True}
+                if turn:
+                    variant["y"] = turn
+                variants[f"facing={facing},in_wall={str(wall).lower()},open={str(opened).lower()}"] = variant
+    states(name, variants)
+    of_block(name)
+
+
+def button(name, texture):
+    textures = {"texture": f"magi:block/{texture}"}
+    for end, parent in (("", "button"), ("_pressed", "button_pressed"), ("_inventory", "button_inventory")):
+        block_model(name + end, f"minecraft:block/{parent}", textures)
+    variants = {}
+    for face in ("ceiling", "floor", "wall"):
+        for facing, turn in TURNS.items():
+            for powered in (False, True):
+                variant = {"model": f"magi:block/{name}{'_pressed' * powered}"}
+                y = (turn + 180) % 360 if face == "ceiling" else turn
+                if face == "wall":
+                    variant |= {"uvlock": True, "x": 90}
+                elif face == "ceiling":
+                    variant["x"] = 180
+                if y:
+                    variant["y"] = y
+                variants[f"face={face},facing={facing},powered={str(powered).lower()}"] = variant
+    states(name, variants)
+    of_block(name, f"{name}_inventory")
+
+
+def pressure_plate(name, texture):
+    for end, parent in (("", "pressure_plate_up"), ("_down", "pressure_plate_down")):
+        block_model(name + end, f"minecraft:block/{parent}", {"texture": f"magi:block/{texture}"})
+    states(name, {"powered=false": {"model": f"magi:block/{name}"}, "powered=true": {"model": f"magi:block/{name}_down"}})
+    of_block(name)
+
+
+def door(name):
+    picture(f"{name}_top", f"block/{name}_top")
+    picture(f"{name}_bottom", f"block/{name}_bottom")
+    textures = {"bottom": f"magi:block/{name}_bottom", "top": f"magi:block/{name}_top"}
+    for half in ("bottom", "top"):
+        for hinge in ("left", "right"):
+            for opened in ("", "_open"):
+                block_model(f"{name}_{half}_{hinge}{opened}", f"minecraft:block/door_{half}_{hinge}{opened}", textures, CUTOUT)
+    variants = {}
+    for facing, turn in (("east", 0), ("north", 270), ("south", 90), ("west", 180)):
+        for half in ("lower", "upper"):
+            for hinge in ("left", "right"):
+                for opened in (False, True):
+                    y = (turn + (90 if hinge == "left" else 270) * opened) % 360
+                    variant = {"model": f"magi:block/{name}_{'bottom' if half == 'lower' else 'top'}_{hinge}{'_open' * opened}"}
+                    if y:
+                        variant["y"] = y
+                    variants[f"facing={facing},half={half},hinge={hinge},open={str(opened).lower()}"] = variant
+    states(name, variants)
+    icon(name, f"{name}_icon")
+
+
+def trapdoor(name):
+    picture(name, f"block/{name}")
+    for end in ("bottom", "top", "open"):
+        block_model(f"{name}_{end}", f"minecraft:block/template_orientable_trapdoor_{end}", {"texture": f"magi:block/{name}"}, CUTOUT)
+    variants = {}
+    for facing, turn in TURNS.items():
+        for half in ("bottom", "top"):
+            for opened in (False, True):
+                variant = {"model": f"magi:block/{name}_{'open' if opened else half}"}
+                y = turn
+                if opened and half == "top":
+                    variant["x"] = 180
+                    y = (turn + 180) % 360
+                if y:
+                    variant["y"] = y
+                variants[f"facing={facing},half={half},open={str(opened).lower()}"] = variant
+    states(name, variants)
+    of_block(name, f"{name}_bottom")
+
+
+def woods():
+    for wood in WOODS:
+        for drawing, name in ((f"{wood}_log", f"{wood}_log"), (f"{wood}_log_top", f"{wood}_log_top"),
+                              (f"{wood}_stripped_log", f"stripped_{wood}_log"), (f"{wood}_stripped_log_top", f"stripped_{wood}_log_top")):
+            picture(drawing, f"block/{name}")
+        for name in (f"{wood}_log", f"stripped_{wood}_log"):
+            pillar(name, name, f"{name}_top")
+            pillar(name.replace("_log", "_wood"), name, name)
+        planks = f"{wood}_planks"
+        cube(planks)
+        stairs(f"{wood}_stairs", planks)
+        slab(f"{wood}_slab", planks)
+        fence(f"{wood}_fence", planks)
+        fence_gate(f"{wood}_fence_gate", planks)
+        pressure_plate(f"{wood}_pressure_plate", planks)
+        button(f"{wood}_button", planks)
+        door(f"{wood}_door")
+        trapdoor(f"{wood}_trapdoor")
+        leaves = f"{wood}_leaves"
+        picture(leaves, f"block/{leaves}")
+        block_model(leaves, "minecraft:block/leaves", {"all": f"magi:block/{leaves}"}, "minecraft:cutout_mipped")
+        one(leaves)
+        of_block(leaves)
+        cross(f"{wood}_sapling")
+        one(f"{wood}_sapling")
+        flat(f"{wood}_sapling", f"block/{wood}_sapling")
+        in_hand(f"{wood}_wand", {"overrides": [{"predicate": {"magi:thread": (i + 1) / 4}, "model": f"magi:item/wand/{wood}_{thread}"}
+                                                for i, thread in enumerate(THREADS)]})
+        for thread in THREADS:
+            text = (ASSETS / f"models/item/wand/oak_{thread}.json").read_text()
+            (ASSETS / f"models/item/wand/{wood}_{thread}.json").write_text(text.replace("oak_wand", f"{wood}_wand"))
+    for name, end in (("mossy_ancient_log", "ancient_log_top"), ("blood_willow_log_sap", "blood_willow_log_top")):
+        picture(name, f"block/{name}")
+        pillar(name, name, end)
+
+
+# ------------------------------------------------------------------ the plants
+
+def plants():
+    for name, drawing in (("bluebell", None), ("elixir_mushroom", None), ("fairy_orchid", "fairy_orchid_3d"), ("frost_flower", None),
+                          ("ogre_root", None), ("veil_lily", None), ("salt_cactus", None), ("clover_patch", None)):
+        solid(name, drawing)
+        one(name)
+        if name != "clover_patch":
+            icon(name, f"{name}_icon")
+    icon("four_leaf_clover")
+    for name in ("thunder_herb", "inverted_nettle", "soul_ember", "acid_fungus"):
+        cross(name)
+        one(name)
+        flat(name, f"block/{name}")
+    for age in range(3):
+        solid(f"forest_fruit_{age}")
+    states("forest_fruit", {f"age={age}": {"model": f"magi:block/forest_fruit_{age}"} for age in range(3)})
+    icon("forest_fruit")
+    for name, tip in (("mist_vine", "mist_vine_tip"), ("blood_willow_curtain", "blood_willow_curtain_tip")):
+        cross(name)
+        cross(tip)
+        states(name, {"tip=false": {"model": f"magi:block/{name}"}, "tip=true": {"model": f"magi:block/{tip}"}})
+        flat(name, f"block/{tip}")
+    cross("foxglove_bottom", "foxglove", "foxglove")
+    cross("foxglove_top", "foxglove", "foxglove_upper")
+    states("foxglove", {"half=lower": {"model": "magi:block/foxglove_bottom"}, "half=upper": {"model": "magi:block/foxglove_top"}})
+    icon("foxglove", "foxglove_icon")
+    cross("mail_reed")
+    cross("mail_reed_top")
+    states("mail_reed", {"tip=false": {"model": "magi:block/mail_reed"}, "tip=true": {"model": "magi:block/mail_reed_top"}})
+    icon("mail_reed", "mail_reed_icon")
+    solid("abyss_lotus")
+    solid("abyss_lotus_closed")
+    states("abyss_lotus", {"open=true": {"model": "magi:block/abyss_lotus"}, "open=false": {"model": "magi:block/abyss_lotus_closed"}})
+    icon("abyss_lotus", "abyss_lotus_icon")
+    icon("bloody_sap")
+
+
+# ------------------------------------------------------------------ craft
+
+def craft():
+    for name in ("precious_shard", "mortar", "capture_jar", "elixir_flask", "tide_flask", "horn_flask", "gold_dust", "horn_dust", "fairy_pigment"):
+        icon(name)
+    solid("owl_post")
+    solid("owl_post_mail")
+    states("owl_post", {f"facing={side},mail={mail}": {"model": f"magi:block/owl_post{'_mail' if mail == 'true' else ''}"} | ({"y": turn} if turn else {})
+                        for side, turn in TURNS.items() for mail in ("false", "true")})
+    icon("owl_post", "owl_post_icon")
+    for color in FIRES:
+        name = f"{color}_campfire"
+        icon(name)
+        picture(f"{name}_fire", f"block/{name}_fire", animation={"frametime": 2})
+        picture(f"{name}_log_lit", f"block/{name}_log_lit", animation={"interpolate": True, "frametime": 20})
+        block_model(name, "minecraft:block/template_campfire",
+                    {"fire": f"magi:block/{name}_fire", "lit_log": f"magi:block/{name}_log_lit"}, CUTOUT)
+        variants = {}
+        for side, turn in (("south", 0), ("west", 90), ("north", 180), ("east", 270)):
+            for lit in ("false", "true"):
+                variants[f"facing={side},lit={lit}"] = {"model": f"magi:block/{name}" if lit == "true" else "minecraft:block/campfire_off"} \
+                    | ({"y": turn} if turn else {})
+        states(name, variants)
+
+
+def main():
+    global images
+    images = Path(sys.argv[1])
+    veins()
+    woods()
+    plants()
+    craft()
+
+
+if __name__ == "__main__":
+    main()
