@@ -1,0 +1,74 @@
+{
+  "loader": "forge:separate_transforms",
+  "gui_light": "front",
+  "base": {
+    "parent": "minecraft:builtin/entity",
+    "textures": {
+      "particle": "magi:item/trench_anchor"
+    },
+    "display": {
+      "thirdperson_righthand": {
+        "rotation": [
+          151.37,
+          90,
+          -73.37
+        ],
+        "translation": [
+          0,
+          -4.51,
+          -12.3
+        ],
+        "scale": [
+          0.53,
+          0.53,
+          0.53
+        ]
+      },
+      "firstperson_righthand": {
+        "rotation": [
+          0,
+          28,
+          0
+        ],
+        "translation": [
+          3.94,
+          -4.29,
+          -11.18
+        ],
+        "scale": [
+          0.46,
+          0.46,
+          0.46
+        ]
+      }
+    }
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "magi:item/trench_anchor"
+      }
+    },
+    "ground": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "magi:item/trench_anchor"
+      }
+    },
+    "fixed": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "magi:item/trench_anchor"
+      }
+    }
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "magi:thrown": 1
+      },
+      "model": "magi:item/trench_anchor_thrown"
+    }
+  ]
+}

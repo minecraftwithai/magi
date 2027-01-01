@@ -1,0 +1,66 @@
+{
+  "loader": "forge:separate_transforms",
+  "gui_light": "front",
+  "base": {
+    "parent": "minecraft:builtin/entity",
+    "textures": {
+      "particle": "magi:item/ogre_club"
+    },
+    "display": {
+      "thirdperson_righthand": {
+        "rotation": [
+          0,
+          -90,
+          30.0
+        ],
+        "translation": [
+          0,
+          -1.2,
+          1.2
+        ],
+        "scale": [
+          0.78,
+          0.78,
+          0.78
+        ]
+      },
+      "firstperson_righthand": {
+        "rotation": [
+          -21.81,
+          -2.99,
+          7.42
+        ],
+        "translation": [
+          1.95,
+          -0.02,
+          -6.75
+        ],
+        "scale": [
+          0.72,
+          0.72,
+          0.72
+        ]
+      }
+    }
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "magi:item/ogre_club"
+      }
+    },
+    "ground": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "magi:item/ogre_club"
+      }
+    },
+    "fixed": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "magi:item/ogre_club"
+      }
+    }
+  }
+}
