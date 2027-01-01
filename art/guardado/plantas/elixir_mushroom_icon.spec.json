@@ -1,0 +1,98 @@
+{
+  "name": "elixir_mushroom_icon",
+  "kind": "item",
+  "size": 16,
+  "seed": 0,
+  "mode": "compose",
+  "reference": null,
+  "vanilla": null,
+  "compose": {
+    "legend": {
+      "v": "#6d2f93",
+      "V": "#8b3aa8",
+      "p": "#b944a8",
+      "P": "#d65cb6",
+      "q": "#ee86cc",
+      "y": "#f2b84a",
+      "Y": "#ffe08c",
+      "s": "#b79a6a",
+      "S": "#d9c493",
+      "w": "#f2e6c0",
+      "k": "#4a1c66",
+      "K": "#7a6038"
+    },
+    "materials": {},
+    "layers": [
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "................",
+            ".....kkkkk......",
+            "....kqqPYyk.....",
+            "...kqYyPyypk....",
+            "...kPyyPPPpk....",
+            "..kkPPPPPppkk...",
+            ".kqqPPYyPPPppk..",
+            ".kPYyPyyPPYypk..",
+            ".kPyyppppPyyvk..",
+            ".kvVVvVVvVVvvk..",
+            "..kkkkkkkkkkk...",
+            "......wSSs......",
+            "......wSSs......",
+            "......wSSs......",
+            ".....KSSssK.....",
+            ".....KKKKK......"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": null,
+        "face": "all",
+        "cube": null,
+        "through": false
+      }
+    ],
+    "faces": {},
+    "reference": null,
+    "model": null,
+    "version": "1.20.1"
+  },
+  "block": null,
+  "particle": null,
+  "gui": null,
+  "armor": null,
+  "downscale": {
+    "method": "edge_aware",
+    "preserve_edges": true
+  },
+  "palette": {
+    "preset": null,
+    "accents": [],
+    "extract": false,
+    "max_colors": null,
+    "ramp_hue_shift": 0.08
+  },
+  "post": {
+    "tiling": "none",
+    "light_direction": "top_left",
+    "max_colors": null,
+    "outline": "none",
+    "outline_color": null,
+    "remove_orphans": false,
+    "clamp": true
+  },
+  "animation": null,
+  "compare_with": null,
+  "in_hand": null,
+  "edits": {},
+  "target": {
+    "version": "1.20.1",
+    "loader": "forge"
+  },
+  "export": null
+}

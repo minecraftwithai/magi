@@ -1,0 +1,107 @@
+{
+  "name": "acid_fungus",
+  "kind": "block",
+  "size": 16,
+  "seed": 0,
+  "mode": "compose",
+  "reference": null,
+  "vanilla": null,
+  "compose": {
+    "legend": {
+      "k": "#2f4a10",
+      "d": "#5a7e14",
+      "m": "#8fb81c",
+      "l": "#b9e02a",
+      "h": "#e4ff7a",
+      "y": "#f4d428",
+      "Y": "#fff0a0",
+      "s": "#8a9a6a",
+      "S": "#c0cc9a",
+      "w": "#e6ecc8",
+      "v": "#6a7a4c"
+    },
+    "materials": {},
+    "layers": [
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "................",
+            "................",
+            ".......hhl......",
+            ".....hhlllm.....",
+            "....hlYyllmm....",
+            "...hllyyllmmmk..",
+            "..hllllllYymmmk.",
+            "..lmlyymmyymmdk.",
+            ".kdmmmyymmmddk..",
+            "..kl.ddkkkdl....",
+            "...m..wSs..m....",
+            "...h..wSs.......",
+            "......wSv..h....",
+            "...h..wSs.......",
+            "......wSs.......",
+            ".....wSSsv......"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": null,
+        "face": "all",
+        "cube": null,
+        "through": false
+      }
+    ],
+    "faces": {},
+    "reference": null,
+    "model": null,
+    "version": "1.20.1"
+  },
+  "block": {
+    "placement": "auto",
+    "states": {},
+    "render": "auto",
+    "shape": "cross",
+    "upper": [],
+    "stages": [],
+    "ages": null,
+    "potted": false,
+    "icon": null
+  },
+  "particle": null,
+  "gui": null,
+  "armor": null,
+  "downscale": {
+    "method": "box",
+    "preserve_edges": true
+  },
+  "palette": {
+    "preset": null,
+    "accents": [],
+    "extract": false,
+    "max_colors": null,
+    "ramp_hue_shift": 0.08
+  },
+  "post": {
+    "tiling": "none",
+    "light_direction": "top_left",
+    "max_colors": null,
+    "outline": "none",
+    "outline_color": null,
+    "remove_orphans": false,
+    "clamp": true
+  },
+  "animation": null,
+  "compare_with": null,
+  "in_hand": null,
+  "edits": {},
+  "target": {
+    "version": "1.20.1",
+    "loader": "forge"
+  },
+  "export": null
+}

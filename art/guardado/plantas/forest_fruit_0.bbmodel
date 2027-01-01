@@ -1,0 +1,246 @@
+{
+  "elements": [
+    {
+      "box_uv": true,
+      "faces": {
+        "down": {
+          "texture": 0,
+          "uv": [
+            15.0,
+            0.0,
+            14.0,
+            1.0
+          ]
+        },
+        "east": {
+          "texture": 0,
+          "uv": [
+            12.0,
+            1.0,
+            13.0,
+            4.0
+          ]
+        },
+        "north": {
+          "texture": 0,
+          "uv": [
+            13.0,
+            1.0,
+            14.0,
+            4.0
+          ]
+        },
+        "south": {
+          "texture": 0,
+          "uv": [
+            15.0,
+            1.0,
+            16.0,
+            4.0
+          ]
+        },
+        "up": {
+          "texture": 0,
+          "uv": [
+            14.0,
+            1.0,
+            13.0,
+            0.0
+          ]
+        },
+        "west": {
+          "texture": 0,
+          "uv": [
+            14.0,
+            1.0,
+            15.0,
+            4.0
+          ]
+        }
+      },
+      "from": [
+        7.5,
+        12.9,
+        7.5
+      ],
+      "inflate": 0.0,
+      "mirror_uv": false,
+      "name": "stalk",
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        8.5,
+        16.0,
+        8.5
+      ],
+      "type": "cube",
+      "uuid": "545b6ff1-99fe-57bc-8849-550861189829",
+      "uv_offset": [
+        12,
+        0
+      ]
+    },
+    {
+      "box_uv": true,
+      "faces": {
+        "down": {
+          "texture": 0,
+          "uv": [
+            9.0,
+            0.0,
+            6.0,
+            3.0
+          ]
+        },
+        "east": {
+          "texture": 0,
+          "uv": [
+            0.0,
+            3.0,
+            3.0,
+            6.0
+          ]
+        },
+        "north": {
+          "texture": 0,
+          "uv": [
+            3.0,
+            3.0,
+            6.0,
+            6.0
+          ]
+        },
+        "south": {
+          "texture": 0,
+          "uv": [
+            9.0,
+            3.0,
+            12.0,
+            6.0
+          ]
+        },
+        "up": {
+          "texture": 0,
+          "uv": [
+            6.0,
+            3.0,
+            3.0,
+            0.0
+          ]
+        },
+        "west": {
+          "texture": 0,
+          "uv": [
+            6.0,
+            3.0,
+            9.0,
+            6.0
+          ]
+        }
+      },
+      "from": [
+        6.5,
+        10.0,
+        6.5
+      ],
+      "inflate": 0.0,
+      "mirror_uv": false,
+      "name": "fruit",
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        9.5,
+        13.0,
+        9.5
+      ],
+      "type": "cube",
+      "uuid": "6f5c5c65-b4c5-5154-99d4-b88611522d0e",
+      "uv_offset": [
+        0,
+        0
+      ]
+    }
+  ],
+  "meta": {
+    "box_uv": true,
+    "format_version": "5.0",
+    "model_format": "modded_entity"
+  },
+  "model_identifier": "forest_fruit_0",
+  "name": "forest_fruit_0",
+  "outliner": [
+    {
+      "children": [
+        "545b6ff1-99fe-57bc-8849-550861189829"
+      ],
+      "export": true,
+      "isOpen": true,
+      "name": "stalk",
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "uuid": "70bd6c4d-e63a-5680-aa48-64c1bff5f6e3",
+      "visibility": true
+    },
+    {
+      "children": [
+        "6f5c5c65-b4c5-5154-99d4-b88611522d0e"
+      ],
+      "export": true,
+      "isOpen": true,
+      "name": "fruit",
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "uuid": "8eb65385-7775-548f-9470-ef38c4864ac4",
+      "visibility": true
+    }
+  ],
+  "resolution": {
+    "height": 16,
+    "width": 16
+  },
+  "textures": [
+    {
+      "height": 16,
+      "id": "0",
+      "name": "forest_fruit_0.png",
+      "render_mode": "default",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAhElEQVR42mNkQAIVa93+22obMBy+eoHh0tlXcPFtbRcYkdVFWSn8Z2BgYFh27AEjE7KErbYBw9KkVQy22gYMuABMM4yNYsDhqxcYoueFMRy+eoGBWMBYsdbtP8x2mCHorkIWf9R7C9UAryqD/3rGYiiCMP9jE0cPDyZkDcSyR8EoGHwAAE+7OUcsJVNZAAAAAElFTkSuQmCC",
+      "uuid": "2704e175-2067-554a-8e27-e5c944d80747",
+      "uv_height": 16,
+      "uv_width": 16,
+      "width": 16
+    }
+  ]
+}

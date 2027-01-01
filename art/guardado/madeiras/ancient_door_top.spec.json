@@ -1,0 +1,108 @@
+{
+  "name": "ancient_door_top",
+  "kind": "block",
+  "size": 16,
+  "seed": 0,
+  "mode": "compose",
+  "reference": null,
+  "vanilla": null,
+  "compose": {
+    "legend": {
+      "a": "#a44e32",
+      "b": "#ab5437",
+      "c": "#893c27",
+      "d": "#8e3f29",
+      "e": "#93422a",
+      "f": "#98462d",
+      "g": "#3c150e",
+      "h": "#6d2c1d",
+      "i": "#823824",
+      "j": "#7c3422",
+      "k": "#7e3523",
+      "l": "#c8714c",
+      "m": "#b65d3e",
+      "n": "#672a1b",
+      "o": "#a84f33",
+      "p": "#6a2918",
+      "q": "#612619",
+      "r": "#5c5658",
+      "s": "#863a25",
+      "t": "#5b2418",
+      "u": "#732f1f",
+      "v": "#793221"
+    },
+    "materials": {},
+    "layers": [
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "abbbbbbbbbbbbbbc",
+            "bdeddfggggededdh",
+            "beciggjjjjggkcdh",
+            "bdcgjjjlgjjjmccn",
+            "becgjjloogjjmdch",
+            "begjjlopoogjjmch",
+            "qkgjjoopoogjjmkq",
+            "rcgjloopopogjmcn",
+            "dcgjlpoppoogjmsn",
+            "bdgjloppooogjmcn",
+            "bcgjjlopoogjjmst",
+            "bdgjjjgpggjjjmct",
+            "bcgjjjjpjjjjjmeq",
+            "begjjjjjjjjjjmeq",
+            "bdmmmmmmmmmmmmeq",
+            "bdiuhifisfsnvbct"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": null,
+        "face": "all",
+        "cube": null,
+        "through": false
+      }
+    ],
+    "faces": {},
+    "reference": null,
+    "model": null,
+    "version": "1.20.1"
+  },
+  "block": null,
+  "particle": null,
+  "gui": null,
+  "armor": null,
+  "downscale": {
+    "method": "box",
+    "preserve_edges": true
+  },
+  "palette": {
+    "preset": null,
+    "accents": [],
+    "extract": false,
+    "max_colors": null,
+    "ramp_hue_shift": 0.08
+  },
+  "post": {
+    "tiling": "none",
+    "light_direction": "top_left",
+    "max_colors": null,
+    "outline": "none",
+    "outline_color": null,
+    "remove_orphans": false,
+    "clamp": true
+  },
+  "animation": null,
+  "compare_with": null,
+  "in_hand": null,
+  "edits": {},
+  "target": {
+    "version": "1.20.1",
+    "loader": "forge"
+  },
+  "export": null
+}

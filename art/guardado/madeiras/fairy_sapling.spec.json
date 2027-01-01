@@ -1,0 +1,108 @@
+{
+  "name": "fairy_sapling",
+  "kind": "block",
+  "size": 16,
+  "seed": 0,
+  "mode": "compose",
+  "reference": null,
+  "vanilla": null,
+  "compose": {
+    "legend": {
+      "a": "#74b348",
+      "b": "#62a13e",
+      "c": "#46802e",
+      "d": "#325f23",
+      "e": "#386926",
+      "f": "#764288",
+      "g": "#346324",
+      "h": "#6fae45",
+      "i": "#623571",
+      "j": "#834c97",
+      "k": "#482654",
+      "l": "#549236"
+    },
+    "materials": {},
+    "layers": [
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "................",
+            "...........a....",
+            ".......a..bc....",
+            "....d.ba..ebfg..",
+            "....highggjfcd..",
+            "..baaeidgijkla..",
+            "...bajjkcjeabla.",
+            "......kjikaaaaa.",
+            ".....egiaaadl...",
+            "...ebilaaldffi..",
+            "..beejijcejiela.",
+            ".abc.dbklijg.ca.",
+            ".....bcfdab...b.",
+            ".....haiiaa.....",
+            ".......fkc......",
+            ".......iik......"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": null,
+        "face": "all",
+        "cube": null,
+        "through": false
+      }
+    ],
+    "faces": {},
+    "reference": null,
+    "model": null,
+    "version": "1.20.1"
+  },
+  "block": {
+    "placement": "auto",
+    "states": {},
+    "render": "auto",
+    "shape": "cross",
+    "upper": [],
+    "stages": [],
+    "ages": null,
+    "potted": false,
+    "icon": null
+  },
+  "particle": null,
+  "gui": null,
+  "armor": null,
+  "downscale": {
+    "method": "box",
+    "preserve_edges": true
+  },
+  "palette": {
+    "preset": null,
+    "accents": [],
+    "extract": false,
+    "max_colors": null,
+    "ramp_hue_shift": 0.08
+  },
+  "post": {
+    "tiling": "none",
+    "light_direction": "top_left",
+    "max_colors": null,
+    "outline": "none",
+    "outline_color": null,
+    "remove_orphans": false,
+    "clamp": true
+  },
+  "animation": null,
+  "compare_with": "block/cherry_sapling",
+  "in_hand": null,
+  "edits": {},
+  "target": {
+    "version": "1.20.1",
+    "loader": "forge"
+  },
+  "export": null
+}

@@ -1,0 +1,108 @@
+{
+  "name": "fairy_leaves",
+  "kind": "block",
+  "size": 16,
+  "seed": 0,
+  "mode": "compose",
+  "reference": null,
+  "vanilla": null,
+  "compose": {
+    "legend": {
+      "a": "#346224",
+      "b": "#315d23",
+      "c": "#63a23f",
+      "d": "#2b531f",
+      "e": "#4e8a33",
+      "f": "#48822f",
+      "g": "#366726",
+      "h": "#3b6e28",
+      "i": "#5d9c3c",
+      "j": "#29501e",
+      "k": "#437c2d",
+      "l": "#579638"
+    },
+    "materials": {},
+    "layers": [
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "ab.cdef.ghge..ih",
+            "hdjjaage.fge.cec",
+            "jjhhdkfgi.kjjcic",
+            "dehab.leca..jdij",
+            "ehfg..fcjj.aeej.",
+            "eeh..igaaa.jahe.",
+            "gh.gceiejhhdffgl",
+            "gba.cci.bage.lgf",
+            "lk.bgcefjgfgk.kh",
+            "l.jdaaahejfff.if",
+            ".flda.ffhijfjjdi",
+            "lhagj.dlfcdhfddd",
+            "hee.fej.cjaahcde",
+            "ecdihggddb.eihel",
+            "cdififdjggjdifi.",
+            "f.ici.dgbbhddl.k"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": null,
+        "face": "all",
+        "cube": null,
+        "through": false
+      }
+    ],
+    "faces": {},
+    "reference": null,
+    "model": null,
+    "version": "1.20.1"
+  },
+  "block": {
+    "placement": "auto",
+    "states": {},
+    "render": "cutout",
+    "shape": null,
+    "upper": [],
+    "stages": [],
+    "ages": null,
+    "potted": false,
+    "icon": null
+  },
+  "particle": null,
+  "gui": null,
+  "armor": null,
+  "downscale": {
+    "method": "box",
+    "preserve_edges": true
+  },
+  "palette": {
+    "preset": null,
+    "accents": [],
+    "extract": false,
+    "max_colors": null,
+    "ramp_hue_shift": 0.08
+  },
+  "post": {
+    "tiling": "none",
+    "light_direction": "top_left",
+    "max_colors": null,
+    "outline": "none",
+    "outline_color": null,
+    "remove_orphans": false,
+    "clamp": true
+  },
+  "animation": null,
+  "compare_with": null,
+  "in_hand": null,
+  "edits": {},
+  "target": {
+    "version": "1.20.1",
+    "loader": "forge"
+  },
+  "export": null
+}
