@@ -1,0 +1,317 @@
+{
+  "name": "basilisk_layer_2",
+  "kind": "entity",
+  "size": 16,
+  "seed": 0,
+  "mode": "compose",
+  "reference": null,
+  "vanilla": null,
+  "compose": {
+    "legend": {
+      "1": "#12251a",
+      "2": "#1d3526",
+      "3": "#2a4a34",
+      "4": "#3a613f",
+      "5": "#4f7b4a",
+      "6": "#6b9455",
+      "s": "#1d3526",
+      "t": "#4c4f33",
+      "u": "#777a50",
+      "v": "#a5a46c",
+      "w": "#d5cf95",
+      "a": "#5b6040",
+      "b": "#7d8153",
+      "c": "#a5a468",
+      "d": "#cdc88c",
+      "e": "#ece6b4",
+      "A": "#1a3323",
+      "B": "#27482f",
+      "C": "#37603c",
+      "D": "#4c7a47",
+      "E": "#6f9a56",
+      "X": "#8f8062",
+      "Y": "#c9ba98",
+      "Z": "#f2e9cf",
+      "W": "#fbf6e6",
+      "T": "#c9ba98",
+      "o": "#0d1a13",
+      "O": "#1d3526",
+      "k": "#0b090c",
+      "I": "#f2c23a",
+      "J": "#fff0a0",
+      "P": "#4a1672",
+      "Q": "#8d3fd0",
+      "R": "#d59cff"
+    },
+    "materials": {},
+    "layers": [
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "uvvuuvvuuvvuuvvuuvvuuvvu",
+            "tttttttttttttttttttttttt"
+          ],
+          "x": 0,
+          "y": 8
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "belt",
+        "face": "sides",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "bccb",
+            "abba"
+          ],
+          "x": 2,
+          "y": 8
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "belt",
+        "face": "front",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "343434343434343434343434",
+            "343434343434343434343434"
+          ],
+          "x": 0,
+          "y": 10
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "belt",
+        "face": "sides",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "coat",
+          "pattern": "gradient",
+          "tones": "5443",
+          "toward": "down",
+          "size": 4.0,
+          "spacing": null,
+          "edge": "jagged",
+          "area": {
+            "x": [
+              0.0,
+              1.0
+            ],
+            "y": [
+              0.0,
+              1.0
+            ],
+            "z": [
+              0.0,
+              1.0
+            ]
+          },
+          "span": "part"
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "right_legging",
+        "face": "all",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "coat",
+          "pattern": "scales",
+          "tones": "s..",
+          "toward": "down",
+          "size": 3.0,
+          "spacing": null,
+          "edge": "jagged",
+          "area": {
+            "x": [
+              0.0,
+              1.0
+            ],
+            "y": [
+              0.0,
+              1.0
+            ],
+            "z": [
+              0.0,
+              1.0
+            ]
+          },
+          "span": "part"
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "right_legging",
+        "face": "all",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "tuut",
+            "uvvu",
+            "tuut",
+            ".tt."
+          ],
+          "x": 0,
+          "y": 4
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "right_legging",
+        "face": "front",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "cccc",
+            "cccc",
+            "cccc",
+            "cccc"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": true,
+        "part": "right_legging",
+        "face": "top",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "uvvuuvvuuvvuuvvu"
+          ],
+          "x": 0,
+          "y": 9
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": "right_legging",
+        "face": "sides",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "cccccccccccccccc",
+            "cccccccccccccccc"
+          ],
+          "x": 0,
+          "y": 10
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": true,
+        "part": "right_legging",
+        "face": "sides",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "cccc",
+            "cccc",
+            "cccc",
+            "cccc"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": true,
+        "part": "right_legging",
+        "face": "bottom",
+        "cube": null,
+        "through": false
+      }
+    ],
+    "faces": {},
+    "reference": null,
+    "model": "armor_leggings",
+    "version": "1.20.1"
+  },
+  "block": null,
+  "particle": null,
+  "gui": null,
+  "armor": {
+    "material": "basilisk",
+    "layer": "leggings",
+    "body": "wide",
+    "show": []
+  },
+  "downscale": {
+    "method": "box",
+    "preserve_edges": true
+  },
+  "palette": {
+    "preset": null,
+    "accents": [],
+    "extract": false,
+    "max_colors": null,
+    "ramp_hue_shift": 0.08
+  },
+  "post": {
+    "tiling": "none",
+    "light_direction": "top_left",
+    "max_colors": null,
+    "outline": "none",
+    "outline_color": null,
+    "remove_orphans": false,
+    "clamp": true
+  },
+  "animation": null,
+  "compare_with": null,
+  "in_hand": null,
+  "edits": {},
+  "target": {
+    "version": "1.20.1",
+    "loader": "forge"
+  },
+  "export": null
+}

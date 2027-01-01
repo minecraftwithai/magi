@@ -1,0 +1,131 @@
+{
+  "name": "reinforced_gold_block",
+  "kind": "block",
+  "size": 16,
+  "seed": 0,
+  "mode": "compose",
+  "reference": null,
+  "vanilla": null,
+  "compose": {
+    "legend": {
+      "x": "#d8481a",
+      "r": "#ff9a3a",
+      "o": "#b8641a",
+      "a": "#8a4210",
+      "b": "#a05a1c",
+      "c": "#dd9026",
+      "d": "#e89e2e",
+      "e": "#f4b23c",
+      "f": "#f8bc46",
+      "g": "#ffca50",
+      "h": "#ffe890",
+      "i": "#fff4b4"
+    },
+    "materials": {},
+    "layers": [
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "ddddccdddccccddb",
+            "dhiigghhhggeehhb",
+            "dieefhggedccdfhb",
+            "diefhggfedddffgb",
+            "cgfgggfeddeffegb",
+            "cggggfeddeggedca",
+            "dhggfffeeggedcca",
+            "dhgfffeeffeddcda",
+            "cgfffeeffeedddeb",
+            "cgffeeffeeeedfeb",
+            "cefeeggeeeeegfda",
+            "cdeeggeddedggeda",
+            "cdeggedccdffedeb",
+            "ccffedccdeeeddfb",
+            "cdcddccdeeddefga",
+            "bbabbaaabbaabbaa"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": null,
+        "face": "all",
+        "cube": null,
+        "through": false
+      },
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "................",
+            "................",
+            "................",
+            ".........rx.....",
+            "...........xo...",
+            "............x...",
+            "...rx...........",
+            ".....xxo........",
+            ".......xr.......",
+            "........ox......",
+            "................",
+            "...........ox...",
+            "...xr.....xr....",
+            "....ox..........",
+            "................",
+            "................"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": null,
+        "face": "all",
+        "cube": null,
+        "through": false
+      }
+    ],
+    "faces": {},
+    "reference": null,
+    "model": null,
+    "version": "1.20.1"
+  },
+  "block": null,
+  "particle": null,
+  "gui": null,
+  "armor": null,
+  "downscale": {
+    "method": "box",
+    "preserve_edges": true
+  },
+  "palette": {
+    "preset": null,
+    "accents": [],
+    "extract": false,
+    "max_colors": null,
+    "ramp_hue_shift": 0.08
+  },
+  "post": {
+    "tiling": "none",
+    "light_direction": "top_left",
+    "max_colors": null,
+    "outline": "none",
+    "outline_color": null,
+    "remove_orphans": false,
+    "clamp": true
+  },
+  "animation": null,
+  "compare_with": "block/gold_block",
+  "in_hand": null,
+  "edits": {},
+  "target": {
+    "version": "1.20.1",
+    "loader": "forge"
+  },
+  "export": null
+}
