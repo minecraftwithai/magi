@@ -1,21 +1,32 @@
 package io.github.minecraftwithai.magi.creature.grove;
 
+import io.github.minecraftwithai.magi.MagiCraft;
 import io.github.minecraftwithai.magi.creature.core.Act;
 import io.github.minecraftwithai.magi.creature.core.Attack;
 import io.github.minecraftwithai.magi.creature.core.Beast;
 import io.github.minecraftwithai.magi.creature.core.Blows;
+import io.github.minecraftwithai.magi.creature.core.Daily;
 import io.github.minecraftwithai.magi.creature.core.FightGoal;
 import io.github.minecraftwithai.magi.creature.core.Stance;
 import io.github.minecraftwithai.magi.creature.core.Voice;
 import java.util.List;
+import net.minecraft.nbt.CompoundTag;
+import net.minecraft.network.chat.Component;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.sounds.SoundEvents;
+import net.minecraft.tags.ItemTags;
+import net.minecraft.world.InteractionHand;
+import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.ai.attributes.AttributeSupplier;
 import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.entity.ai.goal.FloatGoal;
 import net.minecraft.world.entity.ai.goal.RandomStrollGoal;
 import net.minecraft.world.entity.ai.goal.target.HurtByTargetGoal;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.ItemUtils;
+import net.minecraft.world.item.Items;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.phys.Vec3;
 
@@ -27,6 +38,7 @@ public final class ElixirSlime extends Beast {
     private static final int LEAVES = 6;
     private static final int LANDS = 20;
 
+    private final Daily sipped = new Daily("Sipped");
     private int hopping;
 
     public ElixirSlime(EntityType<? extends ElixirSlime> type, Level level) {
@@ -61,6 +73,43 @@ public final class ElixirSlime extends Beast {
             hopping = 1;
             mover().habit(HOP);
         }
+    }
+
+    /** With a hoe in the other hand, an empty bottle takes an elixir. Once a day, and it does not mind. */
+    @Override
+    protected InteractionResult mobInteract(Player player, InteractionHand hand) {
+        ItemStack held = player.getItemInHand(hand);
+        InteractionHand other = hand == InteractionHand.MAIN_HAND ? InteractionHand.OFF_HAND : InteractionHand.MAIN_HAND;
+        ItemStack hoe = player.getItemInHand(other);
+        if (!held.is(Items.GLASS_BOTTLE)) {
+            return InteractionResult.PASS;
+        }
+        if (!level().isClientSide) {
+            if (!hoe.is(ItemTags.HOES)) {
+                player.displayClientMessage(Component.translatable("magi.slime.needs_hoe"), true);
+            } else if (!sipped.isReady(level())) {
+                player.displayClientMessage(Component.translatable("magi.slime.sipped"), true);
+            } else {
+                sipped.use(level());
+                setPersistenceRequired();
+                hoe.hurtAndBreak(1, player, who -> who.broadcastBreakEvent(other));
+                player.setItemInHand(hand, ItemUtils.createFilledResult(held, player, new ItemStack(MagiCraft.ELIXIR_FLASK.get())));
+                playSound(SoundEvents.BOTTLE_FILL, 1, 1.2f);
+            }
+        }
+        return InteractionResult.sidedSuccess(level().isClientSide);
+    }
+
+    @Override
+    public void addAdditionalSaveData(CompoundTag saved) {
+        super.addAdditionalSaveData(saved);
+        sipped.save(saved);
+    }
+
+    @Override
+    public void readAdditionalSaveData(CompoundTag saved) {
+        super.readAdditionalSaveData(saved);
+        sipped.load(saved);
     }
 
     @Override

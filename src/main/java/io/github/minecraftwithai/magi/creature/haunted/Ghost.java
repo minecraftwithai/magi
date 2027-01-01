@@ -1,6 +1,8 @@
 package io.github.minecraftwithai.magi.creature.haunted;
 
 import io.github.minecraftwithai.magi.MagiEntities;
+import io.github.minecraftwithai.magi.craft.ColorFires;
+import io.github.minecraftwithai.magi.craft.FireColor;
 import io.github.minecraftwithai.magi.creature.core.Act;
 import io.github.minecraftwithai.magi.creature.core.Attack;
 import io.github.minecraftwithai.magi.creature.core.Beast;
@@ -67,8 +69,8 @@ public final class Ghost extends Beast implements Enemy {
     }
 
     private void addFights() {
-        Attack holds = Attack.near(grab, REACH, 10, Blows.bite(1, REACH));
-        Attack drinks = Attack.near(drain, REACH, 60, this::drink);
+        Attack holds = Attack.near(grab, REACH, 10, Blows.bite(1, REACH)).when(this::mayHold);
+        Attack drinks = Attack.near(drain, REACH, 60, this::drink).when(this::mayHold);
         Attack wails = Attack.far(Act.of("wail", 52, 16), 0, 16, 300, this::wail);
         goalSelector.addGoal(1, new FightGoal<>(this, 1.2, 0, 12, isAncient() ? List.of(holds, drinks, wails) : List.of(holds, drinks)));
     }
@@ -78,6 +80,11 @@ public final class Ghost extends Beast implements Enemy {
         goalSelector.addGoal(5, new DriftGoal());
         Hunter.watches(this, 6);
         Hunter.hunts(this);
+    }
+
+    /** Not who is in the light of a black campfire. */
+    private boolean mayHold(LivingEntity target) {
+        return !ColorFires.isLit(level(), target.position(), FireColor.BLACK);
     }
 
     private void drink(Mob me, LivingEntity target) {

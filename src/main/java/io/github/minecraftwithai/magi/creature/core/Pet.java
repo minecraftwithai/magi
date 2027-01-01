@@ -263,6 +263,11 @@ public abstract class Pet extends TamableAnimal implements Moving {
         return 3;
     }
 
+    /** What else it asks of who wants its trust. When there is not, it also has to say what is missing. */
+    protected boolean mayTrust(Player player) {
+        return true;
+    }
+
     /** With a friend that does not give it anything. */
     protected InteractionResult play(Player player, InteractionHand hand) {
         if (!level().isClientSide) {
@@ -277,7 +282,7 @@ public abstract class Pet extends TamableAnimal implements Moving {
     public InteractionResult mobInteract(Player player, InteractionHand hand) {
         ItemStack held = player.getItemInHand(hand);
         if (likes(held) && (!isTame() && trust() > 0 || getHealth() < getMaxHealth())) {
-            if (!level().isClientSide) {
+            if (!level().isClientSide && (isTame() || trust() == 0 || mayTrust(player))) {
                 feed(player, held);
             }
             return InteractionResult.sidedSuccess(level().isClientSide);

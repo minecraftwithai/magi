@@ -10,6 +10,7 @@ import io.github.minecraftwithai.magi.wizard.Wizard;
 import java.util.Comparator;
 import java.util.Optional;
 import net.minecraft.core.Holder;
+import net.minecraft.core.particles.DustParticleOptions;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.network.protocol.game.ClientboundSoundPacket;
 import net.minecraft.resources.ResourceLocation;
@@ -20,14 +21,18 @@ import net.minecraft.tags.DamageTypeTags;
 import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.entity.animal.Wolf;
 import net.minecraft.world.entity.monster.Enemy;
+import net.minecraft.world.phys.Vec3;
 import net.minecraftforge.event.TickEvent;
 import net.minecraftforge.event.entity.living.LivingDamageEvent;
+import net.minecraftforge.event.entity.living.LivingFallEvent;
 import net.minecraftforge.event.entity.living.LivingHurtEvent;
 import net.minecraftforge.event.entity.living.LivingKnockBackEvent;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
+import org.joml.Vector3f;
 
 /**
  * What the wood of the wand gives to the wizard who holds it: a small habit, never strength, which is of the core. All
@@ -47,7 +52,14 @@ public final class WoodEffects {
     static final double BAMBOO_COOLDOWN = -0.05;
     static final double CRIMSON_PUSH = 1.25;
     static final double WARPED_RANGE = 2;
+    static final double ANCIENT_PUSH = 5;
+    /** And up, so that the ground does not stop them. */
+    static final double ANCIENT_LIFT = 0.25;
+    static final float WILLOW_DRINK = 0.25f;
+    /** At least half a heart. */
+    static final float WILLOW_SIP = 1;
 
+    private static final int DROPS = 10;
     private static final String JUNGLE_NEAR = "magi:jungle_near";
     private static final String JUNGLE_NEXT = "magi:jungle_next";
 
@@ -62,6 +74,39 @@ public final class WoodEffects {
     /** How much more the spells of this player push. */
     public static double push(ServerPlayer player) {
         return has(player, Wood.CRIMSON) ? CRIMSON_PUSH : 1;
+    }
+
+    /** The push of a spell that was shot: that of the ancient wood throws them far. */
+    public static void shotPush(ServerPlayer player, LivingEntity target, Vec3 way, double strength) {
+        boolean far = has(player, Wood.ANCIENT);
+        target.knockback(strength * (far ? ANCIENT_PUSH : push(player)), -way.x, -way.z);
+        if (far) {
+            double firm = 1 - target.getAttributeValue(Attributes.KNOCKBACK_RESISTANCE);
+            target.push(0, ANCIENT_LIFT * Math.max(0, firm), 0);
+            target.hurtMarked = true;
+        }
+    }
+
+    /** Blood willow: part of the life that a spell takes comes to the wizard. */
+    public static void drink(ServerPlayer player, LivingEntity target, float taken) {
+        if (taken > 0 && has(player, Wood.BLOOD_WILLOW) && player.getHealth() < player.getMaxHealth()) {
+            player.heal(Math.max(WILLOW_SIP, taken * WILLOW_DRINK));
+            Vec3 from = target.getBoundingBox().getCenter();
+            Vec3 way = player.getEyePosition().subtract(0, 0.5, 0).subtract(from);
+            DustParticleOptions blood = new DustParticleOptions(new Vector3f(0.66f, 0.06f, 0.12f), 1);
+            for (int i = 1; i <= DROPS; i++) {
+                Vec3 at = from.add(way.scale((double) i / DROPS));
+                player.serverLevel().sendParticles(blood, at.x, at.y, at.z, 1, 0.05, 0.05, 0.05, 0);
+            }
+        }
+    }
+
+    /** Fairy: no fall hurts. */
+    @SubscribeEvent
+    static void onFall(LivingFallEvent event) {
+        if (has(event.getEntity(), Wood.FAIRY)) {
+            event.setCanceled(true);
+        }
     }
 
     @SubscribeEvent

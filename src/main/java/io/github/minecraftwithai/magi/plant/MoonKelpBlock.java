@@ -21,7 +21,7 @@ import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.VoxelShape;
 
 /** Always in the water, as the seagrass of the game. */
-public final class MoonKelpBlock extends BushBlock implements LiquidBlockContainer {
+public class MoonKelpBlock extends BushBlock implements LiquidBlockContainer {
     public static final TagKey<Block> GROUNDS = BlockTags.create(Magi.id("moon_kelp_grounds"));
     private static final VoxelShape SHAPE = box(3, 0, 3, 13, 15, 13);
 

@@ -32,9 +32,11 @@ public final class Magi {
 
     public Magi(FMLJavaModLoadingContext context) {
         IEventBus bus = context.getModEventBus();
+        MagiNature.load();
         MagiBlocks.BLOCKS.register(bus);
         MagiItems.ITEMS.register(bus);
         MagiGear.ITEMS.register(bus);
+        MagiNature.ITEMS.register(bus);
         MagiItems.TABS.register(bus);
         MagiEntities.ENTITIES.register(bus);
         MagiBlocks.ENTITIES.register(bus);
@@ -54,6 +56,9 @@ public final class Magi {
             FlowerPotBlock pot = (FlowerPotBlock) Blocks.FLOWER_POT;
             MagiBlocks.ROSES.forEach((color, rose) -> pot.addPlant(rose.getId(), MagiBlocks.POTTED_ROSES.get(color)));
             MagiGear.onSetup();
+            MagiWoods.onSetup();
+            MagiWoodcraft.onSetup();
+            MagiPlants.onSetup();
         });
     }
 
