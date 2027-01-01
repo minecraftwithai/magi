@@ -1,0 +1,74 @@
+{
+  "loader": "forge:separate_transforms",
+  "gui_light": "front",
+  "base": {
+    "parent": "minecraft:builtin/entity",
+    "textures": {
+      "particle": "magi:item/crystal_ray"
+    },
+    "display": {
+      "thirdperson_righthand": {
+        "rotation": [
+          107,
+          0,
+          0
+        ],
+        "translation": [
+          0,
+          7.03,
+          1.36
+        ],
+        "scale": [
+          0.6,
+          0.6,
+          0.6
+        ]
+      },
+      "firstperson_righthand": {
+        "rotation": [
+          61.77,
+          7.06,
+          3.77
+        ],
+        "translation": [
+          1.01,
+          6.63,
+          -13.76
+        ],
+        "scale": [
+          0.6,
+          0.6,
+          0.6
+        ]
+      }
+    }
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "magi:item/crystal_ray"
+      }
+    },
+    "ground": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "magi:item/crystal_ray"
+      }
+    },
+    "fixed": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "magi:item/crystal_ray"
+      }
+    }
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "magi:thrown": 1
+      },
+      "model": "magi:item/crystal_ray_thrown"
+    }
+  ]
+}

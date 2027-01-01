@@ -1,0 +1,100 @@
+{
+  "name": "watcher_sword",
+  "kind": "item",
+  "size": 16,
+  "seed": 0,
+  "mode": "compose",
+  "reference": null,
+  "vanilla": null,
+  "compose": {
+    "legend": {
+      "n": "#6a7078",
+      "m": "#2e2a34",
+      "b": "#9aa2aa",
+      "B": "#c6ced2",
+      "w": "#f4f8f8",
+      "k": "#0f0a10",
+      "r": "#5e1826",
+      "R": "#8f2a36",
+      "s": "#c0c5c8",
+      "t": "#3a2116",
+      "T": "#5c3722",
+      "e": "#ff3a30",
+      "E": "#ffb0a0",
+      "x": "#d8403a"
+    },
+    "materials": {},
+    "layers": [
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            ".............nnn",
+            "............nBwm",
+            "...........nBxbm",
+            "..........nBwbm.",
+            ".........nBxbm..",
+            "........nBwbm...",
+            ".krk...nBxbm....",
+            ".kRRk.nBwbm.....",
+            "..kRRsBwbm......",
+            "...kkeEbm.......",
+            "...kseen........",
+            "...tTnkrk.......",
+            "..tTkkkrrk......",
+            ".ksk...krr......",
+            "ksk.....kk......",
+            "kk.............."
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": null,
+        "face": "all",
+        "cube": null,
+        "through": false
+      }
+    ],
+    "faces": {},
+    "reference": null,
+    "model": null,
+    "version": "1.20.1"
+  },
+  "block": null,
+  "particle": null,
+  "gui": null,
+  "armor": null,
+  "downscale": {
+    "method": "edge_aware",
+    "preserve_edges": true
+  },
+  "palette": {
+    "preset": null,
+    "accents": [],
+    "extract": false,
+    "max_colors": null,
+    "ramp_hue_shift": 0.08
+  },
+  "post": {
+    "tiling": "none",
+    "light_direction": "top_left",
+    "max_colors": null,
+    "outline": "none",
+    "outline_color": null,
+    "remove_orphans": false,
+    "clamp": true
+  },
+  "animation": null,
+  "compare_with": "item/iron_sword",
+  "in_hand": null,
+  "edits": {},
+  "target": {
+    "version": "1.20.1",
+    "loader": "forge"
+  },
+  "export": null
+}

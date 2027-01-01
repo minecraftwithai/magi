@@ -1,0 +1,102 @@
+{
+  "name": "rat_slingshot",
+  "kind": "item",
+  "size": 16,
+  "seed": 0,
+  "mode": "compose",
+  "reference": null,
+  "vanilla": null,
+  "compose": {
+    "legend": {
+      "q": "#3b2018",
+      "d": "#5c3520",
+      "b": "#7f4d2b",
+      "m": "#a0693a",
+      "l": "#c08a52",
+      "P": "#6b6670",
+      "p": "#3c3843",
+      "W": "#f4ecdc",
+      "w": "#cfc3ac",
+      "c": "#6e665c",
+      "C": "#b9b0a4",
+      "x": "#5a3a2c",
+      "X": "#86573f",
+      "s": "#5e5e64",
+      "S": "#9a9a9f",
+      "T": "#d2d2d6"
+    },
+    "materials": {},
+    "layers": [
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "................",
+            ".....WWC........",
+            ".....ww.CCXX....",
+            ".....dl...STX...",
+            ".....dl...SSSx..",
+            ".....dl....ssx..",
+            ".....ddl.....c..",
+            "......dl.....c..",
+            ".......mbm....c.",
+            ".....dm.qqmmmWw.",
+            "....dmq..qqqqWw.",
+            "...Ppq..........",
+            "..PPp...........",
+            ".Ppp............",
+            "dmp.............",
+            "mq.............."
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": null,
+        "face": "all",
+        "cube": null,
+        "through": false
+      }
+    ],
+    "faces": {},
+    "reference": null,
+    "model": null,
+    "version": "1.20.1"
+  },
+  "block": null,
+  "particle": null,
+  "gui": null,
+  "armor": null,
+  "downscale": {
+    "method": "edge_aware",
+    "preserve_edges": true
+  },
+  "palette": {
+    "preset": null,
+    "accents": [],
+    "extract": false,
+    "max_colors": null,
+    "ramp_hue_shift": 0.08
+  },
+  "post": {
+    "tiling": "none",
+    "light_direction": "top_left",
+    "max_colors": null,
+    "outline": "none",
+    "outline_color": null,
+    "remove_orphans": false,
+    "clamp": true
+  },
+  "animation": null,
+  "compare_with": "item/bow",
+  "in_hand": null,
+  "edits": {},
+  "target": {
+    "version": "1.20.1",
+    "loader": "forge"
+  },
+  "export": null
+}

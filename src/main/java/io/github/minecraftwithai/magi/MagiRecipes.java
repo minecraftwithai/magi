@@ -1,6 +1,7 @@
 package io.github.minecraftwithai.magi;
 
 import io.github.minecraftwithai.magi.brew.CauldronRecipe;
+import io.github.minecraftwithai.magi.gear.GearRecipe;
 import io.github.minecraftwithai.magi.wand.WandRecipe;
 import net.minecraft.world.item.crafting.RecipeSerializer;
 import net.minecraft.world.item.crafting.RecipeType;
@@ -18,6 +19,7 @@ public final class MagiRecipes {
             CauldronRecipe.Serializer::new);
 
     public static final RegistryObject<WandRecipe.Serializer> WAND_SERIALIZER = SERIALIZERS.register("wand", WandRecipe.Serializer::new);
+    public static final RegistryObject<GearRecipe.Serializer> GEAR_SERIALIZER = SERIALIZERS.register("gear", GearRecipe.Serializer::new);
 
     private MagiRecipes() {
     }

@@ -1,0 +1,74 @@
+{
+  "loader": "forge:separate_transforms",
+  "gui_light": "front",
+  "base": {
+    "parent": "minecraft:builtin/entity",
+    "textures": {
+      "particle": "magi:item/giant_shield"
+    },
+    "display": {
+      "thirdperson_righthand": {
+        "rotation": [
+          72,
+          0,
+          0
+        ],
+        "translation": [
+          1.2,
+          -1.65,
+          -6.41
+        ],
+        "scale": [
+          0.95,
+          0.95,
+          0.95
+        ]
+      },
+      "firstperson_righthand": {
+        "rotation": [
+          -0.56,
+          7.98,
+          4.04
+        ],
+        "translation": [
+          4.31,
+          -10.03,
+          -9.17
+        ],
+        "scale": [
+          0.85,
+          0.85,
+          0.85
+        ]
+      }
+    }
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "magi:item/giant_shield"
+      }
+    },
+    "ground": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "magi:item/giant_shield"
+      }
+    },
+    "fixed": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "magi:item/giant_shield"
+      }
+    }
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "minecraft:blocking": 1
+      },
+      "model": "magi:item/giant_shield_blocking"
+    }
+  ]
+}

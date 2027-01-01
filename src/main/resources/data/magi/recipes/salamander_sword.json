@@ -1,0 +1,26 @@
+{
+  "type": "magi:gear",
+  "category": "equipment",
+  "pattern": [
+    "B",
+    "B",
+    "H"
+  ],
+  "key": {
+    "B": {
+      "item": "magi:reinforced_gold_ingot"
+    },
+    "H": {
+      "tag": "magi:salamander_hides"
+    }
+  },
+  "result": {
+    "item": "magi:salamander_sword"
+  },
+  "colors": {
+    "magi:salamander_hide": "magi:salamander_sword",
+    "magi:salamander_hide_soul": "magi:salamander_soul_sword",
+    "magi:salamander_hide_crimson": "magi:salamander_crimson_sword",
+    "magi:salamander_hide_warped": "magi:salamander_warped_sword"
+  }
+}

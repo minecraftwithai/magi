@@ -1,0 +1,26 @@
+{
+  "type": "magi:gear",
+  "category": "equipment",
+  "pattern": [
+    "F",
+    "T",
+    "S"
+  ],
+  "key": {
+    "F": {
+      "item": "magi:basilisk_fang"
+    },
+    "T": {
+      "item": "minecraft:iron_sword"
+    },
+    "S": {
+      "item": "magi:basilisk_skin"
+    }
+  },
+  "result": {
+    "item": "magi:basilisk_sword"
+  },
+  "keep": {
+    "item": "minecraft:iron_sword"
+  }
+}

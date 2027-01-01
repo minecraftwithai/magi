@@ -1,0 +1,26 @@
+{
+  "type": "magi:gear",
+  "category": "equipment",
+  "pattern": [
+    "BB",
+    " H",
+    " H"
+  ],
+  "key": {
+    "B": {
+      "item": "magi:snake_fang"
+    },
+    "H": {
+      "tag": "magi:snake_skins"
+    }
+  },
+  "result": {
+    "item": "magi:snake_fang_hoe"
+  },
+  "colors": {
+    "magi:snake_skin": "magi:snake_fang_hoe",
+    "magi:snake_skin_sand": "magi:snake_fang_sand_hoe",
+    "magi:snake_skin_black": "magi:snake_fang_black_hoe",
+    "magi:snake_skin_teal": "magi:snake_fang_teal_hoe"
+  }
+}

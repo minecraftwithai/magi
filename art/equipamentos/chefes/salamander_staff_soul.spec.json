@@ -1,0 +1,98 @@
+{
+  "name": "salamander_staff_soul",
+  "kind": "item",
+  "size": 16,
+  "seed": 0,
+  "mode": "compose",
+  "reference": null,
+  "vanilla": null,
+  "compose": {
+    "legend": {
+      "k": "#17151b",
+      "n": "#2c2a33",
+      "N": "#4a4752",
+      "j": "#4f4a42",
+      "h": "#8b8373",
+      "H": "#bdb39d",
+      "J": "#f1ead6",
+      "a": "#0d3f74",
+      "b": "#1c78b8",
+      "c": "#35b0dd",
+      "d": "#86e6f2",
+      "e": "#f2ffff"
+    },
+    "materials": {},
+    "layers": [
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "................",
+            "........JJ..bbc.",
+            ".......HH.beeca.",
+            "......HH.beedca.",
+            ".....hH.beedcc..",
+            ".....hH.dddcca..",
+            "......HHddcca.H.",
+            "......HHhcca.hH.",
+            "......nhhj..hh..",
+            ".....bckjjjjh...",
+            "....nNa...jj....",
+            "...nNk..........",
+            "..bck...........",
+            ".nNa............",
+            "hNk.............",
+            "hj.............."
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": null,
+        "face": "all",
+        "cube": null,
+        "through": false
+      }
+    ],
+    "faces": {},
+    "reference": null,
+    "model": null,
+    "version": "1.20.1"
+  },
+  "block": null,
+  "particle": null,
+  "gui": null,
+  "armor": null,
+  "downscale": {
+    "method": "edge_aware",
+    "preserve_edges": true
+  },
+  "palette": {
+    "preset": null,
+    "accents": [],
+    "extract": false,
+    "max_colors": null,
+    "ramp_hue_shift": 0.08
+  },
+  "post": {
+    "tiling": "none",
+    "light_direction": "top_left",
+    "max_colors": null,
+    "outline": "none",
+    "outline_color": null,
+    "remove_orphans": false,
+    "clamp": true
+  },
+  "animation": null,
+  "compare_with": "item/trident",
+  "in_hand": null,
+  "edits": {},
+  "target": {
+    "version": "1.20.1",
+    "loader": "forge"
+  },
+  "export": null
+}

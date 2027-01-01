@@ -1,0 +1,97 @@
+{
+  "name": "golem_gauntlet",
+  "kind": "item",
+  "size": 16,
+  "seed": 0,
+  "mode": "compose",
+  "reference": null,
+  "vanilla": null,
+  "compose": {
+    "legend": {
+      "k": "#35333b",
+      "q": "#5c5b64",
+      "d": "#8b9093",
+      "m": "#b5bbb9",
+      "l": "#dfe3de",
+      "w": "#ffffff",
+      "g": "#7a430d",
+      "G": "#cf8a1e",
+      "y": "#f6c643",
+      "v": "#7f9a4c",
+      "V": "#566e33"
+    },
+    "materials": {},
+    "layers": [
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "..kkkkkkkkkkkk..",
+            "..kyyyyGGGGggk..",
+            "...kwllmmmddk...",
+            "...kgyGGGGggk...",
+            "....kwlmmmdk....",
+            "...kwllmmvdkk...",
+            "..kwlllyGmvdVk..",
+            "..kllmyGGgmddmk.",
+            "..kllmmGgmmkdmdk",
+            "..kqqkqqkqqkkmdk",
+            "..kwlklmkmmkklmk",
+            "..klmkmmkmdkkddk",
+            "..kqqkqqkqqk.kk.",
+            "..kwlklmkmmk....",
+            "..klmkmdkmdk....",
+            "...kk.kk.kk....."
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": null,
+        "face": "all",
+        "cube": null,
+        "through": false
+      }
+    ],
+    "faces": {},
+    "reference": null,
+    "model": null,
+    "version": "1.20.1"
+  },
+  "block": null,
+  "particle": null,
+  "gui": null,
+  "armor": null,
+  "downscale": {
+    "method": "edge_aware",
+    "preserve_edges": true
+  },
+  "palette": {
+    "preset": null,
+    "accents": [],
+    "extract": false,
+    "max_colors": null,
+    "ramp_hue_shift": 0.08
+  },
+  "post": {
+    "tiling": "none",
+    "light_direction": "top_left",
+    "max_colors": null,
+    "outline": "none",
+    "outline_color": null,
+    "remove_orphans": false,
+    "clamp": true
+  },
+  "animation": null,
+  "compare_with": "item/iron_boots",
+  "in_hand": null,
+  "edits": {},
+  "target": {
+    "version": "1.20.1",
+    "loader": "forge"
+  },
+  "export": null
+}

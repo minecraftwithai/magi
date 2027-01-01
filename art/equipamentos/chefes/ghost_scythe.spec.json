@@ -1,0 +1,130 @@
+{
+  "name": "ghost_scythe",
+  "kind": "item",
+  "size": 16,
+  "seed": 0,
+  "mode": "compose",
+  "reference": null,
+  "vanilla": null,
+  "compose": {
+    "legend": {
+      "k": "#15101f",
+      "1": "#2a1d18",
+      "2": "#4a342a",
+      "3": "#6b5040",
+      "4": "#94776a",
+      "n": "#6c5c86",
+      "m": "#3a2c52",
+      "b": "#a99cc4",
+      "B": "#d6cce6",
+      "w": "#fbf7ff",
+      "v": "#7a3fb0",
+      "V": "#c184f0",
+      "x": "#a98ad0a0",
+      "y": "#8d62bc60",
+      "G": "#c9973a",
+      "Y": "#f0cc62"
+    },
+    "materials": {},
+    "layers": [
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "...xnnnnnn......",
+            ".ynBwwwwwBnn....",
+            "xnBwwBBBBwwBnk..",
+            "nBwBbmmmmbBwBYG.",
+            "nwBm.y.x..mbBGVv",
+            "nwm.........43vk",
+            "wb.........432k.",
+            "wm........432...",
+            "b.........31....",
+            "m........42.....",
+            "........43......",
+            ".......Bb.......",
+            "......43........",
+            ".....42.........",
+            "....43..........",
+            "...Gk..........."
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": null,
+        "face": "all",
+        "cube": null,
+        "through": false
+      }
+    ],
+    "faces": {},
+    "reference": null,
+    "model": null,
+    "version": "1.20.1"
+  },
+  "block": null,
+  "particle": null,
+  "gui": null,
+  "armor": null,
+  "downscale": {
+    "method": "edge_aware",
+    "preserve_edges": true
+  },
+  "palette": {
+    "preset": null,
+    "accents": [],
+    "extract": false,
+    "max_colors": null,
+    "ramp_hue_shift": 0.08
+  },
+  "post": {
+    "tiling": "none",
+    "light_direction": "top_left",
+    "max_colors": null,
+    "outline": "none",
+    "outline_color": null,
+    "remove_orphans": false,
+    "clamp": true
+  },
+  "animation": null,
+  "compare_with": "item/iron_hoe",
+  "in_hand": {
+    "parent": "handheld",
+    "thirdperson": {
+      "rotation": [
+        0.0,
+        -90.0,
+        55.0
+      ],
+      "translation": [
+        -0.0,
+        3.04,
+        -1.27
+      ],
+      "scale": 1.35
+    },
+    "firstperson": {
+      "rotation": [
+        0.0,
+        -90.0,
+        25.0
+      ],
+      "translation": [
+        1.13,
+        2.37,
+        -0.45
+      ],
+      "scale": 0.85
+    }
+  },
+  "edits": {},
+  "target": {
+    "version": "1.20.1",
+    "loader": "forge"
+  },
+  "export": null
+}

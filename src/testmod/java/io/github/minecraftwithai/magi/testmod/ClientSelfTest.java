@@ -42,6 +42,7 @@ import java.util.ArrayList;
 import java.util.Deque;
 import java.util.List;
 import java.util.Locale;
+import java.util.Map;
 import java.util.Optional;
 import java.util.function.BooleanSupplier;
 import java.util.function.Consumer;
@@ -117,7 +118,7 @@ final class ClientSelfTest {
     /** A common world takes longer to be made. */
     private static final long PATIENCE = PART.equals("tower") ? 90_000 : 45_000;
     private static final BlockPos ALTAR = new BlockPos(0, 151, 3);
-    private static final Minecraft GAME = Minecraft.getInstance();
+    static final Minecraft GAME = Minecraft.getInstance();
 
     private record Step(String name, Runnable action, BooleanSupplier done) {
     }
@@ -164,6 +165,13 @@ final class ClientSelfTest {
         if (part("golem")) {
             golem();
         }
+        Map<String, Runnable> creatures = Map.of("grove", CreatureSteps::grove, "field", CreatureSteps::field, "haunted", CreatureSteps::haunted,
+                "sea", CreatureSteps::sea, "fire", CreatureSteps::fire, "gear", GearSteps::gear, "arms", GearSteps::arms, "sun", SunSteps::sun);
+        creatures.forEach((name, steps) -> {
+            if (part(name)) {
+                steps.run();
+            }
+        });
         if (part("wand")) {
             wand();
         }
@@ -583,12 +591,12 @@ final class ClientSelfTest {
         GAME.stop();
     }
 
-    private static void step(String name, Runnable action, BooleanSupplier done) {
+    static void step(String name, Runnable action, BooleanSupplier done) {
         STEPS.add(new Step(name, action, done));
     }
 
     /** In {@code screenshots}, for someone to look at. */
-    private static void picture(String name) {
+    static void picture(String name) {
         step("a picture: " + name, () -> {
             GAME.gui.getChat().clearMessages(true);
             GAME.getTutorial().setStep(TutorialSteps.NONE);
@@ -747,12 +755,12 @@ final class ClientSelfTest {
         tree().mouseReleased(place.centerX(), place.centerY(), 0);
     }
 
-    private static void click(KeyMapping key) {
+    static void click(KeyMapping key) {
         KeyMapping.click(key.getKey());
     }
 
     /** True for so many ticks in a row. */
-    private static BooleanSupplier after(int ticks, BooleanSupplier done) {
+    static BooleanSupplier after(int ticks, BooleanSupplier done) {
         int[] passed = {0};
         return () -> {
             passed[0] = done.getAsBoolean() ? passed[0] + 1 : 0;
@@ -760,14 +768,14 @@ final class ClientSelfTest {
         };
     }
 
-    private static Runnable server(Consumer<ServerPlayer> action) {
+    static Runnable server(Consumer<ServerPlayer> action) {
         return () -> {
             var server = GAME.getSingleplayerServer();
             server.execute(() -> action.accept(server.getPlayerList().getPlayers().get(0)));
         };
     }
 
-    private static Runnable commands(String... commands) {
+    static Runnable commands(String... commands) {
         return server(player -> {
             for (String command : commands) {
                 player.server.getCommands().performPrefixedCommand(player.server.createCommandSourceStack(), command);
