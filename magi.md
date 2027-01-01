@@ -122,6 +122,8 @@ A tábua escolhe a madeira. Cada uma das 11 madeiras do jogo dá à varinha um c
 
 Com uma varinha em cada mão, vale a da mão principal.
 
+As duas madeiras do bosque também vão dar varinha, a das fadas e a da árvore antiga. Os desenhos estão prontos; falta decidir o nome das madeiras e o jeito de cada varinha.
+
 O núcleo muda a aura e a **sintonia**, de 1 a 50.
 
 | Núcleo | Sintonia | Aura | De onde vem |
@@ -183,6 +185,8 @@ O núcleo é a força. O **cristal lapidado** de um veio é a escola, e a varinh
 | Véu | Trevas gastam menos mana. |
 
 Cinco núcleos e seis cristais. O coração de dragão continua o teto: o cristal não empurra a sintonia além de 50. O desconto da escola vale uma vez. A armadura do mesmo veio não soma com o cristal da varinha. Vale o que estiver vestido; se os dois forem da mesma escola, fica o da varinha.
+
+**Cajado de cristal:** um para cada veio, com o cristal lapidado preso numa garra de ferro. Os seis usam o mesmo **cabo reforçado**, preto, feito de ferro, tinta de polvo e azeviche. Os desenhos estão prontos; falta decidir como o cajado se junta com a varinha de madeira.
 
 ### Vassoura
 
@@ -311,7 +315,7 @@ Corante troca a cor. Uma área de 8 blocos, um efeito.
   - Água: respiração e passo fundo enquanto o conjunto está completo
   - A defesa é a do diamante, com a resistência e a durabilidade da netherita: defesa 20 (capacete 3, peitoral 8, calça 6, botas 3), resistência 3 por peça, peitoral de 592 golpes (diamante 528, netherita 592). Vestida, tem em relevo o que cada dragão tem: chifres e placas de pedra no fogo, cristais no gelo, crista dourada no raio, pérola, chifres e barbatanas na água. São só visuais.
 - **Ferramentas de dragão:** espada, picareta, machado, pá e enxada, uma família por elemento. A receita tem a forma das ferramentas do jogo, com escama de dragão no lugar do minério e pele de dragão no lugar do graveto, tudo do mesmo elemento. Os números ficam entre o diamante e a netherita: 1.800 usos, velocidade 8 e 7,5 de dano na espada (diamante 1.561, 8 e 7; netherita 2.031, 9 e 8). Pegam obsidiana, como as de diamante. Só a espada tem efeito: a de fogo queima por 4 segundos, a de gelo deixa lento por 2, a do raio dá 4 a mais a cada quinto golpe, e a d'água dá 2 a mais em quem está molhado. A lâmina é clara e discreta, só puxando para o tom do dragão, e o cabo sai na cor da pele.
-- **Cristal de veio:** quatro peças, defesa de ferro, para quem ainda não tem escama de dragão. O bônus é o mesmo desconto da escola do cristal, e não soma com a varinha.
+- **Cristal de veio:** quatro peças, no feitio das de diamante, na cor do veio e com o símbolo dele no peito, defesa de ferro, para quem ainda não tem escama de dragão. O bônus é o mesmo desconto da escola do cristal, e não soma com a varinha.
 
 A capa de invisibilidade é vestida no lugar do peitoral. Agachar some com o bruxo para mobs a mais de 3 blocos. Bater em alguém ou ser achado desfaz por 5 segundos. Na bancada: couro raro, ectoplasma espesso e couro raro na fileira de cima, e um couro raro em cada ponta da fileira de baixo.
 
@@ -344,6 +348,8 @@ Seis veios. Raros no nível do ouro, não espalhados como carvão. A poção da 
 | Tempestade | Serra do Trovão | Cristal e pó | Catalisador fraco de Trovão. Na poção de velocidade, ocupa o lugar da erva-do-trovão. |
 | Maré | Recife e fossa | Cristal, pó e frasco de maré | Catalisador fraco de Água. Na poção do peixe, ocupa o lugar da escama. O frasco, com água dentro, respira por 10 segundos e pode ser dado a quem não é bruxo. |
 | Véu | Fundo da floresta assombrada; mais denso no Véu | Cristal e pó | Trevas fracas. Na poção sinistra, ocupa o lugar da seiva sangrenta. Não purifica nada. |
+
+**Azeviche:** uma pedra preta de amuleto, que não é um veio. O minério tem o feitio do de esmeralda, na pedra e na ardósia, e a pedra dele faz o cabo reforçado dos cajados. Falta acertar a profundidade e a raridade.
 
 O veio não aposenta o mob. A pele da salamandra e a escama de dragão continuam com o ofício de antes. O pó de brasa é um item só, com duas fontes: o pilão e a salamandra. O cristal é o caminho de quem mina.
 
@@ -419,7 +425,7 @@ Raros no mundo. Cada um é a casa de um dragão, de um povo ou dos dois. Quem n�
 | Ninho da salamandra-mãe | Deltas de basalto | A mãe, veio de brasa que é dela, lava |
 | Gruta da mãe das marés | Fundo da fossa, ao lado do ninho do dragão d'água | Lótus, a mãe, cristal de maré na parede |
 | Lago fundo | Bosque | Monstro do lago, um barco afundado com um baú simples |
-| Árvore antiga | Bosque | Casa dos elfos. Derrubar uma acorda todos |
+| Árvore antiga | Bosque | Casa dos elfos, de uma madeira avermelhada que só existe nela, com musgo no tronco. Derrubar uma acorda todos |
 | Acampamento dos goblins | Colinas | Goblins, baú com comida roubada, moedas |
 | Acampamento dos centauros | Planície | Centauros, banca de troca, mapas |
 | Ninho do grifo | Pico da Serra do Trovão | O grifo, penas soltas no chão, um ovo que não sai |
@@ -886,6 +892,7 @@ Todo item do mod está aqui. Item sem origem ou sem uso não entra no jogo.
 | Relógio lunar | Castelo, um por castelo | Mudança de tempo |
 | Lágrima de mar | Favor da sereia | Especialidade peixe, frasco de respiração longa |
 | Fragmento de vazio | Castelo menor, no Véu | Especialidade Vazio |
+| Azeviche | O minério dele | Cabo reforçado dos cajados de cristal |
 | Cristal bruto, lapidado e pó | Os seis veios | Varinha, armadura, catalisador fraco, poções |
 
 As plantas estão na tabela de Plantas, com lugar e uso.

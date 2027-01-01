@@ -77,32 +77,40 @@ Do primeiro item até beber o suco.
 ## Leva 3: o bosque vivo
 
 - [x] **Mobs:** slime de elixir, coruja, pato
-- **Plantas:** campânula, fruto-do-bosque, cogumelo-de-elixir, orquídea-fada, trevo-de-quatro-folhas
-- **Veio de seiva:** minério, cristal bruto, cristal lapidado, pó, bloco de luz, lanterna de seiva, varinha de galho com o cristal
-- **Itens:** geleia de elixir, frasco de elixir, pilão, pó de ouro, livro de plantas, livro de criaturas, livro de poções, livro de magias
-- **Blocos:** fogueira colorida nas seis cores
-- **Telas:** as páginas dos livros
+- [x] **Plantas:** campânula (`bluebell`), fruto-do-bosque (`forest_fruit`, com três fases), cogumelo-de-elixir (`elixir_mushroom`), orquídea-fada (`fairy_orchid`), trevos (`clover_patch`) e o trevo-de-quatro-folhas (`four_leaf_clover`)
+- [x] **Veio de seiva:** minério, cristal bruto, cristal lapidado, pó, bloco de luz e lanterna de seiva
+- [x] **Cajados de cristal:** um para cada veio (`crystal_staff_*`), todos com o mesmo cabo reforçado (`reinforced_handle`). Ocupam o lugar da varinha de galho com o cristal. Falta decidir como eles se juntam com o jeito de cada madeira
+- [x] **Azeviche:** minério e pedra (`jet_ore`, `jet`), para o cabo reforçado
+- [x] **Itens:** frasco de elixir, pilão, pó de ouro, livro de plantas, livro de criaturas, livro de poções, livro de magias
+- [x] **Blocos:** fogueira colorida nas seis cores
+- [x] **Duas madeiras novas, só do bosque.** Cada uma tem tronco, tronco descascado, tábuas, folhas, muda, alçapão e porta. Falta decidir o nome
+  - **Das fadas** (`fairy_*`): madeira arroxeada, da cor do cabelo de orquídea delas, com folhas verdes comuns
+  - **Da árvore antiga, a casa dos elfos** (`ancient_*`): madeira avermelhada e folhas num verde que combina. Tem também o tronco com musgo (`mossy_ancient_log`)
+- [x] **Duas varinhas novas, uma de cada madeira do bosque** (`fairy_wand`, `ancient_wand`): com elas, as 11 varinhas viram 13. Falta decidir o jeito de cada uma, como as outras têm no [magi.md](magi.md#varinha)
+- [x] **Telas:** as páginas dos livros (`field_books`)
 
 ## Leva 4: os primeiros poderes
 
 - [x] **Mobs:** fada, elfo, unicórnio
 - **Ícones e efeitos:** Fogo, Água, Respiração, Encolher, Dano, Pontes, Nuvem de vento, Enfeitiçar comida, Expulsão de fantasmas, Gelo, Sonora
 - **Poções:** Crescimento, Mineração, Peixe, Velocidade, Encolhimento, Captura, Amor, e a tela da pilha
-- **Plantas:** videira-de-névoa, flor-de-geada, lírio-do-véu, salgueiro-sangrento e a seiva sangrenta, raiz-de-ogro
+- [x] **Plantas:** videira-de-névoa, flor-de-geada, lírio-do-véu, salgueiro-sangrento e a seiva sangrenta, raiz-de-ogro
 - [x] **Itens:** pó limpo, pó sujo, pelo de unicórnio, lágrima de unicórnio, chifre de unicórnio, semente antiga, teia grossa, pena de grifo
-- **Itens, por desenhar:** pó de chifre, frasco de chifre, pigmento de fada, sino rachado, pote de captura
+- [x] **Itens:** pó de chifre, frasco de chifre, pigmento de fada, pote de captura vazio e cheio
+- **Itens, por desenhar:** sino rachado
 
 ## Leva 5: o mar
 
 - [x] **Mobs:** sereia, flamingo, cavalo-marinho luminoso, caranguejo-das-marés, enguia-de-tempestade
 - [x] Monstro do lago
-- **Plantas:** junco-de-correio, urtiga-invertida, lótus-abissal
-- **Veio de maré:** minério, cristal bruto, cristal lapidado, pó, bloco de luz, frasco de maré
+- [x] **Plantas:** junco-de-correio, urtiga-invertida, lótus-abissal
+- [x] **Veio de maré:** minério, cristal bruto, cristal lapidado, pó, bloco de luz, frasco de maré
 - [x] **Itens:** concha, escama de sereia, pena rosa, barbatana elétrica, pele de enguia, dente de enguia
 - **Itens, por desenhar:** frasco de concha, lágrima de mar, rede, balde do cavalo-marinho
 - [x] **Armadura e ferramentas de enguia**
 - [x] Escama de lago, dente de monstro, tinta de monstro
-- **Blocos:** coral do santuário, altar de coral, correio
+- [x] **Bloco:** correio, vazio e com carta (`owl_post`)
+- **Blocos, por desenhar:** coral do santuário, altar de coral
 - **Telas:** envio do correio
 
 ## Leva 6: transmutação e criaturas
@@ -117,7 +125,7 @@ Do primeiro item até beber o suco.
 - [x] Dente de ogro, pólvora grossa, clava quebrada, clava do ogro
 - [x] **Armadura e ferramentas de cobra**
 - [x] **Itens de combate:** lança de cobra, luvas da aranha, escudo do gigante, flecha de grifo, flecha fantasma, estilingue, capuz do lobo
-- **Plantas do Nether:** brasa-de-alma, fungo-ácido
+- [x] **Plantas do Nether:** brasa-de-alma, fungo-ácido
 - [x] Capa de invisibilidade
 - **Blocos e itens de ofício:** mesa de coleta, carga engarrafada, armadura de couro raro
 - **Poções:** Inversão, Domesticação, Asas, Sorte, Azar, Transmutação, Encantamento, Gigante
@@ -129,11 +137,12 @@ Do primeiro item até beber o suco.
 - [x] **Mobs:** dragão de fogo, dragão de gelo, dragão do raio, dragão d'água, salamandra-mãe, mãe das marés
 - [x] **Itens, um de cada elemento:** escama de dragão, pele de dragão, coração de dragão
 - [x] **Itens únicos:** crista, presa de dragão, pérola, pele-real, escama-real
-- **Veios de brasa, geada e tempestade:** minério, cristal bruto, cristal lapidado, pó e bloco de luz de cada; bloco que não queima, bloco que não derrete
+- [x] **Veios de brasa, geada e tempestade:** minério, cristal bruto, cristal lapidado, pó e bloco de luz de cada; bloco que não queima, bloco que não derrete
 - [x] **Armaduras:** quatro de dragão
-- **Armaduras, por desenhar:** seis de cristal de veio
+- [x] **Armaduras de cristal de veio:** seis, no feitio da de diamante, com um símbolo discreto no peito
 - [x] **Ferramentas, uma família de cada elemento:** espada, picareta, machado, pá e enxada de dragão
-- **Blocos e plantas:** pedra da oferta, ovos do ninho, erva-do-trovão
+- [x] **Planta:** erva-do-trovão
+- **Blocos, por desenhar:** pedra da oferta, ovos do ninho
 - **Itens:** varinha de coração de dragão, vassoura
 - **Formas do jogador:** dragão
 
@@ -147,8 +156,8 @@ Do primeiro item até beber o suco.
 - **Varinhas:** osso pálido, presa de basilisco, núcleo de golem
 - [x] **Armadura e ferramentas de basilisco**
 - [x] **Armas dos chefes:** âncora da fossa, espada vigia, cajado da salamandra-mãe (vermelho e azul), arraia de cristal, cetro da rainha, foice do fantasma e manopla do golem
-- **Plantas:** cacto-de-sal, dedaleira
-- **Veio do Véu:** minério, cristal bruto, cristal lapidado, pó, bloco de luz
+- [x] **Plantas:** cacto-de-sal, dedaleira
+- [x] **Veio do Véu:** minério, cristal bruto, cristal lapidado, pó, bloco de luz
 - **Blocos:** altar do Véu e o portal, blocos de espectro
 - **Ferramentas de espectro:** madeira, pedra, ferro, diamante e netherite
 - **Poções:** Mira, Bomba, Duplicação, sinistra
