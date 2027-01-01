@@ -1,0 +1,446 @@
+{
+  "name": "red_mushroom_house",
+  "size": [
+    13,
+    10,
+    13
+  ],
+  "version": "1.20.1",
+  "palette": {
+    "plank": "magi:fairy_planks",
+    "stem": "mushroom_stem[down=true,east=true,north=true,south=true,up=true,west=true]",
+    "cap": "red_mushroom_block[down=true,east=true,north=true,south=true,up=true,west=true]",
+    "pane": "yellow_stained_glass_pane",
+    "door": "magi:fairy_door[facing=north]",
+    "ladder": "ladder[facing=south]",
+    "carpet": "pink_carpet",
+    "stool": "magi:fairy_slab",
+    "potted": "potted_allium",
+    "lamp": "magi:sap_lantern[hanging=true]",
+    "head": "red_bed[facing=east,part=head]",
+    "foot": "red_bed[facing=east,part=foot]"
+  },
+  "steps": [
+    {
+      "id": "floor",
+      "type": "grid",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "rows": [
+        ".............",
+        ".............",
+        ".............",
+        "....aaaaa....",
+        "...aaaaaaa...",
+        "...aaaaaaa...",
+        "...aaaaaaa...",
+        "...aaaaaaa...",
+        "...aaaaaaa...",
+        "....aaaaa....",
+        ".............",
+        ".............",
+        "............."
+      ],
+      "legend": {
+        "a": "plank"
+      }
+    },
+    {
+      "id": "stem",
+      "type": "grid",
+      "at": [
+        0,
+        1,
+        0
+      ],
+      "rows": [
+        ".............",
+        ".............",
+        ".............",
+        "....aaaaa....",
+        "...aaaaaaa...",
+        "...aaaaaaa...",
+        "...aaaaaaa...",
+        "...aaaaaaa...",
+        "...aaaaaaa...",
+        "....aaaaa....",
+        ".............",
+        ".............",
+        "............."
+      ],
+      "depth": 4,
+      "legend": {
+        "a": "stem"
+      }
+    },
+    {
+      "id": "room",
+      "type": "box",
+      "start": [
+        4,
+        1,
+        4
+      ],
+      "end": [
+        8,
+        4,
+        8
+      ],
+      "block": "air"
+    },
+    {
+      "id": "brim",
+      "type": "grid",
+      "at": [
+        0,
+        5,
+        0
+      ],
+      "rows": [
+        ".............",
+        "...aaaaaaa...",
+        "..aaaaaaaaa..",
+        ".aaaaaaaaaaa.",
+        ".aaaaaaaaaaa.",
+        ".aaaaaaaaaaa.",
+        ".aaaaaaaaaaa.",
+        ".aaaaaaaaaaa.",
+        ".aaaaaaaaaaa.",
+        ".aaaaaaaaaaa.",
+        "..aaaaaaaaa..",
+        "...aaaaaaa...",
+        "............."
+      ],
+      "depth": 3,
+      "legend": {
+        "a": "cap"
+      }
+    },
+    {
+      "id": "crown",
+      "type": "grid",
+      "at": [
+        0,
+        8,
+        0
+      ],
+      "rows": [
+        ".............",
+        ".............",
+        "...aaaaaaa...",
+        "..aaaaaaaaa..",
+        "..aaaaaaaaa..",
+        "..aaaaaaaaa..",
+        "..aaaaaaaaa..",
+        "..aaaaaaaaa..",
+        "..aaaaaaaaa..",
+        "..aaaaaaaaa..",
+        "...aaaaaaa...",
+        ".............",
+        "............."
+      ],
+      "depth": 2,
+      "legend": {
+        "a": "cap"
+      }
+    },
+    {
+      "id": "loft_air",
+      "type": "box",
+      "start": [
+        3,
+        6,
+        3
+      ],
+      "end": [
+        9,
+        8,
+        9
+      ],
+      "block": "air"
+    },
+    {
+      "id": "loft_corners",
+      "type": "grid",
+      "at": [
+        3,
+        6,
+        3
+      ],
+      "rows": [
+        "a.....a",
+        ".......",
+        ".......",
+        ".......",
+        ".......",
+        ".......",
+        "a.....a"
+      ],
+      "depth": 3,
+      "legend": {
+        "a": "stem"
+      }
+    },
+    {
+      "id": "loft",
+      "type": "box",
+      "start": [
+        3,
+        5,
+        3
+      ],
+      "end": [
+        9,
+        5,
+        9
+      ],
+      "block": "plank"
+    },
+    {
+      "id": "ladder",
+      "type": "box",
+      "start": [
+        4,
+        1,
+        4
+      ],
+      "end": [
+        4,
+        5,
+        4
+      ],
+      "block": "ladder"
+    },
+    {
+      "id": "under",
+      "type": "box",
+      "start": [
+        4,
+        5,
+        4
+      ],
+      "end": [
+        4,
+        5,
+        4
+      ],
+      "block": "ladder"
+    },
+    {
+      "id": "lip",
+      "type": "grid",
+      "at": [
+        0,
+        4,
+        0
+      ],
+      "rows": [
+        ".............",
+        "....aaaaa....",
+        ".............",
+        ".............",
+        ".a.........a.",
+        ".a.........a.",
+        ".a.........a.",
+        ".a.........a.",
+        ".a.........a.",
+        ".............",
+        ".............",
+        "....aaaaa....",
+        "............."
+      ],
+      "legend": {
+        "a": "cap"
+      }
+    },
+    {
+      "id": "door",
+      "type": "grid",
+      "at": [
+        6,
+        1,
+        9
+      ],
+      "rows": [
+        "d"
+      ],
+      "legend": {
+        "d": "door"
+      }
+    },
+    {
+      "id": "win_w",
+      "type": "box",
+      "start": [
+        3,
+        2,
+        6
+      ],
+      "end": [
+        3,
+        3,
+        6
+      ],
+      "block": "pane"
+    },
+    {
+      "id": "win_e",
+      "type": "box",
+      "start": [
+        9,
+        2,
+        6
+      ],
+      "end": [
+        9,
+        3,
+        6
+      ],
+      "block": "pane"
+    },
+    {
+      "id": "win_n",
+      "type": "box",
+      "start": [
+        6,
+        2,
+        3
+      ],
+      "end": [
+        6,
+        3,
+        3
+      ],
+      "block": "pane"
+    },
+    {
+      "id": "win_s",
+      "type": "grid",
+      "at": [
+        4,
+        2,
+        9
+      ],
+      "plane": "south",
+      "rows": [
+        "p...p"
+      ],
+      "legend": {
+        "p": "pane"
+      }
+    },
+    {
+      "id": "step",
+      "type": "grid",
+      "at": [
+        6,
+        0,
+        10
+      ],
+      "rows": [
+        "s"
+      ],
+      "legend": {
+        "s": "minecraft:dirt_path"
+      }
+    },
+    {
+      "id": "in",
+      "type": "grid",
+      "at": [
+        4,
+        1,
+        4
+      ],
+      "rows": [
+        "..sk.",
+        ".....",
+        "c.r.t",
+        ".....",
+        "b...f"
+      ],
+      "legend": {
+        "s": "minecraft:bookshelf",
+        "k": "minecraft:crafting_table",
+        "c": "minecraft:chest[facing=east]",
+        "r": "carpet",
+        "t": "stool",
+        "b": "minecraft:barrel[facing=up]",
+        "f": "potted"
+      }
+    },
+    {
+      "id": "up",
+      "type": "grid",
+      "at": [
+        3,
+        6,
+        3
+      ],
+      "rows": [
+        "..hH...",
+        ".......",
+        "......s",
+        "...r..s",
+        ".......",
+        ".b.....",
+        "......."
+      ],
+      "legend": {
+        "h": "foot",
+        "H": "head",
+        "s": "minecraft:bookshelf",
+        "r": "carpet",
+        "b": "minecraft:barrel[facing=up]"
+      }
+    },
+    {
+      "id": "lamp",
+      "type": "grid",
+      "at": [
+        6,
+        4,
+        6
+      ],
+      "rows": [
+        "l"
+      ],
+      "legend": {
+        "l": "lamp"
+      }
+    },
+    {
+      "id": "lamp_up",
+      "type": "grid",
+      "at": [
+        6,
+        8,
+        6
+      ],
+      "rows": [
+        "l"
+      ],
+      "legend": {
+        "l": "lamp"
+      }
+    },
+    {
+      "id": "porch",
+      "type": "grid",
+      "at": [
+        7,
+        4,
+        10
+      ],
+      "rows": [
+        "l"
+      ],
+      "legend": {
+        "l": "lamp"
+      }
+    }
+  ]
+}

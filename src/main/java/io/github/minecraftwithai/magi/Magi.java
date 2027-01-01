@@ -40,6 +40,7 @@ public final class Magi {
         MagiItems.TABS.register(bus);
         MagiEntities.ENTITIES.register(bus);
         MagiBlocks.ENTITIES.register(bus);
+        MagiWorld.register(bus);
         MagiMenus.TYPES.register(bus);
         MagiRecipes.TYPES.register(bus);
         MagiRecipes.SERIALIZERS.register(bus);

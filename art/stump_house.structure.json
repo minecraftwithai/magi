@@ -1,0 +1,397 @@
+{
+  "name": "stump_house",
+  "size": [
+    13,
+    9,
+    13
+  ],
+  "version": "1.20.1",
+  "palette": {
+    "plank": "oak_planks",
+    "wood": "oak_wood",
+    "rings": "stripped_oak_log",
+    "pane": "yellow_stained_glass_pane",
+    "door": "oak_door[facing=north]",
+    "leaf": "oak_leaves[persistent=true]",
+    "carpet": "lime_carpet",
+    "lamp": "magi:sap_lantern[hanging=true]",
+    "head": "lime_bed[facing=east,part=head]",
+    "foot": "lime_bed[facing=east,part=foot]"
+  },
+  "steps": [
+    {
+      "id": "floor",
+      "type": "cylinder",
+      "center": [
+        6.0,
+        0.0,
+        6.0
+      ],
+      "radius": 4.0,
+      "height": 1,
+      "block": "plank"
+    },
+    {
+      "id": "wall",
+      "type": "cylinder",
+      "center": [
+        6.0,
+        1.0,
+        6.0
+      ],
+      "radius": 4.0,
+      "height": 7,
+      "block": "wood",
+      "wall": 1,
+      "inside": "air"
+    },
+    {
+      "id": "top",
+      "type": "cylinder",
+      "center": [
+        6.0,
+        7.0,
+        6.0
+      ],
+      "radius": 3.4,
+      "height": 1,
+      "block": "rings"
+    },
+    {
+      "id": "root0",
+      "type": "path",
+      "points": [
+        [
+          2.0,
+          1.0,
+          3.0
+        ],
+        [
+          0.0,
+          1.0,
+          2.0
+        ]
+      ],
+      "block": "wood"
+    },
+    {
+      "id": "root1",
+      "type": "path",
+      "points": [
+        [
+          2.0,
+          1.0,
+          9.0
+        ],
+        [
+          1.0,
+          1.0,
+          11.0
+        ]
+      ],
+      "block": "wood"
+    },
+    {
+      "id": "root2",
+      "type": "path",
+      "points": [
+        [
+          10.0,
+          1.0,
+          3.0
+        ],
+        [
+          12.0,
+          1.0,
+          2.0
+        ]
+      ],
+      "block": "wood"
+    },
+    {
+      "id": "root3",
+      "type": "path",
+      "points": [
+        [
+          10.0,
+          1.0,
+          9.0
+        ],
+        [
+          11.0,
+          1.0,
+          11.0
+        ]
+      ],
+      "block": "wood"
+    },
+    {
+      "id": "root4",
+      "type": "path",
+      "points": [
+        [
+          2.0,
+          2.0,
+          6.0
+        ],
+        [
+          1.0,
+          1.0,
+          6.0
+        ],
+        [
+          0.0,
+          1.0,
+          7.0
+        ]
+      ],
+      "block": "wood"
+    },
+    {
+      "id": "root5",
+      "type": "path",
+      "points": [
+        [
+          10.0,
+          2.0,
+          6.0
+        ],
+        [
+          11.0,
+          1.0,
+          6.0
+        ],
+        [
+          12.0,
+          1.0,
+          5.0
+        ]
+      ],
+      "block": "wood"
+    },
+    {
+      "id": "root6",
+      "type": "path",
+      "points": [
+        [
+          6.0,
+          2.0,
+          2.0
+        ],
+        [
+          6.0,
+          1.0,
+          1.0
+        ],
+        [
+          7.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "block": "wood"
+    },
+    {
+      "id": "door",
+      "type": "grid",
+      "at": [
+        6,
+        1,
+        10
+      ],
+      "rows": [
+        "d"
+      ],
+      "legend": {
+        "d": "door"
+      }
+    },
+    {
+      "id": "step",
+      "type": "grid",
+      "at": [
+        6,
+        0,
+        11
+      ],
+      "rows": [
+        "s"
+      ],
+      "legend": {
+        "s": "minecraft:dirt_path"
+      }
+    },
+    {
+      "id": "win_w",
+      "on": [
+        "wood"
+      ],
+      "type": "box",
+      "start": [
+        2,
+        3,
+        6
+      ],
+      "end": [
+        2,
+        4,
+        6
+      ],
+      "block": "pane"
+    },
+    {
+      "id": "win_e",
+      "on": [
+        "wood"
+      ],
+      "type": "box",
+      "start": [
+        10,
+        3,
+        6
+      ],
+      "end": [
+        10,
+        4,
+        6
+      ],
+      "block": "pane"
+    },
+    {
+      "id": "win_n",
+      "on": [
+        "wood"
+      ],
+      "type": "box",
+      "start": [
+        6,
+        3,
+        2
+      ],
+      "end": [
+        6,
+        4,
+        2
+      ],
+      "block": "pane"
+    },
+    {
+      "id": "win_s",
+      "type": "grid",
+      "at": [
+        5,
+        4,
+        10
+      ],
+      "plane": "south",
+      "rows": [
+        "ppp"
+      ],
+      "legend": {
+        "p": "pane"
+      }
+    },
+    {
+      "id": "branch",
+      "type": "path",
+      "points": [
+        [
+          10.0,
+          5.0,
+          7.0
+        ],
+        [
+          12.0,
+          6.0,
+          8.0
+        ]
+      ],
+      "block": "wood"
+    },
+    {
+      "id": "branch_leaf",
+      "type": "grid",
+      "at": [
+        12,
+        7,
+        8
+      ],
+      "rows": [
+        "a"
+      ],
+      "legend": {
+        "a": "leaf"
+      }
+    },
+    {
+      "id": "in",
+      "type": "grid",
+      "at": [
+        4,
+        1,
+        4
+      ],
+      "rows": [
+        ".hH..",
+        ".....",
+        "c.r.s",
+        "....s",
+        "b..k."
+      ],
+      "legend": {
+        "h": "foot",
+        "H": "head",
+        "c": "minecraft:chest[facing=east]",
+        "r": "carpet",
+        "s": "minecraft:bookshelf",
+        "b": "minecraft:barrel[facing=up]",
+        "k": "minecraft:crafting_table"
+      }
+    },
+    {
+      "id": "lamp",
+      "type": "grid",
+      "at": [
+        6,
+        6,
+        6
+      ],
+      "rows": [
+        "l"
+      ],
+      "legend": {
+        "l": "lamp"
+      }
+    },
+    {
+      "id": "porch",
+      "type": "grid",
+      "at": [
+        7,
+        3,
+        11
+      ],
+      "rows": [
+        "l"
+      ],
+      "legend": {
+        "l": "lamp"
+      }
+    },
+    {
+      "id": "porch_hook",
+      "type": "grid",
+      "at": [
+        7,
+        4,
+        11
+      ],
+      "rows": [
+        "l"
+      ],
+      "legend": {
+        "l": "wood"
+      }
+    }
+  ]
+}
