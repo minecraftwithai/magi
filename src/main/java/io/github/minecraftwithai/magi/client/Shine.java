@@ -13,10 +13,10 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.LivingEntity;
 
 /** The parts that are seen in the dark, in an image of their own, if they have one now. */
-final class Shine<T extends LivingEntity, M extends EntityModel<T>> extends RenderLayer<T, M> {
+public final class Shine<T extends LivingEntity, M extends EntityModel<T>> extends RenderLayer<T, M> {
     private final Function<T, ResourceLocation> texture;
 
-    Shine(RenderLayerParent<T, M> parent, Function<T, ResourceLocation> texture) {
+    public Shine(RenderLayerParent<T, M> parent, Function<T, ResourceLocation> texture) {
         super(parent);
         this.texture = texture;
     }

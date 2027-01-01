@@ -1,0 +1,25 @@
+{
+  "type": "magi:gear",
+  "category": "equipment",
+  "pattern": [
+    "HGH",
+    "H H"
+  ],
+  "key": {
+    "H": {
+      "tag": "magi:salamander_hides"
+    },
+    "G": {
+      "item": "magi:reinforced_gold_ingot"
+    }
+  },
+  "result": {
+    "item": "magi:salamander_boots"
+  },
+  "colors": {
+    "magi:salamander_hide": "magi:salamander_boots",
+    "magi:salamander_hide_soul": "magi:salamander_soul_boots",
+    "magi:salamander_hide_crimson": "magi:salamander_crimson_boots",
+    "magi:salamander_hide_warped": "magi:salamander_warped_boots"
+  }
+}

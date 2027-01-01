@@ -32,7 +32,7 @@ final class BoulderRenderer extends EntityRenderer<Boulder> {
         pose.mulPose(Axis.XP.rotationDegrees((boulder.tickCount + partialTick) * DEGREES_A_TICK));
         pose.scale(0.94f, 0.94f, 0.94f);
         pose.translate(-0.5f, -0.5f, -0.5f);
-        blocks.renderSingleBlock(Boulder.LOOK.get().defaultBlockState(), pose, buffers, light, OverlayTexture.NO_OVERLAY,
+        blocks.renderSingleBlock(boulder.stone(), pose, buffers, light, OverlayTexture.NO_OVERLAY,
                 ModelData.EMPTY, null);
         pose.popPose();
         super.render(boulder, yaw, partialTick, pose, buffers, light);

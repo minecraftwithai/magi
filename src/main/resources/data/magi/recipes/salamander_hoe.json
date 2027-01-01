@@ -1,0 +1,26 @@
+{
+  "type": "magi:gear",
+  "category": "equipment",
+  "pattern": [
+    "BB",
+    " H",
+    " H"
+  ],
+  "key": {
+    "B": {
+      "item": "magi:reinforced_gold_ingot"
+    },
+    "H": {
+      "tag": "magi:salamander_hides"
+    }
+  },
+  "result": {
+    "item": "magi:salamander_hoe"
+  },
+  "colors": {
+    "magi:salamander_hide": "magi:salamander_hoe",
+    "magi:salamander_hide_soul": "magi:salamander_soul_hoe",
+    "magi:salamander_hide_crimson": "magi:salamander_crimson_hoe",
+    "magi:salamander_hide_warped": "magi:salamander_warped_hoe"
+  }
+}

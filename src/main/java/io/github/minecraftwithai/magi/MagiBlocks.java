@@ -2,6 +2,7 @@ package io.github.minecraftwithai.magi;
 
 import io.github.minecraftwithai.magi.altar.WitchAltarBlock;
 import io.github.minecraftwithai.magi.anvil.MarbleAnvilBlock;
+import io.github.minecraftwithai.magi.arms.SoulFlameBlock;
 import io.github.minecraftwithai.magi.brew.BrewCauldronBlock;
 import io.github.minecraftwithai.magi.brew.BrewCauldronEntity;
 import io.github.minecraftwithai.magi.plant.EmberMossBlock;
@@ -20,6 +21,7 @@ import net.minecraft.world.level.block.StairBlock;
 import net.minecraft.world.level.block.WallBlock;
 import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.minecraft.world.level.block.state.properties.NoteBlockInstrument;
 import net.minecraft.world.level.material.MapColor;
 import net.minecraft.world.level.material.PushReaction;
 import net.minecraftforge.registries.DeferredRegister;
@@ -74,11 +76,21 @@ public final class MagiBlocks {
     public static final RegistryObject<Block> REINFORCED_STONE = BLOCKS.register("reinforced_stone", () ->
             new Block(BlockBehaviour.Properties.of().mapColor(MapColor.STONE).strength(10, 1200).requiresCorrectToolForDrops()));
 
+    /** As the block of gold, but of nether fire. */
+    public static final RegistryObject<Block> REINFORCED_GOLD_BLOCK = BLOCKS.register("reinforced_gold_block", () ->
+            new Block(BlockBehaviour.Properties.of().mapColor(MapColor.GOLD).instrument(NoteBlockInstrument.BELL).strength(5, 6)
+                    .requiresCorrectToolForDrops().sound(SoundType.METAL)));
+
     /** Without an item: it is the cauldron of the game, with something in it. */
     public static final RegistryObject<BrewCauldronBlock> BREW_CAULDRON = BLOCKS.register("brew_cauldron", () ->
             new BrewCauldronBlock(BlockBehaviour.Properties.copy(Blocks.CAULDRON)));
     public static final RegistryObject<BlockEntityType<BrewCauldronEntity>> BREW_CAULDRON_ENTITY = ENTITIES.register("brew_cauldron", () ->
             BlockEntityType.Builder.of(BrewCauldronEntity::new, BREW_CAULDRON.get()).build(null));
+
+    /** Without an item, as every fire. */
+    public static final RegistryObject<SoulFlameBlock> SOUL_FLAME = BLOCKS.register("soul_flame", () ->
+            new SoulFlameBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_LIGHT_BLUE).replaceable().noCollission().instabreak()
+                    .lightLevel(state -> 10).sound(SoundType.WOOL).pushReaction(PushReaction.DESTROY).noLootTable()));
 
     private MagiBlocks() {
     }

@@ -1,0 +1,26 @@
+{
+  "type": "magi:gear",
+  "category": "equipment",
+  "pattern": [
+    "HGH",
+    "HHH",
+    "HHH"
+  ],
+  "key": {
+    "H": {
+      "tag": "magi:salamander_hides"
+    },
+    "G": {
+      "item": "magi:reinforced_gold_ingot"
+    }
+  },
+  "result": {
+    "item": "magi:salamander_chestplate"
+  },
+  "colors": {
+    "magi:salamander_hide": "magi:salamander_chestplate",
+    "magi:salamander_hide_soul": "magi:salamander_soul_chestplate",
+    "magi:salamander_hide_crimson": "magi:salamander_crimson_chestplate",
+    "magi:salamander_hide_warped": "magi:salamander_warped_chestplate"
+  }
+}

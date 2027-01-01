@@ -1,0 +1,26 @@
+{
+  "type": "magi:gear",
+  "category": "equipment",
+  "pattern": [
+    "B",
+    "B",
+    "H"
+  ],
+  "key": {
+    "B": {
+      "item": "magi:snake_fang"
+    },
+    "H": {
+      "tag": "magi:snake_skins"
+    }
+  },
+  "result": {
+    "item": "magi:snake_fang_sword"
+  },
+  "colors": {
+    "magi:snake_skin": "magi:snake_fang_sword",
+    "magi:snake_skin_sand": "magi:snake_fang_sand_sword",
+    "magi:snake_skin_black": "magi:snake_fang_black_sword",
+    "magi:snake_skin_teal": "magi:snake_fang_teal_sword"
+  }
+}

@@ -29,7 +29,7 @@ public final class Spells {
     }
 
     /** Not oneself, nor one's pets, nor a player the server or the team protects. */
-    static boolean canHit(ServerPlayer wizard, Entity target) {
+    public static boolean canHit(ServerPlayer wizard, Entity target) {
         return target != wizard && target.isAlive() && !target.isSpectator() && !wizard.isAlliedTo(target)
                 && !(target instanceof OwnableEntity pet && wizard.getUUID().equals(pet.getOwnerUUID()))
                 && WorldRules.canHarm(wizard, target);

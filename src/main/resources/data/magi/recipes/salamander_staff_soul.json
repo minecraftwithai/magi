@@ -1,0 +1,23 @@
+{
+  "type": "magi:gear",
+  "category": "equipment",
+  "pattern": [
+    " A ",
+    "ASA",
+    " A "
+  ],
+  "key": {
+    "A": {
+      "item": "magi:soul_ash"
+    },
+    "S": {
+      "item": "magi:salamander_staff"
+    }
+  },
+  "result": {
+    "item": "magi:salamander_staff_soul"
+  },
+  "keep": {
+    "item": "magi:salamander_staff"
+  }
+}

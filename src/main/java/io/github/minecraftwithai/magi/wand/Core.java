@@ -1,10 +1,13 @@
 package io.github.minecraftwithai.magi.wand;
 
+import io.github.minecraftwithai.magi.Magi;
 import io.github.minecraftwithai.magi.MagiItems;
 import java.util.Arrays;
 import java.util.Locale;
 import java.util.Optional;
 import java.util.function.Supplier;
+import net.minecraft.tags.ItemTags;
+import net.minecraft.tags.TagKey;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 
@@ -16,6 +19,8 @@ public enum Core {
     GOLEM_CORE(() -> MagiItems.GOLEM_CORE.get(), 0xffb935),
     DRAGON_HEART(() -> MagiItems.DRAGON_HEART.get(), 0xff6a4a);
 
+    /** Of any of them. */
+    public static final TagKey<Item> DRAGON_HEARTS = ItemTags.create(Magi.id("dragon_hearts"));
     private static final int POINTS = 10;
     /** The attunement of the best wand. */
     public static final int HIGHEST = POINTS * values().length;
@@ -30,6 +35,10 @@ public enum Core {
 
     public Item item() {
         return item.get();
+    }
+
+    private boolean is(ItemStack stack) {
+        return this == DRAGON_HEART ? stack.is(DRAGON_HEARTS) : stack.is(item());
     }
 
     /** Of its aura. */
@@ -55,7 +64,7 @@ public enum Core {
     }
 
     static Optional<Core> of(ItemStack stack) {
-        return Arrays.stream(values()).filter(core -> stack.is(core.item())).findFirst();
+        return Arrays.stream(values()).filter(core -> core.is(stack)).findFirst();
     }
 
     static Optional<Core> byId(String id) {

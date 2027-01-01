@@ -1,0 +1,25 @@
+{
+  "type": "magi:gear",
+  "category": "equipment",
+  "pattern": [
+    " H ",
+    "BSB"
+  ],
+  "key": {
+    "H": {
+      "item": "magi:giant_hide"
+    },
+    "B": {
+      "item": "minecraft:bone"
+    },
+    "S": {
+      "item": "minecraft:shield"
+    }
+  },
+  "result": {
+    "item": "magi:giant_shield"
+  },
+  "keep": {
+    "item": "minecraft:shield"
+  }
+}

@@ -2,6 +2,7 @@ package io.github.minecraftwithai.magi;
 
 import com.mojang.serialization.Codec;
 import io.github.minecraftwithai.magi.book.Page;
+import io.github.minecraftwithai.magi.gear.SmeltModifier;
 import io.github.minecraftwithai.magi.loot.AddItemModifier;
 import io.github.minecraftwithai.magi.spell.Spells;
 import net.minecraft.resources.ResourceLocation;
@@ -26,12 +27,14 @@ public final class Magi {
 
     static {
         LOOT_MODIFIERS.register("add_item", () -> AddItemModifier.CODEC);
+        LOOT_MODIFIERS.register("smelt", () -> SmeltModifier.CODEC);
     }
 
     public Magi(FMLJavaModLoadingContext context) {
         IEventBus bus = context.getModEventBus();
         MagiBlocks.BLOCKS.register(bus);
         MagiItems.ITEMS.register(bus);
+        MagiGear.ITEMS.register(bus);
         MagiItems.TABS.register(bus);
         MagiEntities.ENTITIES.register(bus);
         MagiBlocks.ENTITIES.register(bus);
@@ -50,6 +53,7 @@ public final class Magi {
         event.enqueueWork(() -> {
             FlowerPotBlock pot = (FlowerPotBlock) Blocks.FLOWER_POT;
             MagiBlocks.ROSES.forEach((color, rose) -> pot.addPlant(rose.getId(), MagiBlocks.POTTED_ROSES.get(color)));
+            MagiGear.onSetup();
         });
     }
 
