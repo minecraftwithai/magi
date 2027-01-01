@@ -4,6 +4,7 @@ import static io.github.minecraftwithai.magi.testmod.TestPlayers.*;
 
 import io.github.minecraftwithai.magi.MagiEntities;
 import io.github.minecraftwithai.magi.MagiItems;
+import io.github.minecraftwithai.magi.MagiWorld;
 import io.github.minecraftwithai.magi.creature.Moon;
 import io.github.minecraftwithai.magi.creature.MoonRabbit;
 import io.github.minecraftwithai.magi.creature.Raven;
@@ -95,10 +96,10 @@ public final class CreatureGameTests {
 
     @GameTest(template = "empty")
     public static void eachOneLivesInItsPlace(GameTestHelper helper) {
-        var grove = Set.of(Biomes.FLOWER_FOREST, Biomes.BIRCH_FOREST, Biomes.OLD_GROWTH_BIRCH_FOREST);
+        var grove = Set.of(MagiWorld.CREATURES_GROVE);
         livesIn(helper, MagiEntities.MOON_RABBIT.get(), grove);
         livesIn(helper, MagiEntities.RAVEN.get(), grove);
-        livesIn(helper, MagiEntities.WITCH_TOAD.get(), Set.of(Biomes.SWAMP, Biomes.MANGROVE_SWAMP));
+        livesIn(helper, MagiEntities.WITCH_TOAD.get(), Set.of(MagiWorld.CREATURES_GROVE, Biomes.SWAMP, Biomes.MANGROVE_SWAMP));
         helper.succeed();
     }
 

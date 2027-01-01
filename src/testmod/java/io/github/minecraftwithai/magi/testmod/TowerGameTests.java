@@ -5,6 +5,7 @@ import static io.github.minecraftwithai.magi.testmod.TestPlayers.*;
 import io.github.minecraftwithai.magi.Magi;
 import io.github.minecraftwithai.magi.MagiBlocks;
 import io.github.minecraftwithai.magi.MagiItems;
+import io.github.minecraftwithai.magi.MagiWorld;
 import io.github.minecraftwithai.magi.altar.WitchAltarBlock;
 import io.github.minecraftwithai.magi.tower.TowerGolem;
 import io.github.minecraftwithai.magi.tower.TowerPedestalBlock;
@@ -162,7 +163,7 @@ public final class TowerGameTests {
     public static void theTowerIsInTheForests(GameTestHelper helper) {
         var registries = helper.getLevel().registryAccess();
         var tower = registries.registryOrThrow(Registries.STRUCTURE).getOrThrow(ResourceKey.create(Registries.STRUCTURE, Magi.id("cracked_tower")));
-        equal(helper, Set.of(Biomes.FOREST, Biomes.FLOWER_FOREST, Biomes.BIRCH_FOREST, Biomes.OLD_GROWTH_BIRCH_FOREST),
+        equal(helper, Set.of(MagiWorld.CREATURES_GROVE, Biomes.FOREST, Biomes.FLOWER_FOREST, Biomes.BIRCH_FOREST, Biomes.OLD_GROWTH_BIRCH_FOREST),
                 tower.biomes().stream().map(Holder::unwrapKey).map(Optional::orElseThrow).collect(Collectors.toSet()), "biomes");
         equal(helper, true, registries.registryOrThrow(Registries.STRUCTURE_SET).containsKey(Magi.id("cracked_tower")), "its set");
         helper.succeed();

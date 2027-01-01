@@ -5,6 +5,8 @@ import static io.github.minecraftwithai.magi.testmod.TestPlayers.*;
 import io.github.minecraftwithai.magi.Magi;
 import io.github.minecraftwithai.magi.MagiBlocks;
 import io.github.minecraftwithai.magi.MagiItems;
+import io.github.minecraftwithai.magi.book.FieldBook;
+import io.github.minecraftwithai.magi.book.FieldNotes;
 import java.util.List;
 import java.util.Set;
 import net.minecraft.core.BlockPos;
@@ -42,6 +44,7 @@ public final class PlantGameTests {
         helper.setBlock(GROUND, ground);
         helper.setBlock(GROUND.above(), over);
         ServerPlayer player = join(helper);
+        FieldBook.PLANTS.pages().forEach(page -> FieldNotes.write(player, FieldBook.PLANTS, page.id()));
         player.setItemInHand(InteractionHand.MAIN_HAND, new ItemStack(plant));
         BlockPos pos = helper.absolutePos(GROUND);
         player.getMainHandItem().useOn(new UseOnContext(player, InteractionHand.MAIN_HAND,
@@ -97,7 +100,7 @@ public final class PlantGameTests {
     public static void theLeavesOfTheGroveHideBranches(GameTestHelper helper) {
         BlockPos pos = helper.absolutePos(GROUND);
         equal(helper, 0, branches(helper, pos, ItemStack.EMPTY), "in the plains");
-        fillBiome(helper, pos, "flower_forest");
+        fillBiome(helper, pos, "magi:creatures_grove");
         int found = branches(helper, pos, ItemStack.EMPTY);
         helper.assertTrue(found > 60 && found < 145, "in the grove: " + found);
         equal(helper, 0, branches(helper, pos, new ItemStack(Items.SHEARS)), "with shears");
