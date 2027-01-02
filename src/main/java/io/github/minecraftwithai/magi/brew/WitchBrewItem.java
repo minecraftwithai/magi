@@ -14,7 +14,6 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.ItemUtils;
-import net.minecraft.world.item.Items;
 import net.minecraft.world.item.TooltipFlag;
 import net.minecraft.world.item.UseAnim;
 import net.minecraft.world.level.Level;
@@ -55,7 +54,7 @@ public final class WitchBrewItem extends Item {
         player.awardStat(Stats.ITEM_USED.get(this));
         player.displayClientMessage(Component.translatable("magi.brew.wizard"), true);
         RuneCircle.under(player);
-        return ItemUtils.createFilledResult(stack, player, new ItemStack(Items.GLASS_BOTTLE));
+        return ItemUtils.createFilledResult(stack, player, BrewCauldronBlock.flaskOf(stack));
     }
 
     private static boolean isStrong(ItemStack stack) {

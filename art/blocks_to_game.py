@@ -1,4 +1,4 @@
-"""Takes the ores, crystals, woods, plants and craft items of art/bosque and art/assombrada to the game.
+"""Takes the ores, crystals, woods, plants and craft items of art/bosque, art/assombrada and art/recife to the game.
 
     python art/blocks_to_game.py <images>
 
@@ -8,14 +8,16 @@
 
 import json
 import sys
+from colorsys import hsv_to_rgb, rgb_to_hsv
 from itertools import combinations
+from math import cos, radians, sin
 from pathlib import Path
 
 from PIL import Image
 
 ASSETS = Path(__file__).parent.parent / "src/main/resources/assets/magi"
 VEINS = ("sap", "ember", "frost", "storm", "tide", "veil")
-WOODS = ("fairy", "ancient", "blood_willow", "gloom")
+WOODS = ("fairy", "ancient", "blood_willow", "gloom", "coconut")
 FIRES = ("white", "blue", "red", "black", "green", "yellow")
 THREADS = ("moon_thread", "web_ball", "unicorn_lock", "royal_silk")
 ARMOR = ("helmet", "chestplate", "leggings", "boots")
@@ -23,6 +25,10 @@ GRAVESTONES = ("arch", "cross", "broken", "witch")
 # As the moon of the game counts them.
 MOONS = ("full", "waning_gibbous", "third_quarter", "waning_crescent", "new", "waxing_crescent", "first_quarter", "waxing_gibbous")
 CUTOUT = "minecraft:cutout"
+# The pieces of a leaf of the coconut palm, and how much each one climbs: of those to a side and of those to a corner.
+FRONDS = ("coconut_frond_base", "coconut_frond", "coconut_frond_tip")
+TO_SIDE = (9, 6, (28, -6, -52))
+TO_CORNER = (8, 7, (48, 10, -38))
 SIDES = ("north", "east", "south", "west")
 TURNS = {"north": 0, "east": 90, "south": 180, "west": 270}
 
@@ -327,7 +333,7 @@ def woods():
     for wood in WOODS:
         for drawing, name in ((f"{wood}_log", f"{wood}_log"), (f"{wood}_log_top", f"{wood}_log_top"),
                               (f"{wood}_stripped_log", f"stripped_{wood}_log"), (f"{wood}_stripped_log_top", f"stripped_{wood}_log_top")):
-            picture(drawing, f"block/{name}")
+            picture(drawing if (images / drawing).is_dir() else name, f"block/{name}")
         for name in (f"{wood}_log", f"stripped_{wood}_log"):
             pillar(name, name, f"{name}_top")
             pillar(name.replace("_log", "_wood"), name, name)
@@ -348,7 +354,8 @@ def woods():
         of_block(leaves)
         cross(f"{wood}_sapling")
         one(f"{wood}_sapling")
-        flat(f"{wood}_sapling", f"block/{wood}_sapling")
+        if wood != "coconut":
+            flat(f"{wood}_sapling", f"block/{wood}_sapling")
         in_hand(f"{wood}_wand", {"overrides": [{"predicate": {"magi:thread": (i + 1) / 4}, "model": f"magi:item/wand/{wood}_{thread}"}
                                                 for i, thread in enumerate(THREADS)]})
         for thread in THREADS:
@@ -455,6 +462,125 @@ def haunted():
     icon("sorcerer_barrel")
 
 
+# ------------------------------------------------------------------ the reef
+
+def frond(pieces, turn, lean, cell=(0, 0)):
+    """Pieces of a leaf, each one from where the one before ends, with any slant: the game alone only has five of them.
+
+    ``cell`` is where the block is, from the one the leaf comes out of."""
+    y, z, climbs = lean
+    turned_x, turned_z = cos(radians(turn)), sin(radians(turn))
+    children = {}
+    for i, climb in enumerate(climbs):
+        up, out = sin(radians(climb)), cos(radians(climb))
+        if i in pieces:
+            # Of a flat piece that ends at z = 16: slanted, put in its place, and turned around the middle of the block.
+            rows = []
+            for across, along in ((turned_x, turned_z), (-turned_z, turned_x)):
+                rows.append([across, along * up, along * out, 8 - 8 * across + along * (z - 8 - 16 * out)])
+            rows.insert(1, [0, out, -up, y + 16 * up])
+            rows[0][3] -= 16 * cell[0]
+            rows[2][3] -= 16 * cell[1]
+            matrix = [[round(n, 5) for n in row[:3]] + [round(row[3] / 16, 5)] for row in rows]
+            texture = f"magi:block/{FRONDS[i]}"
+            children[f"{FRONDS[i]}_{turn}"] = {
+                "loader": "forge:elements", "ambientocclusion": False, "render_type": CUTOUT, "textures": {"frond": texture, "particle": texture},
+                "transform": {"matrix": matrix}, "elements": [{"from": [0, 0, 0], "to": [16, 0, 16], "shade": False, "faces": {
+                    "up": {"uv": [0, 0, 16, 16], "texture": "#frond"}, "down": {"uv": [0, 16, 16, 0], "texture": "#frond"}}}]}
+        y += 16 * up
+        z -= 16 * out
+    return children
+
+
+def palm():
+    for name in FRONDS:
+        picture(name, f"block/{name}")
+    picture("coconut_husk", "block/coconut_husk")
+    young = Image.open(images / "coconut_husk/coconut_husk.png").convert("RGBA")
+    for x in range(young.width):
+        for y in range(young.height):
+            *color, alpha = young.getpixel((x, y))
+            _, strong, light = rgb_to_hsv(*(one / 255 for one in color))
+            young.putpixel((x, y), (*(round(one * 255) for one in hsv_to_rgb(0.24, min(1, strong * 1.05), min(1, light * 1.15))), alpha))
+    young.save(ASSETS / "textures/block/young_coconut_husk.png", optimize=True)
+
+    bark = {"bark": "magi:block/coconut_log", "end": "magi:block/coconut_log_top", "particle": "magi:block/coconut_log"}
+
+    def piece(start, end, sides, ends):
+        return {"from": start, "to": end, "faces": {side: {"uv": sides, "texture": "#bark"} for side in SIDES}
+                | {side: {"uv": ends, "texture": "#end"} for side in ("up", "down")}}
+
+    # Each piece of the trunk is some pixels to a side of the one below.
+    parts = [{"when": {"foot": "true"}, "apply": {"model": "magi:block/coconut_trunk_foot"}}]
+    block_model("coconut_trunk_foot", "minecraft:block/block", bark, elements=[
+        piece([1, 0, 1], [15, 12, 15], [1, 4, 15, 16], [1, 1, 15, 15]), piece([3, 12, 3], [13, 16, 13], [3, 0, 13, 4], [3, 3, 13, 13])])
+    for shift in range(16):
+        x = shift - 5
+        block_model(f"coconut_trunk_{shift}", "minecraft:block/block", bark, elements=[piece([x, 0, 3], [x + 10, 16, 13], [3, 0, 13, 16], [3, 3, 13, 13])])
+        for side, turn in TURNS.items():
+            turn = (turn - 90) % 360
+            parts.append({"when": {"foot": "false", "shift": str(shift), "facing": side},
+                          "apply": {"model": f"magi:block/coconut_trunk_{shift}"} | ({"y": turn} if turn else {})})
+    write("blockstates/coconut_trunk", {"multipart": parts})
+
+    crown = {"heart": {"loader": "forge:elements", "ambientocclusion": False, "render_type": CUTOUT, "textures": bark,
+                       "elements": [piece([4, 0, 4], [12, 8, 12], [4, 0, 12, 8], [4, 4, 12, 12])]}}
+    for turn in range(0, 360, 45):
+        crown |= frond((0,), turn, TO_CORNER if turn % 90 else TO_SIDE)
+
+    def leaves(name, children):
+        write(f"models/block/{name}", {"loader": "forge:composite", "parent": "minecraft:block/block", "ambientocclusion": False,
+                                       "textures": {"particle": "magi:block/coconut_frond"}, "children": children})
+    leaves("coconut_crown", crown)
+    one("coconut_crown")
+    leaves("coconut_frond_side", frond((1, 2), 0, TO_SIDE, (0, -1)))
+    leaves("coconut_frond_corner", frond((1, 2), 45, TO_CORNER, (-1, -1)))
+    states("coconut_frond", {f"turn={turn}": {"model": f"magi:block/coconut_frond_{'corner' if turn % 2 else 'side'}"}
+                             | ({"y": 360 - turn // 2 * 90} if turn > 1 else {}) for turn in range(8)})
+
+    for age, size in enumerate((4, 6, 8)):
+        husk = "coconut_husk" if age == 2 else "young_coconut_husk"
+        start = [8 - size / 2, 17 - size, -3]
+        faces = {side: {"uv": [0, 0, 8, 8] if side in ("north", "south") else [8, 0, 16, 8], "texture": "#husk"} for side in SIDES}
+        faces |= {"up": {"uv": [0, 8, 8, 16], "texture": "#husk"}, "down": {"uv": [8, 8, 16, 16], "texture": "#husk"}}
+        block_model(f"hanging_coconut_{age}", "minecraft:block/block", {"husk": f"magi:block/{husk}", "particle": f"magi:block/{husk}"}, CUTOUT,
+                    elements=[{"from": start, "to": [at + size for at in start], "faces": faces}])
+    states("hanging_coconut", {f"age={age},facing={side}": {"model": f"magi:block/hanging_coconut_{age}"} | ({"y": turn} if turn else {})
+                               for age in range(3) for side, turn in TURNS.items()})
+    icon("coconut")
+    icon("open_coconut")
+
+
+def reef():
+    palm()
+    for name in ("sanctuary_stone", "sanctuary_bricks", "sanctuary_wave_bricks", "worn_sanctuary_bricks"):
+        cube(name)
+    stairs("sanctuary_brick_stairs", "sanctuary_bricks")
+    slab("sanctuary_brick_slab", "sanctuary_bricks")
+    for name in ("sanctuary_coral", "dead_sanctuary_coral"):
+        cross(name)
+        one(name)
+        flat(name, f"block/{name}")
+    for name in ("coral_altar", "coral_altar_lit"):
+        solid(name)
+        # It is taller than a block, and the soft shadows of the game turn what is over it black.
+        path = ASSETS / f"models/block/{name}.json"
+        model = {"parent": "minecraft:block/block", "ambientocclusion": False} | json.loads(path.read_text())
+        write(f"models/block/{name}", model)
+    # The flame does not need the light of the place.
+    for part in model["elements"]:
+        if any(part["from"][i] == part["to"][i] for i in range(3)) and part["to"][1] > 29:
+            part["shade"] = False
+            part["forge_data"] = {"block_light": 15, "sky_light": 15, "ambient_occlusion": False}
+    write("models/block/coral_altar_lit", model)
+    states("coral_altar", {f"facing={side},lit={lit}": {"model": f"magi:block/coral_altar{'_lit' if lit == 'true' else ''}"} | ({"y": turn} if turn else {})
+                           for side, turn in TURNS.items() for lit in ("false", "true")})
+    of_block("coral_altar")
+    for name in ("sea_tear", "shell_flask", "fishing_net", "glow_seahorse_bucket"):
+        icon(name)
+    picture("net_mesh", "entity/net_mesh")
+
+
 def main():
     global images
     images = Path(sys.argv[1])
@@ -463,6 +589,7 @@ def main():
     plants()
     craft()
     haunted()
+    reef()
 
 
 if __name__ == "__main__":

@@ -1,0 +1,142 @@
+{
+  "loader": "forge:composite",
+  "parent": "minecraft:block/block",
+  "ambientocclusion": false,
+  "textures": {
+    "particle": "magi:block/coconut_frond"
+  },
+  "children": {
+    "coconut_frond_45": {
+      "loader": "forge:elements",
+      "ambientocclusion": false,
+      "render_type": "minecraft:cutout",
+      "textures": {
+        "frond": "magi:block/coconut_frond",
+        "particle": "magi:block/coconut_frond"
+      },
+      "transform": {
+        "matrix": [
+          [
+            0.70711,
+            0.12279,
+            0.69636,
+            -0.06726
+          ],
+          [
+            0,
+            0.98481,
+            -0.17365,
+            1.41679
+          ],
+          [
+            -0.70711,
+            0.12279,
+            0.69636,
+            0.63985
+          ]
+        ]
+      },
+      "elements": [
+        {
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            16,
+            0,
+            16
+          ],
+          "shade": false,
+          "faces": {
+            "up": {
+              "uv": [
+                0,
+                0,
+                16,
+                16
+              ],
+              "texture": "#frond"
+            },
+            "down": {
+              "uv": [
+                0,
+                16,
+                16,
+                0
+              ],
+              "texture": "#frond"
+            }
+          }
+        }
+      ]
+    },
+    "coconut_frond_tip_45": {
+      "loader": "forge:elements",
+      "ambientocclusion": false,
+      "render_type": "minecraft:cutout",
+      "textures": {
+        "frond": "magi:block/coconut_frond_tip",
+        "particle": "magi:block/coconut_frond_tip"
+      },
+      "transform": {
+        "matrix": [
+          [
+            0.70711,
+            -0.43534,
+            0.55721,
+            -0.62447
+          ],
+          [
+            0,
+            0.78801,
+            0.61566,
+            0.80113
+          ],
+          [
+            -0.70711,
+            -0.43534,
+            0.55721,
+            0.08264
+          ]
+        ]
+      },
+      "elements": [
+        {
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            16,
+            0,
+            16
+          ],
+          "shade": false,
+          "faces": {
+            "up": {
+              "uv": [
+                0,
+                0,
+                16,
+                16
+              ],
+              "texture": "#frond"
+            },
+            "down": {
+              "uv": [
+                0,
+                16,
+                16,
+                0
+              ],
+              "texture": "#frond"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

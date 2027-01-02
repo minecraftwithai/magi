@@ -14,6 +14,7 @@ import io.github.minecraftwithai.magi.MagiCrystals;
 import io.github.minecraftwithai.magi.MagiEntities;
 import io.github.minecraftwithai.magi.MagiItems;
 import io.github.minecraftwithai.magi.MagiPlants;
+import io.github.minecraftwithai.magi.MagiReef;
 import io.github.minecraftwithai.magi.MagiWoodcraft;
 import io.github.minecraftwithai.magi.MagiWoods;
 import io.github.minecraftwithai.magi.altar.WitchAltarBlock;
@@ -106,7 +107,8 @@ public final class NatureGameTests {
         ServerLevel level = helper.getLevel();
         ItemStack tool = new ItemStack(Items.NETHERITE_PICKAXE);
         tool.enchant(Enchantments.SILK_TOUCH, 1);
-        List<Block> nothing = blocks().filter(one -> one != MagiBlocks.SOUL_FLAME.get() && one != MagiPlants.THUNDER_HERB.get()).filter(one -> {
+        List<Block> nothing = blocks().filter(one -> one != MagiBlocks.SOUL_FLAME.get() && one != MagiPlants.THUNDER_HERB.get()
+                && one != MagiWoods.HANGING_COCONUT.get()).filter(one -> {
             BlockState state = one.defaultBlockState();
             return Block.getDrops(state, level, helper.absolutePos(BlockPos.ZERO), null, null, tool).isEmpty();
         }).toList();
@@ -135,7 +137,9 @@ public final class NatureGameTests {
         MagiCraft.CAMPFIRES.values().forEach(one -> expected.add(one.get().asItem()));
         Stream.<ItemLike>of(MagiCrystals.EMBER_BRICKS.get(), MagiCrystals.FROST_BRICKS.get(), MagiCrystals.SAP_LANTERN.get(), MagiCrystals.REINFORCED_HANDLE.get(),
                 MagiCrystals.PRECIOUS_SHARD.get(), MagiCraft.MORTAR.get(), MagiCraft.GOLD_DUST.get(), MagiCraft.HORN_DUST.get(), MagiCraft.FAIRY_PIGMENT.get(),
-                MagiCraft.TIDE_FLASK.get(), MagiCraft.HORN_FLASK.get(), MagiCraft.CAPTURE_JAR.get(), MagiCraft.OWL_POST.get(), MagiWoods.MOSSY_ANCIENT_LOG.get(), MagiWoods.GLOOM_BRANCH.get())
+                MagiCraft.TIDE_FLASK.get(), MagiCraft.HORN_FLASK.get(), MagiCraft.CAPTURE_JAR.get(), MagiCraft.OWL_POST.get(), MagiWoods.MOSSY_ANCIENT_LOG.get(), MagiWoods.GLOOM_BRANCH.get(),
+                MagiWoods.OPEN_COCONUT.get(), MagiReef.SANCTUARY_STONE.get(), MagiReef.SANCTUARY_BRICKS.get(), MagiReef.SANCTUARY_BRICK_STAIRS.get(), MagiReef.SANCTUARY_BRICK_SLAB.get(),
+                MagiReef.SANCTUARY_WAVE_BRICKS.get(), MagiReef.WORN_SANCTUARY_BRICKS.get(), MagiReef.CORAL_ALTAR.get(), MagiReef.SHELL_FLASK.get(), MagiReef.FISHING_NET.get())
                 .forEach(one -> expected.add(one.asItem()));
         expected.removeAll(made);
         equal(helper, List.of(), expected, "what cannot be made");
@@ -385,6 +389,10 @@ public final class NatureGameTests {
     public static void theSaplingsGrow(GameTestHelper helper) {
         ServerLevel level = helper.getLevel();
         for (Timber timber : Timber.values()) {
+            if (timber == Timber.COCONUT) {
+                // Its palm has no common log nor leaves: it is in ReefGameTests.
+                continue;
+            }
             MagiWoods.Set set = MagiWoods.SETS.get(timber);
             BlockPos ground = BlockPos.containing(at(helper, timber.ordinal() * 40, 40));
             BlockPos.betweenClosed(ground.offset(-2, 0, -2), ground.offset(2, 0, 2)).forEach(pos -> level.setBlockAndUpdate(pos, Blocks.GRASS_BLOCK.defaultBlockState()));

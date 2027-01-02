@@ -16,7 +16,7 @@ A arte é feita com o [texture-gen](https://github.com/minecraftwithai/texture-g
 | `src/main/resources/data/magi/japi/` | Os números: níveis, mana, feitiços, custos e esperas. Dá para mudar sem mexer no código |
 | `src/main/java/` | O que cada coisa faz |
 | `src/testmod/` | Os testes |
-| `art/` | O desenho de cada peça em texto (`.spec.json`; `.structure.json` nas construções), para mudar e gerar de novo, e os modelos do Blockbench. Em `art/criaturas/`, as criaturas e os movimentos delas. Em `art/equipamentos/`, as armaduras, ferramentas e armas. Em [`art/bosque/`](art/bosque/README.md), os minérios, cristais, cajados, madeiras, plantas e peças de ofício. Em [`art/guardado/`](art/guardado/README.md), desenhos prontos que ainda não entraram no mod. Em [`art/assombrada/`](art/assombrada/README.md), os da Floresta Mal-Assombrada |
+| `art/` | O desenho de cada peça em texto (`.spec.json`; `.structure.json` nas construções), para mudar e gerar de novo, e os modelos do Blockbench. Em `art/criaturas/`, as criaturas e os movimentos delas. Em `art/equipamentos/`, as armaduras, ferramentas e armas. Em [`art/bosque/`](art/bosque/README.md), os minérios, cristais, cajados, madeiras, plantas e peças de ofício. Em [`art/guardado/`](art/guardado/README.md), desenhos prontos que ainda não entraram no mod. Em [`art/assombrada/`](art/assombrada/README.md), os da Floresta Mal-Assombrada. Em [`art/recife/`](art/recife/README.md), os do Recife das Marés |
 
 ## O que já funciona
 
@@ -57,6 +57,10 @@ A arte é feita com o [texture-gen](https://github.com/minecraftwithai/texture-g
   - `magi:veil_altar`: o altar do Véu, com o coração ainda adormecido. O portal não abre por enquanto.
 - A **madeira sombria**, com todos os blocos, placa, barco e galhos tortos. Quem é atingido por um feitiço da varinha dela brilha por 5 segundos, mesmo no escuro.
 - O sino rachado, que toca, as lápides, e o relógio lunar, que mostra a lua do céu. O sino, o relógio e o cano ainda esperam os feitiços deles.
+- O **Recife das Marés**, um bioma de mar raso e água turquesa, com ilhotas de areia, muitos corais, flamingos, sereias, caranguejos e cavalos-marinhos. No fundo dele fica o **santuário submerso** (`/locate structure magi:sunken_sanctuary`): uma cúpula em concha, três sereias, dois baús e o altar de coral, que só queima dentro da água. Quebrar o coral do santuário irrita as sereias, apaga a chama por um dia e espanta os flamingos.
+- O **coqueiro**, torto para um lado diferente cada vez. O coco maduro se colhe com a mão, é comida e se planta; no pilão, vira dois cocos abertos. Da madeira saem todos os blocos, placa, barco e uma varinha cujo fogo atravessa a água.
+- A rede de pesca, que prende por 5 segundos um bicho pequeno da água. Um peixe preso se recolhe vivo com um balde vazio. O cavalo-marinho luminoso cabe num balde com água, com a cor e o dono dele.
+- O frasco de concha, que aguenta o caldo morto e volta para a mão depois de beber. O caldo morto quebra o frasco de vidro.
 - A coruja só aceita ser domesticada por quem tem um Poste do Correio em casa, ou perto dela.
 - Três madeiras novas, com todos os blocos, placas, barcos e a árvore de cada uma, que nasce da muda: a das fadas, a antiga e a do salgueiro-sangrento, que dá seiva. As varinhas delas tiram o dano de queda, jogam o inimigo longe e roubam vida.
 - As plantas, cada uma no seu lugar do mundo. Algumas só crescem à noite, e a erva-do-trovão só se colhe na chuva.
@@ -67,6 +71,8 @@ A arte é feita com o [texture-gen](https://github.com/minecraftwithai/texture-g
 ![A árvore antiga, a vila das fadas, o bosque, o lago fundo, as placas e os barcos](art/bosque_no_mundo.png)
 
 ![A Floresta Mal-Assombrada, o cemitério, o castelo e o altar do Véu](art/assombrada_no_jogo.png)
+
+![O Recife das Marés, os coqueiros e o santuário submerso](art/recife_no_jogo.png)
 
 ![As varinhas com cada fio, a fusão, o Livro de Receitas e uma página solta](art/varinhas_e_livros.png)
 
@@ -103,13 +109,11 @@ Algumas peças ainda não existem, e um item do Minecraft fica no lugar delas:
 | Relíquias marcadas no livro de criaturas | Vêm com a transmutação |
 | A coruja que leva o correio, e a criatura no pote de captura | O Poste do Correio só serve para domesticar a coruja, e o pote é só decoração |
 | Poções com as plantas, os pós e a seiva sangrenta | Ainda não há receita |
-| Salgueiro sangrento no mundo | Só da muda, que está no modo criativo |
-| Floresta assombrada | Floresta escura: fantasmas, feiticeiro e lobisomem |
 | Ninhos, toca e fossa | Ainda não há: dragões, as duas mães, a aranha e o monstro da fossa só aparecem por ovo ou comando |
 | Erva-do-trovão, flor-de-geada e lótus-abissal, nas ofertas aos dragões | Uma coisa só: barra de cobre, bacalhau e alga |
 | Lagoa dos sapos | As lagoas do bosque, o pântano e o manguezal |
 | Encosta da Caldeira | Deltas de basalto, no Nether: musgo-de-brasa e veio de brasa |
-| Recife | Oceanos quente e morno: alga-lunar |
+| A lágrima de mar, o pagamento da sereia por um favor | Só no modo criativo: o favor vem com a nau do Triângulo das Bermudas |
 | Voz do corvo | A do papagaio, mais grave |
 
 ## Achar o bosque
@@ -122,6 +126,8 @@ O Bosque das Criaturas nasce sozinho, entre a floresta e a floresta de bétulas.
 | `/locate structure magi:ancient_tree` | A árvore antiga, casa dos elfos |
 | `/locate structure magi:fairy_village` | A vila das fadas |
 | `/locate structure magi:cracked_tower` | A torre rachada |
+| `/locate biome magi:tide_reef` | O Recife das Marés |
+| `/locate structure magi:sunken_sanctuary` | O santuário submerso |
 
 ## Compilar e testar
 

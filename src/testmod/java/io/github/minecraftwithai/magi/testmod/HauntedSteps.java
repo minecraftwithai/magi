@@ -158,7 +158,7 @@ final class HauntedSteps {
     }
 
     /** One of its places. What is seen is told from its middle, as if its door was always to the south. */
-    private static final class Place {
+    static final class Place {
         private final String name;
         private final PoolElementStructurePiece[] piece = {null};
 

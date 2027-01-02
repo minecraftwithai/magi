@@ -1,0 +1,103 @@
+{
+  "name": "coconut_frond_tip",
+  "kind": "block",
+  "size": 16,
+  "seed": 0,
+  "mode": "compose",
+  "reference": null,
+  "vanilla": null,
+  "compose": {
+    "legend": {
+      "a": "#5a9630",
+      "b": "#8cc246",
+      "c": "#74ae3a",
+      "d": "#a8cf5c",
+      "e": "#6f9e38",
+      "f": "#447c28",
+      "g": "#35661f"
+    },
+    "materials": {},
+    "layers": [
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            ".........a......",
+            ".....bc.........",
+            "......a...a.....",
+            "....b..def......",
+            ".....cadeg..c...",
+            ".....afde.aa....",
+            "...bc..defff.c..",
+            ".b..aaadeg..a...",
+            "..c..ffde.faf...",
+            "..acc..defgf.ac.",
+            "bc.aaaadeg..af..",
+            ".ac..ffde.fff..c",
+            "..aca..defgg.aaa",
+            "cc.afaadeg..aff.",
+            "aac..ffde.fff..a",
+            "..aaa..defgg.aaf"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": null,
+        "face": "all",
+        "cube": null,
+        "through": false
+      }
+    ],
+    "faces": {},
+    "reference": null,
+    "model": null,
+    "version": "1.20.1"
+  },
+  "block": {
+    "placement": "auto",
+    "states": {},
+    "render": "cutout",
+    "shape": null,
+    "upper": [],
+    "stages": [],
+    "ages": null,
+    "potted": false,
+    "icon": null
+  },
+  "particle": null,
+  "gui": null,
+  "armor": null,
+  "downscale": {
+    "method": "box",
+    "preserve_edges": true
+  },
+  "palette": {
+    "preset": null,
+    "accents": [],
+    "extract": false,
+    "max_colors": null,
+    "ramp_hue_shift": 0.08
+  },
+  "post": {
+    "tiling": "none",
+    "light_direction": "top_left",
+    "max_colors": null,
+    "outline": "none",
+    "outline_color": null,
+    "remove_orphans": false,
+    "clamp": true
+  },
+  "animation": null,
+  "compare_with": null,
+  "in_hand": null,
+  "edits": {},
+  "target": {
+    "version": "1.20.1",
+    "loader": "forge"
+  },
+  "export": null
+}

@@ -41,7 +41,7 @@ public final class FieldNotes {
     /** How far a plant and a creature are seen well. */
     private static final double NEAR = 8;
     private static final double SIGHT = 16;
-    private static final Set<String> TREES = Set.of("blood_willow", "gloom_tree");
+    private static final Set<String> TREES = Set.of("blood_willow", "gloom_tree", "coconut_palm");
 
     private FieldNotes() {
     }

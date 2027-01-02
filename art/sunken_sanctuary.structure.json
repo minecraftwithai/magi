@@ -1,0 +1,2937 @@
+{
+  "name": "sunken_sanctuary",
+  "size": [
+    53,
+    22,
+    53
+  ],
+  "version": "1.20.1",
+  "seed": 9,
+  "palette": {
+    "sand": {
+      "sand": 1.0
+    },
+    "brick": "magi:sanctuary_bricks",
+    "tile": {
+      "magi:sanctuary_bricks": 5.0,
+      "magi:sanctuary_stone": 2.0
+    },
+    "shell": {
+      "magi:sanctuary_bricks": 3.0,
+      "magi:sanctuary_stone": 4.0
+    },
+    "carved": "magi:sanctuary_stone",
+    "worn": "magi:worn_sanctuary_bricks",
+    "wave": "magi:sanctuary_wave_bricks",
+    "column": "quartz_pillar[axis=y]",
+    "soil": "coarse_dirt",
+    "bits": {
+      "brain_coral[waterlogged=true]": 3.0,
+      "tube_coral[waterlogged=true]": 2.0,
+      "bubble_coral_fan[waterlogged=true]": 2.0,
+      "fire_coral_fan[waterlogged=true]": 2.0,
+      "horn_coral[waterlogged=true]": 1.0
+    },
+    "lichen": "glow_lichen"
+  },
+  "steps": [
+    {
+      "id": "sand",
+      "type": "cylinder",
+      "center": [
+        26.0,
+        0.0,
+        26.0
+      ],
+      "radius": 25.4,
+      "height": 1,
+      "block": "sand"
+    },
+    {
+      "id": "sea",
+      "type": "cylinder",
+      "center": [
+        26.0,
+        1.0,
+        26.0
+      ],
+      "radius": 25.4,
+      "height": 21,
+      "block": "air"
+    },
+    {
+      "id": "base",
+      "type": "cylinder",
+      "center": [
+        26.0,
+        1.0,
+        26.0
+      ],
+      "radius": 14.4,
+      "height": 2,
+      "block": "brick"
+    },
+    {
+      "id": "base2",
+      "type": "cylinder",
+      "center": [
+        26.0,
+        3.0,
+        26.0
+      ],
+      "radius": 13.6,
+      "height": 2,
+      "block": "brick"
+    },
+    {
+      "id": "rim",
+      "type": "cylinder",
+      "center": [
+        26.0,
+        4.0,
+        26.0
+      ],
+      "radius": 13.6,
+      "height": 1,
+      "block": "wave",
+      "wall": 1
+    },
+    {
+      "id": "floor",
+      "type": "cylinder",
+      "center": [
+        26.0,
+        4.0,
+        26.0
+      ],
+      "radius": 12.4,
+      "height": 1,
+      "block": "tile"
+    },
+    {
+      "id": "mosaic",
+      "type": "grid",
+      "at": [
+        17,
+        4,
+        17
+      ],
+      "rows": [
+        "........ppp........",
+        ".....pppp..........",
+        "....pppppp.........",
+        "...pppppppp....p...",
+        ".........ppp...pp..",
+        "...........p...ppp.",
+        "...............ppp.",
+        "....pp.........ppp.",
+        "p..pp..........pppp",
+        "p.ppp.........ppp.p",
+        "pppp..........pp..p",
+        ".ppp.........pp....",
+        ".ppp...............",
+        ".ppp...p...........",
+        "..pp...ppp.........",
+        "...p....pppppppp...",
+        ".........pppppp....",
+        "..........pppp.....",
+        "........ppp........"
+      ],
+      "legend": {
+        "p": "minecraft:prismarine_bricks"
+      }
+    },
+    {
+      "id": "st_fill0",
+      "type": "box",
+      "start": [
+        22,
+        1,
+        39
+      ],
+      "end": [
+        30,
+        4,
+        39
+      ],
+      "block": "brick"
+    },
+    {
+      "id": "st0",
+      "type": "box",
+      "start": [
+        22,
+        4,
+        39
+      ],
+      "end": [
+        30,
+        4,
+        39
+      ],
+      "block": "magi:sanctuary_brick_stairs[facing=north,waterlogged=true]"
+    },
+    {
+      "id": "st_fill1",
+      "type": "box",
+      "start": [
+        22,
+        1,
+        40
+      ],
+      "end": [
+        30,
+        3,
+        40
+      ],
+      "block": "brick"
+    },
+    {
+      "id": "st1",
+      "type": "box",
+      "start": [
+        22,
+        3,
+        40
+      ],
+      "end": [
+        30,
+        3,
+        40
+      ],
+      "block": "magi:sanctuary_brick_stairs[facing=north,waterlogged=true]"
+    },
+    {
+      "id": "st_free1",
+      "type": "box",
+      "start": [
+        22,
+        4,
+        40
+      ],
+      "end": [
+        30,
+        6,
+        40
+      ],
+      "block": "air"
+    },
+    {
+      "id": "st_fill2",
+      "type": "box",
+      "start": [
+        22,
+        1,
+        41
+      ],
+      "end": [
+        30,
+        2,
+        41
+      ],
+      "block": "brick"
+    },
+    {
+      "id": "st2",
+      "type": "box",
+      "start": [
+        22,
+        2,
+        41
+      ],
+      "end": [
+        30,
+        2,
+        41
+      ],
+      "block": "magi:sanctuary_brick_stairs[facing=north,waterlogged=true]"
+    },
+    {
+      "id": "st_free2",
+      "type": "box",
+      "start": [
+        22,
+        3,
+        41
+      ],
+      "end": [
+        30,
+        6,
+        41
+      ],
+      "block": "air"
+    },
+    {
+      "id": "st_fill3",
+      "type": "box",
+      "start": [
+        22,
+        1,
+        42
+      ],
+      "end": [
+        30,
+        1,
+        42
+      ],
+      "block": "brick"
+    },
+    {
+      "id": "st3",
+      "type": "box",
+      "start": [
+        22,
+        1,
+        42
+      ],
+      "end": [
+        30,
+        1,
+        42
+      ],
+      "block": "magi:sanctuary_brick_stairs[facing=north,waterlogged=true]"
+    },
+    {
+      "id": "st_free3",
+      "type": "box",
+      "start": [
+        22,
+        2,
+        42
+      ],
+      "end": [
+        30,
+        6,
+        42
+      ],
+      "block": "air"
+    },
+    {
+      "id": "ped-1",
+      "type": "box",
+      "start": [
+        19,
+        1,
+        38
+      ],
+      "end": [
+        21,
+        3,
+        43
+      ],
+      "block": "brick"
+    },
+    {
+      "id": "ped_top-1",
+      "type": "box",
+      "start": [
+        19,
+        4,
+        38
+      ],
+      "end": [
+        21,
+        4,
+        43
+      ],
+      "block": "wave"
+    },
+    {
+      "id": "ped1",
+      "type": "box",
+      "start": [
+        31,
+        1,
+        38
+      ],
+      "end": [
+        33,
+        3,
+        43
+      ],
+      "block": "brick"
+    },
+    {
+      "id": "ped_top1",
+      "type": "box",
+      "start": [
+        31,
+        4,
+        38
+      ],
+      "end": [
+        33,
+        4,
+        43
+      ],
+      "block": "wave"
+    },
+    {
+      "id": "c_base0",
+      "type": "box",
+      "start": [
+        29,
+        5,
+        35
+      ],
+      "end": [
+        32,
+        5,
+        38
+      ],
+      "block": "magi:sanctuary_brick_slab[type=bottom,waterlogged=true]"
+    },
+    {
+      "id": "c0",
+      "type": "box",
+      "start": [
+        30,
+        5,
+        36
+      ],
+      "end": [
+        31,
+        12,
+        37
+      ],
+      "block": "column"
+    },
+    {
+      "id": "c_cap0",
+      "type": "box",
+      "start": [
+        29,
+        12,
+        35
+      ],
+      "end": [
+        32,
+        12,
+        38
+      ],
+      "block": "wave"
+    },
+    {
+      "id": "c_band0",
+      "type": "box",
+      "start": [
+        30,
+        8,
+        36
+      ],
+      "end": [
+        31,
+        9,
+        37
+      ],
+      "block": "minecraft:sea_lantern"
+    },
+    {
+      "id": "c_base1",
+      "type": "box",
+      "start": [
+        29,
+        5,
+        14
+      ],
+      "end": [
+        32,
+        5,
+        17
+      ],
+      "block": "magi:sanctuary_brick_slab[type=bottom,waterlogged=true]"
+    },
+    {
+      "id": "c1",
+      "type": "box",
+      "start": [
+        30,
+        5,
+        15
+      ],
+      "end": [
+        31,
+        12,
+        16
+      ],
+      "block": "column"
+    },
+    {
+      "id": "c_cap1",
+      "type": "box",
+      "start": [
+        29,
+        12,
+        14
+      ],
+      "end": [
+        32,
+        12,
+        17
+      ],
+      "block": "wave"
+    },
+    {
+      "id": "c_band1",
+      "type": "box",
+      "start": [
+        30,
+        8,
+        15
+      ],
+      "end": [
+        31,
+        9,
+        16
+      ],
+      "block": "minecraft:sea_lantern"
+    },
+    {
+      "id": "c_base2",
+      "type": "box",
+      "start": [
+        20,
+        5,
+        35
+      ],
+      "end": [
+        23,
+        5,
+        38
+      ],
+      "block": "magi:sanctuary_brick_slab[type=bottom,waterlogged=true]"
+    },
+    {
+      "id": "c2",
+      "type": "box",
+      "start": [
+        21,
+        5,
+        36
+      ],
+      "end": [
+        22,
+        12,
+        37
+      ],
+      "block": "column"
+    },
+    {
+      "id": "c_cap2",
+      "type": "box",
+      "start": [
+        20,
+        12,
+        35
+      ],
+      "end": [
+        23,
+        12,
+        38
+      ],
+      "block": "wave"
+    },
+    {
+      "id": "c_band2",
+      "type": "box",
+      "start": [
+        21,
+        8,
+        36
+      ],
+      "end": [
+        22,
+        9,
+        37
+      ],
+      "block": "minecraft:sea_lantern"
+    },
+    {
+      "id": "c_base3",
+      "type": "box",
+      "start": [
+        20,
+        5,
+        14
+      ],
+      "end": [
+        23,
+        5,
+        17
+      ],
+      "block": "magi:sanctuary_brick_slab[type=bottom,waterlogged=true]"
+    },
+    {
+      "id": "c3",
+      "type": "box",
+      "start": [
+        21,
+        5,
+        15
+      ],
+      "end": [
+        22,
+        12,
+        16
+      ],
+      "block": "column"
+    },
+    {
+      "id": "c_cap3",
+      "type": "box",
+      "start": [
+        20,
+        12,
+        14
+      ],
+      "end": [
+        23,
+        12,
+        17
+      ],
+      "block": "wave"
+    },
+    {
+      "id": "c_band3",
+      "type": "box",
+      "start": [
+        21,
+        8,
+        15
+      ],
+      "end": [
+        22,
+        9,
+        16
+      ],
+      "block": "minecraft:sea_lantern"
+    },
+    {
+      "id": "c_base4",
+      "type": "box",
+      "start": [
+        35,
+        5,
+        29
+      ],
+      "end": [
+        38,
+        5,
+        32
+      ],
+      "block": "magi:sanctuary_brick_slab[type=bottom,waterlogged=true]"
+    },
+    {
+      "id": "c4",
+      "type": "box",
+      "start": [
+        36,
+        5,
+        30
+      ],
+      "end": [
+        37,
+        12,
+        31
+      ],
+      "block": "column"
+    },
+    {
+      "id": "c_cap4",
+      "type": "box",
+      "start": [
+        35,
+        12,
+        29
+      ],
+      "end": [
+        38,
+        12,
+        32
+      ],
+      "block": "wave"
+    },
+    {
+      "id": "c_band4",
+      "type": "box",
+      "start": [
+        36,
+        8,
+        30
+      ],
+      "end": [
+        37,
+        9,
+        31
+      ],
+      "block": "minecraft:sea_lantern"
+    },
+    {
+      "id": "c_base5",
+      "type": "box",
+      "start": [
+        35,
+        5,
+        20
+      ],
+      "end": [
+        38,
+        5,
+        23
+      ],
+      "block": "magi:sanctuary_brick_slab[type=bottom,waterlogged=true]"
+    },
+    {
+      "id": "c5",
+      "type": "box",
+      "start": [
+        36,
+        5,
+        21
+      ],
+      "end": [
+        37,
+        12,
+        22
+      ],
+      "block": "column"
+    },
+    {
+      "id": "c_cap5",
+      "type": "box",
+      "start": [
+        35,
+        12,
+        20
+      ],
+      "end": [
+        38,
+        12,
+        23
+      ],
+      "block": "wave"
+    },
+    {
+      "id": "c_band5",
+      "type": "box",
+      "start": [
+        36,
+        8,
+        21
+      ],
+      "end": [
+        37,
+        9,
+        22
+      ],
+      "block": "minecraft:sea_lantern"
+    },
+    {
+      "id": "c_base6",
+      "type": "box",
+      "start": [
+        14,
+        5,
+        29
+      ],
+      "end": [
+        17,
+        5,
+        32
+      ],
+      "block": "magi:sanctuary_brick_slab[type=bottom,waterlogged=true]"
+    },
+    {
+      "id": "c6",
+      "type": "box",
+      "start": [
+        15,
+        5,
+        30
+      ],
+      "end": [
+        16,
+        12,
+        31
+      ],
+      "block": "column"
+    },
+    {
+      "id": "c_cap6",
+      "type": "box",
+      "start": [
+        14,
+        12,
+        29
+      ],
+      "end": [
+        17,
+        12,
+        32
+      ],
+      "block": "wave"
+    },
+    {
+      "id": "c_band6",
+      "type": "box",
+      "start": [
+        15,
+        8,
+        30
+      ],
+      "end": [
+        16,
+        9,
+        31
+      ],
+      "block": "minecraft:sea_lantern"
+    },
+    {
+      "id": "c_base7",
+      "type": "box",
+      "start": [
+        14,
+        5,
+        20
+      ],
+      "end": [
+        17,
+        5,
+        23
+      ],
+      "block": "magi:sanctuary_brick_slab[type=bottom,waterlogged=true]"
+    },
+    {
+      "id": "c7",
+      "type": "box",
+      "start": [
+        15,
+        5,
+        21
+      ],
+      "end": [
+        16,
+        12,
+        22
+      ],
+      "block": "column"
+    },
+    {
+      "id": "c_cap7",
+      "type": "box",
+      "start": [
+        14,
+        12,
+        20
+      ],
+      "end": [
+        17,
+        12,
+        23
+      ],
+      "block": "wave"
+    },
+    {
+      "id": "c_band7",
+      "type": "box",
+      "start": [
+        15,
+        8,
+        21
+      ],
+      "end": [
+        16,
+        9,
+        22
+      ],
+      "block": "minecraft:sea_lantern"
+    },
+    {
+      "id": "ring",
+      "type": "cylinder",
+      "center": [
+        26.0,
+        13.0,
+        26.0
+      ],
+      "radius": 13.4,
+      "height": 1,
+      "block": "wave",
+      "wall": 4
+    },
+    {
+      "id": "ring2",
+      "type": "cylinder",
+      "center": [
+        26.0,
+        14.0,
+        26.0
+      ],
+      "radius": 14.2,
+      "height": 1,
+      "block": "brick",
+      "wall": 4
+    },
+    {
+      "id": "dome",
+      "type": "ellipsoid",
+      "center": [
+        26.0,
+        15.0,
+        26.0
+      ],
+      "radius": [
+        13.2,
+        7.4,
+        13.2
+      ],
+      "half": "top",
+      "block": "shell",
+      "wall": 2,
+      "inside": "air"
+    },
+    {
+      "id": "eye",
+      "type": "cylinder",
+      "center": [
+        26.0,
+        15.0,
+        26.0
+      ],
+      "radius": 4.4,
+      "height": 7,
+      "block": "air"
+    },
+    {
+      "id": "eye_rim",
+      "type": "cylinder",
+      "center": [
+        26.0,
+        21.0,
+        26.0
+      ],
+      "radius": 5.4,
+      "height": 1,
+      "block": "wave",
+      "wall": 1
+    },
+    {
+      "id": "arch",
+      "type": "box",
+      "start": [
+        24,
+        12,
+        32
+      ],
+      "end": [
+        28,
+        14,
+        41
+      ],
+      "block": "air"
+    },
+    {
+      "id": "arch0",
+      "type": "box",
+      "start": [
+        20,
+        15,
+        30
+      ],
+      "end": [
+        32,
+        15,
+        41
+      ],
+      "block": "air"
+    },
+    {
+      "id": "arch1",
+      "type": "box",
+      "start": [
+        20,
+        16,
+        30
+      ],
+      "end": [
+        32,
+        16,
+        41
+      ],
+      "block": "air"
+    },
+    {
+      "id": "arch2",
+      "type": "box",
+      "start": [
+        20,
+        17,
+        30
+      ],
+      "end": [
+        32,
+        17,
+        41
+      ],
+      "block": "air"
+    },
+    {
+      "id": "arch3",
+      "type": "box",
+      "start": [
+        21,
+        18,
+        30
+      ],
+      "end": [
+        31,
+        18,
+        41
+      ],
+      "block": "air"
+    },
+    {
+      "id": "arch4",
+      "type": "box",
+      "start": [
+        22,
+        19,
+        30
+      ],
+      "end": [
+        30,
+        19,
+        41
+      ],
+      "block": "air"
+    },
+    {
+      "id": "arch5",
+      "type": "box",
+      "start": [
+        24,
+        20,
+        30
+      ],
+      "end": [
+        28,
+        20,
+        41
+      ],
+      "block": "air"
+    },
+    {
+      "id": "horse-1",
+      "type": "grid",
+      "at": [
+        18,
+        5,
+        40
+      ],
+      "plane": "south",
+      "rows": [
+        "..bb.",
+        "..bbb",
+        "..b..",
+        ".bbb.",
+        ".bbbb",
+        "..bb.",
+        "..b..",
+        "..bb."
+      ],
+      "legend": {
+        "b": "carved"
+      }
+    },
+    {
+      "id": "fin-10",
+      "type": "grid",
+      "at": [
+        19,
+        12,
+        40
+      ],
+      "rows": [
+        "f"
+      ],
+      "legend": {
+        "f": "minecraft:brain_coral_wall_fan[facing=west,waterlogged=true]"
+      }
+    },
+    {
+      "id": "fin-12",
+      "type": "grid",
+      "at": [
+        19,
+        10,
+        40
+      ],
+      "rows": [
+        "f"
+      ],
+      "legend": {
+        "f": "minecraft:brain_coral_wall_fan[facing=west,waterlogged=true]"
+      }
+    },
+    {
+      "id": "fin-13",
+      "type": "grid",
+      "at": [
+        18,
+        9,
+        40
+      ],
+      "rows": [
+        "f"
+      ],
+      "legend": {
+        "f": "minecraft:brain_coral_wall_fan[facing=west,waterlogged=true]"
+      }
+    },
+    {
+      "id": "fin-15",
+      "type": "grid",
+      "at": [
+        19,
+        7,
+        40
+      ],
+      "rows": [
+        "f"
+      ],
+      "legend": {
+        "f": "minecraft:brain_coral_wall_fan[facing=west,waterlogged=true]"
+      }
+    },
+    {
+      "id": "crest-1",
+      "type": "grid",
+      "at": [
+        20,
+        13,
+        40
+      ],
+      "rows": [
+        "f"
+      ],
+      "legend": {
+        "f": "minecraft:brain_coral[waterlogged=true]"
+      }
+    },
+    {
+      "id": "horse1",
+      "type": "grid",
+      "at": [
+        30,
+        5,
+        40
+      ],
+      "plane": "south",
+      "rows": [
+        ".bb..",
+        "bbb..",
+        "..b..",
+        ".bbb.",
+        "bbbb.",
+        ".bb..",
+        "..b..",
+        ".bb.."
+      ],
+      "legend": {
+        "b": "carved"
+      }
+    },
+    {
+      "id": "fin10",
+      "type": "grid",
+      "at": [
+        33,
+        12,
+        40
+      ],
+      "rows": [
+        "f"
+      ],
+      "legend": {
+        "f": "minecraft:brain_coral_wall_fan[facing=east,waterlogged=true]"
+      }
+    },
+    {
+      "id": "fin12",
+      "type": "grid",
+      "at": [
+        33,
+        10,
+        40
+      ],
+      "rows": [
+        "f"
+      ],
+      "legend": {
+        "f": "minecraft:brain_coral_wall_fan[facing=east,waterlogged=true]"
+      }
+    },
+    {
+      "id": "fin13",
+      "type": "grid",
+      "at": [
+        34,
+        9,
+        40
+      ],
+      "rows": [
+        "f"
+      ],
+      "legend": {
+        "f": "minecraft:brain_coral_wall_fan[facing=east,waterlogged=true]"
+      }
+    },
+    {
+      "id": "fin15",
+      "type": "grid",
+      "at": [
+        33,
+        7,
+        40
+      ],
+      "rows": [
+        "f"
+      ],
+      "legend": {
+        "f": "minecraft:brain_coral_wall_fan[facing=east,waterlogged=true]"
+      }
+    },
+    {
+      "id": "crest1",
+      "type": "grid",
+      "at": [
+        32,
+        13,
+        40
+      ],
+      "rows": [
+        "f"
+      ],
+      "legend": {
+        "f": "minecraft:brain_coral[waterlogged=true]"
+      }
+    },
+    {
+      "id": "wall-1",
+      "type": "box",
+      "start": [
+        14,
+        5,
+        23
+      ],
+      "end": [
+        15,
+        12,
+        29
+      ],
+      "block": "brick"
+    },
+    {
+      "id": "n_low-1",
+      "type": "box",
+      "start": [
+        15,
+        5,
+        24
+      ],
+      "end": [
+        15,
+        6,
+        28
+      ],
+      "block": "air"
+    },
+    {
+      "id": "n_top-1",
+      "type": "box",
+      "start": [
+        15,
+        8,
+        24
+      ],
+      "end": [
+        15,
+        9,
+        28
+      ],
+      "block": "air"
+    },
+    {
+      "id": "n_peak-1",
+      "type": "box",
+      "start": [
+        15,
+        10,
+        25
+      ],
+      "end": [
+        15,
+        10,
+        27
+      ],
+      "block": "air"
+    },
+    {
+      "id": "n_chest-1",
+      "type": "grid",
+      "at": [
+        15,
+        5,
+        27
+      ],
+      "rows": [
+        "c"
+      ],
+      "legend": {
+        "c": "minecraft:chest[facing=east,waterlogged=true]"
+      }
+    },
+    {
+      "id": "n_row-1",
+      "type": "grid",
+      "at": [
+        15,
+        5,
+        24
+      ],
+      "rows": [
+        "t",
+        ".",
+        ".",
+        ".",
+        "l"
+      ],
+      "legend": {
+        "t": "minecraft:tube_coral[waterlogged=true]",
+        "l": "magi:crystal_lamp_tide"
+      }
+    },
+    {
+      "id": "n_row2-1",
+      "type": "grid",
+      "at": [
+        15,
+        8,
+        24
+      ],
+      "rows": [
+        "h",
+        "l",
+        "a",
+        "b",
+        "c"
+      ],
+      "legend": {
+        "h": "minecraft:horn_coral_fan[waterlogged=true]",
+        "l": "magi:crystal_lamp_tide",
+        "a": "magi:sanctuary_coral[waterlogged=true]",
+        "b": "minecraft:bubble_coral_fan[waterlogged=true]",
+        "c": "minecraft:amethyst_cluster[facing=up,waterlogged=true]"
+      }
+    },
+    {
+      "id": "wall1",
+      "type": "box",
+      "start": [
+        37,
+        5,
+        23
+      ],
+      "end": [
+        38,
+        12,
+        29
+      ],
+      "block": "brick"
+    },
+    {
+      "id": "n_low1",
+      "type": "box",
+      "start": [
+        37,
+        5,
+        24
+      ],
+      "end": [
+        37,
+        6,
+        28
+      ],
+      "block": "air"
+    },
+    {
+      "id": "n_top1",
+      "type": "box",
+      "start": [
+        37,
+        8,
+        24
+      ],
+      "end": [
+        37,
+        9,
+        28
+      ],
+      "block": "air"
+    },
+    {
+      "id": "n_peak1",
+      "type": "box",
+      "start": [
+        37,
+        10,
+        25
+      ],
+      "end": [
+        37,
+        10,
+        27
+      ],
+      "block": "air"
+    },
+    {
+      "id": "n_chest1",
+      "type": "grid",
+      "at": [
+        37,
+        5,
+        25
+      ],
+      "rows": [
+        "c"
+      ],
+      "legend": {
+        "c": "minecraft:chest[facing=west,waterlogged=true]"
+      }
+    },
+    {
+      "id": "n_row1",
+      "type": "grid",
+      "at": [
+        37,
+        5,
+        24
+      ],
+      "rows": [
+        "l",
+        ".",
+        ".",
+        ".",
+        "t"
+      ],
+      "legend": {
+        "t": "minecraft:tube_coral[waterlogged=true]",
+        "l": "magi:crystal_lamp_tide"
+      }
+    },
+    {
+      "id": "n_row21",
+      "type": "grid",
+      "at": [
+        37,
+        8,
+        24
+      ],
+      "rows": [
+        "h",
+        "l",
+        "a",
+        "b",
+        "c"
+      ],
+      "legend": {
+        "h": "minecraft:horn_coral_fan[waterlogged=true]",
+        "l": "magi:crystal_lamp_tide",
+        "a": "magi:sanctuary_coral[waterlogged=true]",
+        "b": "minecraft:bubble_coral_fan[waterlogged=true]",
+        "c": "minecraft:amethyst_cluster[facing=up,waterlogged=true]"
+      }
+    },
+    {
+      "id": "al1",
+      "type": "cylinder",
+      "center": [
+        26.0,
+        5.0,
+        26.0
+      ],
+      "radius": 3.6,
+      "height": 1,
+      "block": "magi:sanctuary_brick_slab[type=bottom,waterlogged=true]"
+    },
+    {
+      "id": "al2",
+      "type": "cylinder",
+      "center": [
+        26.0,
+        5.0,
+        26.0
+      ],
+      "radius": 2.6,
+      "height": 1,
+      "block": "wave"
+    },
+    {
+      "id": "al3",
+      "type": "cylinder",
+      "center": [
+        26.0,
+        6.0,
+        26.0
+      ],
+      "radius": 1.6,
+      "height": 1,
+      "block": "magi:sanctuary_brick_slab[type=bottom,waterlogged=true]"
+    },
+    {
+      "id": "al4",
+      "type": "grid",
+      "at": [
+        26,
+        6,
+        26
+      ],
+      "rows": [
+        "b"
+      ],
+      "legend": {
+        "b": "brick"
+      }
+    },
+    {
+      "id": "altar",
+      "type": "grid",
+      "at": [
+        26,
+        7,
+        26
+      ],
+      "rows": [
+        "a"
+      ],
+      "legend": {
+        "a": "magi:coral_altar[facing=south,lit=true,waterlogged=true]"
+      }
+    },
+    {
+      "id": "bed0",
+      "type": "box",
+      "start": [
+        31,
+        5,
+        31
+      ],
+      "end": [
+        34,
+        5,
+        34
+      ],
+      "block": "magi:sanctuary_brick_slab[type=bottom,waterlogged=true]"
+    },
+    {
+      "id": "bed_in0",
+      "type": "box",
+      "start": [
+        32,
+        5,
+        32
+      ],
+      "end": [
+        33,
+        5,
+        33
+      ],
+      "block": "soil"
+    },
+    {
+      "id": "bed_up0",
+      "type": "box",
+      "start": [
+        32,
+        6,
+        32
+      ],
+      "end": [
+        33,
+        6,
+        33
+      ],
+      "block": "magi:sanctuary_coral[waterlogged=true]"
+    },
+    {
+      "id": "bed1",
+      "type": "box",
+      "start": [
+        31,
+        5,
+        18
+      ],
+      "end": [
+        34,
+        5,
+        21
+      ],
+      "block": "magi:sanctuary_brick_slab[type=bottom,waterlogged=true]"
+    },
+    {
+      "id": "bed_in1",
+      "type": "box",
+      "start": [
+        32,
+        5,
+        19
+      ],
+      "end": [
+        33,
+        5,
+        20
+      ],
+      "block": "soil"
+    },
+    {
+      "id": "bed_up1",
+      "type": "box",
+      "start": [
+        32,
+        6,
+        19
+      ],
+      "end": [
+        33,
+        6,
+        20
+      ],
+      "block": "magi:sanctuary_coral[waterlogged=true]"
+    },
+    {
+      "id": "bed2",
+      "type": "box",
+      "start": [
+        18,
+        5,
+        31
+      ],
+      "end": [
+        21,
+        5,
+        34
+      ],
+      "block": "magi:sanctuary_brick_slab[type=bottom,waterlogged=true]"
+    },
+    {
+      "id": "bed_in2",
+      "type": "box",
+      "start": [
+        19,
+        5,
+        32
+      ],
+      "end": [
+        20,
+        5,
+        33
+      ],
+      "block": "soil"
+    },
+    {
+      "id": "bed_up2",
+      "type": "box",
+      "start": [
+        19,
+        6,
+        32
+      ],
+      "end": [
+        20,
+        6,
+        33
+      ],
+      "block": "magi:sanctuary_coral[waterlogged=true]"
+    },
+    {
+      "id": "bed3",
+      "type": "box",
+      "start": [
+        18,
+        5,
+        18
+      ],
+      "end": [
+        21,
+        5,
+        21
+      ],
+      "block": "magi:sanctuary_brick_slab[type=bottom,waterlogged=true]"
+    },
+    {
+      "id": "bed_in3",
+      "type": "box",
+      "start": [
+        19,
+        5,
+        19
+      ],
+      "end": [
+        20,
+        5,
+        20
+      ],
+      "block": "soil"
+    },
+    {
+      "id": "bed_up3",
+      "type": "box",
+      "start": [
+        19,
+        6,
+        19
+      ],
+      "end": [
+        20,
+        6,
+        20
+      ],
+      "block": "magi:sanctuary_coral[waterlogged=true]"
+    },
+    {
+      "id": "h0",
+      "type": "cylinder",
+      "center": [
+        8.0,
+        1.0,
+        18.0
+      ],
+      "radius": 4.3,
+      "height": 2,
+      "block": "brick",
+      "wall": 1,
+      "inside": "air"
+    },
+    {
+      "id": "h_dome0",
+      "type": "ellipsoid",
+      "center": [
+        8.0,
+        3.0,
+        18.0
+      ],
+      "radius": [
+        4.9,
+        3.4,
+        4.9
+      ],
+      "half": "top",
+      "block": "shell",
+      "wall": 1,
+      "inside": "air"
+    },
+    {
+      "id": "h_door0",
+      "type": "box",
+      "start": [
+        8,
+        1,
+        21
+      ],
+      "end": [
+        8,
+        2,
+        23
+      ],
+      "block": "air"
+    },
+    {
+      "id": "h_light0",
+      "type": "grid",
+      "at": [
+        8,
+        1,
+        16
+      ],
+      "rows": [
+        "l"
+      ],
+      "legend": {
+        "l": "minecraft:sea_lantern"
+      }
+    },
+    {
+      "id": "h_in0",
+      "type": "grid",
+      "at": [
+        7,
+        1,
+        15
+      ],
+      "rows": [
+        "p.q",
+        "...",
+        "...",
+        "...",
+        "...",
+        "...",
+        "..."
+      ],
+      "legend": {
+        "p": "minecraft:decorated_pot[facing=south,waterlogged=true]",
+        "q": "minecraft:tube_coral_fan[waterlogged=true]"
+      }
+    },
+    {
+      "id": "h1",
+      "type": "cylinder",
+      "center": [
+        44.0,
+        1.0,
+        17.0
+      ],
+      "radius": 4.3,
+      "height": 2,
+      "block": "brick",
+      "wall": 1,
+      "inside": "air"
+    },
+    {
+      "id": "h_dome1",
+      "type": "ellipsoid",
+      "center": [
+        44.0,
+        3.0,
+        17.0
+      ],
+      "radius": [
+        4.9,
+        3.4,
+        4.9
+      ],
+      "half": "top",
+      "block": "shell",
+      "wall": 1,
+      "inside": "air"
+    },
+    {
+      "id": "h_door1",
+      "type": "box",
+      "start": [
+        44,
+        1,
+        20
+      ],
+      "end": [
+        44,
+        2,
+        22
+      ],
+      "block": "air"
+    },
+    {
+      "id": "h_light1",
+      "type": "grid",
+      "at": [
+        44,
+        1,
+        15
+      ],
+      "rows": [
+        "l"
+      ],
+      "legend": {
+        "l": "minecraft:sea_lantern"
+      }
+    },
+    {
+      "id": "h_in1",
+      "type": "grid",
+      "at": [
+        43,
+        1,
+        14
+      ],
+      "rows": [
+        "p.q",
+        "...",
+        "...",
+        "...",
+        "...",
+        "...",
+        "..."
+      ],
+      "legend": {
+        "p": "minecraft:decorated_pot[facing=south,waterlogged=true]",
+        "q": "minecraft:fire_coral_fan[waterlogged=true]"
+      }
+    },
+    {
+      "id": "h2",
+      "type": "cylinder",
+      "center": [
+        44.0,
+        1.0,
+        34.0
+      ],
+      "radius": 4.3,
+      "height": 2,
+      "block": "brick",
+      "wall": 1,
+      "inside": "air"
+    },
+    {
+      "id": "h_dome2",
+      "type": "ellipsoid",
+      "center": [
+        44.0,
+        3.0,
+        34.0
+      ],
+      "radius": [
+        4.9,
+        3.4,
+        4.9
+      ],
+      "half": "top",
+      "block": "shell",
+      "wall": 1,
+      "inside": "air"
+    },
+    {
+      "id": "h_door2",
+      "type": "box",
+      "start": [
+        44,
+        1,
+        37
+      ],
+      "end": [
+        44,
+        2,
+        39
+      ],
+      "block": "air"
+    },
+    {
+      "id": "h_light2",
+      "type": "grid",
+      "at": [
+        44,
+        1,
+        32
+      ],
+      "rows": [
+        "l"
+      ],
+      "legend": {
+        "l": "minecraft:sea_lantern"
+      }
+    },
+    {
+      "id": "h_in2",
+      "type": "grid",
+      "at": [
+        43,
+        1,
+        31
+      ],
+      "rows": [
+        "p.q",
+        "...",
+        "...",
+        "...",
+        "...",
+        "...",
+        "..."
+      ],
+      "legend": {
+        "p": "minecraft:decorated_pot[facing=south,waterlogged=true]",
+        "q": "minecraft:fire_coral_fan[waterlogged=true]"
+      }
+    },
+    {
+      "id": "aged",
+      "type": "replace",
+      "on": [
+        "brick",
+        "tile",
+        "shell"
+      ],
+      "block": "worn",
+      "chance": 0.2,
+      "patch": 2.5
+    },
+    {
+      "id": "lamps",
+      "on": [
+        "air"
+      ],
+      "type": "grid",
+      "at": [
+        0,
+        1,
+        0
+      ],
+      "rows": [
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        "........................l......l.....................",
+        ".....................................................",
+        ".................l...................................",
+        ".....................................l...............",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        "............l........................................",
+        ".....................................................",
+        ".........................................l...........",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        "..........l..........................................",
+        ".....................................................",
+        "...........................................l.........",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        "..........l..........................................",
+        ".....................................................",
+        ".........................................l...........",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".............l.......................................",
+        ".....................................................",
+        "......................................l..............",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        "....................................................."
+      ],
+      "legend": {
+        "l": "minecraft:sea_lantern"
+      }
+    },
+    {
+      "id": "reef1",
+      "on": [
+        "air"
+      ],
+      "type": "grid",
+      "at": [
+        0,
+        1,
+        0
+      ],
+      "rows": [
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        "..............................A......................",
+        "....................C..A...ED..B.....................",
+        "...................B...C....BC..B....................",
+        "................C..............A.....................",
+        "...................A............D....................",
+        ".............AE......................................",
+        "..............C..C....................E..............",
+        "......................................E..............",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        "..........................................C..........",
+        "........DC...........................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        "..........C...............................D..........",
+        ".........DC..........................................",
+        ".....................................................",
+        "...........B.........................................",
+        ".....................................................",
+        "..........C..........................................",
+        "............B........................................",
+        ".............D.......................................",
+        ".....................................................",
+        "............E.B.......................E..............",
+        "..............D......................................",
+        ".................E..................BB...............",
+        "...................................C..D..............",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        "....................................................."
+      ],
+      "legend": {
+        "A": "minecraft:tube_coral_block",
+        "B": "minecraft:brain_coral_block",
+        "C": "minecraft:bubble_coral_block",
+        "D": "minecraft:fire_coral_block",
+        "E": "minecraft:horn_coral_block"
+      }
+    },
+    {
+      "id": "reef2",
+      "on": [
+        "air"
+      ],
+      "type": "grid",
+      "at": [
+        0,
+        2,
+        0
+      ],
+      "rows": [
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        "............................D........................",
+        "...................B.................................",
+        "...............................A.....................",
+        "................................D....................",
+        "..............E......................................",
+        "..............C..C....................E..............",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        "........D............................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".........DC..........................................",
+        ".....................................................",
+        "...........B.........................................",
+        ".....................................................",
+        "..........C..........................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        "......................................D..............",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        "....................................................."
+      ],
+      "legend": {
+        "A": "minecraft:tube_coral_block",
+        "B": "minecraft:brain_coral_block",
+        "C": "minecraft:bubble_coral_block",
+        "D": "minecraft:fire_coral_block",
+        "E": "minecraft:horn_coral_block"
+      }
+    },
+    {
+      "id": "reef3",
+      "on": [
+        "air"
+      ],
+      "type": "grid",
+      "at": [
+        0,
+        3,
+        0
+      ],
+      "rows": [
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        "............................A........................",
+        "...................C.................................",
+        "...............................A.....................",
+        "................................B....................",
+        "..............D......................................",
+        "..............D..C....................B..............",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        "........C............................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".........EC..........................................",
+        ".....................................................",
+        "...........D.........................................",
+        ".....................................................",
+        "..........A..........................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        "......................................D..............",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        "....................................................."
+      ],
+      "legend": {
+        "A": "minecraft:tube_coral[waterlogged=true]",
+        "B": "minecraft:brain_coral[waterlogged=true]",
+        "C": "minecraft:bubble_coral[waterlogged=true]",
+        "D": "minecraft:fire_coral[waterlogged=true]",
+        "E": "minecraft:horn_coral[waterlogged=true]"
+      }
+    },
+    {
+      "id": "reef4",
+      "on": [
+        "air"
+      ],
+      "type": "grid",
+      "at": [
+        0,
+        2,
+        0
+      ],
+      "rows": [
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        "..............................A......................",
+        "....................D..B...C...A.....................",
+        ".......................D....AD..E....................",
+        "................C....................................",
+        "...................E.................................",
+        ".............C.......................................",
+        ".....................................................",
+        "......................................A..............",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        "..........................................B..........",
+        ".........B...........................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        "..........C...............................C..........",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        "............C........................................",
+        ".............E.......................................",
+        ".....................................................",
+        "............D.A.......................E..............",
+        "..............B......................................",
+        ".................D..................DB...............",
+        "...................................E.................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        ".....................................................",
+        "....................................................."
+      ],
+      "legend": {
+        "A": "minecraft:tube_coral[waterlogged=true]",
+        "B": "minecraft:brain_coral[waterlogged=true]",
+        "C": "minecraft:bubble_coral[waterlogged=true]",
+        "D": "minecraft:fire_coral[waterlogged=true]",
+        "E": "minecraft:horn_coral[waterlogged=true]"
+      }
+    },
+    {
+      "id": "kelp0",
+      "on": [
+        "air"
+      ],
+      "type": "box",
+      "start": [
+        22,
+        1,
+        8
+      ],
+      "end": [
+        22,
+        8,
+        8
+      ],
+      "block": "minecraft:kelp_plant"
+    },
+    {
+      "id": "kelp_t0",
+      "on": [
+        "air"
+      ],
+      "type": "box",
+      "start": [
+        22,
+        9,
+        8
+      ],
+      "end": [
+        22,
+        9,
+        8
+      ],
+      "block": "minecraft:kelp[age=25]"
+    },
+    {
+      "id": "kelp6",
+      "on": [
+        "air"
+      ],
+      "type": "box",
+      "start": [
+        14,
+        1,
+        8
+      ],
+      "end": [
+        14,
+        11,
+        8
+      ],
+      "block": "minecraft:kelp_plant"
+    },
+    {
+      "id": "kelp_t6",
+      "on": [
+        "air"
+      ],
+      "type": "box",
+      "start": [
+        14,
+        12,
+        8
+      ],
+      "end": [
+        14,
+        12,
+        8
+      ],
+      "block": "minecraft:kelp[age=25]"
+    },
+    {
+      "id": "kelp7",
+      "on": [
+        "air"
+      ],
+      "type": "box",
+      "start": [
+        8,
+        1,
+        40
+      ],
+      "end": [
+        8,
+        11,
+        40
+      ],
+      "block": "minecraft:kelp_plant"
+    },
+    {
+      "id": "kelp_t7",
+      "on": [
+        "air"
+      ],
+      "type": "box",
+      "start": [
+        8,
+        12,
+        40
+      ],
+      "end": [
+        8,
+        12,
+        40
+      ],
+      "block": "minecraft:kelp[age=25]"
+    },
+    {
+      "id": "kelp8",
+      "on": [
+        "air"
+      ],
+      "type": "box",
+      "start": [
+        40,
+        1,
+        8
+      ],
+      "end": [
+        40,
+        7,
+        8
+      ],
+      "block": "minecraft:kelp_plant"
+    },
+    {
+      "id": "kelp_t8",
+      "on": [
+        "air"
+      ],
+      "type": "box",
+      "start": [
+        40,
+        8,
+        8
+      ],
+      "end": [
+        40,
+        8,
+        8
+      ],
+      "block": "minecraft:kelp[age=25]"
+    },
+    {
+      "id": "kelp9",
+      "on": [
+        "air"
+      ],
+      "type": "box",
+      "start": [
+        14,
+        1,
+        42
+      ],
+      "end": [
+        14,
+        5,
+        42
+      ],
+      "block": "minecraft:kelp_plant"
+    },
+    {
+      "id": "kelp_t9",
+      "on": [
+        "air"
+      ],
+      "type": "box",
+      "start": [
+        14,
+        6,
+        42
+      ],
+      "end": [
+        14,
+        6,
+        42
+      ],
+      "block": "minecraft:kelp[age=25]"
+    },
+    {
+      "id": "kelp11",
+      "on": [
+        "air"
+      ],
+      "type": "box",
+      "start": [
+        16,
+        1,
+        8
+      ],
+      "end": [
+        16,
+        11,
+        8
+      ],
+      "block": "minecraft:kelp_plant"
+    },
+    {
+      "id": "kelp_t11",
+      "on": [
+        "air"
+      ],
+      "type": "box",
+      "start": [
+        16,
+        12,
+        8
+      ],
+      "end": [
+        16,
+        12,
+        8
+      ],
+      "block": "minecraft:kelp[age=25]"
+    },
+    {
+      "id": "kelp12",
+      "on": [
+        "air"
+      ],
+      "type": "box",
+      "start": [
+        17,
+        1,
+        40
+      ],
+      "end": [
+        17,
+        11,
+        40
+      ],
+      "block": "minecraft:kelp_plant"
+    },
+    {
+      "id": "kelp_t12",
+      "on": [
+        "air"
+      ],
+      "type": "box",
+      "start": [
+        17,
+        12,
+        40
+      ],
+      "end": [
+        17,
+        12,
+        40
+      ],
+      "block": "minecraft:kelp[age=25]"
+    },
+    {
+      "id": "kelp14",
+      "on": [
+        "air"
+      ],
+      "type": "box",
+      "start": [
+        21,
+        1,
+        7
+      ],
+      "end": [
+        21,
+        4,
+        7
+      ],
+      "block": "minecraft:kelp_plant"
+    },
+    {
+      "id": "kelp_t14",
+      "on": [
+        "air"
+      ],
+      "type": "box",
+      "start": [
+        21,
+        5,
+        7
+      ],
+      "end": [
+        21,
+        5,
+        7
+      ],
+      "block": "minecraft:kelp[age=25]"
+    },
+    {
+      "id": "kelp16",
+      "on": [
+        "air"
+      ],
+      "type": "box",
+      "start": [
+        6,
+        1,
+        31
+      ],
+      "end": [
+        6,
+        4,
+        31
+      ],
+      "block": "minecraft:kelp_plant"
+    },
+    {
+      "id": "kelp_t16",
+      "on": [
+        "air"
+      ],
+      "type": "box",
+      "start": [
+        6,
+        5,
+        31
+      ],
+      "end": [
+        6,
+        5,
+        31
+      ],
+      "block": "minecraft:kelp[age=25]"
+    },
+    {
+      "id": "kelp22",
+      "on": [
+        "air"
+      ],
+      "type": "box",
+      "start": [
+        14,
+        1,
+        11
+      ],
+      "end": [
+        14,
+        6,
+        11
+      ],
+      "block": "minecraft:kelp_plant"
+    },
+    {
+      "id": "kelp_t22",
+      "on": [
+        "air"
+      ],
+      "type": "box",
+      "start": [
+        14,
+        7,
+        11
+      ],
+      "end": [
+        14,
+        7,
+        11
+      ],
+      "block": "minecraft:kelp[age=25]"
+    },
+    {
+      "id": "kelp27",
+      "on": [
+        "air"
+      ],
+      "type": "box",
+      "start": [
+        38,
+        1,
+        44
+      ],
+      "end": [
+        38,
+        11,
+        44
+      ],
+      "block": "minecraft:kelp_plant"
+    },
+    {
+      "id": "kelp_t27",
+      "on": [
+        "air"
+      ],
+      "type": "box",
+      "start": [
+        38,
+        12,
+        44
+      ],
+      "end": [
+        38,
+        12,
+        44
+      ],
+      "block": "minecraft:kelp[age=25]"
+    },
+    {
+      "id": "kelp28",
+      "on": [
+        "air"
+      ],
+      "type": "box",
+      "start": [
+        28,
+        1,
+        3
+      ],
+      "end": [
+        28,
+        9,
+        3
+      ],
+      "block": "minecraft:kelp_plant"
+    },
+    {
+      "id": "kelp_t28",
+      "on": [
+        "air"
+      ],
+      "type": "box",
+      "start": [
+        28,
+        10,
+        3
+      ],
+      "end": [
+        28,
+        10,
+        3
+      ],
+      "block": "minecraft:kelp[age=25]"
+    },
+    {
+      "id": "kelp29",
+      "on": [
+        "air"
+      ],
+      "type": "box",
+      "start": [
+        17,
+        1,
+        40
+      ],
+      "end": [
+        17,
+        8,
+        40
+      ],
+      "block": "minecraft:kelp_plant"
+    },
+    {
+      "id": "kelp_t29",
+      "on": [
+        "air"
+      ],
+      "type": "box",
+      "start": [
+        17,
+        9,
+        40
+      ],
+      "end": [
+        17,
+        9,
+        40
+      ],
+      "block": "minecraft:kelp[age=25]"
+    },
+    {
+      "id": "grass",
+      "type": "scatter",
+      "block": "minecraft:seagrass",
+      "on": [
+        "sand"
+      ],
+      "patch": 2.0
+    },
+    {
+      "id": "bits",
+      "type": "scatter",
+      "block": "bits",
+      "on": [
+        "sand"
+      ],
+      "chance": 0.07
+    },
+    {
+      "id": "crown",
+      "start": [
+        0,
+        15,
+        0
+      ],
+      "end": [
+        52,
+        17,
+        52
+      ],
+      "type": "scatter",
+      "block": "bits",
+      "on": [
+        "brick",
+        "worn",
+        "shell",
+        "wave"
+      ],
+      "chance": 0.1,
+      "patch": 2.0
+    },
+    {
+      "id": "lichen",
+      "type": "scatter",
+      "block": "lichen",
+      "on": [
+        "column",
+        "brick",
+        "worn"
+      ],
+      "face": "side",
+      "chance": 0.05,
+      "patch": 3.0
+    },
+    {
+      "id": "water",
+      "type": "replace",
+      "on": [
+        "air"
+      ],
+      "block": "minecraft:water"
+    }
+  ],
+  "contents": [
+    {
+      "at": [
+        15,
+        5,
+        27
+      ],
+      "loot": "magi:chests/sanctuary"
+    },
+    {
+      "at": [
+        37,
+        5,
+        25
+      ],
+      "loot": "magi:chests/sanctuary"
+    }
+  ],
+  "entities": [
+    {
+      "id": "magi:reef_mermaid",
+      "at": [
+        27.0,
+        8.0,
+        18.0
+      ],
+      "nbt": "{PersistenceRequired:1b}"
+    },
+    {
+      "id": "magi:reef_mermaid",
+      "at": [
+        19.0,
+        10.0,
+        27.0
+      ],
+      "yaw": 270.0,
+      "nbt": "{PersistenceRequired:1b}"
+    },
+    {
+      "id": "magi:reef_mermaid",
+      "at": [
+        34.0,
+        13.0,
+        41.0
+      ],
+      "yaw": 160.0,
+      "nbt": "{PersistenceRequired:1b}"
+    },
+    {
+      "id": "magi:glow_seahorse",
+      "at": [
+        30.0,
+        7.0,
+        31.0
+      ],
+      "nbt": "{PersistenceRequired:1b}"
+    },
+    {
+      "id": "magi:glow_seahorse",
+      "at": [
+        21.0,
+        9.0,
+        21.0
+      ],
+      "nbt": "{PersistenceRequired:1b}"
+    }
+  ],
+  "worldgen": {
+    "biomes": [
+      "magi:tide_reef"
+    ],
+    "spacing": 14,
+    "separation": 7,
+    "terrain": "beard_thin"
+  }
+}

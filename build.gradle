@@ -98,6 +98,11 @@ tasks.matching { it.name == 'runClientSelfTest' }.configureEach {
     }
 }
 
+// So does the test of the rules: what one run leaves behind would fail the next.
+tasks.matching { it.name == 'runGameTestServer' }.configureEach {
+    doFirst { delete file('run/gametest/world') }
+}
+
 tasks.named('jar') {
     manifest.attributes('Implementation-Title': 'Magi', 'Implementation-Version': mod_version)
     finalizedBy 'reobfJar'
