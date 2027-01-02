@@ -124,10 +124,11 @@ A tábua escolhe a madeira. Cada uma das 11 madeiras do jogo dá à varinha um c
 | Salgueiro-sangrento | Garra com uma gota de sangue | Ao ferir um inimigo com um feitiço, você recupera um quarto do dano, no mínimo meio coração |
 | Sombria | Galho torto com uma luz azul presa | Quem é atingido por um feitiço brilha por 5 segundos, mesmo no escuro e atrás de paredes |
 | Coqueiro | Tronco claro em anéis, punho de palha trançada | Funciona debaixo d'água: a água não apaga nem freia o fogo, e o empurrão dela vale 1,5 vez |
+| Naufragada | Tábua cinza-azulada, punho de corda | O feitiço atirado e o empurrão puxam o inimigo até você, em vez de afastar |
 
 Com uma varinha em cada mão, vale a da mão principal.
 
-As cinco últimas são as madeiras do mod: a das fadas, a antiga, a do salgueiro-sangrento, a sombria e a do coqueiro. Cada uma tem tronco, tábuas, escada, laje, cerca, portão, porta, alçapão, placa, botão, folhas e muda. As duas primeiras crescem no Bosque das Criaturas, a sombria na Floresta Mal-Assombrada, o salgueiro no cemitério ou da muda, e o coqueiro na areia do Recife das Marés. A muda do coqueiro é o próprio **coco**: maduro, colhe-se com a mão e cresce outro. Ele é comida, e no pilão vira dois cocos abertos, que enchem mais. Os nomes ainda podem mudar.
+As seis últimas são as madeiras do mod: a das fadas, a antiga, a do salgueiro-sangrento, a sombria, a do coqueiro e a naufragada. Cada uma tem tronco, tábuas, escada, laje, cerca, portão, porta, alçapão, placa, botão, folhas e muda. As duas primeiras crescem no Bosque das Criaturas, a sombria na Floresta Mal-Assombrada, o salgueiro no cemitério ou da muda, e o coqueiro na areia do Recife das Marés. A naufragada não tem árvore, folhas nem muda: só se tira da nau do Triângulo. A muda do coqueiro é o próprio **coco**: maduro, colhe-se com a mão e cresce outro. Ele é comida, e no pilão vira dois cocos abertos, que enchem mais. Os nomes ainda podem mudar.
 
 O núcleo muda a aura e a **sintonia**, de 1 a 50.
 
@@ -332,6 +333,9 @@ Corante numa fogueira acesa troca a cor, e o laranja devolve a comum. Também se
 - **Cristal de veio:** quatro peças, no feitio das de diamante, na cor do veio e com o símbolo dele no peito, defesa de ferro, para quem ainda não tem escama de dragão. O bônus é o mesmo desconto da escola do cristal, e não soma com a varinha.
 - **Ferramentas de cristal:** espada, picareta, machado, pá e enxada de cada um dos seis veios, com os mesmos números das de presa de cobra: 500 usos, velocidade 7 e 6,5 de dano na espada. A picareta quebra o mesmo que a de ferro, então não pega obsidiana. A receita é a das ferramentas do jogo, com cristal lapidado e graveto comum. Por enquanto são itens comuns: entre um veio e outro, só muda a cor. O azeviche não vira ferramenta.
   - **Para mais tarde:** um item diferente e só dele para cada um dos seis veios.
+- **Gema abissal:** 1 diamante no meio, 2 lascas de cristal abissal em cima e embaixo e 2 lascas de ametista dos lados. Com ela se fazem as ferramentas, no cabo reforçado (o preto, com azeviche), e a armadura, nas formas do jogo. A força é a do diamante: mesma velocidade, mesmo dano e defesa 20, com resistência 2 por peça. A durabilidade é a da netherita: 2.031 usos nas ferramentas e 592 golpes no peitoral.
+  - **Armadura abissal:** metade azul, metade roxa. Com as quatro peças, tudo se quebra debaixo d'água no mesmo tempo que fora dela, também sem os pés no chão. Não soma com o encantamento que faz parecido.
+  - **Visor abissal:** 2 lascas de cristal abissal e 3 vidros. Na bancada, ele se junta ao capacete abissal, que guarda os encantamentos e o desgaste. Abaixado, a água fica clara e a visão noturna não acaba. A tecla V levanta e abaixa.
 
 A capa de invisibilidade é vestida no lugar do peitoral. Agachar some com o bruxo para mobs a mais de 3 blocos. Bater em alguém ou ser achado desfaz por 5 segundos. Na bancada: couro raro, ectoplasma espesso e couro raro na fileira de cima, e um couro raro em cada ponta da fileira de baixo.
 
@@ -461,7 +465,7 @@ Raros no mundo. Cada um é a casa de um dragão, de um povo ou dos dois. Quem n�
 | Ilha dos Esqueletos | Costa seca, sol forte | Esqueletos que não queimam, cacto-de-sal | Osso pálido, forte da ilha |
 | Floresta Mal-Assombrada | Noite permanente: dentro dela é sempre meia-noite, com névoa roxa, e fora o dia segue normal. Nasce dentro da floresta escura, com a **madeira sombria**, em árvores vivas e mortas | Fantasma, lobisomem, feiticeiro, corvo, dedaleira, videira, lírio | Trevas, portal do Véu |
 | Recife das Marés | Mar raso de água turquesa, com ilhotas de areia e **coqueiros**. Nasce em metade dos mares quentes e mornos e das praias deles | Sereia, flamingo, cavalo-marinho, caranguejo, junco, alga-lunar | Troca com sereia, santuário |
-| Triângulo das Bermudas | Mar fundo, bússola e mapa giram, raio mesmo com céu limpo | Dragão d'água, monstro da fossa, enguia, lótus, nau quebrada | Pérola, coração d'água, urtiga |
+| Triângulo das Bermudas | Mar escuro e fundo, de areia cinza, cascalho e pedra escura, com poucas algas. Nasce dentro dos oceanos profundos. Bússola e mapa giram, raio mesmo com céu limpo | Dragão d'água, mãe das marés, monstro da fossa, enguia, lótus, nau quebrada | Cristal abissal, pérola, coração d'água, urtiga |
 
 ## Estruturas
 
@@ -476,11 +480,13 @@ Raros no mundo. Cada um é a casa de um dragão, de um povo ou dos dois. Quem n�
 | Casa do gigante | Planície rara | Gigante neutro, horta enorme, osso e couro só se a briga acontecer |
 | Castelo | Floresta mal-assombrada | Cinco feiticeiros, biblioteca de dois andares, sala de poções, quarto na torre, celas e um altar quebrado. Páginas, relógio lunar, cinza. Baús com lasca de altar, um núcleo de golem e o **cano de feiticeiro**, um por castelo |
 | Forte da ilha | Ilha dos esqueletos | Esqueletos, osso pálido, baú com mapa de nau |
-| Ninho | No bioma de cada dragão | O dragão, a pedra da oferta, um ovo que não sai do ninho |
-| Santuário submerso | Recife | Um templo redondo sob uma cúpula em concha, com três casinhas em volta, três sereias, dois baús e o **altar de coral**, que só queima dentro da água. Quebrar o coral ou o altar irrita as sereias, apaga a chama por um dia e espanta os flamingos. A lágrima de mar, por um favor, vem com o Triângulo |
-| Nau do Triângulo | Triângulo | Urtiga, mapa inútil lá dentro, enguia em volta, escotilha para a fossa |
+| Ninho | No bioma de cada dragão | O dragão, a pedra da oferta, um ovo que não sai do ninho: nada o quebra, e bater nele irrita o dragão. O do dragão d'água já existe, no fundo da fossa; os outros três vêm com os biomas deles |
+| Santuário submerso | Recife | Um templo redondo sob uma cúpula em concha, com três casinhas em volta, três sereias, dois baús e o **altar de coral**, que só queima dentro da água. Quebrar o coral ou o altar irrita as sereias, apaga a chama por um dia e espanta os flamingos. A lágrima de mar é paga por um favor: devolver o junco marcado, que está na nau do Triângulo |
+| Nau do Triângulo | Triângulo | Um navio partido de madeira naufragada, no fundo. O cesto do mastro sai da água, e é por ele que se acha a nau. Canhões, redes, globo, mapas inúteis, quatro baús, e o junco marcado na cabine. Do porão, um poço desce para a fossa |
+| Fossa | Ao lado da nau | Um rasgo no chão do mar, até perto do fundo do mundo. Paredes com cristal abissal, ossos gigantes, outro navio, e o monstro da fossa. Dela se entra no ninho e na gruta |
+| Ilhota do Triângulo | Ao lado da nau | Pedra escura fora da água, com erva-do-trovão e urtiga-invertida |
 | Ninho da salamandra-mãe | Deltas de basalto | A mãe, veio de brasa que é dela, lava |
-| Gruta da mãe das marés | Fundo da fossa, ao lado do ninho do dragão d'água | Lótus, a mãe, cristal de maré na parede |
+| Gruta da mãe das marés | Fundo da fossa, ao lado do ninho do dragão d'água | Lótus, que são dela, a mãe, cristal de maré na parede |
 | Lago fundo | Bosque | Monstro do lago, um barco afundado com um baú simples |
 | Árvore antiga | Bosque | Casa dos elfos, de uma madeira avermelhada que só existe nela, com musgo no tronco. Derrubar uma acorda todos |
 | Acampamento dos goblins | Colinas | Goblins, baú com comida roubada, moedas |
@@ -592,16 +598,16 @@ Como estão no jogo hoje. Um coração são 2 de vida. O dano é o do golpe comu
 | Flamingo | 12 | | Praia, manguezal |
 | Cavalo-marinho | 10 | | Oceano quente e morno |
 | Caranguejo | 16 | 3 | Praia |
-| Enguia | 30 | 5 | Oceano |
-| Mãe das marés | 350 | 16 | Espera a fossa |
+| Enguia | 30 | 5 | Triângulo, oceano |
+| Mãe das marés | 350 | 16 | Gruta da fossa, uma em cada |
 | Salamandra | 24 | 5 | Deltas de basalto |
 | Salamandra-mãe | 400 | 18 | Espera o ninho |
 | Espectro de alma | 30 | 5 | Vale das almas |
-| Dragões | 300 | 16 | Esperam os ninhos |
+| Dragões | 300 | 16 | O d'água, no ninho da fossa; os outros esperam os ninhos |
 | Ogro | 120 | 14 | Colinas ventosas, ermos |
 | Basilisco | 150 | 10 | Deserto, ermos |
 | Monstro do lago | 160 | 12 | Lago fundo do bosque, um em cada |
-| Monstro da fossa | 350 | 20 | Espera a fossa |
+| Monstro da fossa | 350 | 20 | Fossa, um em cada |
 
 O dragão voa por uns 16 segundos e depois fica 25 no chão, ao alcance da espada.
 
@@ -652,11 +658,16 @@ O recife é a parte habitada. O Triângulo é a parte que engole mapa.
 - Raio com céu limpo, suficiente para a enguia e para a erva-do-trovão que cresce na ilhota do meio.
 - Santuário das sereias no raso: canto bom, troca, lágrima de mar.
 - Fossa: lótus épico, monstro grande, ninho do dragão d'água.
+- **Cristal abissal:** cresce nas paredes da fossa e das grutas como a ametista: uma pedra-mãe que ninguém leva, três tamanhos de broto e o cristal grande, que dá 4 lascas. Azul-claro, e ilumina. Não é o cristal de maré, que é o do veio.
+- **Oferta:** o dragão d'água e a mãe das marés aceitam na mão ou, no ninho, na pedra da oferta, que fica acesa até o outro dia. O lótus (ou o cristal de maré lapidado) vai na mão, e a alga pode estar na mochila.
+- **Quem volta:** o dragão d'água, a mãe e o monstro da fossa reaparecem em casa 7 dias depois. O coração do dragão só cai quando um jogador o vence, e aí o ninho fica vazio.
 - Flamingo como termômetro. Recife em paz tem flamingo. Recife em guerra não tem.
 - Cavalo-marinho e caranguejo ocupam o raso sem serem mais um lobo de outro bioma.
 - A especialidade peixe, a poção do peixe e a bolha de ar são os três jeitos de ficar. O mar premia quem bebe ou quem vira. A bolha sozinha não dá a velocidade da poção nem a vida permanente do peixe.
 
-Favor da sereia, concreto: um junco-de-correio marcado está no baú da nau, um por santuário. Devolver ao santuário paga a lágrima de mar (especialidade peixe, ou um frasco que respira por 10 minutos e pode ser dado a quem não é bruxo).
+Favor da sereia, concreto: um junco-de-correio marcado está no baú da cabine da nau. Entregá-lo a uma sereia paga a lágrima de mar (especialidade peixe, ou, com o frasco de concha, o **frasco de fôlego longo**, que respira por 10 minutos e pode ser dado a quem não é bruxo).
+
+O canhão, a rede de dormir e o globo da nau também se fazem na bancada. São só enfeites.
 
 No fundo da fossa, a mãe das marés guarda o lótus. Da escama-real dela sai a Arraia de Cristal. O frasco de maré, feito do veio, é o fôlego curto para quem não tem a armadura de enguia.
 

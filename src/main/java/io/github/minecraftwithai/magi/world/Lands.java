@@ -1,9 +1,12 @@
 package io.github.minecraftwithai.magi.world;
 
 import io.github.minecraftwithai.magi.Magi;
+import io.github.minecraftwithai.magi.world.trench.TrenchPiece;
 import java.util.ArrayList;
 import java.util.List;
+import java.util.function.Predicate;
 import net.minecraft.core.BlockPos;
+import net.minecraft.core.Holder;
 import net.minecraft.core.SectionPos;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceKey;
@@ -25,6 +28,8 @@ public final class Lands {
     public static final ResourceKey<Structure> SORCERER_CASTLE = place("sorcerer_castle");
     public static final ResourceKey<Structure> VEIL_ALTAR = place("veil_altar");
     public static final ResourceKey<Structure> SUNKEN_SANCTUARY = place("sunken_sanctuary");
+    /** The ship, the trench and who lives down there. */
+    public static final ResourceKey<Structure> LOST_SHIP = place("lost_ship");
     /** Where the land does not put anything of its own. */
     private static final TagKey<Structure> CLEARINGS = TagKey.create(Registries.STRUCTURE, Magi.id("clearings"));
 
@@ -79,11 +84,20 @@ public final class Lands {
 
     /** While the land is being made: the clearings that reach the chunk of this block. */
     static List<BoundingBox> clearings(WorldGenLevel level, BlockPos pos) {
+        return clearings(level, pos, place -> true);
+    }
+
+    /** Those that stand on the ground, and need it whole. Under the lost ship is its trench. */
+    static List<BoundingBox> grounds(WorldGenLevel level, BlockPos pos) {
+        return clearings(level, pos, place -> !place.is(LOST_SHIP));
+    }
+
+    private static List<BoundingBox> clearings(WorldGenLevel level, BlockPos pos, Predicate<Holder<Structure>> which) {
         StructureManager structures = structures(level);
         List<BoundingBox> found = new ArrayList<>();
         for (var clearing : level.registryAccess().registryOrThrow(Registries.STRUCTURE).getTagOrEmpty(CLEARINGS)) {
-            for (var start : structures.startsForStructure(SectionPos.of(pos), clearing.value())) {
-                start.getPieces().forEach(piece -> found.add(piece.getBoundingBox()));
+            for (var start : which.test(clearing) ? structures.startsForStructure(SectionPos.of(pos), clearing.value()) : List.<StructureStart>of()) {
+                start.getPieces().forEach(piece -> found.add(piece instanceof TrenchPiece trench ? trench.opening() : piece.getBoundingBox()));
             }
         }
         return found;

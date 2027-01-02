@@ -16,7 +16,7 @@ A arte é feita com o [texture-gen](https://github.com/minecraftwithai/texture-g
 | `src/main/resources/data/magi/japi/` | Os números: níveis, mana, feitiços, custos e esperas. Dá para mudar sem mexer no código |
 | `src/main/java/` | O que cada coisa faz |
 | `src/testmod/` | Os testes |
-| `art/` | O desenho de cada peça em texto (`.spec.json`; `.structure.json` nas construções), para mudar e gerar de novo, e os modelos do Blockbench. Em `art/criaturas/`, as criaturas e os movimentos delas. Em `art/equipamentos/`, as armaduras, ferramentas e armas. Em [`art/bosque/`](art/bosque/README.md), os minérios, cristais, cajados, madeiras, plantas e peças de ofício. Em [`art/guardado/`](art/guardado/README.md), desenhos prontos que ainda não entraram no mod. Em [`art/assombrada/`](art/assombrada/README.md), os da Floresta Mal-Assombrada. Em [`art/recife/`](art/recife/README.md), os do Recife das Marés |
+| `art/` | O desenho de cada peça em texto (`.spec.json`; `.structure.json` nas construções), para mudar e gerar de novo, e os modelos do Blockbench. Em `art/criaturas/`, as criaturas e os movimentos delas. Em `art/equipamentos/`, as armaduras, ferramentas e armas. Em [`art/bosque/`](art/bosque/README.md), os minérios, cristais, cajados, madeiras, plantas e peças de ofício. Em [`art/guardado/`](art/guardado/README.md), desenhos prontos que ainda não entraram no mod. Em [`art/assombrada/`](art/assombrada/README.md), os da Floresta Mal-Assombrada. Em [`art/recife/`](art/recife/README.md), os do Recife das Marés. Em [`art/triangulo/`](art/triangulo/README.md), os do Triângulo das Bermudas |
 
 ## O que já funciona
 
@@ -61,6 +61,9 @@ A arte é feita com o [texture-gen](https://github.com/minecraftwithai/texture-g
 - O **coqueiro**, torto para um lado diferente cada vez. O coco maduro se colhe com a mão, é comida e se planta; no pilão, vira dois cocos abertos. Da madeira saem todos os blocos, placa, barco e uma varinha cujo fogo atravessa a água.
 - A rede de pesca, que prende por 5 segundos um bicho pequeno da água. Um peixe preso se recolhe vivo com um balde vazio. O cavalo-marinho luminoso cabe num balde com água, com a cor e o dono dele.
 - O frasco de concha, que aguenta o caldo morto e volta para a mão depois de beber. O caldo morto quebra o frasco de vidro.
+- O **Triângulo das Bermudas**, um mar escuro e fundo, onde a bússola e o mapa giram, caem raios com céu limpo e a correnteza leva os barcos até a **nau perdida** (`/locate structure magi:lost_ship`). Ao lado dela, uma fossa desce até o ninho do dragão d'água, com a pedra da oferta e o ovo, e até a gruta da mãe das marés. O junco marcado da cabine, entregue a uma sereia, vale a lágrima de mar.
+- O **cristal abissal**, que cresce como a ametista. Com diamante e ametista, vira a gema das ferramentas e da armadura abissais: força de diamante e durabilidade de netherita. Com as quatro peças, tudo se quebra debaixo d'água como fora dela. O **visor** se junta ao capacete: água clara e visão noturna sem fim, e a tecla V o levanta.
+- A **madeira naufragada**, tirada da nau, com todos os blocos, placa e barco. A varinha dela puxa o inimigo. O canhão, a rede e o globo são enfeites. O frasco de fôlego longo respira por 10 minutos.
 - A coruja só aceita ser domesticada por quem tem um Poste do Correio em casa, ou perto dela.
 - Três madeiras novas, com todos os blocos, placas, barcos e a árvore de cada uma, que nasce da muda: a das fadas, a antiga e a do salgueiro-sangrento, que dá seiva. As varinhas delas tiram o dano de queda, jogam o inimigo longe e roubam vida.
 - As plantas, cada uma no seu lugar do mundo. Algumas só crescem à noite, e a erva-do-trovão só se colhe na chuva.
@@ -73,6 +76,8 @@ A arte é feita com o [texture-gen](https://github.com/minecraftwithai/texture-g
 ![A Floresta Mal-Assombrada, o cemitério, o castelo e o altar do Véu](art/assombrada_no_jogo.png)
 
 ![O Recife das Marés, os coqueiros e o santuário submerso](art/recife_no_jogo.png)
+
+![O Triângulo das Bermudas, a nau perdida, a fossa, o ninho e a gruta](art/triangulo_no_jogo.png)
 
 ![As varinhas com cada fio, a fusão, o Livro de Receitas e uma página solta](art/varinhas_e_livros.png)
 
@@ -128,6 +133,8 @@ O Bosque das Criaturas nasce sozinho, entre a floresta e a floresta de bétulas.
 | `/locate structure magi:cracked_tower` | A torre rachada |
 | `/locate biome magi:tide_reef` | O Recife das Marés |
 | `/locate structure magi:sunken_sanctuary` | O santuário submerso |
+| `/locate biome magi:bermuda_triangle` | O Triângulo das Bermudas |
+| `/locate structure magi:lost_ship` | A nau perdida, a fossa, o ninho e a gruta |
 
 ## Compilar e testar
 
@@ -144,6 +151,6 @@ Depois, aqui:
 | `./gradlew build` | Compila e põe o mod em `build/libs/` |
 | `./gradlew runClient` | Abre o jogo com a jAPI e o Magi |
 | `./gradlew runGameTestServer` | Testa as regras dentro de um servidor |
-| `./gradlew runClientSelfTest` | Abre o jogo, joga sozinho, tira fotos e fecha. O log termina com `SELF TEST PASSED`. Com `-Planguage=pt_br`, em português. Com `-Ppart=spells`, `-Ppart=life`, `-Ppart=brew`, `-Ppart=golem` ou `-Ppart=wand`, só uma parte, e elas podem rodar juntas. As criaturas estão em `grove`, `field`, `haunted`, `sea` e `fire`; as armaduras, em `gear`, e as armas, em `arms`; a vaca-do-sol, em `sun`; os minérios, madeiras e plantas, em `nature`; os quatro livros, em `books`. Com `-Ppart=tower`, sempre à parte, procura torres num mundo comum, com `-Ppart=wilds`, os minérios e as plantas, e com `-Ppart=land`, o bosque, a árvore antiga, a vila das fadas e o lago fundo |
+| `./gradlew runClientSelfTest` | Abre o jogo, joga sozinho, tira fotos e fecha. O log termina com `SELF TEST PASSED`. Com `-Planguage=pt_br`, em português. Com `-Ppart=spells`, `-Ppart=life`, `-Ppart=brew`, `-Ppart=golem` ou `-Ppart=wand`, só uma parte, e elas podem rodar juntas. As criaturas estão em `grove`, `field`, `haunted`, `sea` e `fire`; as armaduras, em `gear`, e as armas, em `arms`; a vaca-do-sol, em `sun`; os minérios, madeiras e plantas, em `nature`; os quatro livros, em `books`. Com `-Ppart=tower`, sempre à parte, procura torres num mundo comum, com `-Ppart=wilds`, os minérios e as plantas, e com `-Ppart=land`, o bosque, a árvore antiga, a vila das fadas e o lago fundo. Com `-Ppart=abyss`, as peças do Triângulo, e com `-Ppart=triangle`, à parte, o lugar |
 
 Para jogar fora daqui, ponha os dois mods na pasta `mods`: o Magi e a jAPI.

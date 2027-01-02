@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "magi:block/ship_globe"
+    },
+    "facing=east": {
+      "model": "magi:block/ship_globe",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "magi:block/ship_globe",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "magi:block/ship_globe",
+      "y": 270
+    }
+  }
+}

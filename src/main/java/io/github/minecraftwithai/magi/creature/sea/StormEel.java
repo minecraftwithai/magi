@@ -9,6 +9,7 @@ import io.github.minecraftwithai.magi.creature.core.Hunter;
 import io.github.minecraftwithai.magi.creature.core.Stance;
 import io.github.minecraftwithai.magi.creature.core.Voice;
 import io.github.minecraftwithai.magi.creature.core.Way;
+import io.github.minecraftwithai.magi.world.Storms;
 import java.util.List;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.server.level.ServerLevel;
@@ -24,7 +25,7 @@ import net.minecraft.world.entity.ai.goal.RandomSwimmingGoal;
 import net.minecraft.world.entity.monster.Enemy;
 import net.minecraft.world.level.Level;
 
-/** In the rain it fills itself with lightning, and lets it go in the water around it. */
+/** In the rain, and always in the Triangle, it fills itself with lightning, and lets it go in the water around it. */
 public final class StormEel extends Beast implements Enemy {
     private static final String CHARGED = "charged";
     private static final Act BITE = Act.of("attack_bite", 20, 11);
@@ -69,7 +70,7 @@ public final class StormEel extends Beast implements Enemy {
     @Override
     protected void live(ServerLevel level) {
         if (tickCount % 20 == 0) {
-            mover().habit(level.isRaining() ? CHARGED : "");
+            mover().habit(level.isRaining() || Storms.isEndless(level, blockPosition()) ? CHARGED : "");
         }
     }
 

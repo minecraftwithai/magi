@@ -49,7 +49,7 @@ final class GearSteps {
             GAME.options.hideGui = true;
             commands("gamemode survival @a", "fill -8 151 -4 8 158 24 air", "fill -12 150 -12 12 150 24 grass_block", "time set 6000", "difficulty easy",
                     "tp @a 0.5 151 0.5 0 0").run();
-        }, after(20, () -> Piece.names().size() == 20));
+        }, after(20, () -> Piece.names().size() == 22));
     }
 
     static void leave() {

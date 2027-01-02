@@ -93,6 +93,7 @@ public final class ReefGroundFeature extends Feature<NoneFeatureConfiguration> {
             BlockState piece = y >= top - sand && held ? Blocks.SAND.defaultBlockState() : Blocks.SANDSTONE.defaultBlockState();
             put(level, chunk, pos, piece);
         }
+        SeaPlants.clearLoose(level, x, z, top, sea);
     }
 
     private static void put(WorldGenLevel level, ChunkAccess chunk, BlockPos pos, BlockState piece) {

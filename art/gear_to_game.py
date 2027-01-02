@@ -19,6 +19,7 @@ from anima3d.core.bbmodel.read import parse_bbmodel
 from to_game import ASSETS, boxes, shape, short
 
 DRAWINGS = Path(__file__).parent / "equipamentos"
+TRIANGLE = Path(__file__).parent / "triangulo"
 ARMOR = ("helmet", "chestplate", "leggings", "boots")
 TOOLS = ("sword", "pickaxe", "axe", "shovel", "hoe")
 KITS = {
@@ -137,7 +138,7 @@ FLAT_HELD["rat_slingshot"] = gripped((4, 11), (0, -90, 45), 0.95, (0, -90, 25), 
 
 
 def find(name, end=".bbmodel"):
-    return next(DRAWINGS.rglob(name + end))
+    return next(path for folder in (DRAWINGS, TRIANGLE) for path in folder.rglob(name + end))
 
 
 def write(path, data):
@@ -186,8 +187,8 @@ def solid(name, held=None, blocking=None, thrown=False, icon=None):
     write(ASSETS / "models/item" / f"{name}.json", out)
 
 
-def piece(images, drawing, name, only=None, image=None):
-    """A piece in 3D. ``only`` is the part of a larger drawing, which goes to the middle."""
+def piece(images, drawing, name, only=None, image=None, on=None):
+    """A piece in 3D. ``only`` is the part of a larger drawing, which goes to the middle; ``on``, where all of it hangs: its name and its pivot."""
     path = find(drawing) if only is None else next((DRAWINGS.parent / "criaturas").rglob(drawing + ".bbmodel"))
     out = shape(parse_bbmodel(json.loads(path.read_text()))[0], path)
     if only is not None:
@@ -196,6 +197,8 @@ def piece(images, drawing, name, only=None, image=None):
         # It lies on the hand there, and stands on its end here.
         out["parts"] = [{"name": only, "pivot": [0, 0, 0], "turn": [90, 0, 0],
                          "boxes": [short(np.subtract(box[:6], middle)) + box[6:] for box in part["boxes"]]}]
+    if on is not None:
+        out["parts"] = [{"name": on[0], "pivot": on[1]}] + [part if "parent" in part else part | {"parent": on[0]} for part in out["parts"]]
     picture = Image.open(images / drawing / f"{drawing}.png").convert("RGBA")
     if any(0 < alpha < 255 for alpha in picture.getchannel("A").tobytes()):
         out["see_through"] = True
@@ -270,6 +273,18 @@ def main():
         blocking = [display(BLOCKING[name][0], 54, 30), BLOCKING[name][1]] if name in BLOCKING else None
         solid(name, held, blocking, thrown=name in ("trench_anchor", "crystal_ray"))
     piece(images, "chain_link_model", "chain_link")
+    for name in [f"abyssal_{one}" for one in (*ARMOR, "helmet_visor", "visor")]:
+        icon(images, name)
+        flat(name)
+    for name in [f"abyssal_{one}" for one in TOOLS]:
+        icon(images, name)
+        flat(name, "handheld")
+    for layer in ("layer_1", "layer_2"):
+        # As the image of a player: the left is not the right in a mirror.
+        Image.open(images / f"abyssal_{layer}" / f"abyssal_{layer}.png").convert("RGBA").save(
+            ASSETS / "textures/models/armor" / f"abyssal_{layer}.png", optimize=True)
+    piece(images, "abyssal_visor_worn", "abyssal_visor", on=("head", [0, 24, 0]))
+    piece(images, "abyssal_visor_worn_up", "abyssal_visor_up", on=("head", [0, 24, 0]))
     for name, letters in (("griffin_arrow", {"f": (74, 130, 180, 255), "F": (214, 158, 46, 255), "s": (122, 78, 46, 255), "t": (120, 120, 124, 255), "T": (226, 226, 230, 255)}),
                           ("ghost_arrow", {"f": (110, 200, 176, 200), "F": (70, 168, 146, 220), "s": (62, 160, 136, 255), "t": (88, 196, 166, 255), "T": (220, 255, 242, 255)})):
         arrow(name, letters)

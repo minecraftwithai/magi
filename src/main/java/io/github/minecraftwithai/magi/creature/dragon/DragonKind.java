@@ -1,14 +1,12 @@
 package io.github.minecraftwithai.magi.creature.dragon;
 
-import io.github.minecraftwithai.magi.Magi;
 import io.github.minecraftwithai.magi.MagiEntities;
 import io.github.minecraftwithai.magi.MagiItems;
 import io.github.minecraftwithai.magi.creature.core.Act;
+import io.github.minecraftwithai.magi.creature.core.Offering;
 import io.github.minecraftwithai.magi.creature.core.Element;
 import java.util.Locale;
 import java.util.function.Supplier;
-import net.minecraft.tags.ItemTags;
-import net.minecraft.tags.TagKey;
 import net.minecraft.world.BossEvent.BossBarColor;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.item.Item;
@@ -26,7 +24,7 @@ public enum DragonKind {
     private final String strike;
     private final BossBarColor color;
     private final Supplier<Item> scale;
-    private final TagKey<Item> offerings;
+    private final Offering offering;
 
     DragonKind(Element element, double tempo, String strike, BossBarColor color, Supplier<Item> scale) {
         this.element = element;
@@ -34,7 +32,7 @@ public enum DragonKind {
         this.strike = strike;
         this.color = color;
         this.scale = scale;
-        offerings = ItemTags.create(Magi.id("offerings/" + name().toLowerCase(Locale.ROOT) + "_dragon"));
+        offering = Offering.of(name().toLowerCase(Locale.ROOT) + "_dragon");
     }
 
     static DragonKind of(EntityType<?> type) {
@@ -55,8 +53,8 @@ public enum DragonKind {
     }
 
     /** What it takes in exchange for a scale. */
-    public TagKey<Item> offerings() {
-        return offerings;
+    public Offering offering() {
+        return offering;
     }
 
     boolean flies() {

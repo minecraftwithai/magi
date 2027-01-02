@@ -1,5 +1,7 @@
 package io.github.minecraftwithai.magi.creature.sea;
 
+import io.github.minecraftwithai.magi.MagiReef;
+import io.github.minecraftwithai.magi.MagiTriangle;
 import io.github.minecraftwithai.magi.creature.core.Act;
 import io.github.minecraftwithai.magi.creature.core.Attack;
 import io.github.minecraftwithai.magi.creature.core.Beast;
@@ -15,16 +17,20 @@ import java.util.List;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.sounds.SoundEvents;
+import net.minecraft.world.InteractionHand;
+import net.minecraft.world.InteractionResult;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.ai.attributes.AttributeSupplier;
 import net.minecraft.world.entity.ai.attributes.Attributes;
+import net.minecraft.world.entity.ai.behavior.BehaviorUtils;
 import net.minecraft.world.entity.ai.goal.RandomSwimmingGoal;
 import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
 
-/** Sings for those who did the reef no harm, and they swim as dolphins. */
+/** Sings for those who did the reef no harm, and they swim as dolphins. For the reed that was stolen from them she gives a tear of the sea. */
 public final class ReefMermaid extends Beast {
     private static final String SING = "sing";
     private static final Act WATER = Act.of("attack_water", 28, 14);
@@ -52,6 +58,21 @@ public final class ReefMermaid extends Beast {
         goalSelector.addGoal(5, new RandomSwimmingGoal(this, 0.8, 40));
         Hunter.watches(this, 6);
         Hunter.answers(this);
+    }
+
+    @Override
+    protected InteractionResult mobInteract(Player player, InteractionHand hand) {
+        ItemStack held = player.getItemInHand(hand);
+        if (!held.is(MagiTriangle.MARKED_MAIL_REED.get()) || getTarget() != null) {
+            return InteractionResult.PASS;
+        }
+        if (level() instanceof ServerLevel level) {
+            held.shrink(1);
+            BehaviorUtils.throwItem(this, new ItemStack(MagiReef.SEA_TEAR.get()), player.position());
+            playSound(SoundEvents.AMETHYST_BLOCK_CHIME, 2, 1.4f);
+            level.sendParticles(ParticleTypes.HEART, getX(), getY(1.1), getZ(), 5, 0.4, 0.3, 0.4, 0);
+        }
+        return InteractionResult.sidedSuccess(level().isClientSide);
     }
 
     @Override

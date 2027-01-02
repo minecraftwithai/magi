@@ -8,6 +8,7 @@ import net.minecraft.server.level.ServerBossEvent;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.BossEvent;
+import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.ai.goal.Goal;
 import net.minecraft.world.entity.player.Player;
@@ -22,6 +23,8 @@ public abstract class Guardian extends Beast {
     private final ServerBossEvent bar;
     @Nullable
     private BlockPos home;
+    /** If its home is a nest of the world, where another one comes. Those from an egg only have where they were born. */
+    private boolean nests;
 
     protected Guardian(EntityType<? extends Guardian> type, Level level, BossEvent.BossBarColor color) {
         super(type, level);
@@ -37,6 +40,31 @@ public abstract class Guardian extends Beast {
     @Nullable
     public BlockPos home() {
         return home;
+    }
+
+    /** Its place, made with the world. */
+    public void nestsAt(BlockPos nest) {
+        home = nest;
+        nests = true;
+    }
+
+    /** If its home was made for it, and it has no reason to walk around. */
+    protected boolean hasNest() {
+        return nests;
+    }
+
+    /** If another one comes to its nest. */
+    protected boolean isFollowed(DamageSource source) {
+        return true;
+    }
+
+    @Override
+    public void die(DamageSource source) {
+        boolean first = !dead;
+        super.die(source);
+        if (first && dead && nests && home != null && level() instanceof ServerLevel level && isFollowed(source)) {
+            Homecomings.of(level).expect(getType(), home, level.getGameTime() + Homecomings.AFTER);
+        }
     }
 
     protected boolean isHome(double near) {
@@ -112,6 +140,7 @@ public abstract class Guardian extends Beast {
         super.addAdditionalSaveData(tag);
         if (home != null) {
             tag.putLong("Home", home.asLong());
+            tag.putBoolean("Nests", nests);
         }
     }
 
@@ -119,12 +148,13 @@ public abstract class Guardian extends Beast {
     public void readAdditionalSaveData(CompoundTag tag) {
         super.readAdditionalSaveData(tag);
         home = tag.contains("Home") ? BlockPos.of(tag.getLong("Home")) : null;
+        nests = tag.getBoolean("Nests");
         if (hasCustomName()) {
             bar.setName(getDisplayName());
         }
     }
 
-    protected final class GoHomeGoal extends Goal {
+    protected class GoHomeGoal extends Goal {
         private final double near;
 
         public GoHomeGoal(double near) {

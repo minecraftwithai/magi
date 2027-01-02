@@ -27,7 +27,7 @@ public final class FoundationFeature extends Feature<NoneFeatureConfiguration> {
         WorldGenLevel level = context.level();
         ChunkPos chunk = new ChunkPos(context.origin());
         boolean any = false;
-        for (BoundingBox box : Lands.clearings(level, context.origin())) {
+        for (BoundingBox box : Lands.grounds(level, context.origin())) {
             for (int x = Math.max(box.minX(), chunk.getMinBlockX()); x <= Math.min(box.maxX(), chunk.getMaxBlockX()); x++) {
                 for (int z = Math.max(box.minZ(), chunk.getMinBlockZ()); z <= Math.min(box.maxZ(), chunk.getMaxBlockZ()); z++) {
                     any |= hold(level, new BlockPos(x, box.minY(), z));

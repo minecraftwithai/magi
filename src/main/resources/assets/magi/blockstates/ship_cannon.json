@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "magi:block/ship_cannon"
+    },
+    "facing=east": {
+      "model": "magi:block/ship_cannon",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "magi:block/ship_cannon",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "magi:block/ship_cannon",
+      "y": 270
+    }
+  }
+}

@@ -19,7 +19,9 @@ public enum Timber {
     ANCIENT(Wood.ANCIENT, MapColor.TERRACOTTA_RED, MapColor.TERRACOTTA_BROWN, SoundType.WOOD, BlockSetType.OAK),
     BLOOD_WILLOW(Wood.BLOOD_WILLOW, MapColor.CRIMSON_STEM, MapColor.COLOR_BLACK, SoundType.WOOD, BlockSetType.DARK_OAK),
     GLOOM(Wood.GLOOM, MapColor.COLOR_GRAY, MapColor.COLOR_BLACK, SoundType.WOOD, BlockSetType.DARK_OAK),
-    COCONUT(Wood.COCONUT, MapColor.SAND, MapColor.WOOD, SoundType.WOOD, BlockSetType.JUNGLE);
+    COCONUT(Wood.COCONUT, MapColor.SAND, MapColor.WOOD, SoundType.WOOD, BlockSetType.JUNGLE),
+    /** From the ship of the Triangle: no tree gives it. */
+    SHIPWRECK(Wood.SHIPWRECK, MapColor.COLOR_CYAN, MapColor.COLOR_CYAN, SoundType.WOOD, BlockSetType.SPRUCE);
 
     private final Wood wood;
     private final MapColor inside;
@@ -39,6 +41,11 @@ public enum Timber {
 
     public String id() {
         return name().toLowerCase(Locale.ROOT);
+    }
+
+    /** With leaves, and a sapling to plant. */
+    public boolean isTree() {
+        return this != SHIPWRECK;
     }
 
     /** Of its wand. */
@@ -74,6 +81,7 @@ public enum Timber {
             case ANCIENT -> WoodType.OAK;
             case BLOOD_WILLOW, GLOOM -> WoodType.DARK_OAK;
             case COCONUT -> WoodType.JUNGLE;
+            case SHIPWRECK -> WoodType.SPRUCE;
         };
     }
 

@@ -1,0 +1,111 @@
+{
+  "name": "shipwreck_door_top",
+  "kind": "block",
+  "size": 16,
+  "seed": 0,
+  "mode": "compose",
+  "reference": null,
+  "vanilla": null,
+  "compose": {
+    "legend": {
+      "a": "#303a49",
+      "b": "#7c96a3",
+      "c": "#698393",
+      "d": "#3a4a58",
+      "e": "#5b7484",
+      "f": "#4f6675",
+      "g": "#9a6d33",
+      "h": "#33363d",
+      "i": "#565a63",
+      "j": "#787d87",
+      "k": "#e4bd74",
+      "l": "#c9984f",
+      "m": "#a9dbe2",
+      "n": "#dff6f6",
+      "o": "#6b4a22"
+    },
+    "materials": {},
+    "layers": [
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "aaaaaaaaaaaaaaaa",
+            "abcdcedbcdcedfea",
+            "afcdcedbcdcedbea",
+            "abcdfeggggcedcea",
+            "hijdbkllllgedcea",
+            "hhidklmmmmlgdcea",
+            "abcklnm..mmlgfea",
+            "abckln....mlgcea",
+            "afcklm....mlgcea",
+            "abcklm...nmlgbea",
+            "abcdglmmnmlodcea",
+            "abcdbgllllgedcea",
+            "abcdceoooocedbea",
+            "afcdcedbcdcedcea",
+            "abcdbedbcdbedcea",
+            "hijdcedfcdcedcea"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": null,
+        "face": "all",
+        "cube": null,
+        "through": false
+      }
+    ],
+    "faces": {},
+    "reference": null,
+    "model": null,
+    "version": "1.20.1"
+  },
+  "block": {
+    "placement": "auto",
+    "states": {},
+    "render": "cutout",
+    "shape": null,
+    "upper": [],
+    "stages": [],
+    "ages": null,
+    "potted": false,
+    "icon": null
+  },
+  "particle": null,
+  "gui": null,
+  "armor": null,
+  "downscale": {
+    "method": "box",
+    "preserve_edges": true
+  },
+  "palette": {
+    "preset": null,
+    "accents": [],
+    "extract": false,
+    "max_colors": null,
+    "ramp_hue_shift": 0.08
+  },
+  "post": {
+    "tiling": "none",
+    "light_direction": "top_left",
+    "max_colors": null,
+    "outline": "none",
+    "outline_color": null,
+    "remove_orphans": false,
+    "clamp": true
+  },
+  "animation": null,
+  "compare_with": "block/spruce_door_top",
+  "in_hand": null,
+  "edits": {},
+  "target": {
+    "version": "1.20.1",
+    "loader": "forge"
+  },
+  "export": null
+}

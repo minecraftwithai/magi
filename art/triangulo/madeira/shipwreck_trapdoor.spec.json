@@ -1,0 +1,107 @@
+{
+  "name": "shipwreck_trapdoor",
+  "kind": "block",
+  "size": 16,
+  "seed": 0,
+  "mode": "compose",
+  "reference": null,
+  "vanilla": null,
+  "compose": {
+    "legend": {
+      "a": "#303a49",
+      "b": "#7c96a3",
+      "c": "#698393",
+      "d": "#5b7484",
+      "e": "#e4bd74",
+      "f": "#c9984f",
+      "g": "#4f6675",
+      "h": "#6b4a22",
+      "i": "#232a37",
+      "j": "#787d87",
+      "k": "#565a63"
+    },
+    "materials": {},
+    "layers": [
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "aaaaaaaaaaaaaaaa",
+            "abccccbccccbccda",
+            "acefddddddddefga",
+            "acfhggggggggfhga",
+            "acdgiiiiiiiigdga",
+            "acdgijk..jk.gdga",
+            "acdgijk..jk.gdga",
+            "acdgjjjjjjjjgdga",
+            "acdgkjkkkjkkgdga",
+            "acdgijk..jk.gdga",
+            "acdgijk..jk.gdga",
+            "acdgjjjjjjjjgdga",
+            "acefkjkkkjkkefga",
+            "adfhggggggggfhga",
+            "adggggggggggggda",
+            "aaaaaaaaaaaaaaaa"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": null,
+        "face": "all",
+        "cube": null,
+        "through": false
+      }
+    ],
+    "faces": {},
+    "reference": null,
+    "model": null,
+    "version": "1.20.1"
+  },
+  "block": {
+    "placement": "auto",
+    "states": {},
+    "render": "cutout",
+    "shape": null,
+    "upper": [],
+    "stages": [],
+    "ages": null,
+    "potted": false,
+    "icon": null
+  },
+  "particle": null,
+  "gui": null,
+  "armor": null,
+  "downscale": {
+    "method": "box",
+    "preserve_edges": true
+  },
+  "palette": {
+    "preset": null,
+    "accents": [],
+    "extract": false,
+    "max_colors": null,
+    "ramp_hue_shift": 0.08
+  },
+  "post": {
+    "tiling": "none",
+    "light_direction": "top_left",
+    "max_colors": null,
+    "outline": "none",
+    "outline_color": null,
+    "remove_orphans": false,
+    "clamp": true
+  },
+  "animation": null,
+  "compare_with": "block/spruce_trapdoor",
+  "in_hand": null,
+  "edits": {},
+  "target": {
+    "version": "1.20.1",
+    "loader": "forge"
+  },
+  "export": null
+}

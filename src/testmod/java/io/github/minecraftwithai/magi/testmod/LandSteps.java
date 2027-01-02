@@ -26,6 +26,7 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.tags.BlockTags;
+import net.minecraft.tags.FluidTags;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
@@ -34,8 +35,12 @@ import net.minecraft.world.level.ChunkPos;
 import net.minecraft.world.level.ClipContext;
 import net.minecraft.world.level.GameType;
 import net.minecraft.world.level.biome.Biome;
+import net.minecraft.world.level.block.BaseCoralPlantTypeBlock;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.BushBlock;
+import net.minecraft.world.level.block.GrowingPlantBlock;
+import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.levelgen.Heightmap;
 import net.minecraft.world.level.levelgen.structure.BoundingBox;
 import net.minecraft.world.level.levelgen.structure.PoolElementStructurePiece;
@@ -343,5 +348,26 @@ final class LandSteps {
     static void look(ServerPlayer player, Vec3 eye, Vec3 to) {
         player.server.getCommands().performPrefixedCommand(player.server.createCommandSourceStack(), String.format(Locale.ROOT,
                 "tp @a %.2f %.2f %.2f facing %.2f %.2f %.2f", eye.x, eye.y - 1.62, eye.z, to.x, to.y - 1.62, to.z));
+    }
+
+    /** What grows in the sea, and has no floor under it. */
+    static int loosePlants(ServerLevel level, BlockPos middle, int around) {
+        int loose = 0;
+        int all = 0;
+        for (BlockPos pos : BlockPos.betweenClosed(middle.getX() - around, -60, middle.getZ() - around, middle.getX() + around, level.getSeaLevel() + 1, middle.getZ() + around)) {
+            BlockState state = level.getBlockState(pos);
+            if (state.is(Blocks.WATER) || !state.getFluidState().is(FluidTags.WATER) || !(state.getBlock() instanceof BushBlock || state.getBlock() instanceof GrowingPlantBlock
+                    || state.getBlock() instanceof BaseCoralPlantTypeBlock)) {
+                continue;
+            }
+            all++;
+            if (!state.canSurvive(level, pos)) {
+                if (loose++ < 8) {
+                    LOGGER.info("SELF TEST in the water is loose {} at {}", state, pos.toShortString());
+                }
+            }
+        }
+        LOGGER.info("SELF TEST of {} plants in the sea, {} are loose", all, loose);
+        return all == 0 ? -1 : loose;
     }
 }

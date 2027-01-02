@@ -29,7 +29,9 @@ final class Repulse implements PowerType {
             target.hurt(player.damageSources().indirectMagic(player, player), damage);
             WoodEffects.drink(player, target, before - target.getHealth());
             Vec3 from = player.position().subtract(target.position());
-            target.knockback(push, from.x, from.z);
+            if (!WoodEffects.pull(player, target)) {
+                target.knockback(push, from.x, from.z);
+            }
             target.hurtMarked = true;
             WoodEffects.mark(player, target);
             WandEffects.touch(player, target);

@@ -64,6 +64,11 @@ public final class WoodEffects {
     static final int GLOOM_GLOW = 100;
     /** The water holds who is pushed in it: this is what it takes away. */
     static final double COCONUT_PUSH = 1.5;
+    /** As the anchor of the ship: for each block that there is between the two, until this speed, and not when they are already near. */
+    static final double SHIPWRECK_PULL = 0.08;
+    static final double SHIPWRECK_FASTEST = 1.4;
+    static final double SHIPWRECK_NEAR = 2;
+    private static final double SHIPWRECK_LIFT = 0.25;
 
     private static final int DROPS = 10;
     private static final String JUNGLE_NEAR = "magi:jungle_near";
@@ -87,8 +92,30 @@ public final class WoodEffects {
         return has(player, Wood.COCONUT);
     }
 
+    /**
+     * Shipwreck: the spell brings who it hits near, and does not push them.
+     *
+     * @return if the wand is of that wood
+     */
+    public static boolean pull(ServerPlayer player, LivingEntity target) {
+        if (!has(player, Wood.SHIPWRECK)) {
+            return false;
+        }
+        Vec3 way = player.position().subtract(target.position());
+        double firm = Math.max(0, 1 - target.getAttributeValue(Attributes.KNOCKBACK_RESISTANCE));
+        if (way.length() > SHIPWRECK_NEAR && firm > 0) {
+            Vec3 pulled = way.normalize().scale(Math.min(SHIPWRECK_FASTEST, way.length() * SHIPWRECK_PULL) * firm);
+            target.setDeltaMovement(pulled.add(0, target.isInWater() ? 0 : SHIPWRECK_LIFT * firm, 0));
+            target.hurtMarked = true;
+        }
+        return true;
+    }
+
     /** The push of a spell that was shot: that of the ancient wood throws them far. */
     public static void shotPush(ServerPlayer player, LivingEntity target, Vec3 way, double strength) {
+        if (pull(player, target)) {
+            return;
+        }
         boolean far = has(player, Wood.ANCIENT);
         target.knockback(strength * (far ? ANCIENT_PUSH : push(player)), -way.x, -way.z);
         if (far) {

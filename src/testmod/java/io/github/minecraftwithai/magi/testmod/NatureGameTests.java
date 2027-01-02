@@ -15,6 +15,7 @@ import io.github.minecraftwithai.magi.MagiEntities;
 import io.github.minecraftwithai.magi.MagiItems;
 import io.github.minecraftwithai.magi.MagiPlants;
 import io.github.minecraftwithai.magi.MagiReef;
+import io.github.minecraftwithai.magi.MagiTriangle;
 import io.github.minecraftwithai.magi.MagiWoodcraft;
 import io.github.minecraftwithai.magi.MagiWoods;
 import io.github.minecraftwithai.magi.altar.WitchAltarBlock;
@@ -32,6 +33,7 @@ import io.github.minecraftwithai.magi.plant.MailReedBlock;
 import io.github.minecraftwithai.magi.spell.Spells;
 import io.github.minecraftwithai.magi.tree.BleedingLogBlock;
 import io.github.minecraftwithai.magi.tree.Timber;
+import io.github.minecraftwithai.magi.triangle.NestEggBlock;
 import io.github.minecraftwithai.magi.wand.Wood;
 import io.github.minecraftwithai.magi.wizard.Wizard;
 import java.util.ArrayList;
@@ -108,7 +110,7 @@ public final class NatureGameTests {
         ItemStack tool = new ItemStack(Items.NETHERITE_PICKAXE);
         tool.enchant(Enchantments.SILK_TOUCH, 1);
         List<Block> nothing = blocks().filter(one -> one != MagiBlocks.SOUL_FLAME.get() && one != MagiPlants.THUNDER_HERB.get()
-                && one != MagiWoods.HANGING_COCONUT.get()).filter(one -> {
+                && one != MagiWoods.HANGING_COCONUT.get() && one != MagiTriangle.BUDDING_ABYSSAL_CRYSTAL.get() && !(one instanceof NestEggBlock)).filter(one -> {
             BlockState state = one.defaultBlockState();
             return Block.getDrops(state, level, helper.absolutePos(BlockPos.ZERO), null, null, tool).isEmpty();
         }).toList();
@@ -135,6 +137,8 @@ public final class NatureGameTests {
             MagiCrystals.ARMORS.get(vein).values().forEach(one -> expected.add(one.get()));
         }
         MagiCraft.CAMPFIRES.values().forEach(one -> expected.add(one.get().asItem()));
+        Stream.<ItemLike>of(MagiTriangle.ABYSSAL_CRYSTAL_BLOCK.get(), MagiTriangle.ABYSSAL_GEM.get(), MagiTriangle.ABYSSAL_VISOR.get(), MagiTriangle.HELMET_WITH_VISOR.get(),
+                MagiTriangle.LONG_BREATH_FLASK.get(), MagiTriangle.SHIP_CANNON.get(), MagiTriangle.SHIP_GLOBE.get(), MagiTriangle.HAMMOCK.get()).forEach(one -> expected.add(one.asItem()));
         Stream.<ItemLike>of(MagiCrystals.EMBER_BRICKS.get(), MagiCrystals.FROST_BRICKS.get(), MagiCrystals.SAP_LANTERN.get(), MagiCrystals.REINFORCED_HANDLE.get(),
                 MagiCrystals.PRECIOUS_SHARD.get(), MagiCraft.MORTAR.get(), MagiCraft.GOLD_DUST.get(), MagiCraft.HORN_DUST.get(), MagiCraft.FAIRY_PIGMENT.get(),
                 MagiCraft.TIDE_FLASK.get(), MagiCraft.HORN_FLASK.get(), MagiCraft.CAPTURE_JAR.get(), MagiCraft.OWL_POST.get(), MagiWoods.MOSSY_ANCIENT_LOG.get(), MagiWoods.GLOOM_BRANCH.get(),
@@ -389,8 +393,8 @@ public final class NatureGameTests {
     public static void theSaplingsGrow(GameTestHelper helper) {
         ServerLevel level = helper.getLevel();
         for (Timber timber : Timber.values()) {
-            if (timber == Timber.COCONUT) {
-                // Its palm has no common log nor leaves: it is in ReefGameTests.
+            if (timber == Timber.COCONUT || !timber.isTree()) {
+                // Its palm has no common log nor leaves: it is in ReefGameTests. That of the ship does not grow.
                 continue;
             }
             MagiWoods.Set set = MagiWoods.SETS.get(timber);

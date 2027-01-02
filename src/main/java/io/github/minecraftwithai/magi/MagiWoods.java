@@ -46,8 +46,9 @@ import net.minecraft.world.level.material.MapColor;
 import net.minecraft.world.level.material.PushReaction;
 import net.minecraftforge.fml.util.ObfuscationReflectionHelper;
 import net.minecraftforge.registries.RegistryObject;
+import org.jetbrains.annotations.Nullable;
 
-/** Five trees, with all that the game makes of a wood. */
+/** Five trees and a wood without one, with all that the game makes of a wood. */
 public final class MagiWoods {
     private static final Method BURNS = ObfuscationReflectionHelper.findMethod(FireBlock.class, "m_53444_", Block.class, int.class, int.class);
 
@@ -68,13 +69,13 @@ public final class MagiWoods {
     public static final RegistryObject<Item> COCONUT;
     public static final RegistryObject<Item> OPEN_COCONUT;
 
-    /** Each block of one wood. */
+    /** Each block of one wood. That of a ship has neither leaves nor a sapling: there they are null. */
     public record Set(RegistryObject<? extends RotatedPillarBlock> log, RegistryObject<? extends RotatedPillarBlock> wood,
                       RegistryObject<? extends RotatedPillarBlock> strippedLog, RegistryObject<? extends RotatedPillarBlock> strippedWood,
                       RegistryObject<Block> planks, RegistryObject<StairBlock> stairs, RegistryObject<SlabBlock> slab, RegistryObject<FenceBlock> fence,
                       RegistryObject<FenceGateBlock> gate, RegistryObject<DoorBlock> door, RegistryObject<TrapDoorBlock> trapdoor,
-                      RegistryObject<PressurePlateBlock> plate, RegistryObject<ButtonBlock> button, RegistryObject<LeavesBlock> leaves,
-                      RegistryObject<MagiSaplingBlock> sapling) {
+                      RegistryObject<PressurePlateBlock> plate, RegistryObject<ButtonBlock> button, @Nullable RegistryObject<LeavesBlock> leaves,
+                      @Nullable RegistryObject<MagiSaplingBlock> sapling) {
     }
 
     static {
@@ -146,6 +147,9 @@ public final class MagiWoods {
                 timber.set()));
         RegistryObject<ButtonBlock> button = MagiNature.block(id + "_button", () -> new ButtonBlock(BlockBehaviour.Properties.of().noCollission()
                 .strength(0.5f).pushReaction(PushReaction.DESTROY), timber.set(), 30, true));
+        if (!timber.isTree()) {
+            return new Set(log, wood, strippedLog, strippedWood, planks, stairs, slab, fence, gate, door, trapdoor, plate, button, null, null);
+        }
         RegistryObject<LeavesBlock> leaves = MagiNature.block(id + "_leaves", () -> new LeavesBlock(leaves(timber)));
         Supplier<MagiSaplingBlock> young = () -> new MagiSaplingBlock(timber, BlockBehaviour.Properties.of()
                 .mapColor(MapColor.PLANT).noCollission().randomTicks().instabreak().sound(SoundType.GRASS).pushReaction(PushReaction.DESTROY));
@@ -185,9 +189,11 @@ public final class MagiWoods {
         SETS.values().forEach(set -> {
             Stream.<Supplier<? extends Block>>of(set.log(), set.wood(), set.strippedLog(), set.strippedWood()).forEach(one -> burns(one.get(), 5, 5));
             Stream.<Supplier<? extends Block>>of(set.planks(), set.stairs(), set.slab(), set.fence(), set.gate()).forEach(one -> burns(one.get(), 5, 20));
-            burns(set.leaves().get(), 30, 60);
-            ComposterBlock.COMPOSTABLES.put(set.leaves().get(), 0.3f);
-            ComposterBlock.COMPOSTABLES.put(set.sapling().get(), 0.3f);
+            if (set.leaves() != null) {
+                burns(set.leaves().get(), 30, 60);
+                ComposterBlock.COMPOSTABLES.put(set.leaves().get(), 0.3f);
+                ComposterBlock.COMPOSTABLES.put(set.sapling().get(), 0.3f);
+            }
         });
         burns(MOSSY_ANCIENT_LOG.get(), 5, 5);
         burns(BLOOD_WILLOW_LOG_SAP.get(), 5, 5);

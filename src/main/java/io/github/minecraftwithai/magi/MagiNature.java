@@ -32,6 +32,7 @@ public final class MagiNature {
         MagiPlants.load();
         MagiHaunted.load();
         MagiReef.load();
+        MagiTriangle.load();
         MagiItems.TABS.register("nature", () -> CreativeModeTab.builder().title(Component.translatable("itemGroup.magi.nature"))
                 .icon(() -> MagiCrystals.POLISHED.values().iterator().next().get().getDefaultInstance()).withTabsBefore(Magi.id("gear"))
                 .displayItems((parameters, output) -> ITEMS.getEntries().forEach(item -> output.accept(item.get())))
