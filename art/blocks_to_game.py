@@ -1,4 +1,4 @@
-"""Takes the ores, crystals, woods, plants and craft items of art/bosque, art/assombrada and art/recife to the game.
+"""Takes the ores, crystals, woods, plants and craft items of art/bosque, art/assombrada, art/recife and art/triangulo to the game.
 
     python art/blocks_to_game.py <images>
 
@@ -17,7 +17,13 @@ from PIL import Image
 
 ASSETS = Path(__file__).parent.parent / "src/main/resources/assets/magi"
 VEINS = ("sap", "ember", "frost", "storm", "tide", "veil")
-WOODS = ("fairy", "ancient", "blood_willow", "gloom", "coconut")
+WOODS = ("fairy", "ancient", "blood_willow", "gloom", "coconut", "shipwreck")
+# From a ship, and not from a tree.
+WITHOUT_TREE = ("shipwreck",)
+BUDS = ("small_abyssal_bud", "medium_abyssal_bud", "large_abyssal_bud", "abyssal_cluster")
+DRAGONS = ("fire", "ice", "lightning", "water")
+# The egg, as that of the game: from the bottom, where each piece begins and how far it is from the side of the block.
+EGG = ((0, 3), (1, 2), (3, 1), (8, 2), (11, 3), (13, 5), (15, 6), (16, 0))
 FIRES = ("white", "blue", "red", "black", "green", "yellow")
 THREADS = ("moon_thread", "web_ball", "unicorn_lock", "royal_silk")
 ARMOR = ("helmet", "chestplate", "leggings", "boots")
@@ -329,6 +335,18 @@ def branch(name, bark):
     of_block(name, f"{name}_inventory")
 
 
+def tree(wood):
+    leaves = f"{wood}_leaves"
+    picture(leaves, f"block/{leaves}")
+    block_model(leaves, "minecraft:block/leaves", {"all": f"magi:block/{leaves}"}, "minecraft:cutout_mipped")
+    one(leaves)
+    of_block(leaves)
+    cross(f"{wood}_sapling")
+    one(f"{wood}_sapling")
+    if wood != "coconut":
+        flat(f"{wood}_sapling", f"block/{wood}_sapling")
+
+
 def woods():
     for wood in WOODS:
         for drawing, name in ((f"{wood}_log", f"{wood}_log"), (f"{wood}_log_top", f"{wood}_log_top"),
@@ -347,15 +365,8 @@ def woods():
         button(f"{wood}_button", planks)
         door(f"{wood}_door")
         trapdoor(f"{wood}_trapdoor")
-        leaves = f"{wood}_leaves"
-        picture(leaves, f"block/{leaves}")
-        block_model(leaves, "minecraft:block/leaves", {"all": f"magi:block/{leaves}"}, "minecraft:cutout_mipped")
-        one(leaves)
-        of_block(leaves)
-        cross(f"{wood}_sapling")
-        one(f"{wood}_sapling")
-        if wood != "coconut":
-            flat(f"{wood}_sapling", f"block/{wood}_sapling")
+        if wood not in WITHOUT_TREE:
+            tree(wood)
         in_hand(f"{wood}_wand", {"overrides": [{"predicate": {"magi:thread": (i + 1) / 4}, "model": f"magi:item/wand/{wood}_{thread}"}
                                                 for i, thread in enumerate(THREADS)]})
         for thread in THREADS:
@@ -581,6 +592,60 @@ def reef():
     picture("net_mesh", "entity/net_mesh")
 
 
+# ------------------------------------------------------------------ the triangle
+
+def flat_light(name):
+    """For a model that leaves its block: the soft shadows of the game would turn it black."""
+    path = ASSETS / f"models/block/{name}.json"
+    write(f"models/block/{name}", {"parent": "minecraft:block/block", "ambientocclusion": False} | json.loads(path.read_text()))
+
+
+def shine(name):
+    """What shines of a piece is painted again just over it, and does not need the light of the place."""
+    picture(name, f"block/{name}_glow", f"{name}_emissive")
+    path = ASSETS / f"models/block/{name}.json"
+    model = json.loads(path.read_text())
+    over = [part | {"from": [round(n - 0.02, 2) for n in part["from"]], "to": [round(n + 0.02, 2) for n in part["to"]], "shade": False,
+                    "faces": {face: {key: value for key, value in paint.items() if key != "cullface"} | {"texture": "#glow"} for face, paint in part["faces"].items()},
+                    "forge_data": {"block_light": 15, "sky_light": 15, "ambient_occlusion": False}} for part in model["elements"]]
+    write(f"models/block/{name}", model | {"render_type": CUTOUT, "textures": model["textures"] | {"glow": f"magi:block/{name}_glow"},
+                                           "elements": model["elements"] + over})
+
+
+def triangle():
+    for name in ("abyssal_crystal_block", "budding_abyssal_crystal"):
+        cube(name)
+    ways = {"down": {"x": 180}, "east": {"x": 90, "y": 90}, "north": {"x": 90}, "south": {"x": 90, "y": 180}, "up": {}, "west": {"x": 90, "y": 270}}
+    for name in BUDS:
+        cross(name)
+        states(name, {f"facing={side}": {"model": f"magi:block/{name}"} | way for side, way in ways.items()})
+        flat(name, f"block/{name}", "minecraft:item/amethyst_bud" if name != BUDS[-1] else "minecraft:item/generated")
+    for name in ("abyssal_shard", "abyssal_gem", "useless_map", "marked_mail_reed", "long_breath_flask"):
+        icon(name)
+    for name in ("offering_stone", "offering_stone_lit"):
+        solid(name)
+        if (images / name / f"{name}_emissive.png").is_file():
+            shine(name)
+    states("offering_stone", {f"facing={side},lit={lit}": {"model": f"magi:block/offering_stone{'_lit' if lit == 'true' else ''}"} | ({"y": turn} if turn else {})
+                              for side, turn in TURNS.items() for lit in ("false", "true")})
+    of_block("offering_stone")
+    for dragon in DRAGONS:
+        name = f"{dragon}_dragon_egg"
+        picture(name, f"block/{name}")
+        picture(f"{name}_top", f"block/{name}_top")
+        boxes = [([side, low, side], [16 - side, high, 16 - side], side) for (low, side), (high, _) in zip(EGG, EGG[1:])]
+        block_model(name, "minecraft:block/block", {"side": f"magi:block/{name}", "end": f"magi:block/{name}_top", "particle": f"magi:block/{name}"}, elements=[
+            {"from": start, "to": end, "faces": {face: {"uv": [side, 16 - end[1], 16 - side, 16 - start[1]], "texture": "#side"} for face in SIDES}
+             | {face: {"uv": [side, side, 16 - side, 16 - side], "texture": "#end"} for face in ("up", "down")}} for start, end, side in boxes])
+        turned(name)
+        of_block(name)
+    for name in ("ship_cannon", "ship_globe", "hammock"):
+        solid(name)
+        flat_light(name)
+        turned(name)
+        of_block(name)
+
+
 def main():
     global images
     images = Path(sys.argv[1])
@@ -590,6 +655,7 @@ def main():
     craft()
     haunted()
     reef()
+    triangle()
 
 
 if __name__ == "__main__":

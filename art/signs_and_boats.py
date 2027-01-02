@@ -81,7 +81,7 @@ def veins(source, made, spots):
 
 
 def main():
-    for wood in ("fairy", "ancient", "blood_willow", "gloom", "coconut"):
+    for wood in ("fairy", "ancient", "blood_willow", "gloom", "coconut", "shipwreck"):
         planks = tones(f"{wood}_planks", red=wood != "blood_willow")
         log = tones(f"{wood}_log")
         for folder in TEXTURES:

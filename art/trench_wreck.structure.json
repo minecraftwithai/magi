@@ -1,0 +1,274 @@
+{
+  "name": "trench_wreck",
+  "size": [
+    15,
+    10,
+    9
+  ],
+  "version": "1.20.1",
+  "seed": 9,
+  "palette": {},
+  "steps": [
+    {
+      "id": "y0",
+      "type": "grid",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "rows": [
+        "...............",
+        "...............",
+        ".d...........c.",
+        "c.e.eeeee......",
+        "...e..eef......",
+        "....eeeef......",
+        "b..............",
+        ".ae............",
+        "..............."
+      ],
+      "legend": {
+        "a": "minecraft:barrel[facing=east]",
+        "b": "minecraft:barrel[facing=up]",
+        "c": "minecraft:bubble_coral[waterlogged=true]",
+        "d": "minecraft:chest[facing=north,waterlogged=true]",
+        "e": "magi:shipwreck_planks",
+        "f": "minecraft:warped_planks"
+      }
+    },
+    {
+      "id": "y1",
+      "type": "grid",
+      "at": [
+        0,
+        1,
+        0
+      ],
+      "rows": [
+        "...............",
+        "...............",
+        "..c.cbcc.b.....",
+        ".........b.....",
+        "......b..b.....",
+        ".........b.....",
+        "...ccbcccb.....",
+        "..............a",
+        "..............."
+      ],
+      "legend": {
+        "a": "minecraft:chain[axis=y,waterlogged=true]",
+        "b": "magi:shipwreck_log[axis=y]",
+        "c": "magi:shipwreck_planks"
+      }
+    },
+    {
+      "id": "y2",
+      "type": "grid",
+      "at": [
+        0,
+        2,
+        0
+      ],
+      "rows": [
+        "...............",
+        "...............",
+        "..ccdbcccbc....",
+        "..........c....",
+        "......b...c....",
+        "..........c....",
+        "..c..b.ccbd....",
+        "..............a",
+        "..............."
+      ],
+      "legend": {
+        "a": "minecraft:chain[axis=y,waterlogged=true]",
+        "b": "magi:shipwreck_log[axis=y]",
+        "c": "magi:shipwreck_planks",
+        "d": "minecraft:warped_planks"
+      }
+    },
+    {
+      "id": "y3",
+      "type": "grid",
+      "at": [
+        0,
+        3,
+        0
+      ],
+      "rows": [
+        "...............",
+        "..cc.bcc.b.....",
+        "..........cc...",
+        "...........c...",
+        "......b....d...",
+        "...........c...",
+        "..........cc...",
+        "..cccbcccb....a",
+        "..............."
+      ],
+      "legend": {
+        "a": "minecraft:chain[axis=y,waterlogged=true]",
+        "b": "magi:shipwreck_log[axis=y]",
+        "c": "magi:shipwreck_planks",
+        "d": "minecraft:warped_planks"
+      }
+    },
+    {
+      "id": "y4",
+      "type": "grid",
+      "at": [
+        0,
+        4,
+        0
+      ],
+      "rows": [
+        "...............",
+        "..c..accca.....",
+        "..........bb...",
+        "............bb.",
+        ".....a......bb.",
+        ".............b.",
+        "..........bbb..",
+        ".....accca.....",
+        "..............."
+      ],
+      "legend": {
+        "a": "magi:shipwreck_log[axis=y]",
+        "b": "magi:shipwreck_planks",
+        "c": "minecraft:warped_planks"
+      }
+    },
+    {
+      "id": "y5",
+      "type": "grid",
+      "at": [
+        0,
+        5,
+        0
+      ],
+      "rows": [
+        "...............",
+        "...............",
+        "..........cc...",
+        ".............cc",
+        ".....b........c",
+        "....a........cc",
+        "..........ccc..",
+        "...............",
+        "..............."
+      ],
+      "legend": {
+        "a": "minecraft:gray_wool",
+        "b": "magi:shipwreck_log[axis=y]",
+        "c": "minecraft:warped_planks"
+      }
+    },
+    {
+      "id": "y6",
+      "type": "grid",
+      "at": [
+        0,
+        6,
+        0
+      ],
+      "rows": [
+        "...............",
+        "...............",
+        "....b..........",
+        "...............",
+        ".....c.........",
+        "....a..........",
+        "...............",
+        "...............",
+        "..............."
+      ],
+      "legend": {
+        "a": "minecraft:cyan_wool",
+        "b": "minecraft:gray_wool",
+        "c": "magi:shipwreck_log[axis=y]"
+      }
+    },
+    {
+      "id": "y7",
+      "type": "grid",
+      "at": [
+        0,
+        7,
+        0
+      ],
+      "rows": [
+        "...............",
+        "....b..........",
+        "....a..........",
+        "...............",
+        "....c..........",
+        "....b..........",
+        "....a..........",
+        "...............",
+        "..............."
+      ],
+      "legend": {
+        "a": "minecraft:cyan_wool",
+        "b": "minecraft:gray_wool",
+        "c": "magi:shipwreck_log[axis=y]"
+      }
+    },
+    {
+      "id": "y8",
+      "type": "grid",
+      "at": [
+        0,
+        8,
+        0
+      ],
+      "rows": [
+        "...............",
+        "....a..........",
+        "....a..........",
+        "....a..........",
+        "....a..........",
+        "....a..........",
+        "....a..........",
+        "....a..........",
+        "..............."
+      ],
+      "legend": {
+        "a": "magi:shipwreck_log[axis=z]"
+      }
+    },
+    {
+      "id": "y9",
+      "type": "grid",
+      "at": [
+        0,
+        9,
+        0
+      ],
+      "rows": [
+        "...............",
+        "...............",
+        "...............",
+        "...............",
+        "....a..........",
+        "...............",
+        "...............",
+        "...............",
+        "..............."
+      ],
+      "legend": {
+        "a": "magi:shipwreck_log[axis=y]"
+      }
+    }
+  ],
+  "contents": [
+    {
+      "at": [
+        1,
+        0,
+        2
+      ],
+      "loot": "minecraft:chests/shipwreck_supply"
+    }
+  ]
+}

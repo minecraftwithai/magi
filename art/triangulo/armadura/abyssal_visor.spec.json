@@ -1,0 +1,104 @@
+{
+  "name": "abyssal_visor",
+  "kind": "item",
+  "size": 16,
+  "seed": 0,
+  "mode": "compose",
+  "reference": null,
+  "vanilla": null,
+  "compose": {
+    "legend": {
+      "a": "#1b4f74",
+      "c": "#348fb0",
+      "d": "#4fb0cf",
+      "e": "#7fd3e6",
+      "f": "#b0eff4",
+      "g": "#f0ffff",
+      "A": "#3c2a6b",
+      "C": "#6f4fab",
+      "D": "#8d6acc",
+      "E": "#a97fe6",
+      "F": "#c9a4f8",
+      "G": "#ecd2ff",
+      "h": "#8fe3f58c",
+      "i": "#5cc3e088",
+      "j": "#f4ffffd8",
+      "H": "#cfa6ff8c",
+      "I": "#a97fe688",
+      "J": "#faf0ffd8"
+    },
+    "materials": {},
+    "layers": [
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "................",
+            "................",
+            "................",
+            "................",
+            "..ccccccCCCCCC..",
+            ".cggggffGGGFFEC.",
+            "cgfhhhhhHHHHHFEC",
+            "dfhjjhhhHJJHHIED",
+            "dejjhhhhJJHHIIED",
+            "dejhhhddHHHIIIED",
+            ".dehideeDIIIHED.",
+            ".adeedaaAADEEDA.",
+            "..aaaa....AAAA..",
+            "................",
+            "................",
+            "................"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": null,
+        "face": "all",
+        "cube": null,
+        "through": false
+      }
+    ],
+    "faces": {},
+    "reference": null,
+    "model": null,
+    "version": "1.20.1"
+  },
+  "block": null,
+  "particle": null,
+  "gui": null,
+  "armor": null,
+  "downscale": {
+    "method": "edge_aware",
+    "preserve_edges": true
+  },
+  "palette": {
+    "preset": null,
+    "accents": [],
+    "extract": false,
+    "max_colors": null,
+    "ramp_hue_shift": 0.08
+  },
+  "post": {
+    "tiling": "none",
+    "light_direction": "top_left",
+    "max_colors": null,
+    "outline": "none",
+    "outline_color": null,
+    "remove_orphans": false,
+    "clamp": true
+  },
+  "animation": null,
+  "compare_with": "item/glass_bottle",
+  "in_hand": null,
+  "edits": {},
+  "target": {
+    "version": "1.20.1",
+    "loader": "forge"
+  },
+  "export": null
+}

@@ -1,0 +1,108 @@
+{
+  "name": "abyssal_sword",
+  "kind": "item",
+  "size": 16,
+  "seed": 0,
+  "mode": "compose",
+  "reference": null,
+  "vanilla": null,
+  "compose": {
+    "legend": {
+      "o": "#256f93",
+      "O": "#1b4f74",
+      "w": "#ffffff",
+      "l": "#c8f7f8",
+      "m": "#8adcea",
+      "p": "#dcb9fb",
+      "q": "#b38ef3",
+      "r": "#8d6acc",
+      "v": "#5b4092",
+      "V": "#3c2a6b",
+      "W": "#ffffff",
+      "D": "#a1fbe8",
+      "F": "#4aedd9",
+      "f": "#20c5b5",
+      "g": "#11727a",
+      "h": "#7a62ac",
+      "H": "#4a3b70",
+      "k": "#221b30",
+      "K": "#0d0a14",
+      "i": "#8d9099",
+      "I": "#d3d6dc",
+      "x": "#55585f"
+    },
+    "materials": {},
+    "layers": [
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            ".............ooo",
+            "............owlo",
+            "...........owpmO",
+            "..........owpmO.",
+            ".........owpmO..",
+            "........owpmO...",
+            "..ov...owpmO....",
+            "..opv.owpmO.....",
+            "...opWDpmO......",
+            "...vqDFfO.......",
+            "....vqfgv.......",
+            "...hHvvqrV......",
+            "..hkK.VVrV......",
+            "iihK....VV......",
+            "iIx.............",
+            "xxx............."
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": null,
+        "face": "all",
+        "cube": null,
+        "through": false
+      }
+    ],
+    "faces": {},
+    "reference": null,
+    "model": null,
+    "version": "1.20.1"
+  },
+  "block": null,
+  "particle": null,
+  "gui": null,
+  "armor": null,
+  "downscale": {
+    "method": "edge_aware",
+    "preserve_edges": true
+  },
+  "palette": {
+    "preset": null,
+    "accents": [],
+    "extract": false,
+    "max_colors": null,
+    "ramp_hue_shift": 0.08
+  },
+  "post": {
+    "tiling": "none",
+    "light_direction": "top_left",
+    "max_colors": null,
+    "outline": "none",
+    "outline_color": null,
+    "remove_orphans": false,
+    "clamp": true
+  },
+  "animation": null,
+  "compare_with": "item/diamond_sword",
+  "in_hand": "handheld",
+  "edits": {},
+  "target": {
+    "version": "1.20.1",
+    "loader": "forge"
+  },
+  "export": null
+}

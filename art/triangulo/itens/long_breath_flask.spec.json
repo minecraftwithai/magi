@@ -1,0 +1,103 @@
+{
+  "name": "long_breath_flask",
+  "kind": "item",
+  "size": 16,
+  "seed": 0,
+  "mode": "compose",
+  "reference": null,
+  "vanilla": null,
+  "compose": {
+    "legend": {
+      "b": "#8a4f2c",
+      "B": "#b06a3a",
+      "c": "#cf8a50",
+      "g": "#5b8fb3",
+      "G": "#8fb9d6",
+      "W": "#ffffff",
+      "i": "#b7dbe466",
+      "m": "#44d3bd",
+      "l": "#86efda",
+      "d": "#2aa79c",
+      "t": "#1f8b80",
+      "w": "#f2fffb",
+      "T": "#9ceede",
+      "s": "#d3a77f",
+      "S": "#8f6647",
+      "L": "#fff6e2",
+      "h": "#f6e3c2"
+    },
+    "materials": {},
+    "layers": [
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "......bccb......",
+            "......bBBb......",
+            ".....gWGGGg.....",
+            "......gWig......",
+            "......gWigSS....",
+            "....ggWiiSLhS...",
+            "...gWWiiiShsLS..",
+            "..gWmmmlmmSshS..",
+            "..gWlmdwlmmSSg..",
+            "..gmlmdwlmmldg..",
+            "..gmmdwwwlmmdg..",
+            "..gdmdwwTlmddg..",
+            "..gddmdTlmddtg..",
+            "...gddmmmdttg...",
+            "....ggddttgg....",
+            "......gggg......"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": null,
+        "face": "all",
+        "cube": null,
+        "through": false
+      }
+    ],
+    "faces": {},
+    "reference": null,
+    "model": null,
+    "version": "1.20.1"
+  },
+  "block": null,
+  "particle": null,
+  "gui": null,
+  "armor": null,
+  "downscale": {
+    "method": "edge_aware",
+    "preserve_edges": true
+  },
+  "palette": {
+    "preset": null,
+    "accents": [],
+    "extract": false,
+    "max_colors": null,
+    "ramp_hue_shift": 0.08
+  },
+  "post": {
+    "tiling": "none",
+    "light_direction": "top_left",
+    "max_colors": null,
+    "outline": "none",
+    "outline_color": null,
+    "remove_orphans": false,
+    "clamp": true
+  },
+  "animation": null,
+  "compare_with": "item/potion",
+  "in_hand": null,
+  "edits": {},
+  "target": {
+    "version": "1.20.1",
+    "loader": "forge"
+  },
+  "export": null
+}

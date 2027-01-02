@@ -1,0 +1,1629 @@
+{
+  "name": "lost_ship",
+  "size": [
+    57,
+    38,
+    20
+  ],
+  "version": "1.20.1",
+  "seed": 9,
+  "palette": {},
+  "steps": [
+    {
+      "id": "y0",
+      "type": "grid",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "rows": [
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".....ccccccccbcccccbccccccccccccbccc.....................",
+        ".....ccccccccdcccdccdccccccccccccccccbc..................",
+        ".....eeaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.................",
+        ".....eeaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.................",
+        ".....ccccccccccccccccdccdcccccccccdccbc..................",
+        ".....ccccccccbcccdcbccccccdcccccbccc.....................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        "........................................................."
+      ],
+      "legend": {
+        "a": "magi:shipwreck_log[axis=x]",
+        "b": "magi:shipwreck_log[axis=y]",
+        "c": "magi:shipwreck_planks",
+        "d": "minecraft:warped_planks",
+        "e": "minecraft:water"
+      }
+    },
+    {
+      "id": "y1",
+      "type": "grid",
+      "at": [
+        0,
+        1,
+        0
+      ],
+      "rows": [
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        "......bbbbbbbabbbbbabbbbbdbbbbbbab.......................",
+        "....bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbab..................",
+        "....bhhbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb.................",
+        "....bjjibbbbbbbbbbbbbbbbaabbbbbbbbbbbbbb.................",
+        "....bjjibbbbbbbbbbbbbbbbaabbbbbbbbbbbbbb.................",
+        "....bhhbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb.................",
+        "....bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbab..................",
+        "......bbbbbbcabbbbbabbbbbbbbbbbbab.......................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................geeef...........",
+        ".........................................................",
+        "........................................................."
+      ],
+      "legend": {
+        "a": "magi:shipwreck_log[axis=y]",
+        "b": "magi:shipwreck_planks",
+        "c": "minecraft:moss_block",
+        "d": "minecraft:mossy_cobblestone",
+        "e": "minecraft:polished_deepslate",
+        "f": "minecraft:polished_deepslate_stairs[facing=east,waterlogged=true]",
+        "g": "minecraft:polished_deepslate_stairs[facing=west,waterlogged=true]",
+        "h": "minecraft:stripped_spruce_log[axis=x]",
+        "i": "minecraft:stripped_spruce_log[axis=z]",
+        "j": "minecraft:water"
+      }
+    },
+    {
+      "id": "y2",
+      "type": "grid",
+      "at": [
+        0,
+        2,
+        0
+      ],
+      "rows": [
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        "....kkknkkkkkjkkkkkjfekaakktkkkkjkktk....................",
+        "....kuuuuuurucuuuuuuuuuuuuuuuubuuuuakjkk.................",
+        "....kuuuuuuuuuuuuhpuuuuuuuuuuuuuuuuuauuuk.....g..........",
+        "....suuuuuuuuuuuuuuuuuuujjuuuuuuujiuuuauk.....g.g........",
+        "....suuuuuuuuuuuuuuuuuuujjuuuuuuuuuuuuuuk.....g.g........",
+        "....kuuuuuuuuuuuuuuuuuuuduuuuuuuuuuuaauuk.....g..........",
+        "....kuuuuuuuuuhuuubbquuuduuuuruuuukuajkk.................",
+        "....kkkkkttkkjtkkkkjtkkkkklkkkkkjkkkk....................",
+        ".............................l...........................",
+        "...........................m.............................",
+        ".........................................................",
+        "...........................................o.............",
+        ".........................................................",
+        "........................................................."
+      ],
+      "legend": {
+        "a": "minecraft:barrel[facing=up]",
+        "b": "minecraft:bone_block[axis=x]",
+        "c": "minecraft:bone_block[axis=y]",
+        "d": "minecraft:bone_block[axis=z]",
+        "e": "minecraft:chest[facing=south,type=left,waterlogged=true]",
+        "f": "minecraft:chest[facing=south,type=right,waterlogged=true]",
+        "g": "minecraft:dark_prismarine",
+        "h": "minecraft:gold_block",
+        "i": "minecraft:ladder[facing=east,waterlogged=true]",
+        "j": "magi:shipwreck_log[axis=y]",
+        "k": "magi:shipwreck_planks",
+        "l": "magi:stripped_shipwreck_log[axis=x]",
+        "m": "magi:stripped_shipwreck_log[axis=z]",
+        "n": "minecraft:moss_block",
+        "o": "minecraft:polished_deepslate",
+        "p": "minecraft:raw_gold_block",
+        "q": "minecraft:skeleton_skull[rotation=3,waterlogged=true]",
+        "r": "minecraft:soul_lantern[hanging=false,waterlogged=true]",
+        "s": "minecraft:spruce_trapdoor[facing=east,half=bottom,open=true,waterlogged=true]",
+        "t": "minecraft:warped_planks",
+        "u": "minecraft:water"
+      }
+    },
+    {
+      "id": "y3",
+      "type": "grid",
+      "at": [
+        0,
+        3,
+        0
+      ],
+      "rows": [
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".......khhhhhghhhhhghkhhhhihikhhgh.......................",
+        "....hhhlllllllllllllllllllllllllllhhhgh..................",
+        "....hllllllllbllllllllllllllllllllllallhh.....e..........",
+        "....hllllllllllllllllllllllllllllllllllllh.....d.........",
+        "....hlllllllllllllllllllgglllllllgfllllllh.....dj........",
+        "....hlllllllllllllllllllgglllllllllllllllh.....dj........",
+        "....hllllllllllllllllllllllllllllllllllllh.....d.........",
+        "....hlllllllllllllllllllllllllllllllhllhh.....e..........",
+        "....hhhlllllllllllllllllllllllllllhhhgh..................",
+        ".......hhhkhhghhkhhghhhhhhhlhhhhgh.......................",
+        ".........................................................",
+        ".........................................................",
+        "...........................................c.............",
+        ".........................................................",
+        "........................................................."
+      ],
+      "legend": {
+        "a": "minecraft:barrel[facing=up]",
+        "b": "minecraft:bone_block[axis=y]",
+        "c": "minecraft:chain[axis=y,waterlogged=true]",
+        "d": "minecraft:dark_prismarine",
+        "e": "minecraft:dark_prismarine_slab[type=bottom,waterlogged=true]",
+        "f": "minecraft:ladder[facing=east,waterlogged=true]",
+        "g": "magi:shipwreck_log[axis=y]",
+        "h": "magi:shipwreck_planks",
+        "i": "minecraft:mossy_cobblestone",
+        "j": "minecraft:prismarine",
+        "k": "minecraft:warped_planks",
+        "l": "minecraft:water"
+      }
+    },
+    {
+      "id": "y4",
+      "type": "grid",
+      "at": [
+        0,
+        4,
+        0
+      ],
+      "rows": [
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        "....ddgddddddcdddddcddddddddgdddcdddd....................",
+        "....dhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhcdd.................",
+        "....dhhhhhhhhfhhhhhhhhhhhhhhhhhhhhhhhhhhdd...............",
+        "....dhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhd..............",
+        "....dhhhhhhhhhhhhhhhhhhhcchhhhhhhcbhhhhhhhd.....ee.......",
+        "....dhhhhhhhhhhhhhhhhhhhcchhhhhhhhhhhhhhhhd.....ee.......",
+        "....dhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhd..............",
+        "....dhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhdd...............",
+        "....dhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhcdd.................",
+        "....dddddddddcdddddcddddhhhhhhhdcdddd....................",
+        ".........................................................",
+        ".........................................................",
+        "...........................................a.............",
+        ".........................................................",
+        "........................................................."
+      ],
+      "legend": {
+        "a": "minecraft:chain[axis=y,waterlogged=true]",
+        "b": "minecraft:ladder[facing=east,waterlogged=true]",
+        "c": "magi:shipwreck_log[axis=y]",
+        "d": "magi:shipwreck_planks",
+        "e": "minecraft:prismarine",
+        "f": "minecraft:skeleton_skull[rotation=6,waterlogged=true]",
+        "g": "minecraft:warped_planks",
+        "h": "minecraft:water"
+      }
+    },
+    {
+      "id": "y5",
+      "type": "grid",
+      "at": [
+        0,
+        5,
+        0
+      ],
+      "rows": [
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        "...ecccccccccccccccccccccccccccccccccc...................",
+        "...ejjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjcci................",
+        "...ejjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjee..............",
+        "...ejjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjje.....h.......",
+        "...ejjjjjjjjjjjjjjjjjjjjddjjjjjjjdbjjjjjjjje....cf.......",
+        "...ejjjjjjjjjjjjjjjjjjjjddjjjjjjjjjjjjjjjjje....cf.......",
+        "...ejjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjje.....g.......",
+        "...ejjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjee..............",
+        "...ejjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjcce................",
+        "...eccccccccccccccccccccjjjjjjjccccccc...................",
+        ".........................................................",
+        ".........................................................",
+        "...........................................a.............",
+        ".........................................................",
+        "........................................................."
+      ],
+      "legend": {
+        "a": "minecraft:chain[axis=y,waterlogged=true]",
+        "b": "minecraft:ladder[facing=east,waterlogged=true]",
+        "c": "magi:shipwreck_log[axis=x]",
+        "d": "magi:shipwreck_log[axis=y]",
+        "e": "magi:shipwreck_planks",
+        "f": "minecraft:prismarine",
+        "g": "minecraft:prismarine_stairs[facing=north,half=top,waterlogged=true]",
+        "h": "minecraft:prismarine_stairs[facing=south,half=top,waterlogged=true]",
+        "i": "minecraft:warped_planks",
+        "j": "minecraft:water"
+      }
+    },
+    {
+      "id": "y6",
+      "type": "grid",
+      "at": [
+        0,
+        6,
+        0
+      ],
+      "rows": [
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".......eeeeeedeeeeedeeeeeeeeeeledll......................",
+        "...eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeedee.................",
+        "...eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee...............",
+        "...eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee.............",
+        "...eeeeeeeeeeeeeeeeeeeeeeeemmmmeeeeeeeeeeeeee............",
+        "...eeeeeeeeeeeeeeeeeeeeeddemmmmeedbeeeeeeeeel...cjj......",
+        "...eeeeeeeeeeeeeeeeeeeeeddemmmmeeeeeeeeeeeeee...cjj......",
+        "...eeeeeeeeeeeeeeeeeeeeeeeennmmeeeeeeeeeeeeee.......k....",
+        "...eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee.............",
+        "...eeeeeeeeeeeeeeeeeeeeegnnnnneeeeeeeeeeei...............",
+        "...eeeeeeeeeeeeeeeeeeeehnnnngnneeeeeedee.................",
+        ".......eeeeeedeeeeedleennnnnnnfnnee......................",
+        ".........................................................",
+        "...........................................a.............",
+        ".........................................................",
+        "........................................................."
+      ],
+      "legend": {
+        "a": "minecraft:chain[axis=y,waterlogged=true]",
+        "b": "minecraft:ladder[facing=east,waterlogged=true]",
+        "c": "magi:shipwreck_log[axis=x]",
+        "d": "magi:shipwreck_log[axis=y]",
+        "e": "magi:shipwreck_planks",
+        "f": "magi:shipwreck_stairs[facing=east,half=bottom,waterlogged=true]",
+        "g": "magi:shipwreck_stairs[facing=north,half=bottom,waterlogged=true]",
+        "h": "magi:shipwreck_stairs[facing=west,half=bottom,waterlogged=true]",
+        "i": "minecraft:mossy_cobblestone",
+        "j": "minecraft:prismarine",
+        "k": "minecraft:prismarine_wall[up=true,waterlogged=true]",
+        "l": "minecraft:warped_planks",
+        "m": "minecraft:warped_trapdoor[facing=north,half=top,open=false,waterlogged=true]",
+        "n": "minecraft:water"
+      }
+    },
+    {
+      "id": "y7",
+      "type": "grid",
+      "at": [
+        0,
+        7,
+        0
+      ],
+      "rows": [
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".....kkkkkkkpjkkkkkjjqjkkkkkkkkmjmjqj....................",
+        "...kkdehqaqqqqqqqqqqqfqqqqqqqqqqqqqfqjkkk................",
+        "...kqqqqqqqjqqqqqaqqqqaqqqqqqqqqqqqqajqqqkk..............",
+        "...khdehqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkk............",
+        "...kqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqaqqqk.....n......",
+        "...aqqqqqqqqqqqjcqqqqqqqjjqqqqqqqqqqqqqqjjqqp....in......",
+        "...aqqqqqqqqqqqqqqqqqqqqjjqqqqqqqqqqqqqqjjqqk....in......",
+        "...kqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqaqqqk.....n.o....",
+        "...khdehqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqkk............",
+        "...kqqqqqqqjqqqqqaaqqqaqqqqqqqqqqqqqajqqqkk..............",
+        "...kkdehqaqqqqqqqqqqqgqqqqqqqqqqqqqgqjkkl................",
+        ".....kkkkkkkpjkkkkkjjqjkqqqqqqqqjkjqj....................",
+        ".........................................................",
+        "...........................................b.............",
+        ".........................................................",
+        "........................................................."
+      ],
+      "legend": {
+        "a": "minecraft:barrel[facing=up]",
+        "b": "minecraft:chain[axis=y,waterlogged=true]",
+        "c": "minecraft:ladder[facing=east,waterlogged=true]",
+        "d": "magi:hammock[facing=east,waterlogged=true]",
+        "e": "magi:hammock[facing=west,waterlogged=true]",
+        "f": "magi:ship_cannon[facing=north,waterlogged=true]",
+        "g": "magi:ship_cannon[facing=south,waterlogged=true]",
+        "h": "magi:shipwreck_fence[waterlogged=true]",
+        "i": "magi:shipwreck_log[axis=x]",
+        "j": "magi:shipwreck_log[axis=y]",
+        "k": "magi:shipwreck_planks",
+        "l": "minecraft:moss_block",
+        "m": "minecraft:mossy_cobblestone",
+        "n": "minecraft:prismarine_bricks",
+        "o": "minecraft:prismarine_wall[up=true,waterlogged=true]",
+        "p": "minecraft:warped_planks",
+        "q": "minecraft:water"
+      }
+    },
+    {
+      "id": "y8",
+      "type": "grid",
+      "at": [
+        0,
+        8,
+        0
+      ],
+      "rows": [
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".....hhhhmhhhghhhhhghfihhhhhhhhjgjhfh....................",
+        "..hhhnnennnnnnnnnnnnnnnnnnnnnnnnnnnnnghhhh...............",
+        "..hnnnnnnnngnnnnnnnnnnnnnnnnnnnnnnnnngnnnnhh.............",
+        "..hnennennnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnhm...........",
+        "..hnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnh.....k.....",
+        "..mnnnnnnnnnnnngdnnnnnnnggnnnnnnnnnnnnnnggnnnh...fkk.....",
+        "..hnnnnnnnnnnnnnnnnnnnnnggnnnnnnnnnnnnnnggnnnh...fkk.....",
+        "..hnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnbnnnnh.....kl....",
+        "..hnennennnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnhh...........",
+        "..hnnnnnnnngnnnnnbnnnnnnnnnnnnnnnnnnngnnnnhh.............",
+        "..hhhnnenannnnnnnnnnnnnnnnnnnnnnnnnnnghhhh...............",
+        ".....hhhhhhhhghhhhhghfhhinnnnnhhgmhfh....................",
+        "...........................................c.............",
+        ".........................................................",
+        ".........................................................",
+        "........................................................."
+      ],
+      "legend": {
+        "a": "minecraft:barrel[facing=east]",
+        "b": "minecraft:barrel[facing=up]",
+        "c": "minecraft:chain[axis=y,waterlogged=true]",
+        "d": "minecraft:ladder[facing=east,waterlogged=true]",
+        "e": "magi:shipwreck_fence[waterlogged=true]",
+        "f": "magi:shipwreck_log[axis=x]",
+        "g": "magi:shipwreck_log[axis=y]",
+        "h": "magi:shipwreck_planks",
+        "i": "minecraft:moss_block",
+        "j": "minecraft:mossy_cobblestone",
+        "k": "minecraft:prismarine_bricks",
+        "l": "minecraft:prismarine_wall[up=true,waterlogged=true]",
+        "m": "minecraft:warped_planks",
+        "n": "minecraft:water"
+      }
+    },
+    {
+      "id": "y9",
+      "type": "grid",
+      "at": [
+        0,
+        9,
+        0
+      ],
+      "rows": [
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".....eeeeeeeedejeeedeeejeeeeeeeedefeed...................",
+        "..eeekkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkeeee...............",
+        "..jkkkkkkkkdkkkkkkkkkkkkkkkkkkkkkkkkkdkkkkeee............",
+        "..ekkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkke...........",
+        "..ekkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkke..........",
+        "..ekkkkkkkkkkikdckkkkkkkddkkkkkkkkkkkkkkddkkkke..bgg.....",
+        "..ekkkkkkkkkkkkkkkkkkkkkddkkkkkkkkkkikkkddkkkke..bgg.....",
+        "..ekkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkke.....h....",
+        "..ekkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkke...........",
+        "..ekkkkkkkkdkkkkkkkkkkkkkkkkkkkkkkkkkdkkkkeee............",
+        "..eeekkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkeeee...............",
+        ".....eeeeeeeedeeeeedeeeeeeeeeeeedeeeed...................",
+        "...........................................a.............",
+        ".........................................................",
+        ".........................................................",
+        "........................................................."
+      ],
+      "legend": {
+        "a": "minecraft:chain[axis=y,waterlogged=true]",
+        "b": "minecraft:dark_prismarine",
+        "c": "minecraft:ladder[facing=east,waterlogged=true]",
+        "d": "magi:shipwreck_log[axis=y]",
+        "e": "magi:shipwreck_planks",
+        "f": "minecraft:moss_block",
+        "g": "minecraft:prismarine_bricks",
+        "h": "minecraft:prismarine_wall[up=true,waterlogged=true]",
+        "i": "minecraft:soul_lantern[hanging=true,waterlogged=true]",
+        "j": "minecraft:warped_planks",
+        "k": "minecraft:water"
+      }
+    },
+    {
+      "id": "y10",
+      "type": "grid",
+      "at": [
+        0,
+        10,
+        0
+      ],
+      "rows": [
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".....jjhijjjjjjjjjjjjjjjjjjjjjjjhhijjj...................",
+        "..jjjgggggggggggggggggggggggggggggggggjjjjj..............",
+        "..gggggggggggggggggggggggggggggggggggggggggjjj...........",
+        "..ggggggggggggggggggggggggggggggggggggggggggggj..........",
+        "..gggggggggggggggggggggggggmlllggggggggggggggggj..d......",
+        "..gggggggggggggfegggggggffgmlllgggggggggffgggggg.bbj.....",
+        "..ggggggggggggggggggggggffgllllgggggggggffgggggg.bbj.....",
+        "..gggggggggggggggggggggggggllllggggggggggggggggj..c.k....",
+        "..ggggggggggggggggggggggggggggggggggggggggggggj..........",
+        "..gggggggggggggggggggggggggggggggggggggggggjjj...........",
+        "..jjjgggggggggggggggggggggggggggggggggjjjjj..............",
+        ".....jjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjj...................",
+        "...........................................a.............",
+        ".........................................................",
+        ".........................................................",
+        "........................................................."
+      ],
+      "legend": {
+        "a": "minecraft:chain[axis=y,waterlogged=true]",
+        "b": "minecraft:dark_prismarine",
+        "c": "minecraft:dark_prismarine_stairs[facing=north,waterlogged=true]",
+        "d": "minecraft:dark_prismarine_stairs[facing=south,waterlogged=true]",
+        "e": "minecraft:ladder[facing=east,waterlogged=true]",
+        "f": "magi:shipwreck_log[axis=y]",
+        "g": "magi:shipwreck_planks",
+        "h": "minecraft:moss_block",
+        "i": "minecraft:mossy_cobblestone",
+        "j": "minecraft:oxidized_cut_copper",
+        "k": "minecraft:prismarine_wall[up=true,waterlogged=true]",
+        "l": "minecraft:warped_trapdoor[facing=north,half=top,open=false,waterlogged=true]",
+        "m": "minecraft:water"
+      }
+    },
+    {
+      "id": "y11",
+      "type": "grid",
+      "at": [
+        0,
+        11,
+        0
+      ],
+      "rows": [
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        "qsssssssss...............................................",
+        "qlkkkkkkkkkkkkl......jj...j..j.j.jj.jj...................",
+        "qmbbAAAAAAAAeunnnnnnp.c......c......c.jnnnn..............",
+        "qmbAAAAAAAAAAAnnnnnnpc.h....dd.yyh..a.onAAAnnn...........",
+        "qmAAAAAAAAAAAAn.....................a.onAAAAAAnn.........",
+        "qmAAAAAAAAAAAAny.cd.............c..y..onAAAAAAAAn........",
+        "qmAAAxvvvAAAAAA......yy.ll.......c.yy.onllAAAAAAn.gg.....",
+        "qmAAAAvvvwAAAAA.........ll............onllAAAAAAn.gg.....",
+        "qmAAAAAAAAAAAAnc...y.cc..y......y.....onAAAAAAAAn...t....",
+        "qmAAAAAAAAAAAAnc......a...y.....y..ad.onAAAAAAnn.........",
+        "qmaAAAAAAAAAAAnnnnnnp............i.n..onAAAnnn...........",
+        "qmfaAAAAAAAvvvnnnnnnp....c..y...c...y.jnnzn..............",
+        "qlkkkkkkkkkkkkl......jjjjcjjjjjjcjjjj......m.............",
+        "qrrrrrrrrr.................................m.............",
+        ".........................................................",
+        ".........................................................",
+        "........................................................."
+      ],
+      "legend": {
+        "a": "minecraft:barrel[facing=up]",
+        "b": "minecraft:bookshelf",
+        "c": "minecraft:bubble_coral[waterlogged=true]",
+        "d": "minecraft:bubble_coral_fan[waterlogged=true]",
+        "e": "minecraft:cartography_table",
+        "f": "minecraft:chest[facing=east,waterlogged=true]",
+        "g": "minecraft:dark_prismarine",
+        "h": "magi:ship_cannon[facing=north,waterlogged=true]",
+        "i": "magi:ship_cannon[facing=south,waterlogged=true]",
+        "j": "magi:shipwreck_fence[waterlogged=true]",
+        "k": "magi:shipwreck_log[axis=x]",
+        "l": "magi:shipwreck_log[axis=y]",
+        "m": "magi:shipwreck_log[axis=z]",
+        "n": "magi:shipwreck_planks",
+        "o": "magi:shipwreck_stairs[facing=east,half=bottom,waterlogged=true]",
+        "p": "magi:shipwreck_stairs[facing=west,half=bottom,waterlogged=true]",
+        "q": "minecraft:oxidized_cut_copper_stairs[facing=east,half=top,waterlogged=true]",
+        "r": "minecraft:oxidized_cut_copper_stairs[facing=north,half=top,waterlogged=true]",
+        "s": "minecraft:oxidized_cut_copper_stairs[facing=south,half=top,waterlogged=true]",
+        "t": "minecraft:prismarine_wall[up=true,waterlogged=true]",
+        "u": "minecraft:spruce_planks",
+        "v": "minecraft:spruce_slab[type=top,waterlogged=true]",
+        "w": "minecraft:spruce_stairs[facing=east,half=bottom,waterlogged=true]",
+        "x": "minecraft:spruce_stairs[facing=west,half=bottom,waterlogged=true]",
+        "y": "minecraft:tube_coral_fan[waterlogged=true]",
+        "z": "minecraft:warped_planks",
+        "A": "minecraft:water"
+      }
+    },
+    {
+      "id": "y12",
+      "type": "grid",
+      "at": [
+        0,
+        12,
+        0
+      ],
+      "rows": [
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".cdjdddgfdddddc..........................................",
+        ".dabkkkkkkkkkkddddde...................dddfg.............",
+        ".dikkkkkkkkkkkddddde...................dddddddd..........",
+        ".dkkkkkkkkkkkkd........................dddddddddd........",
+        ".dkkkkkkkkkkkkd........................dddddjddddd.......",
+        ".dkkkkkkkkkkkkk.........cc.............dccdjdddddd.......",
+        ".dkkkkkkkkkkkkk.........cc.............dccddddjddd..h....",
+        ".dkkkkkkkkkkkkd........................ddddddddddd..h....",
+        ".dkkkkkkkkkkkkd........................dddddddddd...h....",
+        ".dkkkkkkkkkkkkddddde...................ddddddjd..........",
+        ".dkikkkkkkkkkkddddde...................jdjdd.............",
+        ".cdddddddgddddc..........................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        "........................................................."
+      ],
+      "legend": {
+        "a": "minecraft:bookshelf",
+        "b": "magi:ship_globe[facing=south,waterlogged=true]",
+        "c": "magi:shipwreck_log[axis=y]",
+        "d": "magi:shipwreck_planks",
+        "e": "magi:shipwreck_stairs[facing=west,half=bottom,waterlogged=true]",
+        "f": "minecraft:moss_block",
+        "g": "minecraft:mossy_cobblestone",
+        "h": "minecraft:prismarine_wall[up=true,waterlogged=true]",
+        "i": "minecraft:soul_lantern[hanging=false,waterlogged=true]",
+        "j": "minecraft:warped_planks",
+        "k": "minecraft:water"
+      }
+    },
+    {
+      "id": "y13",
+      "type": "grid",
+      "at": [
+        0,
+        13,
+        0
+      ],
+      "rows": [
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".hriddiiiiddmmh..........................................",
+        ".issssssssssssiiiil....................hffhf.............",
+        ".essssssssssssiiiil....................q...cfhf..........",
+        ".essssssssssssi...........................a....fh........",
+        ".issssssssssssi..................................f.......",
+        ".essssssssssssk.........pp..............hhq..ggg.........",
+        ".essssssssssssj.........pp..............hh...ggg....n....",
+        ".issssssssssssi............................b..qq.f..o....",
+        ".essssssssssssi........................q...c...fh...n....",
+        ".essssssssssssriiil......................a..fhf..........",
+        ".issssssssssssiiiil....................hffhf.............",
+        ".hiiddiiimddiih..........................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        "........................................................."
+      ],
+      "legend": {
+        "a": "minecraft:barrel[facing=up]",
+        "b": "minecraft:bubble_coral[waterlogged=true]",
+        "c": "minecraft:bubble_coral_fan[waterlogged=true]",
+        "d": "minecraft:glass_pane[east=true,west=true,waterlogged=true]",
+        "e": "minecraft:glass_pane[north=true,south=true,waterlogged=true]",
+        "f": "magi:shipwreck_fence[waterlogged=true]",
+        "g": "magi:shipwreck_log[axis=x]",
+        "h": "magi:shipwreck_log[axis=y]",
+        "i": "magi:shipwreck_planks",
+        "j": "magi:shipwreck_stairs[facing=north,half=top,waterlogged=true]",
+        "k": "magi:shipwreck_stairs[facing=south,half=top,waterlogged=true]",
+        "l": "magi:shipwreck_stairs[facing=west,half=bottom,waterlogged=true]",
+        "m": "minecraft:moss_block",
+        "n": "minecraft:prismarine_wall[up=true,waterlogged=true]",
+        "o": "minecraft:sea_lantern",
+        "p": "minecraft:stripped_oak_wood[axis=y]",
+        "q": "minecraft:tube_coral_fan[waterlogged=true]",
+        "r": "minecraft:warped_planks",
+        "s": "minecraft:water"
+      }
+    },
+    {
+      "id": "y14",
+      "type": "grid",
+      "at": [
+        0,
+        14,
+        0
+      ],
+      "rows": [
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".deeaakeeeaahid..........................................",
+        ".elllllllllllleeeg.......................................",
+        ".blllllllllllleeeg.......................................",
+        ".blllllllllllle..........................................",
+        ".elllllllllllle..........................................",
+        ".blllllllllllle.........jj..............dd.....fccc......",
+        ".blllllllllllle.........jj..............dd.....fccc......",
+        ".ellllllllllllk..........................................",
+        ".blllllllllllle..........................................",
+        ".blllllllllllleeeg.......................................",
+        ".elllllllllllleeeg.......................................",
+        ".deeaaeeeeaaeed..........................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        "........................................................."
+      ],
+      "legend": {
+        "a": "minecraft:glass_pane[east=true,west=true,waterlogged=true]",
+        "b": "minecraft:glass_pane[north=true,south=true,waterlogged=true]",
+        "c": "magi:shipwreck_log[axis=x]",
+        "d": "magi:shipwreck_log[axis=y]",
+        "e": "magi:shipwreck_planks",
+        "f": "magi:shipwreck_slab[type=bottom,waterlogged=true]",
+        "g": "magi:shipwreck_stairs[facing=west,half=bottom,waterlogged=true]",
+        "h": "minecraft:moss_block",
+        "i": "minecraft:mossy_cobblestone",
+        "j": "minecraft:stripped_oak_wood[axis=y]",
+        "k": "minecraft:warped_planks",
+        "l": "minecraft:water"
+      }
+    },
+    {
+      "id": "y15",
+      "type": "grid",
+      "at": [
+        0,
+        15,
+        0
+      ],
+      "rows": [
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".bccciccccccgfb..........................................",
+        ".ijjjjjjjjjjjjcce........................................",
+        ".cjjjjjjjjjjjjcce........................................",
+        ".cjjjjjjjjjjjjc..........................................",
+        ".cjjjjjjjjjjjjc..........................................",
+        ".cjjjjjjjjjjjjc.........bb..............hh........daaa...",
+        ".cjjjjjjjjjjjjc.........bb..............hh........daaa...",
+        ".cjjjjjjjjjjjjc..........................................",
+        ".cjjjjjjjjjjjjc..........................................",
+        ".cjjjjjjjjjjjjcce........................................",
+        ".cjjjjjjjjjjjjcce........................................",
+        ".bcccccccccccib..........................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        "........................................................."
+      ],
+      "legend": {
+        "a": "magi:shipwreck_log[axis=x]",
+        "b": "magi:shipwreck_log[axis=y]",
+        "c": "magi:shipwreck_planks",
+        "d": "magi:shipwreck_slab[type=bottom,waterlogged=true]",
+        "e": "magi:shipwreck_stairs[facing=west,half=bottom,waterlogged=true]",
+        "f": "minecraft:moss_block",
+        "g": "minecraft:mossy_cobblestone",
+        "h": "minecraft:stripped_oak_wood[axis=y]",
+        "i": "minecraft:warped_planks",
+        "j": "minecraft:water"
+      }
+    },
+    {
+      "id": "y16",
+      "type": "grid",
+      "at": [
+        0,
+        16,
+        0
+      ],
+      "rows": [
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        "fhhhhhhhhh...............................................",
+        "feeeeeeeeeeeeee..........................................",
+        "febbbbbbbbbbbbjd.........................................",
+        "febbbbbbbbbbbbbd.........................................",
+        "febbbbbbbbbbbbe..........................................",
+        "febbjbbbbbbbbbe..........................................",
+        "febbbbbbbbbbbbe.........aa..............ii...........cccc",
+        "febbbbbbjbbbbbe.........aa..............ii...........cccc",
+        "febbbbbbbbbbbbe..........................................",
+        "febbbbjbbbbbbbe..........................................",
+        "febbbbbbbbbbbbbd.........................................",
+        "febbbbbbjbbbbbbd.........................................",
+        "feeeeeeeeeeeeee..........................................",
+        "fggggggggg...............................................",
+        ".........................................................",
+        ".........................................................",
+        "........................................................."
+      ],
+      "legend": {
+        "a": "magi:shipwreck_log[axis=y]",
+        "b": "magi:shipwreck_planks",
+        "c": "magi:shipwreck_slab[type=bottom,waterlogged=true]",
+        "d": "magi:shipwreck_stairs[facing=west,half=bottom,waterlogged=true]",
+        "e": "minecraft:oxidized_cut_copper",
+        "f": "minecraft:oxidized_cut_copper_stairs[facing=east,half=top,waterlogged=true]",
+        "g": "minecraft:oxidized_cut_copper_stairs[facing=north,half=top,waterlogged=true]",
+        "h": "minecraft:oxidized_cut_copper_stairs[facing=south,half=top,waterlogged=true]",
+        "i": "minecraft:stripped_oak_wood[axis=y]",
+        "j": "minecraft:warped_planks"
+      }
+    },
+    {
+      "id": "y17",
+      "type": "grid",
+      "at": [
+        0,
+        17,
+        0
+      ],
+      "rows": [
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".h.ffffff.fffff..........................................",
+        ".f..l.......l............................................",
+        ".f..a...c.l...c...........d..............................",
+        ".f............f..........................................",
+        ".f.........b..f.e...g....................................",
+        ".i..c...hh.b..f.........hh..............hh...............",
+        ".i.h....hh....f.........hh..............hh...............",
+        ".f..l......l..f..........................................",
+        "......kcb.....f...........d..............................",
+        "....j....................................................",
+        ".f..b.....cc.............................................",
+        ".hfffffff.fffff..........................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        "........................................................."
+      ],
+      "legend": {
+        "a": "minecraft:barrel[facing=up]",
+        "b": "minecraft:bubble_coral[waterlogged=true]",
+        "c": "minecraft:bubble_coral_fan[waterlogged=true]",
+        "d": "minecraft:chain[axis=y,waterlogged=true]",
+        "e": "minecraft:gray_wool",
+        "f": "magi:shipwreck_fence[waterlogged=true]",
+        "g": "magi:shipwreck_log[axis=x]",
+        "h": "magi:shipwreck_log[axis=y]",
+        "i": "minecraft:oxidized_cut_copper",
+        "j": "minecraft:oxidized_cut_copper_slab[type=bottom,waterlogged=true]",
+        "k": "minecraft:spruce_slab[type=bottom,waterlogged=true]",
+        "l": "minecraft:tube_coral_fan[waterlogged=true]"
+      }
+    },
+    {
+      "id": "y18",
+      "type": "grid",
+      "at": [
+        0,
+        18,
+        0
+      ],
+      "rows": [
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".e........................................d..............",
+        "..........................................d..............",
+        "..........................d...............b..............",
+        "..........................d...............c..............",
+        "................d.fh.....................................",
+        ".i......gg..............gg..............gg...............",
+        ".i.j....gg..............gg..............gg...............",
+        ".........................................................",
+        "..........................c..............................",
+        "..........................................a..............",
+        ".........................................................",
+        ".e.......................................................",
+        ".........................................................",
+        "..........................d..............................",
+        ".........................................................",
+        "........................................................."
+      ],
+      "legend": {
+        "a": "minecraft:black_wool",
+        "b": "minecraft:chain[axis=y,waterlogged=true]",
+        "c": "minecraft:cyan_wool",
+        "d": "minecraft:gray_wool",
+        "e": "magi:shipwreck_fence[waterlogged=true]",
+        "f": "magi:shipwreck_log[axis=x]",
+        "g": "magi:shipwreck_log[axis=y]",
+        "h": "magi:stripped_shipwreck_log[axis=x]",
+        "i": "minecraft:oxidized_cut_copper",
+        "j": "minecraft:spruce_trapdoor[facing=east,half=bottom,open=true,waterlogged=true]"
+      }
+    },
+    {
+      "id": "y19",
+      "type": "grid",
+      "at": [
+        0,
+        19,
+        0
+      ],
+      "rows": [
+        ".........................................................",
+        ".........................................................",
+        "..........................d..............................",
+        ".........................................................",
+        "he........................................d..............",
+        "..........................d...............d..............",
+        "..........................c...............c..............",
+        "..........................c...............c..............",
+        "...............cff........d..............................",
+        "........gg..............gg..............ggb..............",
+        "........gg..............ggd.............gg...............",
+        ".........................................................",
+        "..........................d..............................",
+        "..........................................a..............",
+        "..........................d..............................",
+        "he........................................b..............",
+        ".........................................................",
+        "..........................c..............................",
+        ".........................................................",
+        "........................................................."
+      ],
+      "legend": {
+        "a": "minecraft:black_wool",
+        "b": "minecraft:chain[axis=y,waterlogged=true]",
+        "c": "minecraft:cyan_wool",
+        "d": "minecraft:gray_wool",
+        "e": "magi:shipwreck_fence[waterlogged=true]",
+        "f": "magi:shipwreck_log[axis=x]",
+        "g": "magi:shipwreck_log[axis=y]",
+        "h": "minecraft:soul_lantern[hanging=true,waterlogged=true]"
+      }
+    },
+    {
+      "id": "y20",
+      "type": "grid",
+      "at": [
+        0,
+        20,
+        0
+      ],
+      "rows": [
+        ".........................................................",
+        ".........................................................",
+        "..........................d..............................",
+        ".........................................................",
+        "ee........................................d..............",
+        "..........................d...............d..............",
+        "..........................c...............d..............",
+        "..........................c...............a..............",
+        "...........c..fff.........d..............................",
+        "........gg..............gg..............ggd..............",
+        "........gg..............ggd.............gg...............",
+        ".........................................................",
+        "..........................d...............b..............",
+        "..........................................d..............",
+        "..........................d..............................",
+        "ee........................................d..............",
+        ".........................................................",
+        "..........................c..............................",
+        ".........................................................",
+        "........................................................."
+      ],
+      "legend": {
+        "a": "minecraft:black_wool",
+        "b": "minecraft:chain[axis=y,waterlogged=true]",
+        "c": "minecraft:cyan_wool",
+        "d": "minecraft:gray_wool",
+        "e": "magi:shipwreck_fence[waterlogged=true]",
+        "f": "magi:shipwreck_log[axis=x]",
+        "g": "magi:shipwreck_log[axis=y]"
+      }
+    },
+    {
+      "id": "y21",
+      "type": "grid",
+      "at": [
+        0,
+        21,
+        0
+      ],
+      "rows": [
+        ".........................................................",
+        ".........................................................",
+        "..........................d..............................",
+        "..........................b..............................",
+        "..........................d...............d..............",
+        "..........................d...............d..............",
+        "..........................d...............d..............",
+        "..........................a...............a..............",
+        "...........cdee...........d...............d..............",
+        "........gg..............ff..............ffd..............",
+        "........gg..............ffc.............ff...............",
+        ".........................................................",
+        "..........................d...............d..............",
+        "..........................d...............d..............",
+        "..........................a...............a..............",
+        "..........................b...............d..............",
+        ".........................................................",
+        "..........................d..............................",
+        ".........................................................",
+        "........................................................."
+      ],
+      "legend": {
+        "a": "minecraft:black_wool",
+        "b": "minecraft:chain[axis=y,waterlogged=true]",
+        "c": "minecraft:cyan_wool",
+        "d": "minecraft:gray_wool",
+        "e": "magi:shipwreck_log[axis=x]",
+        "f": "magi:shipwreck_log[axis=y]",
+        "g": "minecraft:stripped_oak_wood[axis=y]"
+      }
+    },
+    {
+      "id": "y22",
+      "type": "grid",
+      "at": [
+        0,
+        22,
+        0
+      ],
+      "rows": [
+        ".........................................................",
+        ".........................................................",
+        "..........................c..............................",
+        "..........................c...............h..............",
+        "..........................c...............f..............",
+        "..........................c...............f..............",
+        "..........................c...............f..............",
+        "..........................a...............f..............",
+        "...........dd.............c...............f..............",
+        "........gg..............ee..............eef..............",
+        "........gg..............eeb.............eef..............",
+        "..........................................f..............",
+        "..........................c...............f..............",
+        "..........................c...............f..............",
+        "..........................a...............f..............",
+        "..........................c...............f..............",
+        "..........................c...............h..............",
+        "..........................c..............................",
+        ".........................................................",
+        "........................................................."
+      ],
+      "legend": {
+        "a": "minecraft:black_wool",
+        "b": "minecraft:cyan_wool",
+        "c": "minecraft:gray_wool",
+        "d": "magi:shipwreck_log[axis=x]",
+        "e": "magi:shipwreck_log[axis=y]",
+        "f": "magi:shipwreck_log[axis=z]",
+        "g": "minecraft:stripped_oak_wood[axis=y]",
+        "h": "minecraft:stripped_oak_wood[axis=z]"
+      }
+    },
+    {
+      "id": "y23",
+      "type": "grid",
+      "at": [
+        0,
+        23,
+        0
+      ],
+      "rows": [
+        ".........................................................",
+        "..........................f..............................",
+        "..........................e..............................",
+        "..........................e..............................",
+        "..........................e..............................",
+        "..........................e..............................",
+        "..........................e..............................",
+        "..........................e..............................",
+        ".....ba..ccc..............e..............................",
+        "........dd..............dde.............dd...............",
+        "........dd..............dde.............dd...............",
+        "..........................e..............................",
+        "..........................e..............................",
+        "..........................e..............................",
+        "..........................e..............................",
+        "..........................e..............................",
+        "..........................e..............................",
+        "..........................e..............................",
+        "..........................f..............................",
+        "........................................................."
+      ],
+      "legend": {
+        "a": "minecraft:cyan_wool",
+        "b": "minecraft:gray_wool",
+        "c": "magi:shipwreck_log[axis=x]",
+        "d": "magi:shipwreck_log[axis=y]",
+        "e": "magi:shipwreck_log[axis=z]",
+        "f": "minecraft:stripped_oak_wood[axis=z]"
+      }
+    },
+    {
+      "id": "y24",
+      "type": "grid",
+      "at": [
+        0,
+        24,
+        0
+      ],
+      "rows": [
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".....baccc...............................................",
+        "........dd..............ee..............dd...............",
+        "........dd..............ee..............dd...............",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        "........................................................."
+      ],
+      "legend": {
+        "a": "minecraft:cyan_wool",
+        "b": "minecraft:gray_wool",
+        "c": "magi:shipwreck_log[axis=x]",
+        "d": "magi:shipwreck_log[axis=y]",
+        "e": "minecraft:stripped_oak_wood[axis=y]"
+      }
+    },
+    {
+      "id": "y25",
+      "type": "grid",
+      "at": [
+        0,
+        25,
+        0
+      ],
+      "rows": [
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".....abb.................................................",
+        "........cc..............ee..............dd...............",
+        "........cc..............ee..............dd...............",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        "........................................................."
+      ],
+      "legend": {
+        "a": "minecraft:gray_wool",
+        "b": "magi:shipwreck_log[axis=x]",
+        "c": "magi:shipwreck_log[axis=y]",
+        "d": "minecraft:stripped_jungle_log[axis=y]",
+        "e": "minecraft:stripped_oak_wood[axis=y]"
+      }
+    },
+    {
+      "id": "y26",
+      "type": "grid",
+      "at": [
+        0,
+        26,
+        0
+      ],
+      "rows": [
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        "....cc...................................................",
+        "........dd..............dda.............ee...............",
+        "........dd..............dd..............bb...............",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        "........................................................."
+      ],
+      "legend": {
+        "a": "minecraft:chain[axis=y,waterlogged=true]",
+        "b": "minecraft:jungle_fence[waterlogged=true]",
+        "c": "magi:shipwreck_log[axis=x]",
+        "d": "magi:shipwreck_log[axis=y]",
+        "e": "minecraft:stripped_jungle_log[axis=y]"
+      }
+    },
+    {
+      "id": "y27",
+      "type": "grid",
+      "at": [
+        0,
+        27,
+        0
+      ],
+      "rows": [
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        "..........................a..............................",
+        ".........................................................",
+        ".........................................................",
+        "..ccc.....................a..............................",
+        "........ee..............dda.............bb...............",
+        "........be..............dd...............................",
+        "..........................a..............................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        "........................................................."
+      ],
+      "legend": {
+        "a": "minecraft:gray_wool",
+        "b": "minecraft:jungle_fence[waterlogged=true]",
+        "c": "magi:shipwreck_log[axis=x]",
+        "d": "magi:shipwreck_log[axis=y]",
+        "e": "minecraft:stripped_jungle_log[axis=y]"
+      }
+    },
+    {
+      "id": "y28",
+      "type": "grid",
+      "at": [
+        0,
+        28,
+        0
+      ],
+      "rows": [
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        "..........................b..............................",
+        ".........................................................",
+        "..........................a..............................",
+        ".dd.......................b..............................",
+        "........cc..............eeb..............................",
+        ".........c..............ee...............................",
+        "..........................b..............................",
+        ".........................................................",
+        ".........................................................",
+        "..........................b..............................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        "........................................................."
+      ],
+      "legend": {
+        "a": "minecraft:cyan_wool",
+        "b": "minecraft:gray_wool",
+        "c": "minecraft:jungle_fence[waterlogged=true]",
+        "d": "magi:shipwreck_log[axis=x]",
+        "e": "magi:shipwreck_log[axis=y]"
+      }
+    },
+    {
+      "id": "y29",
+      "type": "grid",
+      "at": [
+        0,
+        29,
+        0
+      ],
+      "rows": [
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        "..........................d..............................",
+        "..........................b..............................",
+        "..........................a..............................",
+        "..........................d..............................",
+        "........................eed..............................",
+        "........................ee...............................",
+        "..........................c..............................",
+        ".........................................................",
+        ".........................................................",
+        "..........................a..............................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        "........................................................."
+      ],
+      "legend": {
+        "a": "minecraft:black_wool",
+        "b": "minecraft:chain[axis=y,waterlogged=true]",
+        "c": "minecraft:cyan_wool",
+        "d": "minecraft:gray_wool",
+        "e": "magi:shipwreck_log[axis=y]"
+      }
+    },
+    {
+      "id": "y30",
+      "type": "grid",
+      "at": [
+        0,
+        30,
+        0
+      ],
+      "rows": [
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        "..........................c..............................",
+        "..........................c..............................",
+        "..........................c..............................",
+        "..........................a..............................",
+        "..........................c..............................",
+        "........................ddc..............................",
+        "........................dd...............................",
+        "..........................b..............................",
+        ".........................................................",
+        "..........................c..............................",
+        "..........................a..............................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        "........................................................."
+      ],
+      "legend": {
+        "a": "minecraft:black_wool",
+        "b": "minecraft:cyan_wool",
+        "c": "minecraft:gray_wool",
+        "d": "magi:shipwreck_log[axis=y]"
+      }
+    },
+    {
+      "id": "y31",
+      "type": "grid",
+      "at": [
+        0,
+        31,
+        0
+      ],
+      "rows": [
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        "..........................c..............................",
+        "..........................b..............................",
+        "..........................b..............................",
+        "..........................b..............................",
+        "..........................b..............................",
+        "..........................b..............................",
+        "........................aab..............................",
+        "........................aab..............................",
+        "..........................b..............................",
+        "..........................b..............................",
+        "..........................b..............................",
+        "..........................b..............................",
+        "..........................b..............................",
+        "..........................c..............................",
+        ".........................................................",
+        ".........................................................",
+        "........................................................."
+      ],
+      "legend": {
+        "a": "magi:shipwreck_log[axis=y]",
+        "b": "magi:shipwreck_log[axis=z]",
+        "c": "minecraft:stripped_oak_wood[axis=z]"
+      }
+    },
+    {
+      "id": "y32",
+      "type": "grid",
+      "at": [
+        0,
+        32,
+        0
+      ],
+      "rows": [
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        "........................aa...............................",
+        "........................aa...............................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        "........................................................."
+      ],
+      "legend": {
+        "a": "magi:shipwreck_log[axis=y]"
+      }
+    },
+    {
+      "id": "y33",
+      "type": "grid",
+      "at": [
+        0,
+        33,
+        0
+      ],
+      "rows": [
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".......................bbbb..............................",
+        "......................cbbbbb.............................",
+        "......................bbaabb.............................",
+        "......................cbaabb.............................",
+        "......................bbbbbb.............................",
+        ".......................bbbb..............................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        "........................................................."
+      ],
+      "legend": {
+        "a": "magi:shipwreck_log[axis=y]",
+        "b": "magi:shipwreck_planks",
+        "c": "minecraft:warped_planks"
+      }
+    },
+    {
+      "id": "y34",
+      "type": "grid",
+      "at": [
+        0,
+        34,
+        0
+      ],
+      "rows": [
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".......................aaaa..............................",
+        "......................a....a.............................",
+        "......................a.bb.a.............................",
+        "......................a.bb.a.............................",
+        "......................a....a.............................",
+        ".......................aaaa..............................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        "........................................................."
+      ],
+      "legend": {
+        "a": "magi:shipwreck_fence",
+        "b": "magi:shipwreck_log[axis=y]"
+      }
+    },
+    {
+      "id": "y35",
+      "type": "grid",
+      "at": [
+        0,
+        35,
+        0
+      ],
+      "rows": [
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        "........................a................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        "........................................................."
+      ],
+      "legend": {
+        "a": "magi:shipwreck_fence"
+      }
+    },
+    {
+      "id": "y36",
+      "type": "grid",
+      "at": [
+        0,
+        36,
+        0
+      ],
+      "rows": [
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        "........................a................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        "........................................................."
+      ],
+      "legend": {
+        "a": "magi:shipwreck_fence"
+      }
+    },
+    {
+      "id": "y37",
+      "type": "grid",
+      "at": [
+        0,
+        37,
+        0
+      ],
+      "rows": [
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        "........................a................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        ".........................................................",
+        "........................................................."
+      ],
+      "legend": {
+        "a": "magi:shipwreck_fence"
+      }
+    }
+  ],
+  "contents": [
+    {
+      "at": [
+        2,
+        11,
+        14
+      ],
+      "loot": "magi:chests/ship_cabin"
+    },
+    {
+      "at": [
+        40,
+        7,
+        9
+      ],
+      "loot": "magi:chests/ship_deck"
+    },
+    {
+      "at": [
+        20,
+        2,
+        6
+      ],
+      "loot": "magi:chests/ship_hold"
+    },
+    {
+      "at": [
+        21,
+        2,
+        6
+      ],
+      "loot": "magi:chests/ship_hold"
+    }
+  ]
+}
