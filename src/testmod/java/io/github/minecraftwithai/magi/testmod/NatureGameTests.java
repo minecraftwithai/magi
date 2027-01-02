@@ -135,7 +135,7 @@ public final class NatureGameTests {
         MagiCraft.CAMPFIRES.values().forEach(one -> expected.add(one.get().asItem()));
         Stream.<ItemLike>of(MagiCrystals.EMBER_BRICKS.get(), MagiCrystals.FROST_BRICKS.get(), MagiCrystals.SAP_LANTERN.get(), MagiCrystals.REINFORCED_HANDLE.get(),
                 MagiCrystals.PRECIOUS_SHARD.get(), MagiCraft.MORTAR.get(), MagiCraft.GOLD_DUST.get(), MagiCraft.HORN_DUST.get(), MagiCraft.FAIRY_PIGMENT.get(),
-                MagiCraft.TIDE_FLASK.get(), MagiCraft.HORN_FLASK.get(), MagiCraft.CAPTURE_JAR.get(), MagiCraft.OWL_POST.get(), MagiWoods.MOSSY_ANCIENT_LOG.get())
+                MagiCraft.TIDE_FLASK.get(), MagiCraft.HORN_FLASK.get(), MagiCraft.CAPTURE_JAR.get(), MagiCraft.OWL_POST.get(), MagiWoods.MOSSY_ANCIENT_LOG.get(), MagiWoods.GLOOM_BRANCH.get())
                 .forEach(one -> expected.add(one.asItem()));
         expected.removeAll(made);
         equal(helper, List.of(), expected, "what cannot be made");
@@ -429,7 +429,7 @@ public final class NatureGameTests {
         helper.succeed();
     }
 
-    // The three wands.
+    // The wands. That of the gloom wood is in GloomGameTests.
 
     @GameTest(template = "empty", batch = "wood_fairy")
     public static void theFairyWoodBreaksNoBones(GameTestHelper helper) {

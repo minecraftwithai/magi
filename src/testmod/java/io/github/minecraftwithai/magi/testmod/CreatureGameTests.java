@@ -98,7 +98,7 @@ public final class CreatureGameTests {
     public static void eachOneLivesInItsPlace(GameTestHelper helper) {
         var grove = Set.of(MagiWorld.CREATURES_GROVE);
         livesIn(helper, MagiEntities.MOON_RABBIT.get(), grove);
-        livesIn(helper, MagiEntities.RAVEN.get(), grove);
+        livesIn(helper, MagiEntities.RAVEN.get(), Set.of(MagiWorld.CREATURES_GROVE, MagiWorld.HAUNTED_FOREST));
         livesIn(helper, MagiEntities.WITCH_TOAD.get(), Set.of(MagiWorld.CREATURES_GROVE, Biomes.SWAMP, Biomes.MANGROVE_SWAMP));
         helper.succeed();
     }

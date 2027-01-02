@@ -1,0 +1,23 @@
+{
+  "feature": "magi:fallen_gloom_log",
+  "placement": [
+    {
+      "type": "minecraft:rarity_filter",
+      "chance": 4
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:heightmap",
+      "heightmap": "MOTION_BLOCKING_NO_LEAVES"
+    },
+    {
+      "type": "minecraft:biome"
+    },
+    {
+      "type": "magi:outside_clearings",
+      "margin": 2
+    }
+  ]
+}

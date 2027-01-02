@@ -128,7 +128,8 @@ Do primeiro item até beber o suco.
 - [x] **Itens de combate:** lança de cobra, luvas da aranha, escudo do gigante, flecha de grifo, flecha fantasma, estilingue, capuz do lobo
 - [x] **Plantas do Nether:** brasa-de-alma, fungo-ácido
 - [x] Capa de invisibilidade
-- **Blocos e itens de ofício:** mesa de coleta, carga engarrafada, armadura de couro raro
+- **Blocos e itens de ofício:** mesa de coleta, carga engarrafada
+- [ ] **Anéis:** o Anel do Poder, com a pedra na cor da armadura guardada, e os 16 dos bichos. A lista está no [magi.md](magi.md#anéis)
 - **Poções:** Inversão, Domesticação, Asas, Sorte, Azar, Transmutação, Encantamento, Gigante
 - **Telas:** mesa de coleta, escolha de forma, aceite do rosto, escolha do encantamento, barras de fôlego e de calor
 - **Formas do jogador:** elfo, cobra, golem, lobisomem, fada, peixe
@@ -154,14 +155,17 @@ Do primeiro item até beber o suco.
 - [x] **Mobs:** fantasma, fantasma antigo, feiticeiro das trevas, esqueleto da ilha
 - [x] Basilisco, monstro da fossa
 - [x] **Itens:** ectoplasma, ectoplasma espesso, cinza de feiticeiro, presa de basilisco
-- **Itens, por desenhar:** osso pálido (úmido e seco), relógio lunar, cano de feiticeiro, pistola mágica, frasco de sangue, pó de teletransporte e a marca dele no chão, fragmento de vazio
+- **Itens, por desenhar:** osso pálido (úmido e seco), pistola mágica, frasco de sangue, pó de teletransporte e a marca dele no chão, fragmento de vazio
 - [x] Olho de basilisco, pele de basilisco
 - **Varinhas:** osso pálido, presa de basilisco, núcleo de golem
 - [x] **Armadura e ferramentas de basilisco**
 - [x] **Armas dos chefes:** âncora da fossa, espada vigia, cajado da salamandra-mãe (vermelho e azul), arraia de cristal, cetro da rainha, foice do fantasma e manopla do golem
 - [x] **Plantas:** cacto-de-sal, dedaleira
 - [x] **Veio do Véu:** minério, cristal bruto, cristal lapidado, pó, bloco de luz
-- **Blocos:** altar do Véu e o portal, blocos de espectro
+- [x] **Altar do Véu:** coração do Véu, adormecido e acordado, e pilar de runas
+- **Blocos:** o portal do Véu, blocos de espectro
+- [x] **Madeira sombria**, só da Floresta Mal-Assombrada: preta como carvão, com rachaduras cinza-azuladas, tábuas grafite e folhas azul-acinzentadas. O conjunto completo, as três árvores mortas e a varinha, com uma luz azul presa no cabo
+- [x] **Cemitério e castelo:** quatro lápides, sino rachado, relógio lunar e cano de feiticeiro
 - **Ferramentas de espectro:** madeira, pedra, ferro, diamante e netherite
 - **Poções:** Mira, Bomba, Duplicação, sinistra
 - **Ícones e efeitos:** Proteção, Encantar, Sangue, Morte, Trovão, Explosão, Teletransporte, Invocação, Possuir, Voo de fumaça, Gerar ovos, Mudança de tempo, e os aprimoramentos (Aprimorar Fogo, Aprimorar Água, Aprimorar Trovão, Aprimorar Gelo, Blocos permanentes, Munição de mana, Morte maior)

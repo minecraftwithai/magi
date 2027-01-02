@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:random_selector",
+  "config": {
+    "features": [
+      {
+        "chance": 0.1,
+        "feature": {
+          "feature": "magi:dead_gloom_tree_large",
+          "placement": []
+        }
+      },
+      {
+        "chance": 0.18,
+        "feature": {
+          "feature": "magi:dead_gloom_tree_medium",
+          "placement": []
+        }
+      },
+      {
+        "chance": 0.2,
+        "feature": {
+          "feature": "magi:dead_gloom_tree_small",
+          "placement": []
+        }
+      },
+      {
+        "chance": 0.06,
+        "feature": {
+          "feature": "minecraft:dark_oak",
+          "placement": []
+        }
+      }
+    ],
+    "default": {
+      "feature": "magi:gloom_tree",
+      "placement": []
+    }
+  }
+}

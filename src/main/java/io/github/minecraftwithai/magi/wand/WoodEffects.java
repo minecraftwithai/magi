@@ -7,6 +7,7 @@ import io.github.minecraftwithai.japi.api.event.GatherModifiersEvent;
 import io.github.minecraftwithai.magi.Magi;
 import io.github.minecraftwithai.magi.spell.Spells;
 import io.github.minecraftwithai.magi.wizard.Wizard;
+import io.github.minecraftwithai.magi.world.Nights;
 import java.util.Comparator;
 import java.util.Optional;
 import net.minecraft.core.Holder;
@@ -19,6 +20,8 @@ import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.tags.DamageTypeTags;
 import net.minecraft.world.damagesource.DamageSource;
+import net.minecraft.world.effect.MobEffectInstance;
+import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.ai.attributes.Attributes;
@@ -58,6 +61,7 @@ public final class WoodEffects {
     static final float WILLOW_DRINK = 0.25f;
     /** At least half a heart. */
     static final float WILLOW_SIP = 1;
+    static final int GLOOM_GLOW = 100;
 
     private static final int DROPS = 10;
     private static final String JUNGLE_NEAR = "magi:jungle_near";
@@ -101,6 +105,13 @@ public final class WoodEffects {
         }
     }
 
+    /** Gloom: who a spell hits shines in the dark and through the walls. */
+    public static void mark(ServerPlayer player, LivingEntity target) {
+        if (has(player, Wood.GLOOM)) {
+            target.addEffect(new MobEffectInstance(MobEffects.GLOWING, GLOOM_GLOW, 0, false, false), player);
+        }
+    }
+
     /** Fairy: no fall hurts. */
     @SubscribeEvent
     static void onFall(LivingFallEvent event) {
@@ -117,7 +128,7 @@ public final class WoodEffects {
             switch (wood) {
                 case OAK -> event.add(Modifier.flat(origin, Stat.RESERVE_MAX, OAK_MANA).onlyFor(Wizard.MANA));
                 case DARK_OAK -> {
-                    if (player.level().isNight()) {
+                    if (Nights.isNight(player)) {
                         event.add(Modifier.percent(origin, Stat.RANGE, DARK_OAK_RANGE));
                     }
                 }

@@ -33,6 +33,7 @@ import net.minecraft.world.entity.Mob;
 import net.minecraft.world.level.ChunkPos;
 import net.minecraft.world.level.ClipContext;
 import net.minecraft.world.level.GameType;
+import net.minecraft.world.level.biome.Biome;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.levelgen.Heightmap;
@@ -63,8 +64,8 @@ final class LandSteps {
         grove();
     }
 
-    /** @return the middle of the largest grove it saw */
-    private static BlockPos share(ServerLevel level) {
+    /** @return the middle of the largest land of this kind it saw */
+    static BlockPos share(ServerLevel level, ResourceKey<Biome> land) {
         var source = level.getChunkSource();
         boolean[][] groves = new boolean[SIDE][SIDE];
         int grove = 0;
@@ -72,7 +73,7 @@ final class LandSteps {
             for (int z = 0; z < SIDE; z++) {
                 BlockPos at = onMap(x, z);
                 groves[x][z] = source.getGenerator().getBiomeSource().getNoiseBiome(at.getX() >> 2, at.getY() >> 2, at.getZ() >> 2, source.randomState().sampler())
-                        .is(MagiWorld.CREATURES_GROVE);
+                        .is(land);
                 grove += groves[x][z] ? 1 : 0;
             }
         }
@@ -92,7 +93,7 @@ final class LandSteps {
                 }
             }
         }
-        LOGGER.info("SELF TEST the grove is {}% of the world; around {} it is {}%", 100f * grove / SIDE / SIDE, best, 100 * most / (2 * NEAR + 1) / (2 * NEAR + 1));
+        LOGGER.info("SELF TEST {} is {}% of the world; around {} it is {}%", land.location(), 100f * grove / SIDE / SIDE, best, 100 * most / (2 * NEAR + 1) / (2 * NEAR + 1));
         return best;
     }
 
@@ -106,7 +107,7 @@ final class LandSteps {
         int[] stacked = {0};
         step("the grove", server(player -> {
             ServerLevel level = player.serverLevel();
-            BlockPos at = share(level);
+            BlockPos at = share(level, MagiWorld.CREATURES_GROVE);
             Map<String, Integer> many = new TreeMap<>();
             ChunkPos.rangeClosed(new ChunkPos(at), AROUND).forEach(chunk -> level.getChunk(chunk.x, chunk.z));
             ChunkPos.rangeClosed(new ChunkPos(at), AROUND).forEach(chunk -> {
@@ -292,7 +293,7 @@ final class LandSteps {
     }
 
     /** A tree puts dirt under itself, also when that is the top of another one. */
-    private static boolean isOnATree(ServerLevel level, BlockPos pos) {
+    static boolean isOnATree(ServerLevel level, BlockPos pos) {
         return level.getBlockState(pos).is(BlockTags.DIRT) && level.getBlockState(pos.above()).is(BlockTags.LOGS)
                 && (level.getBlockState(pos.below()).is(BlockTags.LEAVES) || level.getBlockState(pos.below()).is(BlockTags.LOGS));
     }
@@ -305,7 +306,7 @@ final class LandSteps {
     }
 
     /** Looks for where one sees far, with water not far away. */
-    private static void clearing(ServerPlayer player, BlockPos middle, int which) {
+    static void clearing(ServerPlayer player, BlockPos middle, int which) {
         ServerLevel level = player.serverLevel();
         RandomSource random = RandomSource.create(which);
         double most = 0;

@@ -26,7 +26,7 @@ import net.minecraft.world.level.block.state.properties.NoteBlockInstrument;
 import net.minecraftforge.fml.util.ObfuscationReflectionHelper;
 import net.minecraftforge.registries.RegistryObject;
 
-/** The signs and the boats of the three woods. */
+/** The signs and the boats of the woods of the mod. */
 public final class MagiWoodcraft {
     public static final Map<Timber, Signs> SIGNS = new EnumMap<>(Timber.class);
     public static final Map<Timber, RegistryObject<TimberBoatItem>> BOATS = new EnumMap<>(Timber.class);

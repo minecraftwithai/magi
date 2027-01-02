@@ -1,0 +1,215 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "texture": "magi:block/rune_pillar",
+    "particle": "magi:block/rune_pillar_particle"
+  },
+  "elements": [
+    {
+      "from": [
+        3.0,
+        0.0,
+        3.0
+      ],
+      "to": [
+        13.0,
+        2.0,
+        13.0
+      ],
+      "faces": {
+        "east": {
+          "uv": [
+            0.0,
+            7.5,
+            2.5,
+            8.0
+          ],
+          "texture": "#texture"
+        },
+        "north": {
+          "uv": [
+            2.5,
+            7.5,
+            5.0,
+            8.0
+          ],
+          "texture": "#texture"
+        },
+        "west": {
+          "uv": [
+            5.0,
+            7.5,
+            7.5,
+            8.0
+          ],
+          "texture": "#texture"
+        },
+        "south": {
+          "uv": [
+            7.5,
+            7.5,
+            10.0,
+            8.0
+          ],
+          "texture": "#texture"
+        },
+        "up": {
+          "uv": [
+            5.0,
+            7.5,
+            2.5,
+            5.0
+          ],
+          "texture": "#texture"
+        },
+        "down": {
+          "uv": [
+            7.5,
+            5.0,
+            5.0,
+            7.5
+          ],
+          "texture": "#texture",
+          "cullface": "down"
+        }
+      }
+    },
+    {
+      "from": [
+        4.0,
+        2.0,
+        4.0
+      ],
+      "to": [
+        12.0,
+        14.0,
+        12.0
+      ],
+      "faces": {
+        "east": {
+          "uv": [
+            0.0,
+            2.0,
+            2.0,
+            5.0
+          ],
+          "texture": "#texture"
+        },
+        "north": {
+          "uv": [
+            2.0,
+            2.0,
+            4.0,
+            5.0
+          ],
+          "texture": "#texture"
+        },
+        "west": {
+          "uv": [
+            4.0,
+            2.0,
+            6.0,
+            5.0
+          ],
+          "texture": "#texture"
+        },
+        "south": {
+          "uv": [
+            6.0,
+            2.0,
+            8.0,
+            5.0
+          ],
+          "texture": "#texture"
+        },
+        "up": {
+          "uv": [
+            4.0,
+            2.0,
+            2.0,
+            0.0
+          ],
+          "texture": "#texture"
+        },
+        "down": {
+          "uv": [
+            6.0,
+            0.0,
+            4.0,
+            2.0
+          ],
+          "texture": "#texture"
+        }
+      }
+    },
+    {
+      "from": [
+        3.0,
+        14.0,
+        3.0
+      ],
+      "to": [
+        13.0,
+        16.0,
+        13.0
+      ],
+      "faces": {
+        "east": {
+          "uv": [
+            0.0,
+            10.5,
+            2.5,
+            11.0
+          ],
+          "texture": "#texture"
+        },
+        "north": {
+          "uv": [
+            2.5,
+            10.5,
+            5.0,
+            11.0
+          ],
+          "texture": "#texture"
+        },
+        "west": {
+          "uv": [
+            5.0,
+            10.5,
+            7.5,
+            11.0
+          ],
+          "texture": "#texture"
+        },
+        "south": {
+          "uv": [
+            7.5,
+            10.5,
+            10.0,
+            11.0
+          ],
+          "texture": "#texture"
+        },
+        "up": {
+          "uv": [
+            5.0,
+            10.5,
+            2.5,
+            8.0
+          ],
+          "texture": "#texture",
+          "cullface": "up"
+        },
+        "down": {
+          "uv": [
+            7.5,
+            8.0,
+            5.0,
+            10.5
+          ],
+          "texture": "#texture"
+        }
+      }
+    }
+  ]
+}

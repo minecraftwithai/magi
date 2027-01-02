@@ -6,6 +6,7 @@ import io.github.minecraftwithai.japi.api.event.GatherModifiersEvent;
 import io.github.minecraftwithai.japi.api.event.PowerEvent;
 import io.github.minecraftwithai.magi.Magi;
 import io.github.minecraftwithai.magi.wizard.Wizard;
+import io.github.minecraftwithai.magi.world.Nights;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.level.ServerPlayer;
@@ -47,7 +48,7 @@ public final class WandEffects {
             ResourceLocation origin = Magi.id(wand.thread().id());
             switch (wand.thread()) {
                 case MOON_THREAD -> {
-                    if (player.level().isNight()) {
+                    if (Nights.isNight(player)) {
                         event.add(Modifier.percent(origin, Stat.RESERVE_RECOVERY, MOON_RECOVERY).onlyFor(Wizard.MANA));
                     }
                 }

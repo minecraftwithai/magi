@@ -17,7 +17,8 @@ import net.minecraft.world.level.material.MapColor;
 public enum Timber {
     FAIRY(Wood.FAIRY, MapColor.COLOR_PURPLE, MapColor.COLOR_PURPLE, SoundType.CHERRY_WOOD, BlockSetType.CHERRY),
     ANCIENT(Wood.ANCIENT, MapColor.TERRACOTTA_RED, MapColor.TERRACOTTA_BROWN, SoundType.WOOD, BlockSetType.OAK),
-    BLOOD_WILLOW(Wood.BLOOD_WILLOW, MapColor.CRIMSON_STEM, MapColor.COLOR_BLACK, SoundType.WOOD, BlockSetType.DARK_OAK);
+    BLOOD_WILLOW(Wood.BLOOD_WILLOW, MapColor.CRIMSON_STEM, MapColor.COLOR_BLACK, SoundType.WOOD, BlockSetType.DARK_OAK),
+    GLOOM(Wood.GLOOM, MapColor.COLOR_GRAY, MapColor.COLOR_BLACK, SoundType.WOOD, BlockSetType.DARK_OAK);
 
     private final Wood wood;
     private final MapColor inside;
@@ -70,7 +71,7 @@ public enum Timber {
         return switch (this) {
             case FAIRY -> WoodType.CHERRY;
             case ANCIENT -> WoodType.OAK;
-            case BLOOD_WILLOW -> WoodType.DARK_OAK;
+            case BLOOD_WILLOW, GLOOM -> WoodType.DARK_OAK;
         };
     }
 

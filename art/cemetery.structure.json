@@ -1,0 +1,3619 @@
+{
+  "name": "cemetery",
+  "size": [
+    37,
+    24,
+    39
+  ],
+  "ground": 6,
+  "version": "1.20.1",
+  "seed": 11,
+  "palette": {
+    "stone": {
+      "stone": 6.0,
+      "andesite": 1.0,
+      "tuff": 1.0
+    },
+    "dirt": "dirt",
+    "grass": "grass_block",
+    "path": {
+      "dirt_path": 6.0,
+      "coarse_dirt": 1.0
+    },
+    "wall": {
+      "stone_bricks": 10.0,
+      "mossy_stone_bricks": 6.0,
+      "cracked_stone_bricks": 2.0,
+      "mossy_cobblestone": 1.0
+    },
+    "floor": {
+      "stone_bricks": 5.0,
+      "mossy_stone_bricks": 3.0,
+      "cracked_stone_bricks": 2.0
+    },
+    "slab": {
+      "stone_brick_slab": 3.0,
+      "mossy_stone_brick_slab": 2.0
+    },
+    "chiseled": "chiseled_stone_bricks",
+    "roof": {
+      "stone_brick_stairs": 3.0,
+      "mossy_stone_brick_stairs": 1.0
+    },
+    "pane": "purple_stained_glass_pane",
+    "gloom_bench": "magi:gloom_stairs[facing=south]",
+    "grave": {
+      "podzol": 3.0,
+      "coarse_dirt": 3.0,
+      "rooted_dirt": 1.0
+    },
+    "willow_log": "magi:blood_willow_log[axis=y]",
+    "willow_wood": "magi:blood_willow_wood[axis=y]",
+    "willow_leaf": "magi:blood_willow_leaves[persistent=true]",
+    "curtain": "magi:blood_willow_curtain",
+    "fox_low": "magi:foxglove[half=lower]",
+    "fox_up": "magi:foxglove[half=upper]",
+    "weed": {
+      "grass": 5.0,
+      "fern": 2.0,
+      "dead_bush": 3.0
+    }
+  },
+  "steps": [
+    {
+      "id": "rock",
+      "type": "box",
+      "start": [
+        0,
+        0,
+        0
+      ],
+      "end": [
+        36,
+        3,
+        38
+      ],
+      "block": "stone"
+    },
+    {
+      "id": "earth",
+      "type": "box",
+      "start": [
+        0,
+        4,
+        0
+      ],
+      "end": [
+        36,
+        5,
+        38
+      ],
+      "block": "dirt"
+    },
+    {
+      "id": "grass",
+      "type": "box",
+      "start": [
+        0,
+        6,
+        0
+      ],
+      "end": [
+        36,
+        6,
+        38
+      ],
+      "block": "grass"
+    },
+    {
+      "id": "clear",
+      "type": "box",
+      "start": [
+        1,
+        7,
+        1
+      ],
+      "end": [
+        35,
+        19,
+        37
+      ],
+      "block": "air"
+    },
+    {
+      "id": "way",
+      "type": "path",
+      "points": [
+        [
+          18.0,
+          6.0,
+          38.0
+        ],
+        [
+          19.0,
+          6.0,
+          30.0
+        ],
+        [
+          13.0,
+          6.0,
+          23.0
+        ],
+        [
+          12.0,
+          6.0,
+          16.0
+        ]
+      ],
+      "radius": 1.2,
+      "flat": true,
+      "block": "path"
+    },
+    {
+      "id": "way_crypt",
+      "type": "path",
+      "points": [
+        [
+          13.0,
+          6.0,
+          23.0
+        ],
+        [
+          18.0,
+          6.0,
+          16.5
+        ],
+        [
+          27.0,
+          6.0,
+          15.0
+        ]
+      ],
+      "radius": 1.0,
+      "flat": true,
+      "block": "path"
+    },
+    {
+      "id": "wall",
+      "type": "box",
+      "start": [
+        0,
+        7,
+        0
+      ],
+      "end": [
+        36,
+        7,
+        38
+      ],
+      "block": "wall",
+      "part": "walls"
+    },
+    {
+      "id": "bars",
+      "type": "box",
+      "start": [
+        0,
+        8,
+        0
+      ],
+      "end": [
+        36,
+        8,
+        38
+      ],
+      "block": "minecraft:iron_bars",
+      "part": "walls"
+    },
+    {
+      "id": "pillar00",
+      "type": "box",
+      "start": [
+        0,
+        7,
+        0
+      ],
+      "end": [
+        0,
+        9,
+        0
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "cap00",
+      "type": "box",
+      "start": [
+        0,
+        10,
+        0
+      ],
+      "end": [
+        0,
+        10,
+        0
+      ],
+      "block": "slab"
+    },
+    {
+      "id": "pillar01",
+      "type": "box",
+      "start": [
+        36,
+        7,
+        0
+      ],
+      "end": [
+        36,
+        9,
+        0
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "cap01",
+      "type": "box",
+      "start": [
+        36,
+        10,
+        0
+      ],
+      "end": [
+        36,
+        10,
+        0
+      ],
+      "block": "slab"
+    },
+    {
+      "id": "pillar10",
+      "type": "box",
+      "start": [
+        0,
+        7,
+        13
+      ],
+      "end": [
+        0,
+        9,
+        13
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "cap10",
+      "type": "box",
+      "start": [
+        0,
+        10,
+        13
+      ],
+      "end": [
+        0,
+        10,
+        13
+      ],
+      "block": "slab"
+    },
+    {
+      "id": "pillar11",
+      "type": "box",
+      "start": [
+        36,
+        7,
+        13
+      ],
+      "end": [
+        36,
+        9,
+        13
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "cap11",
+      "type": "box",
+      "start": [
+        36,
+        10,
+        13
+      ],
+      "end": [
+        36,
+        10,
+        13
+      ],
+      "block": "slab"
+    },
+    {
+      "id": "pillar20",
+      "type": "box",
+      "start": [
+        0,
+        7,
+        26
+      ],
+      "end": [
+        0,
+        9,
+        26
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "cap20",
+      "type": "box",
+      "start": [
+        0,
+        10,
+        26
+      ],
+      "end": [
+        0,
+        10,
+        26
+      ],
+      "block": "slab"
+    },
+    {
+      "id": "pillar21",
+      "type": "box",
+      "start": [
+        36,
+        7,
+        26
+      ],
+      "end": [
+        36,
+        9,
+        26
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "cap21",
+      "type": "box",
+      "start": [
+        36,
+        10,
+        26
+      ],
+      "end": [
+        36,
+        10,
+        26
+      ],
+      "block": "slab"
+    },
+    {
+      "id": "pillar30",
+      "type": "box",
+      "start": [
+        0,
+        7,
+        38
+      ],
+      "end": [
+        0,
+        9,
+        38
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "cap30",
+      "type": "box",
+      "start": [
+        0,
+        10,
+        38
+      ],
+      "end": [
+        0,
+        10,
+        38
+      ],
+      "block": "slab"
+    },
+    {
+      "id": "pillar31",
+      "type": "box",
+      "start": [
+        36,
+        7,
+        38
+      ],
+      "end": [
+        36,
+        9,
+        38
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "cap31",
+      "type": "box",
+      "start": [
+        36,
+        10,
+        38
+      ],
+      "end": [
+        36,
+        10,
+        38
+      ],
+      "block": "slab"
+    },
+    {
+      "id": "pillar_n0",
+      "type": "box",
+      "start": [
+        9,
+        7,
+        0
+      ],
+      "end": [
+        9,
+        9,
+        0
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "cap_n0",
+      "type": "box",
+      "start": [
+        9,
+        10,
+        0
+      ],
+      "end": [
+        9,
+        10,
+        0
+      ],
+      "block": "slab"
+    },
+    {
+      "id": "pillar_n1",
+      "type": "box",
+      "start": [
+        27,
+        7,
+        0
+      ],
+      "end": [
+        27,
+        9,
+        0
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "cap_n1",
+      "type": "box",
+      "start": [
+        27,
+        10,
+        0
+      ],
+      "end": [
+        27,
+        10,
+        0
+      ],
+      "block": "slab"
+    },
+    {
+      "id": "pillar_s0",
+      "type": "box",
+      "start": [
+        8,
+        7,
+        38
+      ],
+      "end": [
+        8,
+        9,
+        38
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "cap_s0",
+      "type": "box",
+      "start": [
+        8,
+        10,
+        38
+      ],
+      "end": [
+        8,
+        10,
+        38
+      ],
+      "block": "slab"
+    },
+    {
+      "id": "pillar_s1",
+      "type": "box",
+      "start": [
+        15,
+        7,
+        38
+      ],
+      "end": [
+        15,
+        10,
+        38
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "cap_s1",
+      "type": "box",
+      "start": [
+        15,
+        11,
+        38
+      ],
+      "end": [
+        15,
+        11,
+        38
+      ],
+      "block": "slab"
+    },
+    {
+      "id": "pillar_s2",
+      "type": "box",
+      "start": [
+        21,
+        7,
+        38
+      ],
+      "end": [
+        21,
+        10,
+        38
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "cap_s2",
+      "type": "box",
+      "start": [
+        21,
+        11,
+        38
+      ],
+      "end": [
+        21,
+        11,
+        38
+      ],
+      "block": "slab"
+    },
+    {
+      "id": "pillar_s3",
+      "type": "box",
+      "start": [
+        28,
+        7,
+        38
+      ],
+      "end": [
+        28,
+        9,
+        38
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "cap_s3",
+      "type": "box",
+      "start": [
+        28,
+        10,
+        38
+      ],
+      "end": [
+        28,
+        10,
+        38
+      ],
+      "block": "slab"
+    },
+    {
+      "id": "gate",
+      "type": "grid",
+      "at": [
+        16,
+        7,
+        38
+      ],
+      "plane": "south",
+      "rows": [
+        ".bbb.",
+        "bbbbb",
+        "bb..b",
+        "bb..b",
+        "bb..b"
+      ],
+      "legend": {
+        "b": "minecraft:iron_bars",
+        ".": "air"
+      }
+    },
+    {
+      "id": "gate_hole",
+      "type": "grid",
+      "at": [
+        16,
+        7,
+        38
+      ],
+      "plane": "south",
+      "rows": [
+        "a...a",
+        ".....",
+        "..aa.",
+        "..aa.",
+        "..aa."
+      ],
+      "legend": {
+        "a": "air"
+      }
+    },
+    {
+      "id": "gate_leaf",
+      "type": "box",
+      "start": [
+        19,
+        7,
+        36
+      ],
+      "end": [
+        19,
+        9,
+        37
+      ],
+      "block": "minecraft:iron_bars"
+    },
+    {
+      "id": "gate_lamp0",
+      "type": "box",
+      "start": [
+        15,
+        12,
+        38
+      ],
+      "end": [
+        15,
+        12,
+        38
+      ],
+      "block": "minecraft:soul_lantern"
+    },
+    {
+      "id": "gate_lamp1",
+      "type": "box",
+      "start": [
+        21,
+        12,
+        38
+      ],
+      "end": [
+        21,
+        12,
+        38
+      ],
+      "block": "minecraft:soul_lantern"
+    },
+    {
+      "id": "ch_floor",
+      "type": "box",
+      "start": [
+        7,
+        6,
+        3
+      ],
+      "end": [
+        17,
+        6,
+        15
+      ],
+      "block": "floor"
+    },
+    {
+      "id": "ch_wall",
+      "type": "box",
+      "start": [
+        7,
+        7,
+        3
+      ],
+      "end": [
+        17,
+        11,
+        15
+      ],
+      "block": "wall",
+      "part": "walls"
+    },
+    {
+      "id": "ch_in",
+      "type": "box",
+      "start": [
+        8,
+        7,
+        4
+      ],
+      "end": [
+        16,
+        11,
+        14
+      ],
+      "block": "air"
+    },
+    {
+      "id": "but00",
+      "type": "box",
+      "start": [
+        6,
+        7,
+        3
+      ],
+      "end": [
+        6,
+        9,
+        3
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "but_top00",
+      "type": "box",
+      "start": [
+        6,
+        10,
+        3
+      ],
+      "end": [
+        6,
+        10,
+        3
+      ],
+      "block": "minecraft:stone_brick_stairs[facing=east]"
+    },
+    {
+      "id": "but01",
+      "type": "box",
+      "start": [
+        18,
+        7,
+        3
+      ],
+      "end": [
+        18,
+        9,
+        3
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "but_top01",
+      "type": "box",
+      "start": [
+        18,
+        10,
+        3
+      ],
+      "end": [
+        18,
+        10,
+        3
+      ],
+      "block": "minecraft:stone_brick_stairs[facing=west]"
+    },
+    {
+      "id": "but10",
+      "type": "box",
+      "start": [
+        6,
+        7,
+        7
+      ],
+      "end": [
+        6,
+        9,
+        7
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "but_top10",
+      "type": "box",
+      "start": [
+        6,
+        10,
+        7
+      ],
+      "end": [
+        6,
+        10,
+        7
+      ],
+      "block": "minecraft:stone_brick_stairs[facing=east]"
+    },
+    {
+      "id": "but11",
+      "type": "box",
+      "start": [
+        18,
+        7,
+        7
+      ],
+      "end": [
+        18,
+        9,
+        7
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "but_top11",
+      "type": "box",
+      "start": [
+        18,
+        10,
+        7
+      ],
+      "end": [
+        18,
+        10,
+        7
+      ],
+      "block": "minecraft:stone_brick_stairs[facing=west]"
+    },
+    {
+      "id": "but20",
+      "type": "box",
+      "start": [
+        6,
+        7,
+        11
+      ],
+      "end": [
+        6,
+        9,
+        11
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "but_top20",
+      "type": "box",
+      "start": [
+        6,
+        10,
+        11
+      ],
+      "end": [
+        6,
+        10,
+        11
+      ],
+      "block": "minecraft:stone_brick_stairs[facing=east]"
+    },
+    {
+      "id": "but21",
+      "type": "box",
+      "start": [
+        18,
+        7,
+        11
+      ],
+      "end": [
+        18,
+        9,
+        11
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "but_top21",
+      "type": "box",
+      "start": [
+        18,
+        10,
+        11
+      ],
+      "end": [
+        18,
+        10,
+        11
+      ],
+      "block": "minecraft:stone_brick_stairs[facing=west]"
+    },
+    {
+      "id": "but30",
+      "type": "box",
+      "start": [
+        6,
+        7,
+        15
+      ],
+      "end": [
+        6,
+        9,
+        15
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "but_top30",
+      "type": "box",
+      "start": [
+        6,
+        10,
+        15
+      ],
+      "end": [
+        6,
+        10,
+        15
+      ],
+      "block": "minecraft:stone_brick_stairs[facing=east]"
+    },
+    {
+      "id": "but31",
+      "type": "box",
+      "start": [
+        18,
+        7,
+        15
+      ],
+      "end": [
+        18,
+        9,
+        15
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "but_top31",
+      "type": "box",
+      "start": [
+        18,
+        10,
+        15
+      ],
+      "end": [
+        18,
+        10,
+        15
+      ],
+      "block": "minecraft:stone_brick_stairs[facing=west]"
+    },
+    {
+      "id": "ch_roof",
+      "type": "roof",
+      "start": [
+        7,
+        12,
+        3
+      ],
+      "end": [
+        17,
+        15
+      ],
+      "ridge": "z",
+      "block": "roof",
+      "top": "slab",
+      "gable": "wall"
+    },
+    {
+      "id": "beam0",
+      "type": "box",
+      "start": [
+        8,
+        12,
+        5
+      ],
+      "end": [
+        16,
+        12,
+        5
+      ],
+      "block": "minecraft:dark_oak_log[axis=x]"
+    },
+    {
+      "id": "beam1",
+      "type": "box",
+      "start": [
+        8,
+        12,
+        8
+      ],
+      "end": [
+        16,
+        12,
+        8
+      ],
+      "block": "minecraft:dark_oak_log[axis=x]"
+    },
+    {
+      "id": "beam2",
+      "type": "box",
+      "start": [
+        8,
+        12,
+        11
+      ],
+      "end": [
+        16,
+        12,
+        11
+      ],
+      "block": "minecraft:dark_oak_log[axis=x]"
+    },
+    {
+      "id": "win00",
+      "type": "box",
+      "start": [
+        7,
+        8,
+        5
+      ],
+      "end": [
+        7,
+        10,
+        5
+      ],
+      "block": "pane"
+    },
+    {
+      "id": "win01",
+      "type": "box",
+      "start": [
+        17,
+        8,
+        5
+      ],
+      "end": [
+        17,
+        10,
+        5
+      ],
+      "block": "pane"
+    },
+    {
+      "id": "win10",
+      "type": "box",
+      "start": [
+        7,
+        8,
+        9
+      ],
+      "end": [
+        7,
+        10,
+        9
+      ],
+      "block": "pane"
+    },
+    {
+      "id": "win11",
+      "type": "box",
+      "start": [
+        17,
+        8,
+        9
+      ],
+      "end": [
+        17,
+        10,
+        9
+      ],
+      "block": "pane"
+    },
+    {
+      "id": "win20",
+      "type": "box",
+      "start": [
+        7,
+        8,
+        13
+      ],
+      "end": [
+        7,
+        10,
+        13
+      ],
+      "block": "pane"
+    },
+    {
+      "id": "win21",
+      "type": "box",
+      "start": [
+        17,
+        8,
+        13
+      ],
+      "end": [
+        17,
+        10,
+        13
+      ],
+      "block": "pane"
+    },
+    {
+      "id": "rose_window",
+      "type": "grid",
+      "at": [
+        11,
+        9,
+        3
+      ],
+      "plane": "north",
+      "rows": [
+        ".p.",
+        "ppp",
+        ".p."
+      ],
+      "legend": {
+        "p": "pane"
+      }
+    },
+    {
+      "id": "tower",
+      "type": "box",
+      "start": [
+        10,
+        7,
+        12
+      ],
+      "end": [
+        14,
+        20,
+        16
+      ],
+      "block": "wall",
+      "part": "walls"
+    },
+    {
+      "id": "tower_in",
+      "type": "box",
+      "start": [
+        11,
+        7,
+        13
+      ],
+      "end": [
+        13,
+        19,
+        15
+      ],
+      "block": "air"
+    },
+    {
+      "id": "tower_open",
+      "type": "box",
+      "start": [
+        11,
+        7,
+        12
+      ],
+      "end": [
+        13,
+        10,
+        12
+      ],
+      "block": "air"
+    },
+    {
+      "id": "tower_loft",
+      "type": "box",
+      "start": [
+        11,
+        16,
+        13
+      ],
+      "end": [
+        13,
+        16,
+        15
+      ],
+      "block": "minecraft:dark_oak_planks"
+    },
+    {
+      "id": "bell_holes_ns",
+      "type": "box",
+      "start": [
+        11,
+        17,
+        12
+      ],
+      "end": [
+        13,
+        19,
+        16
+      ],
+      "block": "air"
+    },
+    {
+      "id": "bell_holes_ew",
+      "type": "box",
+      "start": [
+        10,
+        17,
+        13
+      ],
+      "end": [
+        14,
+        19,
+        15
+      ],
+      "block": "air"
+    },
+    {
+      "id": "arch0",
+      "type": "box",
+      "start": [
+        11,
+        19,
+        16
+      ],
+      "end": [
+        11,
+        19,
+        16
+      ],
+      "block": "minecraft:stone_brick_stairs[facing=west,half=top]"
+    },
+    {
+      "id": "arch1",
+      "type": "box",
+      "start": [
+        13,
+        19,
+        16
+      ],
+      "end": [
+        13,
+        19,
+        16
+      ],
+      "block": "minecraft:stone_brick_stairs[facing=east,half=top]"
+    },
+    {
+      "id": "arch2",
+      "type": "box",
+      "start": [
+        11,
+        19,
+        12
+      ],
+      "end": [
+        11,
+        19,
+        12
+      ],
+      "block": "minecraft:stone_brick_stairs[facing=west,half=top]"
+    },
+    {
+      "id": "arch3",
+      "type": "box",
+      "start": [
+        13,
+        19,
+        12
+      ],
+      "end": [
+        13,
+        19,
+        12
+      ],
+      "block": "minecraft:stone_brick_stairs[facing=east,half=top]"
+    },
+    {
+      "id": "arch4",
+      "type": "box",
+      "start": [
+        10,
+        19,
+        13
+      ],
+      "end": [
+        10,
+        19,
+        13
+      ],
+      "block": "minecraft:stone_brick_stairs[facing=north,half=top]"
+    },
+    {
+      "id": "arch5",
+      "type": "box",
+      "start": [
+        10,
+        19,
+        15
+      ],
+      "end": [
+        10,
+        19,
+        15
+      ],
+      "block": "minecraft:stone_brick_stairs[facing=south,half=top]"
+    },
+    {
+      "id": "arch6",
+      "type": "box",
+      "start": [
+        14,
+        19,
+        13
+      ],
+      "end": [
+        14,
+        19,
+        13
+      ],
+      "block": "minecraft:stone_brick_stairs[facing=north,half=top]"
+    },
+    {
+      "id": "arch7",
+      "type": "box",
+      "start": [
+        14,
+        19,
+        15
+      ],
+      "end": [
+        14,
+        19,
+        15
+      ],
+      "block": "minecraft:stone_brick_stairs[facing=south,half=top]"
+    },
+    {
+      "id": "tower_roof",
+      "type": "box",
+      "start": [
+        10,
+        20,
+        12
+      ],
+      "end": [
+        14,
+        20,
+        16
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "tower_roof2",
+      "type": "box",
+      "start": [
+        11,
+        21,
+        13
+      ],
+      "end": [
+        13,
+        21,
+        15
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "tower_tip",
+      "type": "box",
+      "start": [
+        12,
+        22,
+        14
+      ],
+      "end": [
+        12,
+        23,
+        14
+      ],
+      "block": "minecraft:stone_brick_wall"
+    },
+    {
+      "id": "eave0",
+      "type": "box",
+      "start": [
+        10,
+        21,
+        13
+      ],
+      "end": [
+        10,
+        21,
+        13
+      ],
+      "block": "minecraft:stone_brick_stairs[facing=east]"
+    },
+    {
+      "id": "eave1",
+      "type": "box",
+      "start": [
+        10,
+        21,
+        14
+      ],
+      "end": [
+        10,
+        21,
+        14
+      ],
+      "block": "minecraft:stone_brick_stairs[facing=east]"
+    },
+    {
+      "id": "eave2",
+      "type": "box",
+      "start": [
+        10,
+        21,
+        15
+      ],
+      "end": [
+        10,
+        21,
+        15
+      ],
+      "block": "minecraft:stone_brick_stairs[facing=east]"
+    },
+    {
+      "id": "eave3",
+      "type": "box",
+      "start": [
+        14,
+        21,
+        13
+      ],
+      "end": [
+        14,
+        21,
+        13
+      ],
+      "block": "minecraft:stone_brick_stairs[facing=west]"
+    },
+    {
+      "id": "eave4",
+      "type": "box",
+      "start": [
+        14,
+        21,
+        14
+      ],
+      "end": [
+        14,
+        21,
+        14
+      ],
+      "block": "minecraft:stone_brick_stairs[facing=west]"
+    },
+    {
+      "id": "eave5",
+      "type": "box",
+      "start": [
+        14,
+        21,
+        15
+      ],
+      "end": [
+        14,
+        21,
+        15
+      ],
+      "block": "minecraft:stone_brick_stairs[facing=west]"
+    },
+    {
+      "id": "eave6",
+      "type": "box",
+      "start": [
+        11,
+        21,
+        12
+      ],
+      "end": [
+        11,
+        21,
+        12
+      ],
+      "block": "minecraft:stone_brick_stairs[facing=south]"
+    },
+    {
+      "id": "eave7",
+      "type": "box",
+      "start": [
+        12,
+        21,
+        12
+      ],
+      "end": [
+        12,
+        21,
+        12
+      ],
+      "block": "minecraft:stone_brick_stairs[facing=south]"
+    },
+    {
+      "id": "eave8",
+      "type": "box",
+      "start": [
+        13,
+        21,
+        12
+      ],
+      "end": [
+        13,
+        21,
+        12
+      ],
+      "block": "minecraft:stone_brick_stairs[facing=south]"
+    },
+    {
+      "id": "eave9",
+      "type": "box",
+      "start": [
+        11,
+        21,
+        16
+      ],
+      "end": [
+        11,
+        21,
+        16
+      ],
+      "block": "minecraft:stone_brick_stairs[facing=north]"
+    },
+    {
+      "id": "eave10",
+      "type": "box",
+      "start": [
+        12,
+        21,
+        16
+      ],
+      "end": [
+        12,
+        21,
+        16
+      ],
+      "block": "minecraft:stone_brick_stairs[facing=north]"
+    },
+    {
+      "id": "eave11",
+      "type": "box",
+      "start": [
+        13,
+        21,
+        16
+      ],
+      "end": [
+        13,
+        21,
+        16
+      ],
+      "block": "minecraft:stone_brick_stairs[facing=north]"
+    },
+    {
+      "id": "bell",
+      "type": "box",
+      "start": [
+        12,
+        17,
+        14
+      ],
+      "end": [
+        12,
+        17,
+        14
+      ],
+      "block": "magi:cracked_bell[facing=south]"
+    },
+    {
+      "id": "ladder",
+      "type": "box",
+      "start": [
+        13,
+        7,
+        13
+      ],
+      "end": [
+        13,
+        16,
+        13
+      ],
+      "block": "minecraft:ladder[facing=west]"
+    },
+    {
+      "id": "arch_door",
+      "type": "grid",
+      "at": [
+        10,
+        7,
+        16
+      ],
+      "plane": "south",
+      "rows": [
+        "..a..",
+        ".a.a.",
+        "a...a",
+        "a...a"
+      ],
+      "legend": {
+        "a": "chiseled"
+      }
+    },
+    {
+      "id": "door_hole",
+      "type": "box",
+      "start": [
+        11,
+        7,
+        16
+      ],
+      "end": [
+        13,
+        8,
+        16
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "door",
+      "type": "grid",
+      "at": [
+        12,
+        7,
+        16
+      ],
+      "rows": [
+        "d"
+      ],
+      "legend": {
+        "d": "minecraft:dark_oak_door[facing=north]"
+      }
+    },
+    {
+      "id": "door_step",
+      "type": "box",
+      "start": [
+        11,
+        6,
+        17
+      ],
+      "end": [
+        13,
+        6,
+        17
+      ],
+      "block": "floor"
+    },
+    {
+      "id": "little_window",
+      "type": "box",
+      "start": [
+        12,
+        13,
+        16
+      ],
+      "end": [
+        12,
+        14,
+        16
+      ],
+      "block": "air"
+    },
+    {
+      "id": "bench_l0",
+      "type": "box",
+      "start": [
+        8,
+        7,
+        8
+      ],
+      "end": [
+        10,
+        7,
+        8
+      ],
+      "block": "gloom_bench"
+    },
+    {
+      "id": "bench_r0",
+      "chance": 0.7,
+      "type": "box",
+      "start": [
+        14,
+        7,
+        8
+      ],
+      "end": [
+        16,
+        7,
+        8
+      ],
+      "block": "gloom_bench"
+    },
+    {
+      "id": "bench_l1",
+      "type": "box",
+      "start": [
+        8,
+        7,
+        10
+      ],
+      "end": [
+        10,
+        7,
+        10
+      ],
+      "block": "gloom_bench"
+    },
+    {
+      "id": "bench_r1",
+      "chance": 0.7,
+      "type": "box",
+      "start": [
+        14,
+        7,
+        10
+      ],
+      "end": [
+        16,
+        7,
+        10
+      ],
+      "block": "gloom_bench"
+    },
+    {
+      "id": "altar",
+      "type": "box",
+      "start": [
+        11,
+        7,
+        5
+      ],
+      "end": [
+        13,
+        7,
+        5
+      ],
+      "block": "chiseled"
+    },
+    {
+      "id": "candle",
+      "type": "grid",
+      "at": [
+        11,
+        8,
+        5
+      ],
+      "rows": [
+        "c.k"
+      ],
+      "legend": {
+        "c": "minecraft:candle[candles=3,lit=true]",
+        "k": "minecraft:candle[candles=2,lit=false]"
+      }
+    },
+    {
+      "id": "ch_chest",
+      "type": "grid",
+      "at": [
+        8,
+        7,
+        4
+      ],
+      "rows": [
+        "c......l."
+      ],
+      "legend": {
+        "c": "minecraft:chest[facing=south]",
+        "l": "minecraft:lectern[facing=south,has_book=false]"
+      }
+    },
+    {
+      "id": "carpet",
+      "chance": 0.75,
+      "type": "box",
+      "start": [
+        12,
+        7,
+        6
+      ],
+      "end": [
+        12,
+        7,
+        11
+      ],
+      "block": "minecraft:red_carpet"
+    },
+    {
+      "id": "hole1",
+      "on": [
+        "roof",
+        "slab"
+      ],
+      "type": "ellipsoid",
+      "center": [
+        16.0,
+        14.0,
+        8.0
+      ],
+      "radius": [
+        2.6,
+        2.4,
+        2.4
+      ],
+      "block": "air"
+    },
+    {
+      "id": "hole2",
+      "on": [
+        "roof",
+        "slab"
+      ],
+      "type": "ellipsoid",
+      "center": [
+        9.0,
+        15.0,
+        5.0
+      ],
+      "radius": [
+        1.6,
+        1.6,
+        1.4
+      ],
+      "block": "air"
+    },
+    {
+      "id": "rubble",
+      "type": "grid",
+      "at": [
+        14,
+        7,
+        7
+      ],
+      "rows": [
+        "s.w",
+        "ws."
+      ],
+      "legend": {
+        "s": "minecraft:stone_brick_slab",
+        "w": "minecraft:cracked_stone_bricks"
+      }
+    },
+    {
+      "id": "frame",
+      "type": "box",
+      "start": [
+        23,
+        6,
+        6
+      ],
+      "end": [
+        27,
+        6,
+        14
+      ],
+      "block": "floor"
+    },
+    {
+      "id": "frame_up",
+      "type": "box",
+      "start": [
+        23,
+        7,
+        6
+      ],
+      "end": [
+        27,
+        7,
+        14
+      ],
+      "block": "minecraft:stone_brick_wall",
+      "part": "walls"
+    },
+    {
+      "id": "frame_in",
+      "type": "box",
+      "start": [
+        24,
+        7,
+        7
+      ],
+      "end": [
+        26,
+        7,
+        14
+      ],
+      "block": "air"
+    },
+    {
+      "id": "frame_p0",
+      "type": "box",
+      "start": [
+        23,
+        7,
+        14
+      ],
+      "end": [
+        23,
+        8,
+        14
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "frame_l0",
+      "type": "box",
+      "start": [
+        23,
+        9,
+        14
+      ],
+      "end": [
+        23,
+        9,
+        14
+      ],
+      "block": "minecraft:soul_lantern"
+    },
+    {
+      "id": "frame_p1",
+      "type": "box",
+      "start": [
+        27,
+        7,
+        14
+      ],
+      "end": [
+        27,
+        8,
+        14
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "frame_l1",
+      "type": "box",
+      "start": [
+        27,
+        9,
+        14
+      ],
+      "end": [
+        27,
+        9,
+        14
+      ],
+      "block": "minecraft:soul_lantern"
+    },
+    {
+      "id": "frame_p2",
+      "type": "box",
+      "start": [
+        23,
+        7,
+        6
+      ],
+      "end": [
+        23,
+        8,
+        6
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "frame_l2",
+      "type": "box",
+      "start": [
+        23,
+        9,
+        6
+      ],
+      "end": [
+        23,
+        9,
+        6
+      ],
+      "block": "slab"
+    },
+    {
+      "id": "frame_p3",
+      "type": "box",
+      "start": [
+        27,
+        7,
+        6
+      ],
+      "end": [
+        27,
+        8,
+        6
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "frame_l3",
+      "type": "box",
+      "start": [
+        27,
+        9,
+        6
+      ],
+      "end": [
+        27,
+        9,
+        6
+      ],
+      "block": "slab"
+    },
+    {
+      "id": "room_shell",
+      "type": "box",
+      "start": [
+        20,
+        0,
+        1
+      ],
+      "end": [
+        31,
+        5,
+        9
+      ],
+      "block": "wall",
+      "part": "shell"
+    },
+    {
+      "id": "room",
+      "type": "box",
+      "start": [
+        21,
+        1,
+        2
+      ],
+      "end": [
+        30,
+        4,
+        8
+      ],
+      "block": "air"
+    },
+    {
+      "id": "stair_sides",
+      "on": [
+        "stone",
+        "dirt"
+      ],
+      "type": "box",
+      "start": [
+        23,
+        0,
+        8
+      ],
+      "end": [
+        27,
+        5,
+        14
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "shaft",
+      "type": "box",
+      "start": [
+        24,
+        1,
+        7
+      ],
+      "end": [
+        26,
+        6,
+        13
+      ],
+      "block": "air"
+    },
+    {
+      "id": "st0",
+      "type": "box",
+      "start": [
+        24,
+        6,
+        13
+      ],
+      "end": [
+        26,
+        6,
+        13
+      ],
+      "block": "minecraft:stone_brick_stairs[facing=south]"
+    },
+    {
+      "id": "st_under0",
+      "type": "box",
+      "start": [
+        24,
+        1,
+        13
+      ],
+      "end": [
+        26,
+        5,
+        13
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "st1",
+      "type": "box",
+      "start": [
+        24,
+        5,
+        12
+      ],
+      "end": [
+        26,
+        5,
+        12
+      ],
+      "block": "minecraft:stone_brick_stairs[facing=south]"
+    },
+    {
+      "id": "st_under1",
+      "type": "box",
+      "start": [
+        24,
+        1,
+        12
+      ],
+      "end": [
+        26,
+        4,
+        12
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "st2",
+      "type": "box",
+      "start": [
+        24,
+        4,
+        11
+      ],
+      "end": [
+        26,
+        4,
+        11
+      ],
+      "block": "minecraft:stone_brick_stairs[facing=south]"
+    },
+    {
+      "id": "st_under2",
+      "type": "box",
+      "start": [
+        24,
+        1,
+        11
+      ],
+      "end": [
+        26,
+        3,
+        11
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "st3",
+      "type": "box",
+      "start": [
+        24,
+        3,
+        10
+      ],
+      "end": [
+        26,
+        3,
+        10
+      ],
+      "block": "minecraft:stone_brick_stairs[facing=south]"
+    },
+    {
+      "id": "st_under3",
+      "type": "box",
+      "start": [
+        24,
+        1,
+        10
+      ],
+      "end": [
+        26,
+        2,
+        10
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "st4",
+      "type": "box",
+      "start": [
+        24,
+        2,
+        9
+      ],
+      "end": [
+        26,
+        2,
+        9
+      ],
+      "block": "minecraft:stone_brick_stairs[facing=south]"
+    },
+    {
+      "id": "st_under4",
+      "type": "box",
+      "start": [
+        24,
+        1,
+        9
+      ],
+      "end": [
+        26,
+        1,
+        9
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "st5",
+      "type": "box",
+      "start": [
+        24,
+        1,
+        8
+      ],
+      "end": [
+        26,
+        1,
+        8
+      ],
+      "block": "minecraft:stone_brick_stairs[facing=south]"
+    },
+    {
+      "id": "tombs",
+      "type": "grid",
+      "at": [
+        21,
+        1,
+        3
+      ],
+      "rows": [
+        "s.....s...",
+        "s.....s...",
+        "s.....s..."
+      ],
+      "legend": {
+        "s": "chiseled"
+      }
+    },
+    {
+      "id": "tombs2",
+      "type": "grid",
+      "at": [
+        22,
+        1,
+        3
+      ],
+      "rows": [
+        "s.....s",
+        "s.....s",
+        "s.....s"
+      ],
+      "legend": {
+        "s": "chiseled"
+      }
+    },
+    {
+      "id": "lids",
+      "type": "grid",
+      "at": [
+        21,
+        2,
+        3
+      ],
+      "rows": [
+        "ss....ss",
+        "ss....ss",
+        "ss....s."
+      ],
+      "legend": {
+        "s": "slab"
+      }
+    },
+    {
+      "id": "crypt_in",
+      "type": "grid",
+      "at": [
+        21,
+        1,
+        2
+      ],
+      "rows": [
+        "....c...k."
+      ],
+      "legend": {
+        "c": "minecraft:chest[facing=south]",
+        "k": "minecraft:candle[candles=3,lit=true]"
+      }
+    },
+    {
+      "id": "crypt_lamp",
+      "type": "grid",
+      "at": [
+        25,
+        4,
+        4
+      ],
+      "rows": [
+        "l"
+      ],
+      "legend": {
+        "l": "minecraft:soul_lantern[hanging=true]"
+      }
+    },
+    {
+      "id": "crypt_bones",
+      "type": "grid",
+      "at": [
+        30,
+        1,
+        8
+      ],
+      "rows": [
+        "b"
+      ],
+      "legend": {
+        "b": "minecraft:bone_block[axis=x]"
+      }
+    },
+    {
+      "id": "crypt_webs",
+      "chance": 0.9,
+      "type": "grid",
+      "at": [
+        21,
+        4,
+        2
+      ],
+      "rows": [
+        "w.......ww",
+        ".........w",
+        "..........",
+        "..........",
+        "..........",
+        "w.........",
+        "ww.......w"
+      ],
+      "legend": {
+        "w": "minecraft:cobweb"
+      }
+    },
+    {
+      "id": "t_earth",
+      "type": "cylinder",
+      "center": [
+        18.0,
+        6.0,
+        24.0
+      ],
+      "radius": 2.6,
+      "height": 1,
+      "block": "minecraft:podzol"
+    },
+    {
+      "id": "t_root0",
+      "type": "path",
+      "points": [
+        [
+          18.0,
+          7.0,
+          24.0
+        ],
+        [
+          16.0,
+          7.0,
+          25.0
+        ]
+      ],
+      "block": "willow_wood"
+    },
+    {
+      "id": "t_root1",
+      "type": "path",
+      "points": [
+        [
+          18.0,
+          7.0,
+          24.0
+        ],
+        [
+          20.0,
+          7.0,
+          25.0
+        ]
+      ],
+      "block": "willow_wood"
+    },
+    {
+      "id": "t_root2",
+      "type": "path",
+      "points": [
+        [
+          18.0,
+          7.0,
+          24.0
+        ],
+        [
+          19.0,
+          7.0,
+          22.0
+        ]
+      ],
+      "block": "willow_wood"
+    },
+    {
+      "id": "t_root3",
+      "type": "path",
+      "points": [
+        [
+          18.0,
+          7.0,
+          24.0
+        ],
+        [
+          17.0,
+          7.0,
+          22.0
+        ]
+      ],
+      "block": "willow_wood"
+    },
+    {
+      "id": "t_trunk",
+      "type": "path",
+      "points": [
+        [
+          18.0,
+          7.0,
+          24.0
+        ],
+        [
+          18.0,
+          10.0,
+          24.0
+        ],
+        [
+          18.6,
+          14.0,
+          24.0
+        ]
+      ],
+      "radius": 0.9,
+      "block": "willow_log"
+    },
+    {
+      "id": "t_arm0",
+      "type": "path",
+      "points": [
+        [
+          18.0,
+          12.0,
+          24.0
+        ],
+        [
+          15.84,
+          13.5,
+          22.8
+        ],
+        [
+          14.4,
+          14.0,
+          22.0
+        ]
+      ],
+      "radius": 0.3,
+      "block": "willow_wood"
+    },
+    {
+      "id": "t_arm1",
+      "type": "path",
+      "points": [
+        [
+          18.0,
+          12.0,
+          24.0
+        ],
+        [
+          20.16,
+          14.5,
+          24.6
+        ],
+        [
+          21.6,
+          15.0,
+          25.0
+        ]
+      ],
+      "radius": 0.3,
+      "block": "willow_wood"
+    },
+    {
+      "id": "t_arm2",
+      "type": "path",
+      "points": [
+        [
+          18.0,
+          12.0,
+          24.0
+        ],
+        [
+          17.4,
+          13.5,
+          26.16
+        ],
+        [
+          17.0,
+          14.0,
+          27.6
+        ]
+      ],
+      "radius": 0.3,
+      "block": "willow_wood"
+    },
+    {
+      "id": "t_arm3",
+      "type": "path",
+      "points": [
+        [
+          18.0,
+          12.0,
+          24.0
+        ],
+        [
+          19.2,
+          14.5,
+          21.84
+        ],
+        [
+          20.0,
+          15.0,
+          20.4
+        ]
+      ],
+      "radius": 0.3,
+      "block": "willow_wood"
+    },
+    {
+      "id": "t_leaf0",
+      "on": [
+        "keep",
+        "air"
+      ],
+      "type": "ellipsoid",
+      "center": [
+        18.0,
+        16.4,
+        24.0
+      ],
+      "radius": [
+        3.0,
+        1.8599999999999999,
+        3.0
+      ],
+      "block": "willow_leaf"
+    },
+    {
+      "id": "t_leaf1",
+      "on": [
+        "keep",
+        "air"
+      ],
+      "type": "ellipsoid",
+      "center": [
+        14.4,
+        14.8,
+        22.0
+      ],
+      "radius": [
+        2.4,
+        1.488,
+        2.4
+      ],
+      "block": "willow_leaf"
+    },
+    {
+      "id": "t_leaf2",
+      "on": [
+        "keep",
+        "air"
+      ],
+      "type": "ellipsoid",
+      "center": [
+        21.6,
+        15.4,
+        25.0
+      ],
+      "radius": [
+        2.5,
+        1.55,
+        2.5
+      ],
+      "block": "willow_leaf"
+    },
+    {
+      "id": "t_leaf3",
+      "on": [
+        "keep",
+        "air"
+      ],
+      "type": "ellipsoid",
+      "center": [
+        17.0,
+        14.8,
+        27.6
+      ],
+      "radius": [
+        2.4,
+        1.488,
+        2.4
+      ],
+      "block": "willow_leaf"
+    },
+    {
+      "id": "t_leaf4",
+      "on": [
+        "keep",
+        "air"
+      ],
+      "type": "ellipsoid",
+      "center": [
+        20.0,
+        15.2,
+        20.4
+      ],
+      "radius": [
+        2.4,
+        1.488,
+        2.4
+      ],
+      "block": "willow_leaf"
+    },
+    {
+      "id": "t_sap0",
+      "on": [
+        "willow_log"
+      ],
+      "type": "box",
+      "start": [
+        18,
+        9,
+        25
+      ],
+      "end": [
+        18,
+        9,
+        25
+      ],
+      "block": "magi:blood_willow_log_sap[axis=y]"
+    },
+    {
+      "id": "t_sap1",
+      "on": [
+        "willow_log"
+      ],
+      "type": "box",
+      "start": [
+        17,
+        11,
+        24
+      ],
+      "end": [
+        17,
+        11,
+        24
+      ],
+      "block": "magi:blood_willow_log_sap[axis=y]"
+    },
+    {
+      "id": "t_curtain",
+      "start": [
+        9,
+        11,
+        15
+      ],
+      "end": [
+        27,
+        18,
+        33
+      ],
+      "type": "scatter",
+      "block": "curtain",
+      "on": [
+        "willow_leaf"
+      ],
+      "face": "bottom",
+      "chance": 0.3,
+      "patch": 2.0,
+      "length": [
+        2,
+        5
+      ]
+    },
+    {
+      "id": "stone1",
+      "type": "box",
+      "start": [
+        4,
+        7,
+        20
+      ],
+      "end": [
+        4,
+        7,
+        20
+      ],
+      "block": "magi:gravestone_arch[facing=south]"
+    },
+    {
+      "id": "grave1",
+      "type": "box",
+      "start": [
+        4,
+        6,
+        21
+      ],
+      "end": [
+        4,
+        6,
+        22
+      ],
+      "block": "grave"
+    },
+    {
+      "id": "lamp1",
+      "type": "box",
+      "start": [
+        5,
+        7,
+        20
+      ],
+      "end": [
+        5,
+        7,
+        20
+      ],
+      "block": "minecraft:soul_lantern"
+    },
+    {
+      "id": "stone2",
+      "type": "box",
+      "start": [
+        8,
+        7,
+        20
+      ],
+      "end": [
+        8,
+        7,
+        20
+      ],
+      "block": "magi:gravestone_cross[facing=south]"
+    },
+    {
+      "id": "grave2",
+      "type": "box",
+      "start": [
+        8,
+        6,
+        21
+      ],
+      "end": [
+        8,
+        6,
+        22
+      ],
+      "block": "grave"
+    },
+    {
+      "id": "stone3",
+      "type": "box",
+      "start": [
+        28,
+        7,
+        20
+      ],
+      "end": [
+        28,
+        7,
+        20
+      ],
+      "block": "magi:gravestone_cross[facing=south]"
+    },
+    {
+      "id": "grave3",
+      "type": "box",
+      "start": [
+        28,
+        6,
+        21
+      ],
+      "end": [
+        28,
+        6,
+        22
+      ],
+      "block": "grave"
+    },
+    {
+      "id": "stone4",
+      "type": "box",
+      "start": [
+        32,
+        7,
+        20
+      ],
+      "end": [
+        32,
+        7,
+        20
+      ],
+      "block": "magi:gravestone_arch[facing=south]"
+    },
+    {
+      "id": "grave4",
+      "type": "box",
+      "start": [
+        32,
+        6,
+        21
+      ],
+      "end": [
+        32,
+        6,
+        22
+      ],
+      "block": "grave"
+    },
+    {
+      "id": "lamp4",
+      "type": "box",
+      "start": [
+        33,
+        7,
+        20
+      ],
+      "end": [
+        33,
+        7,
+        20
+      ],
+      "block": "minecraft:soul_lantern"
+    },
+    {
+      "id": "stone5",
+      "type": "box",
+      "start": [
+        4,
+        7,
+        27
+      ],
+      "end": [
+        4,
+        7,
+        27
+      ],
+      "block": "magi:gravestone_broken[facing=south]"
+    },
+    {
+      "id": "grave5",
+      "type": "box",
+      "start": [
+        4,
+        6,
+        28
+      ],
+      "end": [
+        4,
+        6,
+        29
+      ],
+      "block": "grave"
+    },
+    {
+      "id": "stone6",
+      "type": "box",
+      "start": [
+        8,
+        7,
+        27
+      ],
+      "end": [
+        8,
+        7,
+        27
+      ],
+      "block": "magi:gravestone_arch[facing=south]"
+    },
+    {
+      "id": "grave6",
+      "type": "box",
+      "start": [
+        8,
+        6,
+        28
+      ],
+      "end": [
+        8,
+        6,
+        29
+      ],
+      "block": "grave"
+    },
+    {
+      "id": "stone7",
+      "type": "box",
+      "start": [
+        28,
+        7,
+        27
+      ],
+      "end": [
+        28,
+        7,
+        27
+      ],
+      "block": "magi:gravestone_arch[facing=south]"
+    },
+    {
+      "id": "grave7",
+      "type": "box",
+      "start": [
+        28,
+        6,
+        28
+      ],
+      "end": [
+        28,
+        6,
+        29
+      ],
+      "block": "grave"
+    },
+    {
+      "id": "lamp7",
+      "type": "box",
+      "start": [
+        29,
+        7,
+        27
+      ],
+      "end": [
+        29,
+        7,
+        27
+      ],
+      "block": "minecraft:soul_lantern"
+    },
+    {
+      "id": "stone8",
+      "type": "box",
+      "start": [
+        32,
+        7,
+        27
+      ],
+      "end": [
+        32,
+        7,
+        27
+      ],
+      "block": "magi:gravestone_broken[facing=south]"
+    },
+    {
+      "id": "grave8",
+      "type": "box",
+      "start": [
+        32,
+        6,
+        28
+      ],
+      "end": [
+        32,
+        6,
+        29
+      ],
+      "block": "grave"
+    },
+    {
+      "id": "stone9",
+      "type": "box",
+      "start": [
+        4,
+        7,
+        33
+      ],
+      "end": [
+        4,
+        7,
+        33
+      ],
+      "block": "magi:gravestone_broken[facing=south]"
+    },
+    {
+      "id": "grave9",
+      "type": "box",
+      "start": [
+        4,
+        6,
+        34
+      ],
+      "end": [
+        4,
+        6,
+        35
+      ],
+      "block": "grave"
+    },
+    {
+      "id": "stone10",
+      "type": "box",
+      "start": [
+        8,
+        7,
+        33
+      ],
+      "end": [
+        8,
+        7,
+        33
+      ],
+      "block": "magi:gravestone_arch[facing=south]"
+    },
+    {
+      "id": "grave10",
+      "type": "box",
+      "start": [
+        8,
+        6,
+        34
+      ],
+      "end": [
+        8,
+        6,
+        35
+      ],
+      "block": "grave"
+    },
+    {
+      "id": "lamp10",
+      "type": "box",
+      "start": [
+        9,
+        7,
+        33
+      ],
+      "end": [
+        9,
+        7,
+        33
+      ],
+      "block": "minecraft:soul_lantern"
+    },
+    {
+      "id": "stone11",
+      "type": "box",
+      "start": [
+        12,
+        7,
+        33
+      ],
+      "end": [
+        12,
+        7,
+        33
+      ],
+      "block": "magi:gravestone_cross[facing=south]"
+    },
+    {
+      "id": "grave11",
+      "type": "box",
+      "start": [
+        12,
+        6,
+        34
+      ],
+      "end": [
+        12,
+        6,
+        35
+      ],
+      "block": "grave"
+    },
+    {
+      "id": "lamp11",
+      "type": "box",
+      "start": [
+        13,
+        7,
+        33
+      ],
+      "end": [
+        13,
+        7,
+        33
+      ],
+      "block": "minecraft:soul_lantern"
+    },
+    {
+      "id": "stone12",
+      "type": "box",
+      "start": [
+        24,
+        7,
+        33
+      ],
+      "end": [
+        24,
+        7,
+        33
+      ],
+      "block": "magi:gravestone_cross[facing=south]"
+    },
+    {
+      "id": "grave12",
+      "type": "box",
+      "start": [
+        24,
+        6,
+        34
+      ],
+      "end": [
+        24,
+        6,
+        35
+      ],
+      "block": "grave"
+    },
+    {
+      "id": "lamp12",
+      "type": "box",
+      "start": [
+        25,
+        7,
+        33
+      ],
+      "end": [
+        25,
+        7,
+        33
+      ],
+      "block": "minecraft:soul_lantern"
+    },
+    {
+      "id": "stone13",
+      "type": "box",
+      "start": [
+        28,
+        7,
+        33
+      ],
+      "end": [
+        28,
+        7,
+        33
+      ],
+      "block": "magi:gravestone_broken[facing=south]"
+    },
+    {
+      "id": "grave13",
+      "type": "box",
+      "start": [
+        28,
+        6,
+        34
+      ],
+      "end": [
+        28,
+        6,
+        35
+      ],
+      "block": "grave"
+    },
+    {
+      "id": "lamp13",
+      "type": "box",
+      "start": [
+        29,
+        7,
+        33
+      ],
+      "end": [
+        29,
+        7,
+        33
+      ],
+      "block": "minecraft:soul_lantern"
+    },
+    {
+      "id": "stone14",
+      "type": "box",
+      "start": [
+        32,
+        7,
+        33
+      ],
+      "end": [
+        32,
+        7,
+        33
+      ],
+      "block": "magi:gravestone_witch[facing=south]"
+    },
+    {
+      "id": "grave14",
+      "type": "box",
+      "start": [
+        32,
+        6,
+        34
+      ],
+      "end": [
+        32,
+        6,
+        35
+      ],
+      "block": "grave"
+    },
+    {
+      "id": "old0",
+      "type": "box",
+      "start": [
+        3,
+        7,
+        6
+      ],
+      "end": [
+        3,
+        7,
+        6
+      ],
+      "block": "magi:gravestone_broken[facing=south]"
+    },
+    {
+      "id": "old_g0",
+      "type": "box",
+      "start": [
+        3,
+        6,
+        7
+      ],
+      "end": [
+        3,
+        6,
+        8
+      ],
+      "block": "grave"
+    },
+    {
+      "id": "old1",
+      "type": "box",
+      "start": [
+        3,
+        7,
+        11
+      ],
+      "end": [
+        3,
+        7,
+        11
+      ],
+      "block": "magi:gravestone_broken[facing=south]"
+    },
+    {
+      "id": "old_g1",
+      "type": "box",
+      "start": [
+        3,
+        6,
+        12
+      ],
+      "end": [
+        3,
+        6,
+        13
+      ],
+      "block": "grave"
+    },
+    {
+      "id": "bush0",
+      "type": "grid",
+      "at": [
+        6,
+        7,
+        24
+      ],
+      "rows": [
+        "f"
+      ],
+      "legend": {
+        "f": "fox_low"
+      }
+    },
+    {
+      "id": "bush_up0",
+      "type": "grid",
+      "at": [
+        6,
+        8,
+        24
+      ],
+      "rows": [
+        "f"
+      ],
+      "legend": {
+        "f": "fox_up"
+      }
+    },
+    {
+      "id": "bush1",
+      "type": "grid",
+      "at": [
+        31,
+        7,
+        24
+      ],
+      "rows": [
+        "f"
+      ],
+      "legend": {
+        "f": "fox_low"
+      }
+    },
+    {
+      "id": "bush_up1",
+      "type": "grid",
+      "at": [
+        31,
+        8,
+        24
+      ],
+      "rows": [
+        "f"
+      ],
+      "legend": {
+        "f": "fox_up"
+      }
+    },
+    {
+      "id": "bush2",
+      "type": "grid",
+      "at": [
+        30,
+        7,
+        17
+      ],
+      "rows": [
+        "f"
+      ],
+      "legend": {
+        "f": "fox_low"
+      }
+    },
+    {
+      "id": "bush_up2",
+      "type": "grid",
+      "at": [
+        30,
+        8,
+        17
+      ],
+      "rows": [
+        "f"
+      ],
+      "legend": {
+        "f": "fox_up"
+      }
+    },
+    {
+      "id": "bush3",
+      "type": "grid",
+      "at": [
+        5,
+        7,
+        36
+      ],
+      "rows": [
+        "f"
+      ],
+      "legend": {
+        "f": "fox_low"
+      }
+    },
+    {
+      "id": "bush_up3",
+      "type": "grid",
+      "at": [
+        5,
+        8,
+        36
+      ],
+      "rows": [
+        "f"
+      ],
+      "legend": {
+        "f": "fox_up"
+      }
+    },
+    {
+      "id": "bush4",
+      "type": "grid",
+      "at": [
+        22,
+        7,
+        35
+      ],
+      "rows": [
+        "f"
+      ],
+      "legend": {
+        "f": "fox_low"
+      }
+    },
+    {
+      "id": "bush_up4",
+      "type": "grid",
+      "at": [
+        22,
+        8,
+        35
+      ],
+      "rows": [
+        "f"
+      ],
+      "legend": {
+        "f": "fox_up"
+      }
+    },
+    {
+      "id": "moss_vines",
+      "start": [
+        0,
+        8,
+        0
+      ],
+      "end": [
+        36,
+        18,
+        38
+      ],
+      "type": "scatter",
+      "block": "minecraft:vine",
+      "on": [
+        "wall",
+        "floor"
+      ],
+      "face": "side",
+      "chance": 0.05,
+      "patch": 3.0,
+      "length": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "bald",
+      "type": "replace",
+      "on": [
+        "grass"
+      ],
+      "block": "minecraft:coarse_dirt",
+      "chance": 0.16,
+      "patch": 3.0
+    },
+    {
+      "id": "weeds",
+      "start": [
+        1,
+        6,
+        1
+      ],
+      "end": [
+        35,
+        7,
+        37
+      ],
+      "type": "scatter",
+      "block": "weed",
+      "on": [
+        "grass",
+        "minecraft:coarse_dirt"
+      ]
+    }
+  ],
+  "contents": [
+    {
+      "at": [
+        8,
+        7,
+        4
+      ],
+      "loot": "magi:chests/cemetery"
+    },
+    {
+      "at": [
+        25,
+        1,
+        2
+      ],
+      "loot": "magi:chests/cemetery_crypt"
+    }
+  ],
+  "entities": [
+    {
+      "id": "magi:lost_ghost",
+      "at": [
+        6.0,
+        8.0,
+        30.0
+      ],
+      "yaw": 90.0,
+      "nbt": "{PersistenceRequired:1b}"
+    },
+    {
+      "id": "magi:lost_ghost",
+      "at": [
+        30.0,
+        8.0,
+        29.0
+      ],
+      "yaw": 270.0,
+      "nbt": "{PersistenceRequired:1b}"
+    },
+    {
+      "id": "magi:lost_ghost",
+      "at": [
+        13.0,
+        8.0,
+        18.0
+      ],
+      "nbt": "{PersistenceRequired:1b}"
+    },
+    {
+      "id": "magi:ancient_ghost",
+      "at": [
+        24.0,
+        1.0,
+        6.0
+      ],
+      "yaw": 180.0,
+      "nbt": "{PersistenceRequired:1b}"
+    }
+  ],
+  "worldgen": {
+    "biomes": [
+      "magi:haunted_forest"
+    ],
+    "spacing": 12,
+    "separation": 5,
+    "terrain": "beard_thin"
+  }
+}

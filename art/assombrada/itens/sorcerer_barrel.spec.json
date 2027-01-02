@@ -1,0 +1,97 @@
+{
+  "name": "sorcerer_barrel",
+  "kind": "item",
+  "size": 16,
+  "seed": 0,
+  "mode": "compose",
+  "reference": null,
+  "vanilla": null,
+  "compose": {
+    "legend": {
+      "k": "#15171c",
+      "d": "#333843",
+      "m": "#4a515e",
+      "l": "#67707f",
+      "h": "#8b95a5",
+      "w": "#b9c3d0",
+      "y": "#ffd968",
+      "Y": "#d6962a",
+      "z": "#8a5410",
+      "r": "#ff4a3a",
+      "R": "#b3141c"
+    },
+    "materials": {},
+    "layers": [
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "................",
+            "................",
+            "................",
+            "kkkk........kkkk",
+            "kmmkkkkkkkkkkmmk",
+            "kllkYmmmmmmYkllk",
+            "kwwkyllrrllykwwk",
+            "khhkyhrRRrhykhhk",
+            "kllkYlrRRrlYkllk",
+            "kmmkYmmRRmmYkmmk",
+            "kmmkzddddddzkmmk",
+            "kddkkkkkkkkkkddk",
+            "kkkk........kkkk",
+            "................",
+            "................",
+            "................"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": null,
+        "face": "all",
+        "cube": null,
+        "through": false
+      }
+    ],
+    "faces": {},
+    "reference": null,
+    "model": null,
+    "version": "1.20.1"
+  },
+  "block": null,
+  "particle": null,
+  "gui": null,
+  "armor": null,
+  "downscale": {
+    "method": "edge_aware",
+    "preserve_edges": true
+  },
+  "palette": {
+    "preset": null,
+    "accents": [],
+    "extract": false,
+    "max_colors": null,
+    "ramp_hue_shift": 0.08
+  },
+  "post": {
+    "tiling": "none",
+    "light_direction": "top_left",
+    "max_colors": null,
+    "outline": "none",
+    "outline_color": null,
+    "remove_orphans": false,
+    "clamp": true
+  },
+  "animation": null,
+  "compare_with": "item/spyglass",
+  "in_hand": null,
+  "edits": {},
+  "target": {
+    "version": "1.20.1",
+    "loader": "forge"
+  },
+  "export": null
+}

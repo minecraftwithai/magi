@@ -1,0 +1,365 @@
+{
+  "name": "veil_altar",
+  "size": [
+    27,
+    15,
+    27
+  ],
+  "version": "1.20.1",
+  "seed": 6,
+  "palette": {
+    "grass": "grass_block",
+    "tile": {
+      "deepslate_tiles": 8.0,
+      "cracked_deepslate_tiles": 2.0
+    },
+    "brick": {
+      "deepslate_bricks": 1.0
+    },
+    "worn": "cracked_deepslate_bricks",
+    "weed": {
+      "grass": 4.0,
+      "fern": 2.0,
+      "dead_bush": 1.0
+    }
+  },
+  "steps": [
+    {
+      "id": "ground",
+      "type": "cylinder",
+      "center": [
+        13.0,
+        0.0,
+        13.0
+      ],
+      "radius": 12.6,
+      "height": 1,
+      "block": "grass"
+    },
+    {
+      "id": "clear",
+      "type": "cylinder",
+      "center": [
+        13.0,
+        1.0,
+        13.0
+      ],
+      "radius": 11.4,
+      "height": 13,
+      "block": "air"
+    },
+    {
+      "id": "bald",
+      "type": "replace",
+      "on": [
+        "grass"
+      ],
+      "block": "minecraft:coarse_dirt",
+      "chance": 0.3,
+      "patch": 3.0
+    },
+    {
+      "id": "edge",
+      "type": "cylinder",
+      "center": [
+        13.0,
+        1.0,
+        13.0
+      ],
+      "radius": 8.6,
+      "height": 1,
+      "block": "minecraft:deepslate_tile_slab"
+    },
+    {
+      "id": "step1",
+      "type": "cylinder",
+      "center": [
+        13.0,
+        1.0,
+        13.0
+      ],
+      "radius": 7.6,
+      "height": 1,
+      "block": "tile"
+    },
+    {
+      "id": "edge2",
+      "type": "cylinder",
+      "center": [
+        13.0,
+        2.0,
+        13.0
+      ],
+      "radius": 6.6,
+      "height": 1,
+      "block": "minecraft:deepslate_tile_slab"
+    },
+    {
+      "id": "step2",
+      "type": "cylinder",
+      "center": [
+        13.0,
+        2.0,
+        13.0
+      ],
+      "radius": 5.7,
+      "height": 1,
+      "block": "tile"
+    },
+    {
+      "id": "ring",
+      "type": "grid",
+      "at": [
+        6,
+        3,
+        10
+      ],
+      "plane": "south",
+      "rows": [
+        "...............",
+        "...............",
+        "....bbb........",
+        "...bb.....bb...",
+        "..bb.......bb..",
+        "..b.........b..",
+        ".bb.........bb.",
+        ".bb.........bb.",
+        ".bb.........bb.",
+        "..b.........b..",
+        "..bb.......bb..",
+        "...bb.....bb..."
+      ],
+      "depth": 2,
+      "legend": {
+        "b": "brick"
+      }
+    },
+    {
+      "id": "ring_wear",
+      "type": "replace",
+      "on": [
+        "brick"
+      ],
+      "block": "worn",
+      "chance": 0.25,
+      "patch": 2.0
+    },
+    {
+      "id": "fallen",
+      "type": "grid",
+      "at": [
+        14,
+        3,
+        13
+      ],
+      "rows": [
+        "b.s"
+      ],
+      "legend": {
+        "b": "brick",
+        "s": "minecraft:deepslate_brick_slab"
+      }
+    },
+    {
+      "id": "fallen2",
+      "type": "grid",
+      "at": [
+        18,
+        2,
+        14
+      ],
+      "rows": [
+        "b"
+      ],
+      "legend": {
+        "b": "minecraft:deepslate_brick_stairs[facing=west]"
+      }
+    },
+    {
+      "id": "heart",
+      "type": "grid",
+      "at": [
+        13,
+        3,
+        14
+      ],
+      "rows": [
+        "h"
+      ],
+      "legend": {
+        "h": "magi:veil_heart"
+      }
+    },
+    {
+      "id": "rune0",
+      "type": "grid",
+      "at": [
+        18,
+        1,
+        4
+      ],
+      "rows": [
+        "r"
+      ],
+      "legend": {
+        "r": "magi:rune_pillar[facing=south]"
+      }
+    },
+    {
+      "id": "rune1",
+      "type": "grid",
+      "at": [
+        23,
+        1,
+        13
+      ],
+      "rows": [
+        "r"
+      ],
+      "legend": {
+        "r": "magi:rune_pillar[facing=west]"
+      }
+    },
+    {
+      "id": "rune2",
+      "type": "grid",
+      "at": [
+        18,
+        1,
+        22
+      ],
+      "rows": [
+        "r"
+      ],
+      "legend": {
+        "r": "magi:rune_pillar[facing=north]"
+      }
+    },
+    {
+      "id": "rune3",
+      "type": "grid",
+      "at": [
+        8,
+        1,
+        22
+      ],
+      "rows": [
+        "r"
+      ],
+      "legend": {
+        "r": "magi:rune_pillar[facing=north]"
+      }
+    },
+    {
+      "id": "rune4",
+      "type": "grid",
+      "at": [
+        3,
+        1,
+        13
+      ],
+      "rows": [
+        "r"
+      ],
+      "legend": {
+        "r": "magi:rune_pillar[facing=east]"
+      }
+    },
+    {
+      "id": "rune5",
+      "type": "grid",
+      "at": [
+        8,
+        1,
+        4
+      ],
+      "rows": [
+        "r"
+      ],
+      "legend": {
+        "r": "magi:rune_pillar[facing=south]"
+      }
+    },
+    {
+      "id": "stump0",
+      "type": "box",
+      "start": [
+        3,
+        1,
+        6
+      ],
+      "end": [
+        3,
+        3,
+        6
+      ],
+      "block": "magi:gloom_log[axis=y]"
+    },
+    {
+      "id": "stump1",
+      "type": "box",
+      "start": [
+        22,
+        1,
+        4
+      ],
+      "end": [
+        22,
+        2,
+        4
+      ],
+      "block": "magi:gloom_log[axis=y]"
+    },
+    {
+      "id": "stump2",
+      "type": "box",
+      "start": [
+        21,
+        1,
+        21
+      ],
+      "end": [
+        21,
+        1,
+        21
+      ],
+      "block": "magi:gloom_log[axis=y]"
+    },
+    {
+      "id": "lilies",
+      "type": "scatter",
+      "block": "magi:veil_lily",
+      "on": [
+        "grass"
+      ],
+      "chance": 0.16,
+      "patch": 2.0
+    },
+    {
+      "id": "weeds",
+      "type": "scatter",
+      "block": "weed",
+      "on": [
+        "grass"
+      ],
+      "chance": 0.25
+    },
+    {
+      "id": "moss",
+      "type": "scatter",
+      "block": "minecraft:moss_carpet",
+      "on": [
+        "tile"
+      ],
+      "chance": 0.07,
+      "patch": 2.0
+    }
+  ],
+  "worldgen": {
+    "biomes": [
+      "magi:haunted_forest"
+    ],
+    "spacing": 18,
+    "terrain": "beard_thin"
+  }
+}

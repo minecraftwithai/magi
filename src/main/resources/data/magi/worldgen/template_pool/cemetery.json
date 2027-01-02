@@ -1,0 +1,16 @@
+{
+  "name": "magi:cemetery",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "magi:cellar",
+        "location": "magi:cemetery",
+        "processors": "minecraft:empty",
+        "projection": "rigid",
+        "ground": 6
+      }
+    }
+  ]
+}

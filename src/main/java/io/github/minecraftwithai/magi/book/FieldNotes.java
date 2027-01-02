@@ -41,6 +41,7 @@ public final class FieldNotes {
     /** How far a plant and a creature are seen well. */
     private static final double NEAR = 8;
     private static final double SIGHT = 16;
+    private static final Set<String> TREES = Set.of("blood_willow", "gloom_tree");
 
     private FieldNotes() {
     }
@@ -157,7 +158,7 @@ public final class FieldNotes {
     static void onPlant(BlockEvent.EntityPlaceEvent event) {
         if (event.getEntity() instanceof ServerPlayer player && !player.getAbilities().instabuild) {
             FieldPage plant = plant(event.getPlacedBlock().getBlock());
-            if (plant != null && !plant.id().equals("blood_willow") && !knows(player, FieldBook.PLANTS, plant.id())) {
+            if (plant != null && !TREES.contains(plant.id()) && !knows(player, FieldBook.PLANTS, plant.id())) {
                 event.setCanceled(true);
                 player.displayClientMessage(Component.translatable("magi.field.unknown_plant"), true);
                 // The client already took one from the hand.

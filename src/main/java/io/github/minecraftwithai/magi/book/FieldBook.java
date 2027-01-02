@@ -61,7 +61,7 @@ public enum FieldBook {
     private static List<FieldPage> plants() {
         List<FieldPage> all = new ArrayList<>();
         Supplier<ItemLike> grove = () -> MagiWoods.SETS.get(Timber.FAIRY).leaves().get();
-        Supplier<ItemLike> darkForest = () -> Blocks.DARK_OAK_LEAVES;
+        Supplier<ItemLike> haunted = () -> MagiWoods.SETS.get(Timber.GLOOM).leaves().get();
         // Of the grove.
         plant(all, "bluebell", MagiPlants.BLUEBELL, grove, 1, () -> Items.BLUE_DYE);
         plant(all, "forest_fruit", MagiPlants.FOREST_FRUIT_ITEM, grove, 1, RAVEN_FEATHER);
@@ -80,12 +80,15 @@ public enum FieldBook {
         plant(all, "ogre_root", MagiPlants.OGRE_ROOT, () -> Blocks.COARSE_DIRT, 2, null);
         plant(all, "thunder_herb", MagiPlants.THUNDER_HERB, () -> Blocks.STONE, 3, null);
         // Of the haunted places.
-        plant(all, "foxglove", MagiPlants.FOXGLOVE_ITEM, darkForest, 2, () -> Items.MAGENTA_DYE);
-        plant(all, "mist_vine", MagiPlants.MIST_VINE, darkForest, 2, null);
-        plant(all, "veil_lily", MagiPlants.VEIL_LILY, darkForest, 3, null);
+        plant(all, "foxglove", MagiPlants.FOXGLOVE_ITEM, haunted, 2, () -> Items.MAGENTA_DYE);
+        plant(all, "mist_vine", MagiPlants.MIST_VINE, haunted, 2, null);
+        plant(all, "veil_lily", MagiPlants.VEIL_LILY, haunted, 3, null);
         MagiWoods.Set willow = MagiWoods.SETS.get(Timber.BLOOD_WILLOW);
         all.add(new Plant("blood_willow", List.of(willow.sapling(), willow.leaves(), willow.log()), () -> Blocks.PODZOL, 3,
                 List.of(() -> WANDS.get(Timber.BLOOD_WILLOW.wood()).get())));
+        MagiWoods.Set gloom = MagiWoods.SETS.get(Timber.GLOOM);
+        all.add(new Plant("gloom_tree", List.of(gloom.sapling(), gloom.leaves(), gloom.log(), MagiWoods.GLOOM_BRANCH), haunted, 2,
+                List.of(() -> WANDS.get(Timber.GLOOM.wood()).get())));
         // Of the Nether.
         plant(all, "ember_moss", MagiBlocks.EMBER_MOSS, () -> Blocks.BASALT, 2, () -> PAGES.get(Page.FIRE).get());
         plant(all, "acid_fungus", MagiPlants.ACID_FUNGUS, () -> Blocks.WARPED_NYLIUM, 2, null);

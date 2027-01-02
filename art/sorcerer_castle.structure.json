@@ -1,0 +1,6175 @@
+{
+  "name": "sorcerer_castle",
+  "size": [
+    49,
+    54,
+    57
+  ],
+  "ground": 8,
+  "version": "1.20.1",
+  "seed": 21,
+  "palette": {
+    "stone": {
+      "stone": 6.0,
+      "andesite": 1.0,
+      "tuff": 1.0
+    },
+    "dirt": "dirt",
+    "grass": "grass_block",
+    "gravel": {
+      "gravel": 6.0,
+      "coarse_dirt": 1.0,
+      "cobbled_deepslate": 1.0
+    },
+    "wall": {
+      "deepslate_bricks": 12.0,
+      "cracked_deepslate_bricks": 2.0,
+      "polished_deepslate": 1.0
+    },
+    "aged": {
+      "mossy_cobblestone": 1.0,
+      "cobbled_deepslate": 4.0,
+      "mossy_stone_bricks": 1.0
+    },
+    "tile": "deepslate_tiles",
+    "tile_wall": {
+      "deepslate_tile_wall": 2.0,
+      "deepslate_tiles": 1.0
+    },
+    "roof": {
+      "deepslate_tile_stairs": 1.0
+    },
+    "floor": {
+      "stone_bricks": 8.0,
+      "cracked_stone_bricks": 2.0,
+      "polished_andesite": 2.0
+    },
+    "dfloor": {
+      "cobbled_deepslate": 2.0,
+      "deepslate_bricks": 3.0,
+      "deepslate_tiles": 1.0
+    },
+    "pale": {
+      "stone_bricks": 6.0,
+      "cracked_stone_bricks": 1.0,
+      "mossy_stone_bricks": 1.0
+    },
+    "plank": "magi:gloom_planks",
+    "glass": "purple_stained_glass_pane",
+    "crimson": "crimson_planks",
+    "stair_slab": "deepslate_tile_slab",
+    "books": "bookshelf",
+    "gloom_fence": "magi:gloom_fence",
+    "marble": {
+      "magi:marble_bricks": 2.0,
+      "magi:cracked_marble_bricks": 2.0,
+      "magi:marble": 1.0
+    },
+    "road": {
+      "dirt_path": 3.0,
+      "coarse_dirt": 1.0
+    },
+    "weed": {
+      "grass": 5.0,
+      "fern": 2.0,
+      "dead_bush": 2.0
+    },
+    "moat_bits": {
+      "dead_bush": 2.0,
+      "deepslate_brick_slab": 2.0,
+      "cobweb": 1.0,
+      "bone_block[axis=x]": 1.0
+    }
+  },
+  "steps": [
+    {
+      "id": "rock",
+      "type": "box",
+      "start": [
+        0,
+        0,
+        0
+      ],
+      "end": [
+        48,
+        5,
+        56
+      ],
+      "block": "stone"
+    },
+    {
+      "id": "earth",
+      "type": "box",
+      "start": [
+        0,
+        6,
+        0
+      ],
+      "end": [
+        48,
+        7,
+        56
+      ],
+      "block": "dirt"
+    },
+    {
+      "id": "grass",
+      "type": "box",
+      "start": [
+        0,
+        8,
+        0
+      ],
+      "end": [
+        48,
+        8,
+        56
+      ],
+      "block": "grass"
+    },
+    {
+      "id": "clear",
+      "type": "box",
+      "start": [
+        1,
+        9,
+        1
+      ],
+      "end": [
+        47,
+        42,
+        55
+      ],
+      "block": "air"
+    },
+    {
+      "id": "moat",
+      "type": "grid",
+      "at": [
+        0,
+        5,
+        0
+      ],
+      "rows": [
+        ".................................................",
+        ".................................................",
+        ".................................................",
+        ".........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.........",
+        "........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa........",
+        ".......aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.......",
+        "......aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa......",
+        ".....aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.....",
+        "....aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa....",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "....aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa....",
+        ".....aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.....",
+        "......aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa......",
+        ".......aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.......",
+        "........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa........",
+        ".........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.........",
+        ".................................................",
+        ".................................................",
+        ".................................................",
+        "................................................."
+      ],
+      "depth": 4,
+      "legend": {
+        "a": "air"
+      }
+    },
+    {
+      "id": "moat_bed",
+      "type": "grid",
+      "at": [
+        0,
+        4,
+        0
+      ],
+      "rows": [
+        ".................................................",
+        ".................................................",
+        ".................................................",
+        ".........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.........",
+        "........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa........",
+        ".......aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.......",
+        "......aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa......",
+        ".....aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.....",
+        "....aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa....",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "...aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...",
+        "....aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa....",
+        ".....aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.....",
+        "......aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa......",
+        ".......aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.......",
+        "........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa........",
+        ".........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.........",
+        ".................................................",
+        ".................................................",
+        ".................................................",
+        "................................................."
+      ],
+      "legend": {
+        "a": "gravel"
+      }
+    },
+    {
+      "id": "isle",
+      "type": "grid",
+      "at": [
+        0,
+        5,
+        0
+      ],
+      "rows": [
+        ".................................................",
+        ".................................................",
+        ".................................................",
+        ".................................................",
+        ".................................................",
+        ".................................................",
+        ".................................................",
+        ".................................................",
+        ".............aaaaaaaaaaaaaaaaaaaaaaa.............",
+        "............aaaaaaaaaaaaaaaaaaaaaaaaa............",
+        "...........aaaaaaaaaaaaaaaaaaaaaaaaaaa...........",
+        "..........aaaaaaaaaaaaaaaaaaaaaaaaaaaaa..........",
+        ".........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.........",
+        "........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa........",
+        "........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa........",
+        "........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa........",
+        "........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa........",
+        "........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa........",
+        "........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa........",
+        "........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa........",
+        "........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa........",
+        "........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa........",
+        "........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa........",
+        "........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa........",
+        "........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa........",
+        "........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa........",
+        "........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa........",
+        "........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa........",
+        "........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa........",
+        "........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa........",
+        "........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa........",
+        "........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa........",
+        "........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa........",
+        "........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa........",
+        "........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa........",
+        "........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa........",
+        "........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa........",
+        "........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa........",
+        "........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa........",
+        "........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa........",
+        "........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa........",
+        "........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa........",
+        "........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa........",
+        ".........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.........",
+        "..........aaaaaaaaaaaaaaaaaaaaaaaaaaaaa..........",
+        "...........aaaaaaaaaaaaaaaaaaaaaaaaaaa...........",
+        "............aaaaaaaaaaaaaaaaaaaaaaaaa............",
+        ".............aaaaaaaaaaaaaaaaaaaaaaa.............",
+        ".................................................",
+        ".................................................",
+        ".................................................",
+        ".................................................",
+        ".................................................",
+        ".................................................",
+        ".................................................",
+        ".................................................",
+        "................................................."
+      ],
+      "depth": 3,
+      "legend": {
+        "a": "stone"
+      }
+    },
+    {
+      "id": "isle_top",
+      "type": "grid",
+      "at": [
+        0,
+        8,
+        0
+      ],
+      "rows": [
+        ".................................................",
+        ".................................................",
+        ".................................................",
+        ".................................................",
+        ".................................................",
+        ".................................................",
+        ".................................................",
+        ".................................................",
+        ".............aaaaaaaaaaaaaaaaaaaaaaa.............",
+        "............aaaaaaaaaaaaaaaaaaaaaaaaa............",
+        "...........aaaaaaaaaaaaaaaaaaaaaaaaaaa...........",
+        "..........aaaaaaaaaaaaaaaaaaaaaaaaaaaaa..........",
+        ".........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.........",
+        "........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa........",
+        "........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa........",
+        "........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa........",
+        "........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa........",
+        "........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa........",
+        "........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa........",
+        "........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa........",
+        "........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa........",
+        "........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa........",
+        "........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa........",
+        "........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa........",
+        "........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa........",
+        "........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa........",
+        "........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa........",
+        "........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa........",
+        "........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa........",
+        "........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa........",
+        "........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa........",
+        "........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa........",
+        "........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa........",
+        "........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa........",
+        "........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa........",
+        "........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa........",
+        "........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa........",
+        "........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa........",
+        "........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa........",
+        "........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa........",
+        "........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa........",
+        "........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa........",
+        "........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa........",
+        ".........aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.........",
+        "..........aaaaaaaaaaaaaaaaaaaaaaaaaaaaa..........",
+        "...........aaaaaaaaaaaaaaaaaaaaaaaaaaa...........",
+        "............aaaaaaaaaaaaaaaaaaaaaaaaa............",
+        ".............aaaaaaaaaaaaaaaaaaaaaaa.............",
+        ".................................................",
+        ".................................................",
+        ".................................................",
+        ".................................................",
+        ".................................................",
+        ".................................................",
+        ".................................................",
+        ".................................................",
+        "................................................."
+      ],
+      "legend": {
+        "a": "grass"
+      }
+    },
+    {
+      "id": "base",
+      "type": "box",
+      "start": [
+        12,
+        5,
+        12
+      ],
+      "end": [
+        36,
+        9,
+        44
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "keep",
+      "type": "box",
+      "start": [
+        13,
+        8,
+        13
+      ],
+      "end": [
+        35,
+        25,
+        43
+      ],
+      "block": "wall",
+      "part": "walls"
+    },
+    {
+      "id": "hall_floor",
+      "type": "box",
+      "start": [
+        14,
+        8,
+        14
+      ],
+      "end": [
+        34,
+        8,
+        42
+      ],
+      "block": "floor"
+    },
+    {
+      "id": "hall_air",
+      "type": "box",
+      "start": [
+        14,
+        9,
+        14
+      ],
+      "end": [
+        34,
+        16,
+        42
+      ],
+      "block": "air"
+    },
+    {
+      "id": "first_floor",
+      "type": "box",
+      "start": [
+        14,
+        17,
+        14
+      ],
+      "end": [
+        34,
+        17,
+        42
+      ],
+      "block": "plank"
+    },
+    {
+      "id": "first_air",
+      "type": "box",
+      "start": [
+        14,
+        18,
+        14
+      ],
+      "end": [
+        34,
+        25,
+        42
+      ],
+      "block": "air"
+    },
+    {
+      "id": "course",
+      "type": "box",
+      "start": [
+        12,
+        17,
+        12
+      ],
+      "end": [
+        36,
+        17,
+        44
+      ],
+      "block": "tile",
+      "part": "walls"
+    },
+    {
+      "id": "course2",
+      "type": "box",
+      "start": [
+        12,
+        25,
+        12
+      ],
+      "end": [
+        36,
+        25,
+        44
+      ],
+      "block": "tile",
+      "part": "walls"
+    },
+    {
+      "id": "merlons",
+      "type": "box",
+      "start": [
+        12,
+        26,
+        12
+      ],
+      "end": [
+        36,
+        26,
+        44
+      ],
+      "block": "tile_wall",
+      "part": "walls"
+    },
+    {
+      "id": "but00",
+      "type": "box",
+      "start": [
+        12,
+        9,
+        20
+      ],
+      "end": [
+        12,
+        22,
+        20
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "but_t00",
+      "type": "box",
+      "start": [
+        12,
+        23,
+        20
+      ],
+      "end": [
+        12,
+        23,
+        20
+      ],
+      "block": "minecraft:deepslate_brick_stairs[facing=east]"
+    },
+    {
+      "id": "but01",
+      "type": "box",
+      "start": [
+        36,
+        9,
+        20
+      ],
+      "end": [
+        36,
+        22,
+        20
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "but_t01",
+      "type": "box",
+      "start": [
+        36,
+        23,
+        20
+      ],
+      "end": [
+        36,
+        23,
+        20
+      ],
+      "block": "minecraft:deepslate_brick_stairs[facing=west]"
+    },
+    {
+      "id": "but10",
+      "type": "box",
+      "start": [
+        12,
+        9,
+        28
+      ],
+      "end": [
+        12,
+        22,
+        28
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "but_t10",
+      "type": "box",
+      "start": [
+        12,
+        23,
+        28
+      ],
+      "end": [
+        12,
+        23,
+        28
+      ],
+      "block": "minecraft:deepslate_brick_stairs[facing=east]"
+    },
+    {
+      "id": "but11",
+      "type": "box",
+      "start": [
+        36,
+        9,
+        28
+      ],
+      "end": [
+        36,
+        22,
+        28
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "but_t11",
+      "type": "box",
+      "start": [
+        36,
+        23,
+        28
+      ],
+      "end": [
+        36,
+        23,
+        28
+      ],
+      "block": "minecraft:deepslate_brick_stairs[facing=west]"
+    },
+    {
+      "id": "but20",
+      "type": "box",
+      "start": [
+        12,
+        9,
+        36
+      ],
+      "end": [
+        12,
+        22,
+        36
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "but_t20",
+      "type": "box",
+      "start": [
+        12,
+        23,
+        36
+      ],
+      "end": [
+        12,
+        23,
+        36
+      ],
+      "block": "minecraft:deepslate_brick_stairs[facing=east]"
+    },
+    {
+      "id": "but21",
+      "type": "box",
+      "start": [
+        36,
+        9,
+        36
+      ],
+      "end": [
+        36,
+        22,
+        36
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "but_t21",
+      "type": "box",
+      "start": [
+        36,
+        23,
+        36
+      ],
+      "end": [
+        36,
+        23,
+        36
+      ],
+      "block": "minecraft:deepslate_brick_stairs[facing=west]"
+    },
+    {
+      "id": "roof",
+      "type": "roof",
+      "start": [
+        16,
+        26,
+        13
+      ],
+      "end": [
+        32,
+        43
+      ],
+      "ridge": "z",
+      "block": "roof",
+      "top": "minecraft:deepslate_tiles",
+      "gable": "wall"
+    },
+    {
+      "id": "roof2",
+      "type": "roof",
+      "start": [
+        16,
+        28,
+        13
+      ],
+      "end": [
+        32,
+        43
+      ],
+      "ridge": "z",
+      "block": "roof",
+      "top": "minecraft:deepslate_tiles",
+      "gable": "wall"
+    },
+    {
+      "id": "gutter",
+      "type": "box",
+      "start": [
+        13,
+        26,
+        13
+      ],
+      "end": [
+        15,
+        26,
+        43
+      ],
+      "block": "tile"
+    },
+    {
+      "id": "gutter2",
+      "type": "box",
+      "start": [
+        33,
+        26,
+        13
+      ],
+      "end": [
+        35,
+        26,
+        43
+      ],
+      "block": "tile"
+    },
+    {
+      "id": "loft_air",
+      "type": "grid",
+      "at": [
+        17,
+        26,
+        14
+      ],
+      "plane": "south",
+      "rows": [
+        "...............",
+        ".......a.......",
+        "......aaa......",
+        ".....aaaaa.....",
+        "....aaaaaaa....",
+        "...aaaaaaaaa...",
+        "..aaaaaaaaaaa..",
+        ".aaaaaaaaaaaaa.",
+        "aaaaaaaaaaaaaaa",
+        "aaaaaaaaaaaaaaa"
+      ],
+      "depth": 29,
+      "legend": {
+        "a": "air"
+      }
+    },
+    {
+      "id": "big_s0",
+      "type": "box",
+      "start": [
+        19,
+        20,
+        43
+      ],
+      "end": [
+        21,
+        27,
+        43
+      ],
+      "block": "glass"
+    },
+    {
+      "id": "big_ts0",
+      "type": "box",
+      "start": [
+        20,
+        28,
+        43
+      ],
+      "end": [
+        20,
+        28,
+        43
+      ],
+      "block": "glass"
+    },
+    {
+      "id": "big_sills0",
+      "type": "box",
+      "start": [
+        19,
+        19,
+        44
+      ],
+      "end": [
+        21,
+        19,
+        44
+      ],
+      "block": "minecraft:deepslate_tile_stairs[facing=north,half=top]"
+    },
+    {
+      "id": "big_s1",
+      "type": "box",
+      "start": [
+        23,
+        20,
+        43
+      ],
+      "end": [
+        25,
+        31,
+        43
+      ],
+      "block": "glass"
+    },
+    {
+      "id": "big_ts1",
+      "type": "box",
+      "start": [
+        24,
+        32,
+        43
+      ],
+      "end": [
+        24,
+        32,
+        43
+      ],
+      "block": "glass"
+    },
+    {
+      "id": "big_sills1",
+      "type": "box",
+      "start": [
+        23,
+        19,
+        44
+      ],
+      "end": [
+        25,
+        19,
+        44
+      ],
+      "block": "minecraft:deepslate_tile_stairs[facing=north,half=top]"
+    },
+    {
+      "id": "big_s2",
+      "type": "box",
+      "start": [
+        27,
+        20,
+        43
+      ],
+      "end": [
+        29,
+        27,
+        43
+      ],
+      "block": "glass"
+    },
+    {
+      "id": "big_ts2",
+      "type": "box",
+      "start": [
+        28,
+        28,
+        43
+      ],
+      "end": [
+        28,
+        28,
+        43
+      ],
+      "block": "glass"
+    },
+    {
+      "id": "big_sills2",
+      "type": "box",
+      "start": [
+        27,
+        19,
+        44
+      ],
+      "end": [
+        29,
+        19,
+        44
+      ],
+      "block": "minecraft:deepslate_tile_stairs[facing=north,half=top]"
+    },
+    {
+      "id": "big_n0",
+      "type": "box",
+      "start": [
+        19,
+        20,
+        13
+      ],
+      "end": [
+        21,
+        27,
+        13
+      ],
+      "block": "glass"
+    },
+    {
+      "id": "big_tn0",
+      "type": "box",
+      "start": [
+        20,
+        28,
+        13
+      ],
+      "end": [
+        20,
+        28,
+        13
+      ],
+      "block": "glass"
+    },
+    {
+      "id": "big_silln0",
+      "type": "box",
+      "start": [
+        19,
+        19,
+        12
+      ],
+      "end": [
+        21,
+        19,
+        12
+      ],
+      "block": "minecraft:deepslate_tile_stairs[facing=south,half=top]"
+    },
+    {
+      "id": "big_n1",
+      "type": "box",
+      "start": [
+        23,
+        20,
+        13
+      ],
+      "end": [
+        25,
+        31,
+        13
+      ],
+      "block": "glass"
+    },
+    {
+      "id": "big_tn1",
+      "type": "box",
+      "start": [
+        24,
+        32,
+        13
+      ],
+      "end": [
+        24,
+        32,
+        13
+      ],
+      "block": "glass"
+    },
+    {
+      "id": "big_silln1",
+      "type": "box",
+      "start": [
+        23,
+        19,
+        12
+      ],
+      "end": [
+        25,
+        19,
+        12
+      ],
+      "block": "minecraft:deepslate_tile_stairs[facing=south,half=top]"
+    },
+    {
+      "id": "big_n2",
+      "type": "box",
+      "start": [
+        27,
+        20,
+        13
+      ],
+      "end": [
+        29,
+        27,
+        13
+      ],
+      "block": "glass"
+    },
+    {
+      "id": "big_tn2",
+      "type": "box",
+      "start": [
+        28,
+        28,
+        13
+      ],
+      "end": [
+        28,
+        28,
+        13
+      ],
+      "block": "glass"
+    },
+    {
+      "id": "big_silln2",
+      "type": "box",
+      "start": [
+        27,
+        19,
+        12
+      ],
+      "end": [
+        29,
+        19,
+        12
+      ],
+      "block": "minecraft:deepslate_tile_stairs[facing=south,half=top]"
+    },
+    {
+      "id": "win00",
+      "type": "box",
+      "start": [
+        13,
+        12,
+        17
+      ],
+      "end": [
+        13,
+        14,
+        17
+      ],
+      "block": "glass"
+    },
+    {
+      "id": "winb00",
+      "type": "box",
+      "start": [
+        13,
+        19,
+        17
+      ],
+      "end": [
+        13,
+        22,
+        17
+      ],
+      "block": "glass"
+    },
+    {
+      "id": "win01",
+      "type": "box",
+      "start": [
+        35,
+        12,
+        17
+      ],
+      "end": [
+        35,
+        14,
+        17
+      ],
+      "block": "glass"
+    },
+    {
+      "id": "winb01",
+      "type": "box",
+      "start": [
+        35,
+        19,
+        17
+      ],
+      "end": [
+        35,
+        22,
+        17
+      ],
+      "block": "glass"
+    },
+    {
+      "id": "win10",
+      "type": "box",
+      "start": [
+        13,
+        12,
+        24
+      ],
+      "end": [
+        13,
+        14,
+        24
+      ],
+      "block": "glass"
+    },
+    {
+      "id": "winb10",
+      "type": "box",
+      "start": [
+        13,
+        19,
+        24
+      ],
+      "end": [
+        13,
+        22,
+        24
+      ],
+      "block": "glass"
+    },
+    {
+      "id": "win11",
+      "type": "box",
+      "start": [
+        35,
+        12,
+        24
+      ],
+      "end": [
+        35,
+        14,
+        24
+      ],
+      "block": "glass"
+    },
+    {
+      "id": "winb11",
+      "type": "box",
+      "start": [
+        35,
+        19,
+        24
+      ],
+      "end": [
+        35,
+        22,
+        24
+      ],
+      "block": "glass"
+    },
+    {
+      "id": "win20",
+      "type": "box",
+      "start": [
+        13,
+        12,
+        32
+      ],
+      "end": [
+        13,
+        14,
+        32
+      ],
+      "block": "glass"
+    },
+    {
+      "id": "winb20",
+      "type": "box",
+      "start": [
+        13,
+        19,
+        32
+      ],
+      "end": [
+        13,
+        22,
+        32
+      ],
+      "block": "glass"
+    },
+    {
+      "id": "win21",
+      "type": "box",
+      "start": [
+        35,
+        12,
+        32
+      ],
+      "end": [
+        35,
+        14,
+        32
+      ],
+      "block": "glass"
+    },
+    {
+      "id": "winb21",
+      "type": "box",
+      "start": [
+        35,
+        19,
+        32
+      ],
+      "end": [
+        35,
+        22,
+        32
+      ],
+      "block": "glass"
+    },
+    {
+      "id": "win30",
+      "type": "box",
+      "start": [
+        13,
+        12,
+        39
+      ],
+      "end": [
+        13,
+        14,
+        39
+      ],
+      "block": "glass"
+    },
+    {
+      "id": "winb30",
+      "type": "box",
+      "start": [
+        13,
+        19,
+        39
+      ],
+      "end": [
+        13,
+        22,
+        39
+      ],
+      "block": "glass"
+    },
+    {
+      "id": "win31",
+      "type": "box",
+      "start": [
+        35,
+        12,
+        39
+      ],
+      "end": [
+        35,
+        14,
+        39
+      ],
+      "block": "glass"
+    },
+    {
+      "id": "winb31",
+      "type": "box",
+      "start": [
+        35,
+        19,
+        39
+      ],
+      "end": [
+        35,
+        22,
+        39
+      ],
+      "block": "glass"
+    },
+    {
+      "id": "gate_frame",
+      "type": "grid",
+      "at": [
+        21,
+        9,
+        44
+      ],
+      "plane": "south",
+      "rows": [
+        "..sss..",
+        ".sssss.",
+        "ss...ss",
+        "s.....s",
+        "s.....s",
+        "s.....s"
+      ],
+      "legend": {
+        "s": "pale"
+      }
+    },
+    {
+      "id": "gate_air",
+      "type": "grid",
+      "at": [
+        21,
+        9,
+        43
+      ],
+      "plane": "south",
+      "rows": [
+        "..aaa..",
+        ".aaaaa.",
+        ".aaaaa.",
+        ".aaaaa."
+      ],
+      "depth": 2,
+      "legend": {
+        "a": "air"
+      }
+    },
+    {
+      "id": "gate_wood",
+      "type": "grid",
+      "at": [
+        21,
+        9,
+        43
+      ],
+      "plane": "south",
+      "rows": [
+        "..fff..",
+        ".fffff.",
+        ".ff.ff.",
+        ".ff.ff."
+      ],
+      "legend": {
+        "f": "plank"
+      }
+    },
+    {
+      "id": "gate_door",
+      "type": "grid",
+      "at": [
+        24,
+        9,
+        43
+      ],
+      "rows": [
+        "d"
+      ],
+      "legend": {
+        "d": "magi:gloom_door[facing=north]"
+      }
+    },
+    {
+      "id": "banner0",
+      "type": "grid",
+      "at": [
+        18,
+        13,
+        44
+      ],
+      "rows": [
+        "b"
+      ],
+      "legend": {
+        "b": "minecraft:black_wall_banner[facing=south]"
+      }
+    },
+    {
+      "id": "banner1",
+      "type": "grid",
+      "at": [
+        30,
+        13,
+        44
+      ],
+      "rows": [
+        "b"
+      ],
+      "legend": {
+        "b": "minecraft:magenta_wall_banner[facing=south]"
+      }
+    },
+    {
+      "id": "door_lamp0",
+      "type": "grid",
+      "at": [
+        20,
+        12,
+        44
+      ],
+      "rows": [
+        "b"
+      ],
+      "legend": {
+        "b": "minecraft:soul_wall_torch[facing=south]"
+      }
+    },
+    {
+      "id": "door_lamp1",
+      "type": "grid",
+      "at": [
+        28,
+        12,
+        44
+      ],
+      "rows": [
+        "b"
+      ],
+      "legend": {
+        "b": "minecraft:soul_wall_torch[facing=south]"
+      }
+    },
+    {
+      "id": "bridge",
+      "type": "box",
+      "start": [
+        22,
+        8,
+        44
+      ],
+      "end": [
+        26,
+        8,
+        55
+      ],
+      "block": "pale"
+    },
+    {
+      "id": "bridge_u",
+      "type": "box",
+      "start": [
+        22,
+        7,
+        44
+      ],
+      "end": [
+        26,
+        7,
+        52
+      ],
+      "block": "pale"
+    },
+    {
+      "id": "bridge_p0",
+      "type": "box",
+      "start": [
+        22,
+        5,
+        47
+      ],
+      "end": [
+        26,
+        6,
+        47
+      ],
+      "block": "pale"
+    },
+    {
+      "id": "bridge_p1",
+      "type": "box",
+      "start": [
+        22,
+        5,
+        51
+      ],
+      "end": [
+        26,
+        6,
+        51
+      ],
+      "block": "pale"
+    },
+    {
+      "id": "parapet0",
+      "type": "box",
+      "start": [
+        21,
+        8,
+        45
+      ],
+      "end": [
+        21,
+        9,
+        54
+      ],
+      "block": "pale"
+    },
+    {
+      "id": "parapet_t0",
+      "type": "box",
+      "start": [
+        21,
+        10,
+        45
+      ],
+      "end": [
+        21,
+        10,
+        54
+      ],
+      "block": "minecraft:stone_brick_slab"
+    },
+    {
+      "id": "parapet_l0",
+      "type": "box",
+      "start": [
+        21,
+        10,
+        54
+      ],
+      "end": [
+        21,
+        10,
+        54
+      ],
+      "block": "minecraft:soul_lantern"
+    },
+    {
+      "id": "parapet1",
+      "type": "box",
+      "start": [
+        27,
+        8,
+        45
+      ],
+      "end": [
+        27,
+        9,
+        54
+      ],
+      "block": "pale"
+    },
+    {
+      "id": "parapet_t1",
+      "type": "box",
+      "start": [
+        27,
+        10,
+        45
+      ],
+      "end": [
+        27,
+        10,
+        54
+      ],
+      "block": "minecraft:stone_brick_slab"
+    },
+    {
+      "id": "parapet_l1",
+      "type": "box",
+      "start": [
+        27,
+        10,
+        54
+      ],
+      "end": [
+        27,
+        10,
+        54
+      ],
+      "block": "minecraft:soul_lantern"
+    },
+    {
+      "id": "road",
+      "type": "box",
+      "start": [
+        22,
+        8,
+        55
+      ],
+      "end": [
+        26,
+        8,
+        56
+      ],
+      "block": "road"
+    },
+    {
+      "id": "tw_sw_base",
+      "type": "cylinder",
+      "center": [
+        13.0,
+        5.0,
+        43.0
+      ],
+      "radius": 5.0,
+      "height": 5,
+      "block": "wall"
+    },
+    {
+      "id": "tw_sw",
+      "type": "cylinder",
+      "center": [
+        13.0,
+        8.0,
+        43.0
+      ],
+      "radius": 4.3,
+      "height": 19,
+      "block": "wall",
+      "wall": 1,
+      "inside": "air"
+    },
+    {
+      "id": "tw_sw_floor",
+      "type": "cylinder",
+      "center": [
+        13.0,
+        8.0,
+        43.0
+      ],
+      "radius": 3.4,
+      "height": 1,
+      "block": "floor"
+    },
+    {
+      "id": "tw_sw_f0",
+      "type": "cylinder",
+      "center": [
+        13.0,
+        17.0,
+        43.0
+      ],
+      "radius": 3.4,
+      "height": 1,
+      "block": "plank"
+    },
+    {
+      "id": "tw_sw_f1",
+      "type": "cylinder",
+      "center": [
+        13.0,
+        21.0,
+        43.0
+      ],
+      "radius": 3.4,
+      "height": 1,
+      "block": "plank"
+    },
+    {
+      "id": "tw_sw_lip",
+      "type": "cylinder",
+      "center": [
+        13.0,
+        21.0,
+        43.0
+      ],
+      "radius": 5.0,
+      "height": 1,
+      "block": "tile",
+      "wall": 1
+    },
+    {
+      "id": "tw_sw_lip2",
+      "type": "cylinder",
+      "center": [
+        13.0,
+        26.0,
+        43.0
+      ],
+      "radius": 5.0,
+      "height": 1,
+      "block": "tile",
+      "wall": 1
+    },
+    {
+      "id": "cone_swa",
+      "type": "cylinder",
+      "center": [
+        13.0,
+        27.0,
+        43.0
+      ],
+      "radius": 5.8,
+      "top_radius": 3.9,
+      "height": 3,
+      "block": "crimson"
+    },
+    {
+      "id": "cone_swb",
+      "type": "cylinder",
+      "center": [
+        13.0,
+        30.0,
+        43.0
+      ],
+      "radius": 3.1,
+      "top_radius": 1.2,
+      "height": 4,
+      "block": "crimson"
+    },
+    {
+      "id": "cone_swc",
+      "type": "cylinder",
+      "center": [
+        13.0,
+        34.0,
+        43.0
+      ],
+      "radius": 1.0,
+      "height": 2,
+      "block": "crimson"
+    },
+    {
+      "id": "cone_swd",
+      "type": "box",
+      "start": [
+        13,
+        36,
+        43
+      ],
+      "end": [
+        13,
+        37,
+        43
+      ],
+      "block": "crimson"
+    },
+    {
+      "id": "cone_swe",
+      "type": "box",
+      "start": [
+        13,
+        38,
+        43
+      ],
+      "end": [
+        13,
+        40,
+        43
+      ],
+      "block": "minecraft:crimson_fence"
+    },
+    {
+      "id": "cone_swin",
+      "type": "cylinder",
+      "center": [
+        13.0,
+        27.0,
+        43.0
+      ],
+      "radius": 2.6,
+      "top_radius": 1.0,
+      "height": 3,
+      "block": "air"
+    },
+    {
+      "id": "tw_sw_w0",
+      "type": "box",
+      "start": [
+        9,
+        12,
+        43
+      ],
+      "end": [
+        9,
+        14,
+        43
+      ],
+      "block": "glass"
+    },
+    {
+      "id": "tw_sw_v0",
+      "type": "box",
+      "start": [
+        13,
+        12,
+        47
+      ],
+      "end": [
+        13,
+        14,
+        47
+      ],
+      "block": "glass"
+    },
+    {
+      "id": "tw_sw_w1",
+      "type": "box",
+      "start": [
+        9,
+        23,
+        43
+      ],
+      "end": [
+        9,
+        25,
+        43
+      ],
+      "block": "glass"
+    },
+    {
+      "id": "tw_sw_v1",
+      "type": "box",
+      "start": [
+        13,
+        23,
+        47
+      ],
+      "end": [
+        13,
+        25,
+        47
+      ],
+      "block": "glass"
+    },
+    {
+      "id": "tw_se_base",
+      "type": "cylinder",
+      "center": [
+        35.0,
+        5.0,
+        43.0
+      ],
+      "radius": 5.0,
+      "height": 5,
+      "block": "wall"
+    },
+    {
+      "id": "tw_se",
+      "type": "cylinder",
+      "center": [
+        35.0,
+        8.0,
+        43.0
+      ],
+      "radius": 4.3,
+      "height": 15,
+      "block": "wall",
+      "wall": 1,
+      "inside": "air"
+    },
+    {
+      "id": "tw_se_floor",
+      "type": "cylinder",
+      "center": [
+        35.0,
+        8.0,
+        43.0
+      ],
+      "radius": 3.4,
+      "height": 1,
+      "block": "floor"
+    },
+    {
+      "id": "tw_se_f0",
+      "type": "cylinder",
+      "center": [
+        35.0,
+        17.0,
+        43.0
+      ],
+      "radius": 3.4,
+      "height": 1,
+      "block": "plank"
+    },
+    {
+      "id": "tw_se_f1",
+      "type": "cylinder",
+      "center": [
+        35.0,
+        17.0,
+        43.0
+      ],
+      "radius": 3.4,
+      "height": 1,
+      "block": "plank"
+    },
+    {
+      "id": "tw_se_lip",
+      "type": "cylinder",
+      "center": [
+        35.0,
+        17.0,
+        43.0
+      ],
+      "radius": 5.0,
+      "height": 1,
+      "block": "tile",
+      "wall": 1
+    },
+    {
+      "id": "tw_se_lip2",
+      "type": "cylinder",
+      "center": [
+        35.0,
+        22.0,
+        43.0
+      ],
+      "radius": 5.0,
+      "height": 1,
+      "block": "tile",
+      "wall": 1
+    },
+    {
+      "id": "cone_sea",
+      "type": "cylinder",
+      "center": [
+        35.0,
+        23.0,
+        43.0
+      ],
+      "radius": 5.8,
+      "top_radius": 3.9,
+      "height": 3,
+      "block": "crimson"
+    },
+    {
+      "id": "cone_seb",
+      "type": "cylinder",
+      "center": [
+        35.0,
+        26.0,
+        43.0
+      ],
+      "radius": 3.1,
+      "top_radius": 1.2,
+      "height": 3,
+      "block": "crimson"
+    },
+    {
+      "id": "cone_sec",
+      "type": "cylinder",
+      "center": [
+        35.0,
+        29.0,
+        43.0
+      ],
+      "radius": 1.0,
+      "height": 2,
+      "block": "crimson"
+    },
+    {
+      "id": "cone_sed",
+      "type": "box",
+      "start": [
+        35,
+        31,
+        43
+      ],
+      "end": [
+        35,
+        32,
+        43
+      ],
+      "block": "crimson"
+    },
+    {
+      "id": "cone_see",
+      "type": "box",
+      "start": [
+        35,
+        33,
+        43
+      ],
+      "end": [
+        35,
+        35,
+        43
+      ],
+      "block": "minecraft:crimson_fence"
+    },
+    {
+      "id": "cone_sein",
+      "type": "cylinder",
+      "center": [
+        35.0,
+        23.0,
+        43.0
+      ],
+      "radius": 2.6,
+      "top_radius": 1.0,
+      "height": 3,
+      "block": "air"
+    },
+    {
+      "id": "tw_se_w0",
+      "type": "box",
+      "start": [
+        39,
+        12,
+        43
+      ],
+      "end": [
+        39,
+        14,
+        43
+      ],
+      "block": "glass"
+    },
+    {
+      "id": "tw_se_v0",
+      "type": "box",
+      "start": [
+        35,
+        12,
+        47
+      ],
+      "end": [
+        35,
+        14,
+        47
+      ],
+      "block": "glass"
+    },
+    {
+      "id": "tw_se_w1",
+      "type": "box",
+      "start": [
+        39,
+        19,
+        43
+      ],
+      "end": [
+        39,
+        21,
+        43
+      ],
+      "block": "glass"
+    },
+    {
+      "id": "tw_se_v1",
+      "type": "box",
+      "start": [
+        35,
+        19,
+        47
+      ],
+      "end": [
+        35,
+        21,
+        47
+      ],
+      "block": "glass"
+    },
+    {
+      "id": "tw_nw_base",
+      "type": "cylinder",
+      "center": [
+        13.0,
+        5.0,
+        13.0
+      ],
+      "radius": 5.0,
+      "height": 5,
+      "block": "wall"
+    },
+    {
+      "id": "tw_nw",
+      "type": "cylinder",
+      "center": [
+        13.0,
+        8.0,
+        13.0
+      ],
+      "radius": 4.3,
+      "height": 26,
+      "block": "wall",
+      "wall": 1,
+      "inside": "air"
+    },
+    {
+      "id": "tw_nw_floor",
+      "type": "cylinder",
+      "center": [
+        13.0,
+        8.0,
+        13.0
+      ],
+      "radius": 3.4,
+      "height": 1,
+      "block": "floor"
+    },
+    {
+      "id": "tw_nw_f0",
+      "type": "cylinder",
+      "center": [
+        13.0,
+        17.0,
+        13.0
+      ],
+      "radius": 3.4,
+      "height": 1,
+      "block": "plank"
+    },
+    {
+      "id": "tw_nw_f1",
+      "type": "cylinder",
+      "center": [
+        13.0,
+        28.0,
+        13.0
+      ],
+      "radius": 3.4,
+      "height": 1,
+      "block": "plank"
+    },
+    {
+      "id": "tw_nw_lip",
+      "type": "cylinder",
+      "center": [
+        13.0,
+        28.0,
+        13.0
+      ],
+      "radius": 5.0,
+      "height": 1,
+      "block": "tile",
+      "wall": 1
+    },
+    {
+      "id": "tw_nw_lip2",
+      "type": "cylinder",
+      "center": [
+        13.0,
+        33.0,
+        13.0
+      ],
+      "radius": 5.0,
+      "height": 1,
+      "block": "tile",
+      "wall": 1
+    },
+    {
+      "id": "cone_nwa",
+      "type": "cylinder",
+      "center": [
+        13.0,
+        34.0,
+        13.0
+      ],
+      "radius": 5.8,
+      "top_radius": 3.9,
+      "height": 3,
+      "block": "crimson"
+    },
+    {
+      "id": "cone_nwb",
+      "type": "cylinder",
+      "center": [
+        13.0,
+        37.0,
+        13.0
+      ],
+      "radius": 3.1,
+      "top_radius": 1.2,
+      "height": 7,
+      "block": "crimson"
+    },
+    {
+      "id": "cone_nwc",
+      "type": "cylinder",
+      "center": [
+        13.0,
+        44.0,
+        13.0
+      ],
+      "radius": 1.0,
+      "height": 2,
+      "block": "crimson"
+    },
+    {
+      "id": "cone_nwd",
+      "type": "box",
+      "start": [
+        13,
+        46,
+        13
+      ],
+      "end": [
+        13,
+        47,
+        13
+      ],
+      "block": "crimson"
+    },
+    {
+      "id": "cone_nwe",
+      "type": "box",
+      "start": [
+        13,
+        48,
+        13
+      ],
+      "end": [
+        13,
+        50,
+        13
+      ],
+      "block": "minecraft:crimson_fence"
+    },
+    {
+      "id": "cone_nwin",
+      "type": "cylinder",
+      "center": [
+        13.0,
+        34.0,
+        13.0
+      ],
+      "radius": 2.6,
+      "top_radius": 1.0,
+      "height": 3,
+      "block": "air"
+    },
+    {
+      "id": "tw_nw_w0",
+      "type": "box",
+      "start": [
+        9,
+        12,
+        13
+      ],
+      "end": [
+        9,
+        14,
+        13
+      ],
+      "block": "glass"
+    },
+    {
+      "id": "tw_nw_v0",
+      "type": "box",
+      "start": [
+        13,
+        12,
+        9
+      ],
+      "end": [
+        13,
+        14,
+        9
+      ],
+      "block": "glass"
+    },
+    {
+      "id": "tw_nw_w1",
+      "type": "box",
+      "start": [
+        9,
+        30,
+        13
+      ],
+      "end": [
+        9,
+        32,
+        13
+      ],
+      "block": "glass"
+    },
+    {
+      "id": "tw_nw_v1",
+      "type": "box",
+      "start": [
+        13,
+        30,
+        9
+      ],
+      "end": [
+        13,
+        32,
+        9
+      ],
+      "block": "glass"
+    },
+    {
+      "id": "tw_ne_base",
+      "type": "cylinder",
+      "center": [
+        35.0,
+        5.0,
+        13.0
+      ],
+      "radius": 5.0,
+      "height": 5,
+      "block": "wall"
+    },
+    {
+      "id": "tw_ne",
+      "type": "cylinder",
+      "center": [
+        35.0,
+        8.0,
+        13.0
+      ],
+      "radius": 4.3,
+      "height": 22,
+      "block": "wall",
+      "wall": 1,
+      "inside": "air"
+    },
+    {
+      "id": "tw_ne_floor",
+      "type": "cylinder",
+      "center": [
+        35.0,
+        8.0,
+        13.0
+      ],
+      "radius": 3.4,
+      "height": 1,
+      "block": "floor"
+    },
+    {
+      "id": "tw_ne_f0",
+      "type": "cylinder",
+      "center": [
+        35.0,
+        17.0,
+        13.0
+      ],
+      "radius": 3.4,
+      "height": 1,
+      "block": "plank"
+    },
+    {
+      "id": "tw_ne_f1",
+      "type": "cylinder",
+      "center": [
+        35.0,
+        24.0,
+        13.0
+      ],
+      "radius": 3.4,
+      "height": 1,
+      "block": "plank"
+    },
+    {
+      "id": "tw_ne_lip",
+      "type": "cylinder",
+      "center": [
+        35.0,
+        24.0,
+        13.0
+      ],
+      "radius": 5.0,
+      "height": 1,
+      "block": "tile",
+      "wall": 1
+    },
+    {
+      "id": "tw_ne_lip2",
+      "type": "cylinder",
+      "center": [
+        35.0,
+        29.0,
+        13.0
+      ],
+      "radius": 5.0,
+      "height": 1,
+      "block": "tile",
+      "wall": 1
+    },
+    {
+      "id": "cone_nea",
+      "type": "cylinder",
+      "center": [
+        35.0,
+        30.0,
+        13.0
+      ],
+      "radius": 5.8,
+      "top_radius": 3.9,
+      "height": 3,
+      "block": "crimson"
+    },
+    {
+      "id": "cone_neb",
+      "type": "cylinder",
+      "center": [
+        35.0,
+        33.0,
+        13.0
+      ],
+      "radius": 3.1,
+      "top_radius": 1.2,
+      "height": 5,
+      "block": "crimson"
+    },
+    {
+      "id": "cone_nec",
+      "type": "cylinder",
+      "center": [
+        35.0,
+        38.0,
+        13.0
+      ],
+      "radius": 1.0,
+      "height": 2,
+      "block": "crimson"
+    },
+    {
+      "id": "cone_ned",
+      "type": "box",
+      "start": [
+        35,
+        40,
+        13
+      ],
+      "end": [
+        35,
+        41,
+        13
+      ],
+      "block": "crimson"
+    },
+    {
+      "id": "cone_nee",
+      "type": "box",
+      "start": [
+        35,
+        42,
+        13
+      ],
+      "end": [
+        35,
+        44,
+        13
+      ],
+      "block": "minecraft:crimson_fence"
+    },
+    {
+      "id": "cone_nein",
+      "type": "cylinder",
+      "center": [
+        35.0,
+        30.0,
+        13.0
+      ],
+      "radius": 2.6,
+      "top_radius": 1.0,
+      "height": 3,
+      "block": "air"
+    },
+    {
+      "id": "tw_ne_w0",
+      "type": "box",
+      "start": [
+        39,
+        12,
+        13
+      ],
+      "end": [
+        39,
+        14,
+        13
+      ],
+      "block": "glass"
+    },
+    {
+      "id": "tw_ne_v0",
+      "type": "box",
+      "start": [
+        35,
+        12,
+        9
+      ],
+      "end": [
+        35,
+        14,
+        9
+      ],
+      "block": "glass"
+    },
+    {
+      "id": "tw_ne_w1",
+      "type": "box",
+      "start": [
+        39,
+        26,
+        13
+      ],
+      "end": [
+        39,
+        28,
+        13
+      ],
+      "block": "glass"
+    },
+    {
+      "id": "tw_ne_v1",
+      "type": "box",
+      "start": [
+        35,
+        26,
+        9
+      ],
+      "end": [
+        35,
+        28,
+        9
+      ],
+      "block": "glass"
+    },
+    {
+      "id": "dw_sw0",
+      "type": "box",
+      "start": [
+        15,
+        9,
+        40
+      ],
+      "end": [
+        18,
+        11,
+        39
+      ],
+      "block": "air"
+    },
+    {
+      "id": "dw_sw1",
+      "type": "box",
+      "start": [
+        15,
+        18,
+        40
+      ],
+      "end": [
+        18,
+        20,
+        39
+      ],
+      "block": "air"
+    },
+    {
+      "id": "dw_se0",
+      "type": "box",
+      "start": [
+        33,
+        9,
+        40
+      ],
+      "end": [
+        30,
+        11,
+        39
+      ],
+      "block": "air"
+    },
+    {
+      "id": "dw_se1",
+      "type": "box",
+      "start": [
+        33,
+        18,
+        40
+      ],
+      "end": [
+        30,
+        20,
+        39
+      ],
+      "block": "air"
+    },
+    {
+      "id": "dw_nw0",
+      "type": "box",
+      "start": [
+        15,
+        9,
+        16
+      ],
+      "end": [
+        18,
+        11,
+        17
+      ],
+      "block": "air"
+    },
+    {
+      "id": "dw_nw1",
+      "type": "box",
+      "start": [
+        15,
+        18,
+        16
+      ],
+      "end": [
+        18,
+        20,
+        17
+      ],
+      "block": "air"
+    },
+    {
+      "id": "dw_ne0",
+      "type": "box",
+      "start": [
+        33,
+        9,
+        16
+      ],
+      "end": [
+        30,
+        11,
+        17
+      ],
+      "block": "air"
+    },
+    {
+      "id": "dw_ne1",
+      "type": "box",
+      "start": [
+        33,
+        18,
+        16
+      ],
+      "end": [
+        30,
+        20,
+        17
+      ],
+      "block": "air"
+    },
+    {
+      "id": "st_air_nw",
+      "type": "cylinder",
+      "center": [
+        13.0,
+        9.0,
+        13.0
+      ],
+      "radius": 3.3,
+      "height": 19,
+      "block": "air"
+    },
+    {
+      "id": "st_hole_nw",
+      "type": "grid",
+      "at": [
+        10,
+        28,
+        10
+      ],
+      "rows": [
+        ".......",
+        ".......",
+        ".......",
+        ".......",
+        "..aaaaa",
+        ".aaaaa.",
+        "..aaa.."
+      ],
+      "legend": {
+        "a": "air"
+      }
+    },
+    {
+      "id": "st_core_nw",
+      "type": "box",
+      "start": [
+        13,
+        9,
+        13
+      ],
+      "end": [
+        13,
+        29,
+        13
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "st_nw",
+      "type": "spiral",
+      "center": [
+        13.0,
+        13.0
+      ],
+      "bottom": 9,
+      "top": 28,
+      "radius": 3.4,
+      "inner": 0.5,
+      "rise": 8,
+      "start": 135.0,
+      "block": "stair_slab"
+    },
+    {
+      "id": "st_air_ne",
+      "type": "cylinder",
+      "center": [
+        35.0,
+        9.0,
+        13.0
+      ],
+      "radius": 3.3,
+      "height": 15,
+      "block": "air"
+    },
+    {
+      "id": "st_hole_ne",
+      "type": "grid",
+      "at": [
+        32,
+        24,
+        10
+      ],
+      "rows": [
+        "....a..",
+        "....aa.",
+        "....aaa",
+        "....aaa",
+        "....aaa",
+        ".....a.",
+        "......."
+      ],
+      "legend": {
+        "a": "air"
+      }
+    },
+    {
+      "id": "st_core_ne",
+      "type": "box",
+      "start": [
+        35,
+        9,
+        13
+      ],
+      "end": [
+        35,
+        25,
+        13
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "st_ne",
+      "type": "spiral",
+      "center": [
+        35.0,
+        13.0
+      ],
+      "bottom": 9,
+      "top": 24,
+      "radius": 3.4,
+      "inner": 0.5,
+      "rise": 8,
+      "start": 225.0,
+      "block": "stair_slab"
+    },
+    {
+      "id": "ladder_sw",
+      "type": "box",
+      "start": [
+        13,
+        18,
+        46
+      ],
+      "end": [
+        13,
+        21,
+        46
+      ],
+      "block": "minecraft:ladder[facing=north]"
+    },
+    {
+      "id": "sw_room",
+      "type": "grid",
+      "at": [
+        11,
+        22,
+        41
+      ],
+      "rows": [
+        "b..b",
+        "....",
+        "b..."
+      ],
+      "legend": {
+        "b": "minecraft:barrel[facing=up]"
+      }
+    },
+    {
+      "id": "carpet",
+      "type": "box",
+      "start": [
+        23,
+        9,
+        23
+      ],
+      "end": [
+        25,
+        9,
+        42
+      ],
+      "block": "minecraft:magenta_carpet"
+    },
+    {
+      "id": "col",
+      "repeat": [
+        {
+          "count": 3,
+          "offset": [
+            0,
+            0,
+            6
+          ]
+        },
+        {
+          "count": 2,
+          "offset": [
+            12,
+            0,
+            0
+          ]
+        }
+      ],
+      "type": "box",
+      "start": [
+        18,
+        9,
+        26
+      ],
+      "end": [
+        18,
+        16,
+        26
+      ],
+      "block": "minecraft:polished_basalt[axis=y]"
+    },
+    {
+      "id": "col_b0",
+      "repeat": [
+        {
+          "count": 3,
+          "offset": [
+            0,
+            0,
+            6
+          ]
+        },
+        {
+          "count": 2,
+          "offset": [
+            12,
+            0,
+            0
+          ]
+        }
+      ],
+      "type": "box",
+      "start": [
+        19,
+        9,
+        26
+      ],
+      "end": [
+        19,
+        9,
+        26
+      ],
+      "block": "minecraft:polished_deepslate_stairs[facing=west]"
+    },
+    {
+      "id": "col_t0",
+      "repeat": [
+        {
+          "count": 3,
+          "offset": [
+            0,
+            0,
+            6
+          ]
+        },
+        {
+          "count": 2,
+          "offset": [
+            12,
+            0,
+            0
+          ]
+        }
+      ],
+      "type": "box",
+      "start": [
+        19,
+        16,
+        26
+      ],
+      "end": [
+        19,
+        16,
+        26
+      ],
+      "block": "minecraft:polished_deepslate_stairs[facing=west,half=top]"
+    },
+    {
+      "id": "col_b1",
+      "repeat": [
+        {
+          "count": 3,
+          "offset": [
+            0,
+            0,
+            6
+          ]
+        },
+        {
+          "count": 2,
+          "offset": [
+            12,
+            0,
+            0
+          ]
+        }
+      ],
+      "type": "box",
+      "start": [
+        17,
+        9,
+        26
+      ],
+      "end": [
+        17,
+        9,
+        26
+      ],
+      "block": "minecraft:polished_deepslate_stairs[facing=east]"
+    },
+    {
+      "id": "col_t1",
+      "repeat": [
+        {
+          "count": 3,
+          "offset": [
+            0,
+            0,
+            6
+          ]
+        },
+        {
+          "count": 2,
+          "offset": [
+            12,
+            0,
+            0
+          ]
+        }
+      ],
+      "type": "box",
+      "start": [
+        17,
+        16,
+        26
+      ],
+      "end": [
+        17,
+        16,
+        26
+      ],
+      "block": "minecraft:polished_deepslate_stairs[facing=east,half=top]"
+    },
+    {
+      "id": "col_b2",
+      "repeat": [
+        {
+          "count": 3,
+          "offset": [
+            0,
+            0,
+            6
+          ]
+        },
+        {
+          "count": 2,
+          "offset": [
+            12,
+            0,
+            0
+          ]
+        }
+      ],
+      "type": "box",
+      "start": [
+        18,
+        9,
+        27
+      ],
+      "end": [
+        18,
+        9,
+        27
+      ],
+      "block": "minecraft:polished_deepslate_stairs[facing=north]"
+    },
+    {
+      "id": "col_t2",
+      "repeat": [
+        {
+          "count": 3,
+          "offset": [
+            0,
+            0,
+            6
+          ]
+        },
+        {
+          "count": 2,
+          "offset": [
+            12,
+            0,
+            0
+          ]
+        }
+      ],
+      "type": "box",
+      "start": [
+        18,
+        16,
+        27
+      ],
+      "end": [
+        18,
+        16,
+        27
+      ],
+      "block": "minecraft:polished_deepslate_stairs[facing=north,half=top]"
+    },
+    {
+      "id": "col_b3",
+      "repeat": [
+        {
+          "count": 3,
+          "offset": [
+            0,
+            0,
+            6
+          ]
+        },
+        {
+          "count": 2,
+          "offset": [
+            12,
+            0,
+            0
+          ]
+        }
+      ],
+      "type": "box",
+      "start": [
+        18,
+        9,
+        25
+      ],
+      "end": [
+        18,
+        9,
+        25
+      ],
+      "block": "minecraft:polished_deepslate_stairs[facing=south]"
+    },
+    {
+      "id": "col_t3",
+      "repeat": [
+        {
+          "count": 3,
+          "offset": [
+            0,
+            0,
+            6
+          ]
+        },
+        {
+          "count": 2,
+          "offset": [
+            12,
+            0,
+            0
+          ]
+        }
+      ],
+      "type": "box",
+      "start": [
+        18,
+        16,
+        25
+      ],
+      "end": [
+        18,
+        16,
+        25
+      ],
+      "block": "minecraft:polished_deepslate_stairs[facing=south,half=top]"
+    },
+    {
+      "id": "ch_c00",
+      "type": "box",
+      "start": [
+        21,
+        14,
+        29
+      ],
+      "end": [
+        21,
+        16,
+        29
+      ],
+      "block": "minecraft:chain[axis=y]"
+    },
+    {
+      "id": "ch_w00",
+      "type": "grid",
+      "at": [
+        20,
+        13,
+        28
+      ],
+      "rows": [
+        ".f.",
+        "fpf",
+        ".f."
+      ],
+      "legend": {
+        "f": "gloom_fence",
+        "p": "plank"
+      }
+    },
+    {
+      "id": "ch_l00",
+      "type": "grid",
+      "at": [
+        20,
+        14,
+        28
+      ],
+      "rows": [
+        ".k.",
+        "k.k",
+        ".k."
+      ],
+      "legend": {
+        "k": "minecraft:candle[candles=3,lit=true]"
+      }
+    },
+    {
+      "id": "ch_c01",
+      "type": "box",
+      "start": [
+        27,
+        14,
+        29
+      ],
+      "end": [
+        27,
+        16,
+        29
+      ],
+      "block": "minecraft:chain[axis=y]"
+    },
+    {
+      "id": "ch_w01",
+      "type": "grid",
+      "at": [
+        26,
+        13,
+        28
+      ],
+      "rows": [
+        ".f.",
+        "fpf",
+        ".f."
+      ],
+      "legend": {
+        "f": "gloom_fence",
+        "p": "plank"
+      }
+    },
+    {
+      "id": "ch_l01",
+      "type": "grid",
+      "at": [
+        26,
+        14,
+        28
+      ],
+      "rows": [
+        ".k.",
+        "k.k",
+        ".k."
+      ],
+      "legend": {
+        "k": "minecraft:candle[candles=3,lit=true]"
+      }
+    },
+    {
+      "id": "ch_c10",
+      "type": "box",
+      "start": [
+        21,
+        14,
+        36
+      ],
+      "end": [
+        21,
+        16,
+        36
+      ],
+      "block": "minecraft:chain[axis=y]"
+    },
+    {
+      "id": "ch_w10",
+      "type": "grid",
+      "at": [
+        20,
+        13,
+        35
+      ],
+      "rows": [
+        ".f.",
+        "fpf",
+        ".f."
+      ],
+      "legend": {
+        "f": "gloom_fence",
+        "p": "plank"
+      }
+    },
+    {
+      "id": "ch_l10",
+      "type": "grid",
+      "at": [
+        20,
+        14,
+        35
+      ],
+      "rows": [
+        ".k.",
+        "k.k",
+        ".k."
+      ],
+      "legend": {
+        "k": "minecraft:candle[candles=3,lit=true]"
+      }
+    },
+    {
+      "id": "ch_c11",
+      "type": "box",
+      "start": [
+        27,
+        14,
+        36
+      ],
+      "end": [
+        27,
+        16,
+        36
+      ],
+      "block": "minecraft:chain[axis=y]"
+    },
+    {
+      "id": "ch_w11",
+      "type": "grid",
+      "at": [
+        26,
+        13,
+        35
+      ],
+      "rows": [
+        ".f.",
+        "fpf",
+        ".f."
+      ],
+      "legend": {
+        "f": "gloom_fence",
+        "p": "plank"
+      }
+    },
+    {
+      "id": "ch_l11",
+      "type": "grid",
+      "at": [
+        26,
+        14,
+        35
+      ],
+      "rows": [
+        ".k.",
+        "k.k",
+        ".k."
+      ],
+      "legend": {
+        "k": "minecraft:candle[candles=3,lit=true]"
+      }
+    },
+    {
+      "id": "gs0",
+      "type": "box",
+      "start": [
+        23,
+        9,
+        24
+      ],
+      "end": [
+        25,
+        9,
+        24
+      ],
+      "block": "magi:gloom_stairs[facing=north]"
+    },
+    {
+      "id": "gs_s00",
+      "type": "box",
+      "start": [
+        22,
+        9,
+        24
+      ],
+      "end": [
+        22,
+        9,
+        24
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "gs_s01",
+      "type": "box",
+      "start": [
+        26,
+        9,
+        24
+      ],
+      "end": [
+        26,
+        9,
+        24
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "gs1",
+      "type": "box",
+      "start": [
+        23,
+        10,
+        23
+      ],
+      "end": [
+        25,
+        10,
+        23
+      ],
+      "block": "magi:gloom_stairs[facing=north]"
+    },
+    {
+      "id": "gs_s10",
+      "type": "box",
+      "start": [
+        22,
+        9,
+        23
+      ],
+      "end": [
+        22,
+        10,
+        23
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "gs_s11",
+      "type": "box",
+      "start": [
+        26,
+        9,
+        23
+      ],
+      "end": [
+        26,
+        10,
+        23
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "gs_u1",
+      "type": "box",
+      "start": [
+        23,
+        9,
+        23
+      ],
+      "end": [
+        25,
+        9,
+        23
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "gs2",
+      "type": "box",
+      "start": [
+        23,
+        11,
+        22
+      ],
+      "end": [
+        25,
+        11,
+        22
+      ],
+      "block": "magi:gloom_stairs[facing=north]"
+    },
+    {
+      "id": "gs_s20",
+      "type": "box",
+      "start": [
+        22,
+        9,
+        22
+      ],
+      "end": [
+        22,
+        11,
+        22
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "gs_s21",
+      "type": "box",
+      "start": [
+        26,
+        9,
+        22
+      ],
+      "end": [
+        26,
+        11,
+        22
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "gs_u2",
+      "type": "box",
+      "start": [
+        23,
+        9,
+        22
+      ],
+      "end": [
+        25,
+        10,
+        22
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "gs3",
+      "type": "box",
+      "start": [
+        23,
+        12,
+        21
+      ],
+      "end": [
+        25,
+        12,
+        21
+      ],
+      "block": "magi:gloom_stairs[facing=north]"
+    },
+    {
+      "id": "gs_s30",
+      "type": "box",
+      "start": [
+        22,
+        9,
+        21
+      ],
+      "end": [
+        22,
+        12,
+        21
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "gs_s31",
+      "type": "box",
+      "start": [
+        26,
+        9,
+        21
+      ],
+      "end": [
+        26,
+        12,
+        21
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "gs_u3",
+      "type": "box",
+      "start": [
+        23,
+        9,
+        21
+      ],
+      "end": [
+        25,
+        11,
+        21
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "gs4",
+      "type": "box",
+      "start": [
+        23,
+        13,
+        20
+      ],
+      "end": [
+        25,
+        13,
+        20
+      ],
+      "block": "magi:gloom_stairs[facing=north]"
+    },
+    {
+      "id": "gs_s40",
+      "type": "box",
+      "start": [
+        22,
+        9,
+        20
+      ],
+      "end": [
+        22,
+        13,
+        20
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "gs_s41",
+      "type": "box",
+      "start": [
+        26,
+        9,
+        20
+      ],
+      "end": [
+        26,
+        13,
+        20
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "gs_u4",
+      "type": "box",
+      "start": [
+        23,
+        9,
+        20
+      ],
+      "end": [
+        25,
+        12,
+        20
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "gs5",
+      "type": "box",
+      "start": [
+        23,
+        14,
+        19
+      ],
+      "end": [
+        25,
+        14,
+        19
+      ],
+      "block": "magi:gloom_stairs[facing=north]"
+    },
+    {
+      "id": "gs_s50",
+      "type": "box",
+      "start": [
+        22,
+        9,
+        19
+      ],
+      "end": [
+        22,
+        14,
+        19
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "gs_s51",
+      "type": "box",
+      "start": [
+        26,
+        9,
+        19
+      ],
+      "end": [
+        26,
+        14,
+        19
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "gs_u5",
+      "type": "box",
+      "start": [
+        23,
+        9,
+        19
+      ],
+      "end": [
+        25,
+        13,
+        19
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "gs6",
+      "type": "box",
+      "start": [
+        23,
+        15,
+        18
+      ],
+      "end": [
+        25,
+        15,
+        18
+      ],
+      "block": "magi:gloom_stairs[facing=north]"
+    },
+    {
+      "id": "gs_s60",
+      "type": "box",
+      "start": [
+        22,
+        9,
+        18
+      ],
+      "end": [
+        22,
+        15,
+        18
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "gs_s61",
+      "type": "box",
+      "start": [
+        26,
+        9,
+        18
+      ],
+      "end": [
+        26,
+        15,
+        18
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "gs_u6",
+      "type": "box",
+      "start": [
+        23,
+        9,
+        18
+      ],
+      "end": [
+        25,
+        14,
+        18
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "gs7",
+      "type": "box",
+      "start": [
+        23,
+        16,
+        17
+      ],
+      "end": [
+        25,
+        16,
+        17
+      ],
+      "block": "magi:gloom_stairs[facing=north]"
+    },
+    {
+      "id": "gs_s70",
+      "type": "box",
+      "start": [
+        22,
+        9,
+        17
+      ],
+      "end": [
+        22,
+        16,
+        17
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "gs_s71",
+      "type": "box",
+      "start": [
+        26,
+        9,
+        17
+      ],
+      "end": [
+        26,
+        16,
+        17
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "gs_u7",
+      "type": "box",
+      "start": [
+        23,
+        9,
+        17
+      ],
+      "end": [
+        25,
+        15,
+        17
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "gs8",
+      "type": "box",
+      "start": [
+        23,
+        17,
+        16
+      ],
+      "end": [
+        25,
+        17,
+        16
+      ],
+      "block": "magi:gloom_stairs[facing=north]"
+    },
+    {
+      "id": "gs_s80",
+      "type": "box",
+      "start": [
+        22,
+        9,
+        16
+      ],
+      "end": [
+        22,
+        16,
+        16
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "gs_s81",
+      "type": "box",
+      "start": [
+        26,
+        9,
+        16
+      ],
+      "end": [
+        26,
+        16,
+        16
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "gs_u8",
+      "type": "box",
+      "start": [
+        23,
+        9,
+        16
+      ],
+      "end": [
+        25,
+        16,
+        16
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "gs_hole",
+      "type": "box",
+      "start": [
+        23,
+        17,
+        17
+      ],
+      "end": [
+        25,
+        17,
+        22
+      ],
+      "block": "air"
+    },
+    {
+      "id": "gs_rail0",
+      "type": "box",
+      "start": [
+        22,
+        18,
+        16
+      ],
+      "end": [
+        22,
+        18,
+        23
+      ],
+      "block": "gloom_fence"
+    },
+    {
+      "id": "gs_rail1",
+      "type": "box",
+      "start": [
+        26,
+        18,
+        16
+      ],
+      "end": [
+        26,
+        18,
+        23
+      ],
+      "block": "gloom_fence"
+    },
+    {
+      "id": "gs_rail_f",
+      "type": "box",
+      "start": [
+        22,
+        18,
+        23
+      ],
+      "end": [
+        26,
+        18,
+        23
+      ],
+      "block": "gloom_fence"
+    },
+    {
+      "id": "gs_rail_gap",
+      "type": "box",
+      "start": [
+        23,
+        17,
+        23
+      ],
+      "end": [
+        25,
+        17,
+        23
+      ],
+      "block": "plank"
+    },
+    {
+      "id": "hall_chests",
+      "type": "grid",
+      "at": [
+        14,
+        9,
+        19
+      ],
+      "rows": [
+        "c...................d"
+      ],
+      "legend": {
+        "c": "minecraft:chest[facing=east]",
+        "d": "minecraft:chest[facing=west]"
+      }
+    },
+    {
+      "id": "torch00",
+      "type": "box",
+      "start": [
+        14,
+        12,
+        21
+      ],
+      "end": [
+        14,
+        12,
+        21
+      ],
+      "block": "minecraft:soul_wall_torch[facing=east]"
+    },
+    {
+      "id": "torch01",
+      "type": "box",
+      "start": [
+        34,
+        12,
+        21
+      ],
+      "end": [
+        34,
+        12,
+        21
+      ],
+      "block": "minecraft:soul_wall_torch[facing=west]"
+    },
+    {
+      "id": "torch10",
+      "type": "box",
+      "start": [
+        14,
+        12,
+        29
+      ],
+      "end": [
+        14,
+        12,
+        29
+      ],
+      "block": "minecraft:soul_wall_torch[facing=east]"
+    },
+    {
+      "id": "torch11",
+      "type": "box",
+      "start": [
+        34,
+        12,
+        29
+      ],
+      "end": [
+        34,
+        12,
+        29
+      ],
+      "block": "minecraft:soul_wall_torch[facing=west]"
+    },
+    {
+      "id": "torch20",
+      "type": "box",
+      "start": [
+        14,
+        12,
+        35
+      ],
+      "end": [
+        14,
+        12,
+        35
+      ],
+      "block": "minecraft:soul_wall_torch[facing=east]"
+    },
+    {
+      "id": "torch21",
+      "type": "box",
+      "start": [
+        34,
+        12,
+        35
+      ],
+      "end": [
+        34,
+        12,
+        35
+      ],
+      "block": "minecraft:soul_wall_torch[facing=west]"
+    },
+    {
+      "id": "lib_wall",
+      "type": "box",
+      "start": [
+        14,
+        18,
+        24
+      ],
+      "end": [
+        34,
+        25,
+        24
+      ],
+      "block": "plank"
+    },
+    {
+      "id": "lib_wall_up",
+      "type": "grid",
+      "at": [
+        17,
+        26,
+        24
+      ],
+      "plane": "south",
+      "rows": [
+        "...............",
+        ".......a.......",
+        "......aaa......",
+        ".....aaaaa.....",
+        "....aaaaaaa....",
+        "...aaaaaaaaa...",
+        "..aaaaaaaaaaa..",
+        ".aaaaaaaaaaaaa.",
+        "aaaaaaaaaaaaaaa",
+        "aaaaaaaaaaaaaaa"
+      ],
+      "legend": {
+        "a": "plank"
+      }
+    },
+    {
+      "id": "lib_door",
+      "type": "grid",
+      "at": [
+        21,
+        18,
+        24
+      ],
+      "plane": "south",
+      "rows": [
+        ".aaaaa.",
+        "aaaaaaa",
+        "aaaaaaa",
+        "aaaaaaa"
+      ],
+      "legend": {
+        "a": "air"
+      }
+    },
+    {
+      "id": "shelf_w",
+      "type": "box",
+      "start": [
+        14,
+        18,
+        25
+      ],
+      "end": [
+        14,
+        23,
+        37
+      ],
+      "block": "books"
+    },
+    {
+      "id": "shelf_e",
+      "type": "box",
+      "start": [
+        34,
+        18,
+        25
+      ],
+      "end": [
+        34,
+        23,
+        37
+      ],
+      "block": "books"
+    },
+    {
+      "id": "shelf_n1",
+      "type": "box",
+      "start": [
+        14,
+        18,
+        25
+      ],
+      "end": [
+        20,
+        23,
+        25
+      ],
+      "block": "books"
+    },
+    {
+      "id": "shelf_n2",
+      "type": "box",
+      "start": [
+        28,
+        18,
+        25
+      ],
+      "end": [
+        34,
+        23,
+        25
+      ],
+      "block": "books"
+    },
+    {
+      "id": "lib_win0w",
+      "type": "box",
+      "start": [
+        14,
+        19,
+        32
+      ],
+      "end": [
+        14,
+        22,
+        32
+      ],
+      "block": "air"
+    },
+    {
+      "id": "lib_win0e",
+      "type": "box",
+      "start": [
+        34,
+        19,
+        32
+      ],
+      "end": [
+        34,
+        22,
+        32
+      ],
+      "block": "air"
+    },
+    {
+      "id": "lib_win1w",
+      "type": "box",
+      "start": [
+        14,
+        19,
+        39
+      ],
+      "end": [
+        14,
+        22,
+        39
+      ],
+      "block": "air"
+    },
+    {
+      "id": "lib_win1e",
+      "type": "box",
+      "start": [
+        34,
+        19,
+        39
+      ],
+      "end": [
+        34,
+        22,
+        39
+      ],
+      "block": "air"
+    },
+    {
+      "id": "row00",
+      "type": "box",
+      "start": [
+        16,
+        18,
+        30
+      ],
+      "end": [
+        20,
+        21,
+        30
+      ],
+      "block": "books"
+    },
+    {
+      "id": "row01",
+      "type": "box",
+      "start": [
+        16,
+        18,
+        35
+      ],
+      "end": [
+        20,
+        21,
+        35
+      ],
+      "block": "books"
+    },
+    {
+      "id": "row10",
+      "type": "box",
+      "start": [
+        28,
+        18,
+        30
+      ],
+      "end": [
+        32,
+        21,
+        30
+      ],
+      "block": "books"
+    },
+    {
+      "id": "row11",
+      "type": "box",
+      "start": [
+        28,
+        18,
+        35
+      ],
+      "end": [
+        32,
+        21,
+        35
+      ],
+      "block": "books"
+    },
+    {
+      "id": "gallery",
+      "type": "box",
+      "start": [
+        14,
+        25,
+        25
+      ],
+      "end": [
+        34,
+        25,
+        37
+      ],
+      "block": "plank"
+    },
+    {
+      "id": "gallery_s",
+      "type": "box",
+      "start": [
+        19,
+        25,
+        38
+      ],
+      "end": [
+        29,
+        25,
+        42
+      ],
+      "block": "plank"
+    },
+    {
+      "id": "gallery_hole",
+      "type": "box",
+      "start": [
+        19,
+        25,
+        28
+      ],
+      "end": [
+        29,
+        25,
+        40
+      ],
+      "block": "air"
+    },
+    {
+      "id": "gallery_rail",
+      "type": "box",
+      "start": [
+        18,
+        26,
+        27
+      ],
+      "end": [
+        30,
+        26,
+        41
+      ],
+      "block": "gloom_fence",
+      "part": "walls"
+    },
+    {
+      "id": "lib_core",
+      "type": "box",
+      "start": [
+        24,
+        18,
+        33
+      ],
+      "end": [
+        24,
+        26,
+        33
+      ],
+      "block": "magi:gloom_log[axis=y]"
+    },
+    {
+      "id": "lib_spiral",
+      "type": "spiral",
+      "center": [
+        24.0,
+        33.0
+      ],
+      "bottom": 18,
+      "top": 25,
+      "radius": 2.4,
+      "inner": 0.5,
+      "rise": 8,
+      "start": 180.0,
+      "block": "magi:gloom_slab"
+    },
+    {
+      "id": "lib_bridge",
+      "type": "box",
+      "start": [
+        18,
+        25,
+        32
+      ],
+      "end": [
+        22,
+        25,
+        34
+      ],
+      "block": "plank"
+    },
+    {
+      "id": "lib_bridge_open",
+      "type": "box",
+      "start": [
+        18,
+        26,
+        32
+      ],
+      "end": [
+        18,
+        26,
+        34
+      ],
+      "block": "air"
+    },
+    {
+      "id": "shelf_g",
+      "type": "box",
+      "start": [
+        17,
+        26,
+        25
+      ],
+      "end": [
+        17,
+        27,
+        37
+      ],
+      "block": "books"
+    },
+    {
+      "id": "shelf_g2",
+      "type": "box",
+      "start": [
+        31,
+        26,
+        25
+      ],
+      "end": [
+        31,
+        27,
+        37
+      ],
+      "block": "books"
+    },
+    {
+      "id": "lib_desk",
+      "type": "grid",
+      "at": [
+        22,
+        18,
+        38
+      ],
+      "rows": [
+        "t.Lt.",
+        "ppp.."
+      ],
+      "legend": {
+        "t": "gloom_fence",
+        "L": "minecraft:lectern[facing=north,has_book=false]",
+        "p": "magi:gloom_slab[type=top]"
+      }
+    },
+    {
+      "id": "lib_desk2",
+      "type": "grid",
+      "at": [
+        22,
+        19,
+        39
+      ],
+      "rows": [
+        "k.k"
+      ],
+      "legend": {
+        "k": "minecraft:candle[candles=3,lit=true]"
+      }
+    },
+    {
+      "id": "lib_chest",
+      "type": "grid",
+      "at": [
+        18,
+        18,
+        42
+      ],
+      "rows": [
+        "c...........c"
+      ],
+      "legend": {
+        "c": "minecraft:chest[facing=north]"
+      }
+    },
+    {
+      "id": "lib_webs",
+      "start": [
+        14,
+        21,
+        25
+      ],
+      "end": [
+        34,
+        34,
+        42
+      ],
+      "type": "scatter",
+      "block": "minecraft:cobweb",
+      "on": [
+        "plank",
+        "roof"
+      ],
+      "face": "bottom",
+      "chance": 0.03
+    },
+    {
+      "id": "lib_lamp0",
+      "type": "box",
+      "start": [
+        17,
+        23,
+        37
+      ],
+      "end": [
+        17,
+        23,
+        37
+      ],
+      "block": "minecraft:soul_lantern[hanging=true]"
+    },
+    {
+      "id": "lib_lamp_h0",
+      "type": "box",
+      "start": [
+        17,
+        24,
+        37
+      ],
+      "end": [
+        17,
+        24,
+        37
+      ],
+      "block": "minecraft:chain[axis=y]"
+    },
+    {
+      "id": "lib_lamp1",
+      "type": "box",
+      "start": [
+        31,
+        23,
+        37
+      ],
+      "end": [
+        31,
+        23,
+        37
+      ],
+      "block": "minecraft:soul_lantern[hanging=true]"
+    },
+    {
+      "id": "lib_lamp_h1",
+      "type": "box",
+      "start": [
+        31,
+        24,
+        37
+      ],
+      "end": [
+        31,
+        24,
+        37
+      ],
+      "block": "minecraft:chain[axis=y]"
+    },
+    {
+      "id": "pot_wall",
+      "type": "box",
+      "start": [
+        28,
+        18,
+        14
+      ],
+      "end": [
+        28,
+        24,
+        23
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "pot_door",
+      "type": "box",
+      "start": [
+        28,
+        18,
+        22
+      ],
+      "end": [
+        28,
+        19,
+        22
+      ],
+      "block": "air"
+    },
+    {
+      "id": "pot_shelves",
+      "type": "grid",
+      "at": [
+        29,
+        19,
+        14
+      ],
+      "plane": "north",
+      "rows": [
+        "sssss",
+        ".....",
+        "sssss"
+      ],
+      "legend": {
+        "s": "magi:gloom_slab[type=top]"
+      }
+    },
+    {
+      "id": "pot_in",
+      "type": "grid",
+      "at": [
+        29,
+        18,
+        14
+      ],
+      "rows": [
+        "bb.cb",
+        ".....",
+        "....b",
+        ".....",
+        ".tkt.",
+        "....."
+      ],
+      "legend": {
+        "b": "minecraft:barrel[facing=up]",
+        "c": "minecraft:chest[facing=south]",
+        "t": "magi:gloom_slab[type=top]",
+        "k": "magi:brew_cauldron"
+      }
+    },
+    {
+      "id": "pot_up",
+      "type": "grid",
+      "at": [
+        29,
+        19,
+        14
+      ],
+      "rows": [
+        "B...w",
+        ".....",
+        ".....",
+        ".....",
+        ".F.S."
+      ],
+      "legend": {
+        "B": "minecraft:brewing_stand",
+        "w": "minecraft:brewing_stand",
+        "F": "minecraft:potted_wither_rose",
+        "S": "magi:potted_violet_witch_rose"
+      }
+    },
+    {
+      "id": "ante_wall",
+      "type": "box",
+      "start": [
+        20,
+        18,
+        14
+      ],
+      "end": [
+        20,
+        24,
+        23
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "ante_door",
+      "type": "box",
+      "start": [
+        20,
+        18,
+        22
+      ],
+      "end": [
+        20,
+        19,
+        22
+      ],
+      "block": "air"
+    },
+    {
+      "id": "ante_in",
+      "type": "grid",
+      "at": [
+        17,
+        18,
+        15
+      ],
+      "rows": [
+        "f.f..",
+        ".....",
+        ".ttt.",
+        ".ttt.",
+        ".....",
+        "c...b"
+      ],
+      "legend": {
+        "f": "magi:gloom_stairs[facing=north]",
+        "t": "plank",
+        "c": "minecraft:chest[facing=east]",
+        "b": "minecraft:bookshelf"
+      }
+    },
+    {
+      "id": "ante_map",
+      "type": "grid",
+      "at": [
+        18,
+        19,
+        17
+      ],
+      "rows": [
+        "k.l"
+      ],
+      "legend": {
+        "k": "minecraft:candle[candles=4,lit=true]",
+        "l": "minecraft:skeleton_skull"
+      }
+    },
+    {
+      "id": "bed",
+      "type": "grid",
+      "at": [
+        11,
+        29,
+        10
+      ],
+      "rows": [
+        ".bcb...",
+        "....h..",
+        "..r.f..",
+        "..rr..."
+      ],
+      "legend": {
+        "h": "minecraft:magenta_bed[facing=north,part=head]",
+        "f": "minecraft:magenta_bed[facing=north,part=foot]",
+        "b": "minecraft:bookshelf",
+        "c": "minecraft:chest[facing=south]",
+        "r": "minecraft:magenta_carpet"
+      }
+    },
+    {
+      "id": "bed_b2",
+      "type": "grid",
+      "at": [
+        12,
+        30,
+        10
+      ],
+      "rows": [
+        "b.b"
+      ],
+      "legend": {
+        "b": "minecraft:bookshelf"
+      }
+    },
+    {
+      "id": "bed_lamp",
+      "type": "box",
+      "start": [
+        13,
+        33,
+        13
+      ],
+      "end": [
+        13,
+        33,
+        13
+      ],
+      "block": "minecraft:soul_lantern[hanging=true]"
+    },
+    {
+      "id": "bed_beam",
+      "type": "box",
+      "start": [
+        10,
+        34,
+        13
+      ],
+      "end": [
+        16,
+        34,
+        13
+      ],
+      "block": "plank"
+    },
+    {
+      "id": "dun_shell",
+      "on": [
+        "stone",
+        "dirt",
+        "wall",
+        "gravel"
+      ],
+      "type": "box",
+      "start": [
+        13,
+        1,
+        13
+      ],
+      "end": [
+        35,
+        7,
+        43
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "dun_floor",
+      "type": "box",
+      "start": [
+        14,
+        1,
+        14
+      ],
+      "end": [
+        34,
+        1,
+        42
+      ],
+      "block": "dfloor"
+    },
+    {
+      "id": "dun_bottom",
+      "type": "box",
+      "start": [
+        13,
+        0,
+        13
+      ],
+      "end": [
+        35,
+        0,
+        43
+      ],
+      "block": "wall"
+    },
+    {
+      "id": "corridor",
+      "type": "box",
+      "start": [
+        22,
+        2,
+        26
+      ],
+      "end": [
+        26,
+        5,
+        41
+      ],
+      "block": "air"
+    },
+    {
+      "id": "altar_room",
+      "type": "box",
+      "start": [
+        17,
+        2,
+        14
+      ],
+      "end": [
+        31,
+        6,
+        24
+      ],
+      "block": "air"
+    },
+    {
+      "id": "altar_way",
+      "type": "box",
+      "start": [
+        23,
+        2,
+        25
+      ],
+      "end": [
+        25,
+        4,
+        25
+      ],
+      "block": "air"
+    },
+    {
+      "id": "cell00",
+      "type": "box",
+      "start": [
+        16,
+        2,
+        27
+      ],
+      "end": [
+        20,
+        4,
+        30
+      ],
+      "block": "air"
+    },
+    {
+      "id": "cell_b00",
+      "type": "box",
+      "start": [
+        21,
+        2,
+        27
+      ],
+      "end": [
+        21,
+        4,
+        30
+      ],
+      "block": "minecraft:iron_bars"
+    },
+    {
+      "id": "cell_o00",
+      "type": "box",
+      "start": [
+        21,
+        2,
+        28
+      ],
+      "end": [
+        21,
+        3,
+        28
+      ],
+      "block": "air"
+    },
+    {
+      "id": "cell01",
+      "type": "box",
+      "start": [
+        28,
+        2,
+        27
+      ],
+      "end": [
+        32,
+        4,
+        30
+      ],
+      "block": "air"
+    },
+    {
+      "id": "cell_b01",
+      "type": "box",
+      "start": [
+        27,
+        2,
+        27
+      ],
+      "end": [
+        27,
+        4,
+        30
+      ],
+      "block": "minecraft:iron_bars"
+    },
+    {
+      "id": "cell_o01",
+      "type": "box",
+      "start": [
+        27,
+        2,
+        28
+      ],
+      "end": [
+        27,
+        3,
+        28
+      ],
+      "block": "air"
+    },
+    {
+      "id": "cell10",
+      "type": "box",
+      "start": [
+        16,
+        2,
+        32
+      ],
+      "end": [
+        20,
+        4,
+        35
+      ],
+      "block": "air"
+    },
+    {
+      "id": "cell_b10",
+      "type": "box",
+      "start": [
+        21,
+        2,
+        32
+      ],
+      "end": [
+        21,
+        4,
+        35
+      ],
+      "block": "minecraft:iron_bars"
+    },
+    {
+      "id": "cell_o10",
+      "type": "box",
+      "start": [
+        21,
+        2,
+        33
+      ],
+      "end": [
+        21,
+        3,
+        33
+      ],
+      "block": "air"
+    },
+    {
+      "id": "cell11",
+      "type": "box",
+      "start": [
+        28,
+        2,
+        32
+      ],
+      "end": [
+        32,
+        4,
+        35
+      ],
+      "block": "air"
+    },
+    {
+      "id": "cell_b11",
+      "type": "box",
+      "start": [
+        27,
+        2,
+        32
+      ],
+      "end": [
+        27,
+        4,
+        35
+      ],
+      "block": "minecraft:iron_bars"
+    },
+    {
+      "id": "cell_o11",
+      "type": "box",
+      "start": [
+        27,
+        2,
+        33
+      ],
+      "end": [
+        27,
+        3,
+        33
+      ],
+      "block": "air"
+    },
+    {
+      "id": "cell20",
+      "type": "box",
+      "start": [
+        16,
+        2,
+        37
+      ],
+      "end": [
+        20,
+        4,
+        40
+      ],
+      "block": "air"
+    },
+    {
+      "id": "cell_b20",
+      "type": "box",
+      "start": [
+        21,
+        2,
+        37
+      ],
+      "end": [
+        21,
+        4,
+        40
+      ],
+      "block": "minecraft:iron_bars"
+    },
+    {
+      "id": "cell_o20",
+      "type": "box",
+      "start": [
+        21,
+        2,
+        38
+      ],
+      "end": [
+        21,
+        3,
+        38
+      ],
+      "block": "air"
+    },
+    {
+      "id": "cell_things",
+      "on": [
+        "air"
+      ],
+      "type": "grid",
+      "at": [
+        16,
+        2,
+        27
+      ],
+      "rows": [
+        "h...b.......b...c",
+        ".................",
+        ".................",
+        "b...............h"
+      ],
+      "legend": {
+        "h": "minecraft:hay_block[axis=x]",
+        "b": "minecraft:barrel[facing=up]",
+        "c": "minecraft:chest[facing=west]"
+      }
+    },
+    {
+      "id": "cell_things2",
+      "on": [
+        "air"
+      ],
+      "type": "grid",
+      "at": [
+        16,
+        2,
+        32
+      ],
+      "rows": [
+        "s...............h",
+        ".................",
+        ".................",
+        "c...............s"
+      ],
+      "legend": {
+        "h": "minecraft:hay_block[axis=z]",
+        "s": "minecraft:skeleton_skull",
+        "c": "minecraft:chest[facing=east]"
+      }
+    },
+    {
+      "id": "cell_things3",
+      "on": [
+        "air"
+      ],
+      "type": "grid",
+      "at": [
+        16,
+        2,
+        37
+      ],
+      "rows": [
+        "h....",
+        ".....",
+        ".....",
+        "....s"
+      ],
+      "legend": {
+        "h": "minecraft:hay_block[axis=x]",
+        "s": "minecraft:skeleton_skull"
+      }
+    },
+    {
+      "id": "dun_l0",
+      "type": "box",
+      "start": [
+        24,
+        5,
+        28
+      ],
+      "end": [
+        24,
+        5,
+        28
+      ],
+      "block": "minecraft:soul_lantern[hanging=true]"
+    },
+    {
+      "id": "dun_l1",
+      "type": "box",
+      "start": [
+        24,
+        5,
+        33
+      ],
+      "end": [
+        24,
+        5,
+        33
+      ],
+      "block": "minecraft:soul_lantern[hanging=true]"
+    },
+    {
+      "id": "dun_l2",
+      "type": "box",
+      "start": [
+        24,
+        5,
+        38
+      ],
+      "end": [
+        24,
+        5,
+        38
+      ],
+      "block": "minecraft:soul_lantern[hanging=true]"
+    },
+    {
+      "id": "al_base",
+      "type": "grid",
+      "at": [
+        21,
+        2,
+        16
+      ],
+      "rows": [
+        "..s.m..",
+        ".mbbbs.",
+        "sbmmmb.",
+        ".bmmmbs",
+        ".sbbbm.",
+        "..ms..."
+      ],
+      "legend": {
+        "m": "marble",
+        "b": "marble",
+        "s": "magi:marble_brick_slab"
+      }
+    },
+    {
+      "id": "al_top",
+      "type": "grid",
+      "at": [
+        23,
+        3,
+        18
+      ],
+      "rows": [
+        "mAm",
+        "s.b"
+      ],
+      "legend": {
+        "m": "magi:marble_brick_wall",
+        "A": "magi:witch_altar[facing=south,repaired=false]",
+        "s": "magi:marble_brick_slab",
+        "b": "marble"
+      }
+    },
+    {
+      "id": "al_cross",
+      "type": "grid",
+      "at": [
+        23,
+        3,
+        17
+      ],
+      "plane": "south",
+      "rows": [
+        ".m.",
+        "mmm",
+        ".m."
+      ],
+      "legend": {
+        "m": "marble"
+      }
+    },
+    {
+      "id": "al_chests",
+      "type": "grid",
+      "at": [
+        17,
+        2,
+        15
+      ],
+      "rows": [
+        "c.............c"
+      ],
+      "legend": {
+        "c": "minecraft:chest[facing=south]"
+      }
+    },
+    {
+      "id": "al_l0",
+      "type": "box",
+      "start": [
+        19,
+        6,
+        20
+      ],
+      "end": [
+        19,
+        6,
+        20
+      ],
+      "block": "minecraft:soul_lantern[hanging=true]"
+    },
+    {
+      "id": "al_p0",
+      "type": "box",
+      "start": [
+        19,
+        2,
+        22
+      ],
+      "end": [
+        19,
+        6,
+        22
+      ],
+      "block": "minecraft:polished_basalt[axis=y]"
+    },
+    {
+      "id": "al_l1",
+      "type": "box",
+      "start": [
+        29,
+        6,
+        20
+      ],
+      "end": [
+        29,
+        6,
+        20
+      ],
+      "block": "minecraft:soul_lantern[hanging=true]"
+    },
+    {
+      "id": "al_p1",
+      "type": "box",
+      "start": [
+        29,
+        2,
+        22
+      ],
+      "end": [
+        29,
+        6,
+        22
+      ],
+      "block": "minecraft:polished_basalt[axis=y]"
+    },
+    {
+      "id": "ds_a0",
+      "type": "box",
+      "start": [
+        32,
+        9,
+        30
+      ],
+      "end": [
+        34,
+        8,
+        30
+      ],
+      "block": "air"
+    },
+    {
+      "id": "ds0",
+      "type": "box",
+      "start": [
+        32,
+        8,
+        30
+      ],
+      "end": [
+        34,
+        8,
+        30
+      ],
+      "block": "minecraft:deepslate_brick_stairs[facing=north]"
+    },
+    {
+      "id": "ds_a1",
+      "type": "box",
+      "start": [
+        32,
+        8,
+        31
+      ],
+      "end": [
+        34,
+        8,
+        31
+      ],
+      "block": "air"
+    },
+    {
+      "id": "ds1",
+      "type": "box",
+      "start": [
+        32,
+        7,
+        31
+      ],
+      "end": [
+        34,
+        7,
+        31
+      ],
+      "block": "minecraft:deepslate_brick_stairs[facing=north]"
+    },
+    {
+      "id": "ds_a2",
+      "type": "box",
+      "start": [
+        32,
+        7,
+        32
+      ],
+      "end": [
+        34,
+        8,
+        32
+      ],
+      "block": "air"
+    },
+    {
+      "id": "ds2",
+      "type": "box",
+      "start": [
+        32,
+        6,
+        32
+      ],
+      "end": [
+        34,
+        6,
+        32
+      ],
+      "block": "minecraft:deepslate_brick_stairs[facing=north]"
+    },
+    {
+      "id": "ds_a3",
+      "type": "box",
+      "start": [
+        32,
+        6,
+        33
+      ],
+      "end": [
+        34,
+        8,
+        33
+      ],
+      "block": "air"
+    },
+    {
+      "id": "ds3",
+      "type": "box",
+      "start": [
+        32,
+        5,
+        33
+      ],
+      "end": [
+        34,
+        5,
+        33
+      ],
+      "block": "minecraft:deepslate_brick_stairs[facing=north]"
+    },
+    {
+      "id": "ds_a4",
+      "type": "box",
+      "start": [
+        32,
+        5,
+        34
+      ],
+      "end": [
+        34,
+        8,
+        34
+      ],
+      "block": "air"
+    },
+    {
+      "id": "ds4",
+      "type": "box",
+      "start": [
+        32,
+        4,
+        34
+      ],
+      "end": [
+        34,
+        4,
+        34
+      ],
+      "block": "minecraft:deepslate_brick_stairs[facing=north]"
+    },
+    {
+      "id": "ds_a5",
+      "type": "box",
+      "start": [
+        32,
+        4,
+        35
+      ],
+      "end": [
+        34,
+        7,
+        35
+      ],
+      "block": "air"
+    },
+    {
+      "id": "ds5",
+      "type": "box",
+      "start": [
+        32,
+        3,
+        35
+      ],
+      "end": [
+        34,
+        3,
+        35
+      ],
+      "block": "minecraft:deepslate_brick_stairs[facing=north]"
+    },
+    {
+      "id": "ds_a6",
+      "type": "box",
+      "start": [
+        32,
+        3,
+        36
+      ],
+      "end": [
+        34,
+        6,
+        36
+      ],
+      "block": "air"
+    },
+    {
+      "id": "ds6",
+      "type": "box",
+      "start": [
+        32,
+        2,
+        36
+      ],
+      "end": [
+        34,
+        2,
+        36
+      ],
+      "block": "minecraft:deepslate_brick_stairs[facing=north]"
+    },
+    {
+      "id": "ds_land",
+      "type": "box",
+      "start": [
+        32,
+        2,
+        37
+      ],
+      "end": [
+        34,
+        5,
+        40
+      ],
+      "block": "air"
+    },
+    {
+      "id": "ds_way",
+      "type": "box",
+      "start": [
+        27,
+        2,
+        41
+      ],
+      "end": [
+        34,
+        4,
+        41
+      ],
+      "block": "air"
+    },
+    {
+      "id": "ds_way2",
+      "type": "box",
+      "start": [
+        26,
+        2,
+        40
+      ],
+      "end": [
+        27,
+        4,
+        41
+      ],
+      "block": "air"
+    },
+    {
+      "id": "ds_join",
+      "type": "box",
+      "start": [
+        32,
+        2,
+        40
+      ],
+      "end": [
+        34,
+        4,
+        41
+      ],
+      "block": "air"
+    },
+    {
+      "id": "ds_rail",
+      "type": "box",
+      "start": [
+        31,
+        9,
+        30
+      ],
+      "end": [
+        31,
+        9,
+        36
+      ],
+      "block": "minecraft:deepslate_brick_wall"
+    },
+    {
+      "id": "ds_rail2",
+      "type": "box",
+      "start": [
+        31,
+        9,
+        37
+      ],
+      "end": [
+        34,
+        9,
+        37
+      ],
+      "block": "minecraft:deepslate_brick_wall"
+    },
+    {
+      "id": "ds_hole",
+      "type": "box",
+      "start": [
+        32,
+        8,
+        31
+      ],
+      "end": [
+        34,
+        8,
+        36
+      ],
+      "block": "air"
+    },
+    {
+      "id": "glow_s0",
+      "type": "box",
+      "start": [
+        21,
+        18,
+        42
+      ],
+      "end": [
+        21,
+        18,
+        42
+      ],
+      "block": "magi:crystal_lamp_veil"
+    },
+    {
+      "id": "glow_s1",
+      "type": "box",
+      "start": [
+        24,
+        18,
+        42
+      ],
+      "end": [
+        24,
+        18,
+        42
+      ],
+      "block": "magi:crystal_lamp_veil"
+    },
+    {
+      "id": "glow_s2",
+      "type": "box",
+      "start": [
+        27,
+        18,
+        42
+      ],
+      "end": [
+        27,
+        18,
+        42
+      ],
+      "block": "magi:crystal_lamp_veil"
+    },
+    {
+      "id": "glow_g0",
+      "type": "box",
+      "start": [
+        20,
+        26,
+        42
+      ],
+      "end": [
+        20,
+        26,
+        42
+      ],
+      "block": "magi:crystal_lamp_veil"
+    },
+    {
+      "id": "glow_g1",
+      "type": "box",
+      "start": [
+        28,
+        26,
+        42
+      ],
+      "end": [
+        28,
+        26,
+        42
+      ],
+      "block": "magi:crystal_lamp_veil"
+    },
+    {
+      "id": "glow_sw",
+      "type": "box",
+      "start": [
+        13,
+        29,
+        43
+      ],
+      "end": [
+        13,
+        29,
+        43
+      ],
+      "block": "magi:crystal_lamp_veil"
+    },
+    {
+      "id": "glow2_sw",
+      "on": [
+        "air"
+      ],
+      "type": "box",
+      "start": [
+        13,
+        16,
+        43
+      ],
+      "end": [
+        13,
+        16,
+        43
+      ],
+      "block": "magi:crystal_lamp_veil"
+    },
+    {
+      "id": "glow_se",
+      "type": "box",
+      "start": [
+        35,
+        25,
+        43
+      ],
+      "end": [
+        35,
+        25,
+        43
+      ],
+      "block": "magi:crystal_lamp_veil"
+    },
+    {
+      "id": "glow2_se",
+      "on": [
+        "air"
+      ],
+      "type": "box",
+      "start": [
+        35,
+        16,
+        43
+      ],
+      "end": [
+        35,
+        16,
+        43
+      ],
+      "block": "magi:crystal_lamp_veil"
+    },
+    {
+      "id": "glow_ne",
+      "type": "box",
+      "start": [
+        35,
+        32,
+        13
+      ],
+      "end": [
+        35,
+        32,
+        13
+      ],
+      "block": "magi:crystal_lamp_veil"
+    },
+    {
+      "id": "glow2_ne",
+      "on": [
+        "air"
+      ],
+      "type": "box",
+      "start": [
+        37,
+        9,
+        13
+      ],
+      "end": [
+        37,
+        9,
+        13
+      ],
+      "block": "magi:crystal_lamp_veil"
+    },
+    {
+      "id": "moss",
+      "type": "replace",
+      "on": [
+        "wall"
+      ],
+      "block": "aged",
+      "chance": 0.16,
+      "patch": 4.0
+    },
+    {
+      "id": "mist0",
+      "on": [
+        "air"
+      ],
+      "type": "box",
+      "start": [
+        19,
+        10,
+        44
+      ],
+      "end": [
+        19,
+        16,
+        44
+      ],
+      "block": "magi:mist_vine[tip=false]"
+    },
+    {
+      "id": "mist1",
+      "on": [
+        "air"
+      ],
+      "type": "box",
+      "start": [
+        29,
+        11,
+        44
+      ],
+      "end": [
+        29,
+        16,
+        44
+      ],
+      "block": "magi:mist_vine[tip=false]"
+    },
+    {
+      "id": "mists",
+      "start": [
+        12,
+        14,
+        12
+      ],
+      "end": [
+        36,
+        17,
+        44
+      ],
+      "type": "scatter",
+      "block": "magi:mist_vine[tip=false]",
+      "on": [
+        "tile"
+      ],
+      "face": "bottom",
+      "patch": 2.0,
+      "length": [
+        2,
+        5
+      ]
+    },
+    {
+      "id": "vines",
+      "start": [
+        2,
+        9,
+        2
+      ],
+      "end": [
+        46,
+        28,
+        54
+      ],
+      "type": "scatter",
+      "block": "minecraft:vine",
+      "on": [
+        "wall"
+      ],
+      "face": "side",
+      "chance": 0.03,
+      "patch": 3.0,
+      "length": [
+        2,
+        5
+      ]
+    },
+    {
+      "id": "weeds",
+      "type": "scatter",
+      "block": "weed",
+      "on": [
+        "grass"
+      ],
+      "chance": 0.16
+    },
+    {
+      "id": "moat_things",
+      "start": [
+        0,
+        4,
+        0
+      ],
+      "end": [
+        48,
+        6,
+        56
+      ],
+      "type": "scatter",
+      "block": "moat_bits",
+      "on": [
+        "gravel"
+      ],
+      "chance": 0.05
+    },
+    {
+      "id": "bald",
+      "type": "replace",
+      "on": [
+        "grass"
+      ],
+      "block": "minecraft:coarse_dirt",
+      "chance": 0.14,
+      "patch": 3.0
+    }
+  ],
+  "contents": [
+    {
+      "at": [
+        14,
+        9,
+        19
+      ],
+      "loot": "magi:chests/castle"
+    },
+    {
+      "at": [
+        34,
+        9,
+        19
+      ],
+      "loot": "magi:chests/castle"
+    },
+    {
+      "at": [
+        18,
+        18,
+        42
+      ],
+      "loot": "magi:chests/castle_library"
+    },
+    {
+      "at": [
+        30,
+        18,
+        42
+      ],
+      "loot": "magi:chests/castle_library"
+    },
+    {
+      "at": [
+        32,
+        18,
+        14
+      ],
+      "loot": "magi:chests/castle_potions"
+    },
+    {
+      "at": [
+        17,
+        18,
+        20
+      ],
+      "loot": "magi:chests/castle"
+    },
+    {
+      "at": [
+        13,
+        29,
+        10
+      ],
+      "loot": "magi:chests/castle_bedroom"
+    },
+    {
+      "at": [
+        32,
+        2,
+        27
+      ],
+      "loot": "magi:chests/castle"
+    },
+    {
+      "at": [
+        16,
+        2,
+        35
+      ],
+      "loot": "magi:chests/castle"
+    },
+    {
+      "at": [
+        17,
+        2,
+        15
+      ],
+      "loot": "magi:chests/castle_altar"
+    },
+    {
+      "at": [
+        31,
+        2,
+        15
+      ],
+      "loot": "magi:chests/castle_golem"
+    },
+    {
+      "at": [
+        18,
+        13,
+        44
+      ],
+      "nbt": "{Patterns:[{Pattern:\"vh\",Color:2},{Pattern:\"mc\",Color:15}]}"
+    },
+    {
+      "at": [
+        30,
+        13,
+        44
+      ],
+      "nbt": "{Patterns:[{Pattern:\"vh\",Color:15},{Pattern:\"mc\",Color:2}]}"
+    }
+  ],
+  "entities": [
+    {
+      "id": "magi:dark_sorcerer",
+      "at": [
+        24.0,
+        9.0,
+        28.0
+      ],
+      "nbt": "{PersistenceRequired:1b}"
+    },
+    {
+      "id": "magi:dark_sorcerer",
+      "at": [
+        26.0,
+        18.0,
+        36.0
+      ],
+      "yaw": 90.0,
+      "nbt": "{PersistenceRequired:1b}"
+    },
+    {
+      "id": "magi:dark_sorcerer",
+      "at": [
+        31.0,
+        18.0,
+        20.0
+      ],
+      "yaw": 180.0,
+      "nbt": "{PersistenceRequired:1b}"
+    },
+    {
+      "id": "magi:dark_sorcerer",
+      "at": [
+        24.0,
+        2.0,
+        23.0
+      ],
+      "nbt": "{PersistenceRequired:1b}"
+    },
+    {
+      "id": "magi:dark_sorcerer",
+      "at": [
+        20.0,
+        18.0,
+        41.0
+      ],
+      "yaw": 200.0,
+      "nbt": "{PersistenceRequired:1b}"
+    },
+    {
+      "id": "magi:lost_ghost",
+      "at": [
+        24.0,
+        2.0,
+        35.0
+      ],
+      "yaw": 180.0,
+      "nbt": "{PersistenceRequired:1b}"
+    }
+  ],
+  "worldgen": {
+    "biomes": [
+      "magi:haunted_forest"
+    ],
+    "spacing": 22,
+    "separation": 9,
+    "terrain": "beard_thin"
+  }
+}

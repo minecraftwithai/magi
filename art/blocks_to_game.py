@@ -1,4 +1,4 @@
-"""Takes the ores, crystals, woods, plants and craft items of art/bosque to the game.
+"""Takes the ores, crystals, woods, plants and craft items of art/bosque and art/assombrada to the game.
 
     python art/blocks_to_game.py <images>
 
@@ -8,16 +8,20 @@
 
 import json
 import sys
+from itertools import combinations
 from pathlib import Path
 
 from PIL import Image
 
 ASSETS = Path(__file__).parent.parent / "src/main/resources/assets/magi"
 VEINS = ("sap", "ember", "frost", "storm", "tide", "veil")
-WOODS = ("fairy", "ancient", "blood_willow")
+WOODS = ("fairy", "ancient", "blood_willow", "gloom")
 FIRES = ("white", "blue", "red", "black", "green", "yellow")
 THREADS = ("moon_thread", "web_ball", "unicorn_lock", "royal_silk")
 ARMOR = ("helmet", "chestplate", "leggings", "boots")
+GRAVESTONES = ("arch", "cross", "broken", "witch")
+# As the moon of the game counts them.
+MOONS = ("full", "waning_gibbous", "third_quarter", "waning_crescent", "new", "waxing_crescent", "first_quarter", "waxing_gibbous")
 CUTOUT = "minecraft:cutout"
 SIDES = ("north", "east", "south", "west")
 TURNS = {"north": 0, "east": 90, "south": 180, "west": 270}
@@ -292,6 +296,33 @@ def trapdoor(name):
     of_block(name, f"{name}_bottom")
 
 
+def branch(name, bark):
+    """A thin piece with an end to each side that has another one, and a point if it only has one. The veins of the bark go along it."""
+    def box(start, end, faces):
+        return {"from": start, "to": end, "faces": {face: {"texture": "#bark"} | more for face, more in faces.items()}}
+    textures = {"bark": f"magi:block/{bark}", "particle": f"magi:block/{bark}"}
+    around = {"east": {}, "west": {}, "north": {}, "south": {}}
+    block_model(f"{name}_core", "minecraft:block/block", textures, elements=[box([6, 6, 6], [10, 10, 10], around | {"up": {}, "down": {}})])
+    along = {"uv": [6, 0, 10, 6], "rotation": 90}
+    block_model(f"{name}_end", "minecraft:block/block", textures,
+                elements=[box([6, 6, 0], [10, 10, 6], {"east": along, "west": along, "up": {"uv": [6, 0, 10, 6]}, "down": {"uv": [6, 0, 10, 6]}})])
+    thin = {"uv": [7, 6, 9, 13], "rotation": 90}
+    block_model(f"{name}_tip", "minecraft:block/block", textures, elements=[
+        box([6, 6, 0], [10, 10, 6], {"east": along, "west": along, "up": {"uv": [6, 0, 10, 6]}, "down": {"uv": [6, 0, 10, 6]}, "south": {}}),
+        box([7, 7, 6], [9, 9, 13], {"east": thin, "west": thin, "up": {"uv": [7, 6, 9, 13]}, "down": {"uv": [7, 6, 9, 13]}, "south": {}})])
+    block_model(f"{name}_inventory", "minecraft:block/block", textures, elements=[
+        box([6, 0, 6], [10, 16, 10], around | {"up": {}, "down": {}}), box([10, 5, 6], [15, 9, 10], around | {"up": {}, "down": {}}),
+        box([11, 9, 6], [15, 14, 10], around | {"up": {}}), box([1, 9, 6], [6, 13, 10], around | {"up": {}, "down": {}})])
+    turns = {side: {"y": turn} if turn else {} for side, turn in TURNS.items()} | {"up": {"x": 270}, "down": {"x": 90}}
+    alone = {side: "false" for side in turns}
+    parts = [{"when": {"OR": [alone] + [{a: "true", b: "true"} for a, b in combinations(turns, 2)]}, "apply": {"model": f"magi:block/{name}_core"}}]
+    for side, turn in turns.items():
+        parts.append({"when": {"OR": [{side: "true", other: "true"} for other in turns if other != side]}, "apply": {"model": f"magi:block/{name}_end"} | turn})
+        parts.append({"when": alone | {side: "true"}, "apply": {"model": f"magi:block/{name}_tip"} | turn})
+    write(f"blockstates/{name}", {"multipart": parts})
+    of_block(name, f"{name}_inventory")
+
+
 def woods():
     for wood in WOODS:
         for drawing, name in ((f"{wood}_log", f"{wood}_log"), (f"{wood}_log_top", f"{wood}_log_top"),
@@ -323,6 +354,7 @@ def woods():
         for thread in THREADS:
             text = (ASSETS / f"models/item/wand/oak_{thread}.json").read_text()
             (ASSETS / f"models/item/wand/{wood}_{thread}.json").write_text(text.replace("oak_wand", f"{wood}_wand"))
+    branch("gloom_branch", "gloom_log")
     for name, end in (("mossy_ancient_log", "ancient_log_top"), ("blood_willow_log_sap", "blood_willow_log_top")):
         picture(name, f"block/{name}")
         pillar(name, name, end)
@@ -391,6 +423,38 @@ def craft():
         states(name, variants)
 
 
+# ------------------------------------------------------------------ the haunted forest
+
+def turned(name):
+    states(name, {f"facing={side}": {"model": f"magi:block/{name}"} | ({"y": turn} if turn else {}) for side, turn in TURNS.items()})
+
+
+def haunted():
+    for kind in GRAVESTONES:
+        name = f"gravestone_{kind}"
+        solid(name)
+        turned(name)
+        of_block(name)
+    cube("veil_heart")
+    solid("rune_pillar")
+    turned("rune_pillar")
+    of_block("rune_pillar")
+    # The bell swings: what hangs is apart from the posts and the bar.
+    solid("cracked_bell", "cracked_bell_block")
+    path = ASSETS / "models/block/cracked_bell.json"
+    model = json.loads(path.read_text())
+    hangs = [one for one in model["elements"] if one["from"][0] in (4, 5)]
+    write("models/block/cracked_bell_body", model | {"elements": hangs})
+    write("models/block/cracked_bell", model | {"elements": [one for one in model["elements"] if one not in hangs]})
+    turned("cracked_bell")
+    icon("cracked_bell")
+    for i, moon in enumerate(MOONS):
+        icon(f"lunar_clock_{moon}")
+    write("models/item/lunar_clock", {"parent": "minecraft:item/generated", "textures": {"layer0": "magi:item/lunar_clock_full"}, "overrides": [
+        {"predicate": {"magi:moon": i / len(MOONS)}, "model": f"magi:item/lunar_clock_{moon}"} for i, moon in enumerate(MOONS) if i]})
+    icon("sorcerer_barrel")
+
+
 def main():
     global images
     images = Path(sys.argv[1])
@@ -398,6 +462,7 @@ def main():
     woods()
     plants()
     craft()
+    haunted()
 
 
 if __name__ == "__main__":

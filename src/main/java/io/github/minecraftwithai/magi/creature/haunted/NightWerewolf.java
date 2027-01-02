@@ -8,6 +8,7 @@ import io.github.minecraftwithai.magi.creature.core.FightGoal;
 import io.github.minecraftwithai.magi.creature.core.Hunter;
 import io.github.minecraftwithai.magi.creature.core.Stance;
 import io.github.minecraftwithai.magi.creature.core.Voice;
+import io.github.minecraftwithai.magi.world.Nights;
 import java.util.List;
 import java.util.UUID;
 import net.minecraft.nbt.CompoundTag;
@@ -90,10 +91,6 @@ public final class NightWerewolf extends Beast implements Enemy {
         return mover().color().equals(MOON);
     }
 
-    public static boolean isFullMoon(Level level) {
-        return level.isNight() && level.getMoonPhase() == 0;
-    }
-
     private void change(boolean moonlit) {
         if (moonlit) {
             own = mover().color();
@@ -116,11 +113,11 @@ public final class NightWerewolf extends Beast implements Enemy {
         if (tickCount % OFTEN != 1) {
             return;
         }
-        if (isMoonlit() != isFullMoon(level)) {
+        if (isMoonlit() != Nights.isFullMoon(this)) {
             change(!isMoonlit());
         }
         // By day nobody finds it.
-        if (level.isDay() && getTarget() == null && !isPersistenceRequired() && !hasCustomName() && level.getNearestPlayer(this, UNSEEN) == null) {
+        if (!Nights.isNight(this) && getTarget() == null && !isPersistenceRequired() && !hasCustomName() && level.getNearestPlayer(this, UNSEEN) == null) {
             discard();
         }
     }

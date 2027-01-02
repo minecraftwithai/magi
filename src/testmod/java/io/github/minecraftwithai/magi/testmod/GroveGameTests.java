@@ -178,7 +178,7 @@ public final class GroveGameTests {
         helper.succeed();
     }
 
-    private static void lives(GameTestHelper helper, String place, String who, int many, String loot, int chests) {
+    static void lives(GameTestHelper helper, String place, String who, int many, String loot, int chests) {
         var server = helper.getLevel().getServer();
         CompoundTag file = server.getStructureManager().get(Magi.id(place)).orElseThrow().save(new CompoundTag());
         equal(helper, many, (int) file.getList("entities", Tag.TAG_COMPOUND).stream().filter(one ->

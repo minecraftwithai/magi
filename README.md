@@ -16,14 +16,14 @@ A arte é feita com o [texture-gen](https://github.com/minecraftwithai/texture-g
 | `src/main/resources/data/magi/japi/` | Os números: níveis, mana, feitiços, custos e esperas. Dá para mudar sem mexer no código |
 | `src/main/java/` | O que cada coisa faz |
 | `src/testmod/` | Os testes |
-| `art/` | O desenho de cada peça em texto (`.spec.json`; `.structure.json` nas construções), para mudar e gerar de novo, e os modelos do Blockbench. Em `art/criaturas/`, as criaturas e os movimentos delas. Em `art/equipamentos/`, as armaduras, ferramentas e armas. Em [`art/bosque/`](art/bosque/README.md), os minérios, cristais, cajados, madeiras, plantas e peças de ofício. Em [`art/guardado/`](art/guardado/README.md), desenhos prontos que ainda não entraram no mod |
+| `art/` | O desenho de cada peça em texto (`.spec.json`; `.structure.json` nas construções), para mudar e gerar de novo, e os modelos do Blockbench. Em `art/criaturas/`, as criaturas e os movimentos delas. Em `art/equipamentos/`, as armaduras, ferramentas e armas. Em [`art/bosque/`](art/bosque/README.md), os minérios, cristais, cajados, madeiras, plantas e peças de ofício. Em [`art/guardado/`](art/guardado/README.md), desenhos prontos que ainda não entraram no mod. Em [`art/assombrada/`](art/assombrada/README.md), os da Floresta Mal-Assombrada |
 
 ## O que já funciona
 
-- As 14 varinhas, cada uma com o jeito da sua madeira. Por dentro, cada uma guarda um núcleo e um fio. Cada feitiço que dá certo sobe a sintonia, até o limite do núcleo: a magia fica mais forte e um pouco mais cara. O fio aparece enrolado na varinha e dá um efeito só dele.
+- As 15 varinhas, cada uma com o jeito da sua madeira. Por dentro, cada uma guarda um núcleo e um fio. Cada feitiço que dá certo sobe a sintonia, até o limite do núcleo: a magia fica mais forte e um pouco mais cara. O fio aparece enrolado na varinha e dá um efeito só dele.
 - A bigorna de mármore: funde duas varinhas em uma, com o melhor núcleo e o melhor fio das duas. A tela mostra o resultado antes, e o que sobra volta para você.
 - O Livro de Receitas, volume I: ensina o suco, a varinha, o altar e a fusão. Está em baús de vila, e também se faz. Os volumes II a V estão só no modo criativo, com a abertura escrita.
-- Os **quatro livros que se escrevem sozinhos**: plantas (21 páginas), criaturas (42), poções (4) e magias (4). Cada um é um livro comum com uma flor do mod, uma pena de corvo, um cogumelo-de-elixir ou uma página solta. Com o livro na mochila, basta olhar de perto: a página mostra a criatura, se ela é mansa, e o que deixa ou dá. O que ainda não foi visto é só uma sombra. O que está escrito é do jogador, e não se perde com a morte nem com o livro.
+- Os **quatro livros que se escrevem sozinhos**: plantas (22 páginas), criaturas (42), poções (4) e magias (4). Cada um é um livro comum com uma flor do mod, uma pena de corvo, um cogumelo-de-elixir ou uma página solta. Com o livro na mochila, basta olhar de perto: a página mostra a criatura, se ela é mansa, e o que deixa ou dá. O que ainda não foi visto é só uma sombra. O que está escrito é do jogador, e não se perde com a morte nem com o livro.
 - As plantas do mod só pegam para quem já tem a página delas no Livro de Plantas.
 - As páginas soltas, com a cor do feitiço de que falam. A torre tem as dos quatro feitiços que existem e dois segredos. As outras 25 estão só no modo criativo.
 - As quatro rosas-de-bruxa: no chão, no vaso e como corante.
@@ -51,6 +51,12 @@ A arte é feita com o [texture-gen](https://github.com/minecraftwithai/texture-g
 - O **Bosque das Criaturas**, um bioma que nasce sozinho: floresta clara com todos os tipos de árvore, lagoas, flores, vaga-lumes à noite, as plantas e as criaturas dele. O lago fundo tem um monstro, que guarda um barco afundado com um baú.
 - A **árvore antiga**, casa de sete elfos, com escada por dentro e três casas no alto. Cortar o tronco dela acorda todos.
 - A **vila das fadas**, com casas de cogumelo e de toco em volta de um lago com orquídeas. Colher uma flor ali deixa as oito fadas bravas.
+- A **Floresta Mal-Assombrada**, um bioma que nasce dentro da floresta escura: lá dentro é sempre meia-noite, com névoa, e os fantasmas, lobisomens e feiticeiros nascem a qualquer hora. Tem três lugares, que se acham com `/locate structure`:
+  - `magi:cemetery`: o cemitério, com o salgueiro-sangrento, a capela do sino rachado e uma cripta com um fantasma antigo.
+  - `magi:sorcerer_castle`: o castelo dos feiticeiros, com biblioteca, sala de poções, celas e um altar quebrado. Cada castelo tem um núcleo de golem, um cano de feiticeiro e um relógio lunar.
+  - `magi:veil_altar`: o altar do Véu, com o coração ainda adormecido. O portal não abre por enquanto.
+- A **madeira sombria**, com todos os blocos, placa, barco e galhos tortos. Quem é atingido por um feitiço da varinha dela brilha por 5 segundos, mesmo no escuro.
+- O sino rachado, que toca, as lápides, e o relógio lunar, que mostra a lua do céu. O sino, o relógio e o cano ainda esperam os feitiços deles.
 - A coruja só aceita ser domesticada por quem tem um Poste do Correio em casa, ou perto dela.
 - Três madeiras novas, com todos os blocos, placas, barcos e a árvore de cada uma, que nasce da muda: a das fadas, a antiga e a do salgueiro-sangrento, que dá seiva. As varinhas delas tiram o dano de queda, jogam o inimigo longe e roubam vida.
 - As plantas, cada uma no seu lugar do mundo. Algumas só crescem à noite, e a erva-do-trovão só se colhe na chuva.
@@ -59,6 +65,8 @@ A arte é feita com o [texture-gen](https://github.com/minecraftwithai/texture-g
 ![Os minérios, as madeiras, as plantas, as fogueiras, as armaduras e os cajados](art/bosque_no_jogo.png)
 
 ![A árvore antiga, a vila das fadas, o bosque, o lago fundo, as placas e os barcos](art/bosque_no_mundo.png)
+
+![A Floresta Mal-Assombrada, o cemitério, o castelo e o altar do Véu](art/assombrada_no_jogo.png)
 
 ![As varinhas com cada fio, a fusão, o Livro de Receitas e uma página solta](art/varinhas_e_livros.png)
 

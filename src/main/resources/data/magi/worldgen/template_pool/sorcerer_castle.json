@@ -1,0 +1,16 @@
+{
+  "name": "magi:sorcerer_castle",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "magi:cellar",
+        "location": "magi:sorcerer_castle",
+        "processors": "minecraft:empty",
+        "projection": "rigid",
+        "ground": 8
+      }
+    }
+  ]
+}

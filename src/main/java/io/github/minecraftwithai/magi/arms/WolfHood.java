@@ -2,6 +2,7 @@ package io.github.minecraftwithai.magi.arms;
 
 import io.github.minecraftwithai.magi.Magi;
 import io.github.minecraftwithai.magi.client.gear.GearLooks;
+import io.github.minecraftwithai.magi.world.Nights;
 import java.util.UUID;
 import java.util.function.Consumer;
 import java.util.function.Supplier;
@@ -55,7 +56,7 @@ public final class WolfHood extends ArmorItem {
         if (level.isClientSide || who.tickCount % 5 != 0) {
             return;
         }
-        boolean wild = level.isNight() && who.getItemBySlot(EquipmentSlot.HEAD).getItem() instanceof WolfHood;
+        boolean wild = Nights.isNight(who) && who.getItemBySlot(EquipmentSlot.HEAD).getItem() instanceof WolfHood;
         put(who, Attributes.MOVEMENT_SPEED, RUN, wild);
         put(who, Attributes.ATTACK_DAMAGE, HIT, wild && level.getMoonPhase() == 0);
     }
