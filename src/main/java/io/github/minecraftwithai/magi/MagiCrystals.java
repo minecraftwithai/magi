@@ -6,10 +6,13 @@ import io.github.minecraftwithai.magi.crystal.Vein;
 import java.util.EnumMap;
 import java.util.List;
 import java.util.Map;
+import net.minecraft.tags.BlockTags;
 import net.minecraft.util.valueproviders.UniformInt;
 import net.minecraft.world.item.ArmorItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Rarity;
+import net.minecraft.world.item.Tier;
+import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.DropExperienceBlock;
 import net.minecraft.world.level.block.LanternBlock;
@@ -18,6 +21,7 @@ import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.properties.NoteBlockInstrument;
 import net.minecraft.world.level.material.MapColor;
 import net.minecraft.world.level.material.PushReaction;
+import net.minecraftforge.common.ForgeTier;
 import net.minecraftforge.registries.RegistryObject;
 
 /** The six veins and the jet, and all that is made of them. */
@@ -76,6 +80,9 @@ public final class MagiCrystals {
                     new Item.Properties().durability(500).rarity(Rarity.RARE))));
         }
         for (Vein vein : Vein.values()) {
+            // Between iron and diamond, as those of snake fang.
+            Tier tier = new ForgeTier(2, 500, 7, 2.5f, 12, BlockTags.NEEDS_IRON_TOOL, () -> Ingredient.of(POLISHED.get(vein).get()));
+            MagiGear.tools(tier, false, "crystal_" + vein.id() + "_", Item.Properties::new);
             Map<ArmorItem.Type, RegistryObject<CrystalArmor>> set = new EnumMap<>(ArmorItem.Type.class);
             for (ArmorItem.Type type : List.of(ArmorItem.Type.HELMET, ArmorItem.Type.CHESTPLATE, ArmorItem.Type.LEGGINGS, ArmorItem.Type.BOOTS)) {
                 set.put(type, MagiGear.ITEMS.register("crystal_" + vein.id() + "_" + type.getName(), () ->
