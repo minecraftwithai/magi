@@ -122,10 +122,11 @@ A tábua escolhe a madeira. Cada uma das 11 madeiras do jogo dá à varinha um c
 | Das fadas | Asas e flor | Você não toma dano de queda |
 | Antiga | Folha e cristal verde | O feitiço atirado joga longe o inimigo que acerta |
 | Salgueiro-sangrento | Garra com uma gota de sangue | Ao ferir um inimigo com um feitiço, você recupera um quarto do dano, no mínimo meio coração |
+| Sombria | Galho torto com uma luz azul presa | Quem é atingido por um feitiço brilha por 5 segundos, mesmo no escuro e atrás de paredes |
 
 Com uma varinha em cada mão, vale a da mão principal.
 
-As três últimas são as madeiras do mod: a das fadas, a antiga e a do salgueiro-sangrento. Cada uma tem tronco, tábuas, escada, laje, cerca, portão, porta, alçapão, placa, botão, folhas e muda. As duas primeiras crescem no Bosque das Criaturas; o salgueiro, por enquanto, só da muda. Os nomes ainda podem mudar.
+As quatro últimas são as madeiras do mod: a das fadas, a antiga, a do salgueiro-sangrento e a sombria. Cada uma tem tronco, tábuas, escada, laje, cerca, portão, porta, alçapão, placa, botão, folhas e muda. As duas primeiras crescem no Bosque das Criaturas, a sombria na Floresta Mal-Assombrada, e o salgueiro no cemitério ou da muda. Os nomes ainda podem mudar.
 
 O núcleo muda a aura e a **sintonia**, de 1 a 50.
 
@@ -309,13 +310,7 @@ Corante numa fogueira acesa troca a cor, e o laranja devolve a comum. Também se
 
 ### Armaduras que pagam a raridade
 
-- **Couro raro:** tosa da vaca-do-sol, 2 por vez, só com a tesoura de ouro reforçado. Serve para a capa de invisibilidade. Mais tarde, curtido com um item de mob, vira armadura de traço. Quatro peças do mesmo traço:
-  - Javali (presa): aguenta empurrão
-  - Grifo (pena): queda lenta
-  - Unicórnio (pelo): protege um pouco contra magia
-  - Cobra (pele): o primeiro veneno do dia não entra
-  - Maré (escama de sereia trocada, não de morte): respira um pouco mais debaixo d'água
-  - O mestiço é outro caminho: a tosa dele já dá o couro com o traço do pai mais raro.
+- **Couro raro:** tosa da vaca-do-sol, 2 por vez, só com a tesoura de ouro reforçado. Serve para a capa de invisibilidade. Mais tarde, serve também para os [anéis](#anéis).
 - **Pele de cobra:** quatro peças, entre o ferro e o diamante. Com as quatro, o veneno dura a metade. A defesa do conjunto é 17 (capacete 2, peitoral 7, calça 6, botas 2; o ferro dá 15 e o diamante, 20), com resistência 1 por peça. O peitoral aguenta 352 golpes (ferro 240, diamante 528). A receita é a das armaduras do jogo, com pele de cobra. Vestida, tem escamas em relevo na cabeça, nas costas e nos ombros, só visuais. A pele vem na cor da cobra (verde, areia, preta e vermelha, azul e dourada), e a peça sai na cor das peles usadas; misturar cores dá a verde. A cor é só visual: os números são os mesmos, e qualquer cor serve nas outras receitas.
 - **Presa de cobra:** espada, picareta, machado, pá e enxada, também entre o ferro e o diamante: 500 usos, velocidade 7 e 6,5 de dano na espada. A picareta quebra o mesmo que a de ferro, então não pega obsidiana. A receita tem a forma das ferramentas do jogo, com presa de cobra no lugar do minério e pele de cobra no lugar do graveto. A lâmina é sempre clara, e o cabo sai na cor da pele usada; misturar cores dá a verde. A cor é só visual. Elas não envenenam; isso é do basilisco. A exceção é a lança de cobra, com um veneno mais curto que o dele.
 - **Pele de enguia:** quatro peças com os mesmos números da pele de cobra: defesa 17 (2, 7, 6, 2), resistência 1 por peça, peitoral de 352 golpes. O que muda é a água. Cada peça vestida dá 10% de velocidade ao nadar e 30 segundos de fôlego. Com as quatro, são 40% a mais e 2 minutos e 15 segundos, contra os 15 segundos de sempre. Em terra não faz nada. Vestida, a armadura tem escamas em relevo: espinhos e placas na cabeça e nas costas, barbatanas nos lados do capacete e placas nos ombros. São só visuais.
@@ -338,6 +333,45 @@ Corante numa fogueira acesa troca a cor, e o laranja devolve a comum. Também se
   - **Para mais tarde:** um item diferente e só dele para cada um dos seis veios.
 
 A capa de invisibilidade é vestida no lugar do peitoral. Agachar some com o bruxo para mobs a mais de 3 blocos. Bater em alguém ou ser achado desfaz por 5 segundos. Na bancada: couro raro, ectoplasma espesso e couro raro na fileira de cima, e um couro raro em cada ponta da fileira de baixo.
+
+### Anéis
+
+**Ideia anotada, ainda sem desenho e fora do jogo.** Ocupa o lugar da armadura de couro raro. Os números podem mudar.
+
+O jogador usa até **dois anéis** ao mesmo tempo, em espaços próprios do personagem. Esses espaços vêm do mod Curios, que na 1.20.1 faz o papel do antigo Baubles; quem joga o Magi passa a precisar dele. A base de todo anel é couro raro e ouro reforçado.
+
+**Anel do Poder:** guarda uma armadura completa, para levar várias sem encher a mochila: a da lava, a da água, a da briga.
+
+- No dedo, uma tecla troca a armadura do corpo pela guardada. Na mão, um clique faz o mesmo. Vazio, ele só guarda a que está vestida.
+- A pedra fica na cor da armadura guardada, e o nome dela aparece na descrição.
+- Encantamento, nome e desgaste ficam como estavam. Lá dentro a armadura não gasta.
+- Espera de 5 segundos entre uma troca e outra.
+- Ao morrer, cai com a armadura dentro. Não queima na lava.
+- Peça com a maldição do ligamento não sai do corpo.
+- Uma armadura por anel. Pede também uma lasca de pedra preciosa.
+
+**Anéis dos bichos:** o poder vale enquanto o anel está no dedo. Cada um pede também o item do bicho.
+
+| Anel | Item | Poder |
+|---|---|---|
+| Javali | Presa de javali | Aguenta empurrão |
+| Grifo | Pena de grifo | Cai devagar; agachado, cai normal |
+| Unicórnio | Pelo de unicórnio | Leva menos dano de magia |
+| Coelho-lunar | Rabo de coelho-lunar | Pula mais alto à noite |
+| Corvo | Pena de corvo | Puxa os itens caídos por perto |
+| Gigante | Osso enorme | 3 corações a mais |
+| Creeper | Pólvora | Explosões machucam metade |
+| Enderman | Pérola do ender | Olhar para ele não o irrita, e a pérola não machuca quem a joga |
+| Esqueleto | Osso | Uma em cada 3 flechas não é gasta |
+| Slime | Bola de slime | Quica ao cair, e a queda machuca metade |
+| Blaze | Vara de blaze | Quem bate de perto pega fogo por 3 segundos |
+| Phantom | Membrana de phantom | Enxerga no escuro, e os phantoms não atacam. Se ficar forte demais, só à noite |
+| Tartaruga | Escama de tartaruga | Agachado, leva 30% menos dano |
+| Cabra | Chifre de cabra | Sobe um bloco inteiro sem pular |
+| Abelha | Favo de mel | As plantas por perto crescem mais rápido |
+| Bruxa | Dedo de bruxa | Poções boas duram 50% a mais |
+
+Cobra, enguia e salamandra não têm anel: as armaduras delas já dão esses poderes.
 
 ### Armas dos chefes
 
@@ -424,7 +458,7 @@ Raros no mundo. Cada um é a casa de um dragão, de um povo ou dos dois. Quem n�
 | Cume da Geada | Pico gelado | Dragão de gelo, flor-de-geada | Escama e coração de gelo |
 | Serra do Trovão | Colina varrida de chuva | Dragão do raio, grifo, erva-do-trovão | Escama, crista, coração de raio, pena de grifo |
 | Ilha dos Esqueletos | Costa seca, sol forte | Esqueletos que não queimam, cacto-de-sal | Osso pálido, forte da ilha |
-| Floresta Mal-Assombrada | Noite permanente | Fantasma, lobisomem, feiticeiro, videira, lírio | Trevas, portal do Véu |
+| Floresta Mal-Assombrada | Noite permanente: dentro dela é sempre meia-noite, com névoa roxa, e fora o dia segue normal. Nasce dentro da floresta escura, com a **madeira sombria**, em árvores vivas e mortas | Fantasma, lobisomem, feiticeiro, corvo, dedaleira, videira, lírio | Trevas, portal do Véu |
 | Recife das Marés | Mar raso, água clara | Sereia, flamingo, cavalo-marinho, caranguejo, junco, alga-lunar | Troca com sereia, santuário |
 | Triângulo das Bermudas | Mar fundo, bússola e mapa giram, raio mesmo com céu limpo | Dragão d'água, monstro da fossa, enguia, lótus, nau quebrada | Pérola, coração d'água, urtiga |
 
@@ -435,11 +469,11 @@ Raros no mundo. Cada um é a casa de um dragão, de um povo ou dos dois. Quem n�
 | Torre rachada | Beira de floresta e bosque | Toda de mármore, liso e em tijolos. Altar quebrado, três lascas de altar, página solta. No pedestal, a **pedra preciosa**: enquanto ela está ali, o golem dorme; devolvê-la o acalma. No pilão, ela vira quatro lascas de pedra preciosa |
 | Aldeia das fadas | Bosque | Fadas, orquídea, troca miúda. Ficar hostil se alguém colhe flor ou mata fada. |
 | Lagoa dos sapos | Pântano e bosque | Sapo-de-bruxa, campânula, slime de elixir de vez em quando |
-| Cemitério | Beira da floresta assombrada | Seiva sangrenta, sino rachado, fantasmas à noite |
+| Cemitério | Floresta mal-assombrada | Salgueiro-sangrento com seiva, lápides, capela com o sino rachado na torre, fantasmas. Embaixo, uma cripta com um fantasma antigo |
 | Toca da aranha | Floresta escura | Aranha gigante, chefe, fio dourado |
 | Ravina dos ogros | Montanha e badlands | Ogros, raiz-de-ogro, clava |
 | Casa do gigante | Planície rara | Gigante neutro, horta enorme, osso e couro só se a briga acontecer |
-| Castelo | Floresta assombrada ou ilha | Feiticeiros, páginas, relógio lunar, cinza. Baús com lasca de altar, um núcleo de golem e o **cano de feiticeiro**, um por castelo |
+| Castelo | Floresta mal-assombrada | Cinco feiticeiros, biblioteca de dois andares, sala de poções, quarto na torre, celas e um altar quebrado. Páginas, relógio lunar, cinza. Baús com lasca de altar, um núcleo de golem e o **cano de feiticeiro**, um por castelo |
 | Forte da ilha | Ilha dos esqueletos | Esqueletos, osso pálido, baú com mapa de nau |
 | Ninho | No bioma de cada dragão | O dragão, a pedra da oferta, um ovo que não sai do ninho |
 | Santuário submerso | Recife | Sereias, altar de coral, lágrima de mar por um favor |
@@ -452,7 +486,7 @@ Raros no mundo. Cada um é a casa de um dragão, de um povo ou dos dois. Quem n�
 | Acampamento dos centauros | Planície | Centauros, banca de troca, mapas |
 | Ninho do grifo | Pico da Serra do Trovão | O grifo, penas soltas no chão, um ovo que não sai |
 | Ruína quente | Deserto e badlands | Basilisco, estátuas de quem ele olhou, cobras |
-| Altar do Véu | Floresta mal-assombrada | O portal, moita de lírio |
+| Altar do Véu | Floresta mal-assombrada | Um arco quebrado, o **coração do Véu** adormecido, seis pilares de runas e moita de lírio. O portal ainda não abre |
 | Castelo menor | Dentro do Véu | Feiticeiros, fragmento de vazio |
 | Estufa do feiticeiro | Floresta carmesim, no Nether | Página solta, caldeirão seco |
 
@@ -756,7 +790,7 @@ Ferramentas de espectro sobem com o nível de Magia e não gastam ponto de novo:
 | Teletransporte | 14 | 3 | 40 + distância | Pó de teletransporte, um marco em cada ponta | Salto entre pós seus. | Não atravessa o Véu. Cooldown. |
 | Invocação | 15 | 3 | 50 | Uma carga engarrafada na mesa de coleta | Traz por pouco tempo um mob cuja impressão você tem. | Não traz chefe. O invocado não dropa. |
 | Possuir | 16 | 4 | 60 | Olho de basilisco | Entra num mob e anda com ele. O bruxo fica para trás, vulnerável. | Não entra em jogador nem em chefe. |
-| Pistola mágica | 16 | 4 | 15 por tiro | Cano de feiticeiro (baú do castelo) | Revólver de espectro. Atinge fantasma. | Cada tiro gasta um núcleo de ectoplasma. |
+| Pistola mágica | 16 | 4 | 15 por tiro | Cano de feiticeiro (baú do castelo) | Revólver de espectro. Atinge fantasma. | Cada tiro gasta um ectoplasma. |
 | Voo de fumaça | 17 | 4 | 10 por segundo | Cinza de feiticeiro + ectoplasma | Vira fumaça e atravessa um corredor curto. | Água e luz forte desfazem. Não ataca nesse estado. |
 | Gerar ovos | 18 | 4 | 80 | Pelo ou pele da espécie + uma carga engarrafada dela | Consome um mob já no fim da vida e devolve um ovo. | Chefe não vira ovo. Aquela espécie entra em espera de vários dias. |
 | Mudança de tempo | 18 | 4 | 80 | Relógio lunar | No altar, empurra o ciclo uma vez. | Uma vez por noite de Minecraft. Não escolhe o tick. |
@@ -832,18 +866,18 @@ Todo item do mod está aqui. Item sem origem ou sem uso não entra no jogo.
 
 | Item | De onde vem | Para que serve |
 |---|---|---|
-| Dedo de bruxa | Bruxa do pântano, feiticeiro das trevas | Suco |
-| Rabo de coelho-lunar | Coelho-lunar | Suco |
+| Dedo de bruxa | Bruxa do pântano, feiticeiro das trevas | Suco, anel |
+| Rabo de coelho-lunar | Coelho-lunar | Suco, anel |
 | Pé de sapo-de-bruxa | Sapo-de-bruxa | Suco, poção do peixe |
-| Pena de corvo | Perto dos ninhos; corvo domesticado, uma por dia | Suco, correio, Levantar itens, livro de criaturas |
+| Pena de corvo | Perto dos ninhos; corvo domesticado, uma por dia | Suco, correio, Levantar itens, livro de criaturas, anel |
 | Pena rosa | Flamingo | Poção da sorte, corante |
-| Pena de grifo | Ninho do grifo | Nuvem de vento, poção das asas, vassoura, flecha de grifo |
+| Pena de grifo | Ninho do grifo | Nuvem de vento, poção das asas, vassoura, flecha de grifo, anel |
 | Osso pálido | Esqueleto da ilha | Suco mais forte, varinha, mesa de coleta, especialidade morto-vivo |
-| Osso enorme | Gigante | Clava do ogro, farinha de osso |
+| Osso enorme | Gigante | Clava do ogro, farinha de osso, anel |
 | Couro gigante | Gigante | Poção do gigante, escudo do gigante |
-| Couro raro | Tosa da vaca-do-sol ou do mestiço | Capa de invisibilidade, armadura de traço |
+| Couro raro | Tosa da vaca-do-sol ou do mestiço | Capa de invisibilidade, anéis |
 | Pele de rato | Rato selvagem | Couro comum, estilingue |
-| Presa de javali | Javali | Escudo de presas |
+| Presa de javali | Javali | Escudo de presas, anel |
 | Presa de aranha | Aranha gigante | Adaga venenosa, luvas da aranha |
 | Presa de cobra e pele de cobra | Cobra | Especialidade cobra; lâmina das ferramentas e lança (presa); armadura e cabo das ferramentas (pele) |
 | Presa de basilisco | Basilisco | Varinha |
@@ -869,11 +903,11 @@ Todo item do mod está aqui. Item sem origem ou sem uso não entra no jogo.
 | Barbatana elétrica | Enguia-de-tempestade | Trovão |
 | Pele de enguia | Enguia-de-tempestade | Armadura e cabo das ferramentas de enguia |
 | Dente de enguia | Enguia-de-tempestade | Lâmina das ferramentas de enguia |
-| Escama de sereia | Sereia, por troca ou briga | Poção do peixe; a trocada curte o traço de maré |
+| Escama de sereia | Sereia, por troca ou briga | Poção do peixe |
 | Concha | Caranguejo-das-marés | Frasco de concha |
 | Pó limpo de fada | Fada em paz | Poções do amor e da domesticação, pigmento, pó de teletransporte, especialidade fada |
 | Pó sujo | Fada ou elfo mortos | Trevas: entra no lugar da seiva sangrenta em Enfeitiçar comida. Purificado, vira pó limpo |
-| Pelo de unicórnio | Unicórnio escovado | Cura instantânea além do teto, mecha de unicórnio da varinha |
+| Pelo de unicórnio | Unicórnio escovado | Cura instantânea além do teto, mecha de unicórnio da varinha, anel |
 | Lágrima de unicórnio | Curar uma fada ou um animal no bosque | Trocar maestria ou especialidade, limpar trevas, deixar de ser bruxo |
 | Chifre de unicórnio | Unicórnio morto | Frasco de chifre |
 | Semente antiga | Troca com o elfo | Especialidade elfo |
