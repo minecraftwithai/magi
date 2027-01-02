@@ -47,7 +47,7 @@ A arte é feita com o [texture-gen](https://github.com/minecraftwithai/texture-g
 - Trocas, uma vez por dia: pó da fada, semente do elfo, pelo do unicórnio e escama do dragão. O centauro vende o mapa da torre por cinco moedas de goblin.
 - As armaduras e ferramentas de cobra, enguia, salamandra, basilisco e dos quatro dragões. Cada conjunto tem o seu efeito: quem veste o de salamandra nada na lava e enxerga dentro dela, e as ferramentas dela já dão tudo assado.
 - Os itens de combate (clava, adaga, lança, luvas, escudos, estilingue, flechas, capuz e capa) e as sete armas dos chefes. As receitas e os números estão no [magi.md](magi.md#armas-dos-chefes).
-- Os seis veios de cristal e o azeviche. O altar consertado lapida o cristal, ou o quebra em lascas. Dele saem os seis cajados, que atiram o poder do seu elemento, e as seis armaduras de cristal.
+- Os seis veios de cristal e o azeviche. O altar consertado lapida o cristal, ou o quebra em lascas. Dele saem os seis cajados, que atiram o poder do seu elemento, as seis armaduras e as espadas e ferramentas de cada cristal.
 - O **Bosque das Criaturas**, um bioma que nasce sozinho: floresta clara com todos os tipos de árvore, lagoas, flores, vaga-lumes à noite, as plantas e as criaturas dele. O lago fundo tem um monstro, que guarda um barco afundado com um baú.
 - A **árvore antiga**, casa de sete elfos, com escada por dentro e três casas no alto. Cortar o tronco dela acorda todos.
 - A **vila das fadas**, com casas de cogumelo e de toco em volta de um lago com orquídeas. Colher uma flor ali deixa as oito fadas bravas.

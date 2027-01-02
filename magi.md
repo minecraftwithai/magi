@@ -334,6 +334,8 @@ Corante numa fogueira acesa troca a cor, e o laranja devolve a comum. Também se
   - A defesa é a do diamante, com a resistência e a durabilidade da netherita: defesa 20 (capacete 3, peitoral 8, calça 6, botas 3), resistência 3 por peça, peitoral de 592 golpes (diamante 528, netherita 592). Vestida, tem em relevo o que cada dragão tem: chifres e placas de pedra no fogo, cristais no gelo, crista dourada no raio, pérola, chifres e barbatanas na água. São só visuais.
 - **Ferramentas de dragão:** espada, picareta, machado, pá e enxada, uma família por elemento. A receita tem a forma das ferramentas do jogo, com escama de dragão no lugar do minério e pele de dragão no lugar do graveto, tudo do mesmo elemento. Os números ficam entre o diamante e a netherita: 1.800 usos, velocidade 8 e 7,5 de dano na espada (diamante 1.561, 8 e 7; netherita 2.031, 9 e 8). Pegam obsidiana, como as de diamante. Só a espada tem efeito: a de fogo queima por 4 segundos, a de gelo deixa lento por 2, a do raio dá 4 a mais a cada quinto golpe, e a d'água dá 2 a mais em quem está molhado. A lâmina é clara e discreta, só puxando para o tom do dragão, e o cabo sai na cor da pele.
 - **Cristal de veio:** quatro peças, no feitio das de diamante, na cor do veio e com o símbolo dele no peito, defesa de ferro, para quem ainda não tem escama de dragão. O bônus é o mesmo desconto da escola do cristal, e não soma com a varinha.
+- **Ferramentas de cristal:** espada, picareta, machado, pá e enxada de cada um dos seis veios, com os mesmos números das de presa de cobra: 500 usos, velocidade 7 e 6,5 de dano na espada. A picareta quebra o mesmo que a de ferro, então não pega obsidiana. A receita é a das ferramentas do jogo, com cristal lapidado e graveto comum. Por enquanto são itens comuns: entre um veio e outro, só muda a cor. O azeviche não vira ferramenta.
+  - **Para mais tarde:** um item diferente e só dele para cada um dos seis veios.
 
 A capa de invisibilidade é vestida no lugar do peitoral. Agachar some com o bruxo para mobs a mais de 3 blocos. Bater em alguém ou ser achado desfaz por 5 segundos. Na bancada: couro raro, ectoplasma espesso e couro raro na fileira de cima, e um couro raro em cada ponta da fileira de baixo.
 
@@ -358,7 +360,7 @@ A clava do ogro é a oitava, na tabela de ferramentas.
 
 Seis veios. Raros no nível do ouro, não espalhados como carvão. A poção da mineração brilha cada um na cor da escola, além do minério vanilla. Fortuna solta mais cristal bruto. Seda leva o bloco. No altar, o bruto vira cristal lapidado. O pó sai do pilão, e pó não volta a ser lapidado. Quebrar um cristal lapidado no altar dá **duas lascas de pedra preciosa**. Para lapidar, clique com o bruto no altar consertado; para quebrar, clique agachado com o lapidado. Nove brutos viram um bloco de luz, só decoração.
 
-| Veio | Onde | Itens | Além do cajado e da armadura |
+| Veio | Onde | Itens | Além do cajado, da armadura e das ferramentas |
 |---|---|---|---|
 | Seiva | Bosque, perto da superfície | Cristal, pó e lanterna de seiva | O pó substitui o elixir no primeiro nível extra da regeneração. |
 | Brasa | Caldeira, e um pouco nos deltas de basalto | Cristal, pó e bloco que não queima | Catalisador fraco de Fogo. Na bomba, ocupa o lugar do musgo-de-brasa. A escama de dragão continua sendo a lava. |
@@ -912,7 +914,7 @@ Todo item do mod está aqui. Item sem origem ou sem uso não entra no jogo.
 | Lágrima de mar | Favor da sereia | Especialidade peixe, frasco de respiração longa |
 | Fragmento de vazio | Castelo menor, no Véu | Especialidade Vazio |
 | Azeviche | O minério dele | Cabo reforçado dos cajados de cristal |
-| Cristal bruto, lapidado e pó | Os seis veios | Cajado, armadura, catalisador fraco, poções |
+| Cristal bruto, lapidado e pó | Os seis veios | Cajado, armadura, ferramentas, catalisador fraco, poções |
 
 As plantas estão na tabela de Plantas, com lugar e uso.
 

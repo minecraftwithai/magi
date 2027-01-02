@@ -141,6 +141,8 @@ Do primeiro item até beber o suco.
 - [x] **Veios de brasa, geada e tempestade:** minério, cristal bruto, cristal lapidado, pó e bloco de luz de cada; bloco que não queima, bloco que não derrete
 - [x] **Armaduras:** quatro de dragão
 - [x] **Armaduras de cristal de veio:** seis, no feitio da de diamante, com um símbolo discreto no peito
+- [x] **Ferramentas de cristal de veio:** espada, picareta, machado, pá e enxada dos seis (`crystal_*_sword` e as outras), no feitio das do jogo, com cabo de madeira
+- [ ] **Um item só de cada veio:** para mais tarde, ainda a inventar
 - [x] **Ferramentas, uma família de cada elemento:** espada, picareta, machado, pá e enxada de dragão
 - [x] **Planta:** erva-do-trovão
 - **Blocos, por desenhar:** pedra da oferta, ovos do ninho

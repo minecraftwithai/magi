@@ -6,6 +6,7 @@ Os desenhos que já estão no jogo. Cada peça tem um `.spec.json`, o desenho em
 |---|---|
 | `veios/` | Os seis veios: minério, cristal bruto e lapidado, pó e bloco de luz. Os tijolos que não queimam e não derretem, a lanterna de seiva, o frasco de maré, o azeviche, o cabo reforçado e os seis cajados |
 | `armaduras_de_cristal/` | As seis armaduras, uma de cada veio |
+| `ferramentas_de_cristal/` | Espada, picareta, machado, pá e enxada de cada veio |
 | `madeiras/` | As madeiras das fadas, da árvore antiga e do salgueiro-sangrento, com as três varinhas |
 | `plantas/` | As plantas do bosque, do mar, do Nether e dos lugares assombrados |
 | `oficio/` | Pilão, pote de captura, frascos, pós, lasca de pedra preciosa, correio e as seis fogueiras |
@@ -35,3 +36,4 @@ As placas e os barcos não têm desenho próprio: `python art/signs_and_boats.py
 ![Madeiras e varinhas](folhas/5_madeiras.png)
 ![Plantas](folhas/6_plantas.png)
 ![Ofício](folhas/7_oficio.png)
+![Ferramentas de cristal](folhas/8_ferramentas_de_cristal.png)
