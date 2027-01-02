@@ -1,0 +1,96 @@
+{
+  "name": "gloom_door_top",
+  "kind": "block",
+  "size": 16,
+  "seed": 0,
+  "mode": "compose",
+  "reference": null,
+  "vanilla": null,
+  "compose": {
+    "legend": {
+      "a": "#4a5361",
+      "b": "#2e333b",
+      "c": "#191c20",
+      "d": "#272b32",
+      "e": "#14161a",
+      "f": "#0e1013",
+      "g": "#1f2329",
+      "h": "#dfe5ea",
+      "i": "#5a6068",
+      "j": "#aeb9c4"
+    },
+    "materials": {},
+    "layers": [
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "aaaaaaaaaaaaaaaa",
+            "abbbbbbbbbbbbbbc",
+            "abdbbbdddbbbbdbc",
+            "abbeeeeeeeeeebdc",
+            "fffegghhhgggabbc",
+            "fiiegggjhhggabbc",
+            "fffeggggjhhgadbc",
+            "abbeggggjjhgabbc",
+            "abbeggggjjhgabdc",
+            "adbehggjjjhgabbc",
+            "abbeghjjjhggabbc",
+            "abdegghhhgggadbc",
+            "abbaaaaaaaaaabbc",
+            "abbbbbbbbbbffffc",
+            "addbbbbddbbfiifc",
+            "abbbddbbbbbffffc"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": null,
+        "face": "all",
+        "cube": null,
+        "through": false
+      }
+    ],
+    "faces": {},
+    "reference": null,
+    "model": null,
+    "version": "1.20.1"
+  },
+  "block": null,
+  "particle": null,
+  "gui": null,
+  "armor": null,
+  "downscale": {
+    "method": "box",
+    "preserve_edges": true
+  },
+  "palette": {
+    "preset": null,
+    "accents": [],
+    "extract": false,
+    "max_colors": null,
+    "ramp_hue_shift": 0.08
+  },
+  "post": {
+    "tiling": "none",
+    "light_direction": "top_left",
+    "max_colors": null,
+    "outline": "none",
+    "outline_color": null,
+    "remove_orphans": false,
+    "clamp": true
+  },
+  "animation": null,
+  "compare_with": null,
+  "in_hand": null,
+  "edits": {},
+  "target": {
+    "version": "1.20.1",
+    "loader": "forge"
+  },
+  "export": null
+}

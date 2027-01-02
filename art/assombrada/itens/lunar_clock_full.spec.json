@@ -1,0 +1,97 @@
+{
+  "name": "lunar_clock_full",
+  "kind": "item",
+  "size": 16,
+  "seed": 0,
+  "mode": "compose",
+  "reference": null,
+  "vanilla": null,
+  "compose": {
+    "legend": {
+      "a": "#6c717b",
+      "b": "#eef1f4",
+      "c": "#c6cbd2",
+      "d": "#9da3ac",
+      "l": "#7f858f",
+      "i": "#34373f",
+      "s": "#50555f",
+      "N": "#101a3c",
+      "n": "#1b2a5c",
+      "w": "#f4f6fa",
+      "W": "#c9d2e0"
+    },
+    "materials": {},
+    "layers": [
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "......aaaa......",
+            "....aabbccaa....",
+            "...adbbbccddda..",
+            "..adbNwwwwNcda..",
+            "..abNwwwwwwNca..",
+            ".abdnwWWwwwndci.",
+            ".abdnwwwwwWndci.",
+            ".acdnwwwWWWndci.",
+            ".abbsnwwWWnscci.",
+            ".ibbcssssssbcdi.",
+            ".ilbbccccccdcli.",
+            "..ilbbccdccdli..",
+            "..iallbbcclddi..",
+            "...iialllddii...",
+            "....iiiddiii....",
+            "......iiii......"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": null,
+        "face": "all",
+        "cube": null,
+        "through": false
+      }
+    ],
+    "faces": {},
+    "reference": null,
+    "model": null,
+    "version": "1.20.1"
+  },
+  "block": null,
+  "particle": null,
+  "gui": null,
+  "armor": null,
+  "downscale": {
+    "method": "edge_aware",
+    "preserve_edges": true
+  },
+  "palette": {
+    "preset": null,
+    "accents": [],
+    "extract": false,
+    "max_colors": null,
+    "ramp_hue_shift": 0.08
+  },
+  "post": {
+    "tiling": "none",
+    "light_direction": "top_left",
+    "max_colors": null,
+    "outline": "none",
+    "outline_color": null,
+    "remove_orphans": false,
+    "clamp": true
+  },
+  "animation": null,
+  "compare_with": "item/clock_00",
+  "in_hand": null,
+  "edits": {},
+  "target": {
+    "version": "1.20.1",
+    "loader": "forge"
+  },
+  "export": null
+}

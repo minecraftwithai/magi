@@ -1,4 +1,4 @@
-"""Makes the signs and the boats of the three woods from those of the game, with the colors of each wood.
+"""Makes the signs and the boats of the woods of the mod from those of the game, with the colors of each wood.
 
     python art/signs_and_boats.py <minecraft .jar> <images>
 
@@ -81,7 +81,7 @@ def veins(source, made, spots):
 
 
 def main():
-    for wood in ("fairy", "ancient", "blood_willow"):
+    for wood in ("fairy", "ancient", "blood_willow", "gloom"):
         planks = tones(f"{wood}_planks", red=wood != "blood_willow")
         log = tones(f"{wood}_log")
         for folder in TEXTURES:

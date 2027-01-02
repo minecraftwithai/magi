@@ -1,0 +1,101 @@
+{
+  "name": "gloom_leaves",
+  "kind": "block",
+  "size": 16,
+  "seed": 0,
+  "mode": "compose",
+  "reference": null,
+  "vanilla": null,
+  "compose": {
+    "legend": {
+      "a": "#1e2a33",
+      "b": "#617c8c",
+      "c": "#273641",
+      "d": "#31434f",
+      "e": "#4c6574"
+    },
+    "materials": {},
+    "layers": [
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "aabc.ccbaaac..dc",
+            "cb..caac.cacbdcd",
+            ".baa.cccd.c..ddd",
+            ".caaa.dcda....d.",
+            "cccabbcd...acc..",
+            "ccc.bcaaaa.baac.",
+            "aaeadcdcbaabcccd",
+            "aac.dddbaaccbdac",
+            "ccbaadcc.ccac.ca",
+            "cbb.aaaacbddd.dc",
+            "bcc.a.ccac.c...d",
+            "caaa...cdd.ac.b.",
+            "cccbcc..c.acacbd",
+            "ccbcaaa..a.cdacd",
+            "d.dcdcbbaab.dcd.",
+            "c.ddd.baaaa..c.c"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": null,
+        "face": "all",
+        "cube": null,
+        "through": false
+      }
+    ],
+    "faces": {},
+    "reference": null,
+    "model": null,
+    "version": "1.20.1"
+  },
+  "block": {
+    "placement": "auto",
+    "states": {},
+    "render": "cutout",
+    "shape": null,
+    "upper": [],
+    "stages": [],
+    "ages": null,
+    "potted": false,
+    "icon": null
+  },
+  "particle": null,
+  "gui": null,
+  "armor": null,
+  "downscale": {
+    "method": "box",
+    "preserve_edges": true
+  },
+  "palette": {
+    "preset": null,
+    "accents": [],
+    "extract": false,
+    "max_colors": null,
+    "ramp_hue_shift": 0.08
+  },
+  "post": {
+    "tiling": "none",
+    "light_direction": "top_left",
+    "max_colors": null,
+    "outline": "none",
+    "outline_color": null,
+    "remove_orphans": false,
+    "clamp": true
+  },
+  "animation": null,
+  "compare_with": "block/azalea_leaves",
+  "in_hand": null,
+  "edits": {},
+  "target": {
+    "version": "1.20.1",
+    "loader": "forge"
+  },
+  "export": null
+}
