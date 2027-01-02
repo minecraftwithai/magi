@@ -1,0 +1,50 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "magi:item/lunar_clock_full"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "magi:moon": 0.125
+      },
+      "model": "magi:item/lunar_clock_waning_gibbous"
+    },
+    {
+      "predicate": {
+        "magi:moon": 0.25
+      },
+      "model": "magi:item/lunar_clock_third_quarter"
+    },
+    {
+      "predicate": {
+        "magi:moon": 0.375
+      },
+      "model": "magi:item/lunar_clock_waning_crescent"
+    },
+    {
+      "predicate": {
+        "magi:moon": 0.5
+      },
+      "model": "magi:item/lunar_clock_new"
+    },
+    {
+      "predicate": {
+        "magi:moon": 0.625
+      },
+      "model": "magi:item/lunar_clock_waxing_crescent"
+    },
+    {
+      "predicate": {
+        "magi:moon": 0.75
+      },
+      "model": "magi:item/lunar_clock_first_quarter"
+    },
+    {
+      "predicate": {
+        "magi:moon": 0.875
+      },
+      "model": "magi:item/lunar_clock_waxing_gibbous"
+    }
+  ]
+}

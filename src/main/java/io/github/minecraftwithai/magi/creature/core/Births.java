@@ -1,5 +1,6 @@
 package io.github.minecraftwithai.magi.creature.core;
 
+import io.github.minecraftwithai.magi.world.Nights;
 import net.minecraft.core.BlockPos;
 import net.minecraft.tags.BlockTags;
 import net.minecraft.tags.FluidTags;
@@ -10,8 +11,10 @@ import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.Mob;
 import net.minecraft.world.entity.MobSpawnType;
 import net.minecraft.world.entity.monster.Monster;
+import net.minecraft.world.level.LightLayer;
 import net.minecraft.world.level.ServerLevelAccessor;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.levelgen.Heightmap;
 
 /** Where and when each one may be born by itself. From an egg or a command, always. */
 public final class Births {
@@ -53,11 +56,17 @@ public final class Births {
 
     public static boolean inTheDark(EntityType<? extends Mob> type, ServerLevelAccessor level, MobSpawnType reason, BlockPos pos, RandomSource random) {
         return level.getDifficulty() != Difficulty.PEACEFUL && (asked(reason)
-                || Monster.isDarkEnoughToSpawn(level, pos, random) && Mob.checkMobSpawnRules(type, level, reason, pos, random));
+                || (Monster.isDarkEnoughToSpawn(level, pos, random) || inTheLongNight(level, pos)) && Mob.checkMobSpawnRules(type, level, reason, pos, random));
     }
 
     public static boolean byNight(EntityType<? extends Mob> type, ServerLevelAccessor level, MobSpawnType reason, BlockPos pos, RandomSource random) {
-        return inTheDark(type, level, reason, pos, random) && (asked(reason) || level.getLevel().isNight() && level.canSeeSky(pos));
+        return inTheDark(type, level, reason, pos, random) && (asked(reason) || level.getLevel().isNight() && level.canSeeSky(pos)
+                || Nights.isEndless(level, pos) && pos.getY() >= level.getHeight(Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, pos.getX(), pos.getZ()));
+    }
+
+    /** There only what is lit by a lamp is not dark. */
+    private static boolean inTheLongNight(ServerLevelAccessor level, BlockPos pos) {
+        return Nights.isEndless(level, pos) && level.getBrightness(LightLayer.BLOCK, pos) == 0;
     }
 
     public static boolean evenByDay(EntityType<? extends Mob> type, ServerLevelAccessor level, MobSpawnType reason, BlockPos pos, RandomSource random) {

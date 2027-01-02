@@ -2,6 +2,7 @@ package io.github.minecraftwithai.magi;
 
 import io.github.minecraftwithai.magi.plant.HangingPlantBlock;
 import io.github.minecraftwithai.magi.tree.BleedingLogBlock;
+import io.github.minecraftwithai.magi.tree.BranchBlock;
 import io.github.minecraftwithai.magi.tree.MagiSaplingBlock;
 import io.github.minecraftwithai.magi.tree.SapLogBlock;
 import io.github.minecraftwithai.magi.tree.StrippableBlock;
@@ -13,6 +14,7 @@ import java.util.Map;
 import java.util.function.Supplier;
 import java.util.stream.Stream;
 import net.minecraft.core.Direction;
+import net.minecraft.tags.BlockTags;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.DoubleHighBlockItem;
@@ -40,7 +42,7 @@ import net.minecraft.world.level.material.PushReaction;
 import net.minecraftforge.fml.util.ObfuscationReflectionHelper;
 import net.minecraftforge.registries.RegistryObject;
 
-/** Three trees, with all that the game makes of a wood. */
+/** Four trees, with all that the game makes of a wood. */
 public final class MagiWoods {
     private static final Method BURNS = ObfuscationReflectionHelper.findMethod(FireBlock.class, "m_53444_", Block.class, int.class, int.class);
 
@@ -50,6 +52,8 @@ public final class MagiWoods {
     public static final RegistryObject<StrippableBlock> MOSSY_ANCIENT_LOG;
     public static final RegistryObject<SapLogBlock> BLOOD_WILLOW_LOG_SAP;
     public static final RegistryObject<HangingPlantBlock> BLOOD_WILLOW_CURTAIN;
+    /** The bare ends of the gloom trees, and their roots. */
+    public static final RegistryObject<BranchBlock> GLOOM_BRANCH;
 
     /** Each block of one wood. */
     public record Set(RegistryObject<? extends RotatedPillarBlock> log, RegistryObject<? extends RotatedPillarBlock> wood,
@@ -70,6 +74,8 @@ public final class MagiWoods {
         BLOOD_WILLOW_CURTAIN = MagiNature.block("blood_willow_curtain", () -> new HangingPlantBlock(BlockBehaviour.Properties.of()
                 .mapColor(MapColor.CRIMSON_HYPHAE).noCollission().instabreak().randomTicks().ignitedByLava().sound(SoundType.CAVE_VINES)
                 .pushReaction(PushReaction.DESTROY)));
+        GLOOM_BRANCH = MagiNature.block("gloom_branch", () -> new BranchBlock(BlockTags.create(Magi.id("gloom_logs")), BlockBehaviour.Properties.of()
+                .mapColor(MapColor.COLOR_BLACK).forceSolidOn().instrument(NoteBlockInstrument.BASS).strength(0.4f).sound(SoundType.WOOD).noOcclusion().ignitedByLava()));
         BLOODY_SAP = MagiNature.item("bloody_sap", Rarity.RARE);
     }
 
@@ -128,10 +134,18 @@ public final class MagiWoods {
     }
 
     private static BlockBehaviour.Properties leaves(Timber timber) {
-        return BlockBehaviour.Properties.of().mapColor(timber == Timber.BLOOD_WILLOW ? MapColor.CRIMSON_HYPHAE : MapColor.PLANT).strength(0.2f).randomTicks()
+        return BlockBehaviour.Properties.of().mapColor(leafColor(timber)).strength(0.2f).randomTicks()
                 .sound(timber == Timber.FAIRY ? SoundType.CHERRY_LEAVES : SoundType.GRASS).noOcclusion().ignitedByLava().pushReaction(PushReaction.DESTROY)
                 .isValidSpawn((state, level, pos, type) -> type == EntityType.OCELOT || type == EntityType.PARROT)
                 .isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false).isRedstoneConductor((state, level, pos) -> false);
+    }
+
+    private static MapColor leafColor(Timber timber) {
+        return switch (timber) {
+            case BLOOD_WILLOW -> MapColor.CRIMSON_HYPHAE;
+            case GLOOM -> MapColor.TERRACOTTA_CYAN;
+            default -> MapColor.PLANT;
+        };
     }
 
     /** What burns and what the composter takes, with the numbers of the woods of the game. */
@@ -146,6 +160,7 @@ public final class MagiWoods {
         burns(MOSSY_ANCIENT_LOG.get(), 5, 5);
         burns(BLOOD_WILLOW_LOG_SAP.get(), 5, 5);
         burns(BLOOD_WILLOW_CURTAIN.get(), 15, 100);
+        burns(GLOOM_BRANCH.get(), 5, 20);
         ComposterBlock.COMPOSTABLES.put(BLOOD_WILLOW_CURTAIN.get(), 0.5f);
     }
 

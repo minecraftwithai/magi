@@ -15,5 +15,6 @@ final class WorldSetup {
     @SubscribeEvent
     static void onParticles(RegisterParticleProvidersEvent event) {
         event.registerSpriteSet(MagiWorld.FIREFLY.get(), Firefly.Provider::new);
+        event.registerSpriteSet(MagiWorld.GLOOM_MIST.get(), GloomMist.Provider::new);
     }
 }

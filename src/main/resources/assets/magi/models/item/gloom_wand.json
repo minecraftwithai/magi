@@ -1,0 +1,53 @@
+{
+  "loader": "forge:separate_transforms",
+  "gui_light": "front",
+  "base": {
+    "parent": "magi:item/gloom_wand_in_hand"
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "magi:item/gloom_wand"
+      }
+    },
+    "ground": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "magi:item/gloom_wand"
+      }
+    },
+    "fixed": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "magi:item/gloom_wand"
+      }
+    }
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "magi:thread": 0.25
+      },
+      "model": "magi:item/wand/gloom_moon_thread"
+    },
+    {
+      "predicate": {
+        "magi:thread": 0.5
+      },
+      "model": "magi:item/wand/gloom_web_ball"
+    },
+    {
+      "predicate": {
+        "magi:thread": 0.75
+      },
+      "model": "magi:item/wand/gloom_unicorn_lock"
+    },
+    {
+      "predicate": {
+        "magi:thread": 1.0
+      },
+      "model": "magi:item/wand/gloom_royal_silk"
+    }
+  ]
+}

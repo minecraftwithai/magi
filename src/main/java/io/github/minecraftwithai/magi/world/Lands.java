@@ -19,6 +19,9 @@ import net.minecraft.world.level.levelgen.structure.Structure;
 public final class Lands {
     public static final ResourceKey<Structure> ANCIENT_TREE = place("ancient_tree");
     public static final ResourceKey<Structure> FAIRY_VILLAGE = place("fairy_village");
+    public static final ResourceKey<Structure> CEMETERY = place("cemetery");
+    public static final ResourceKey<Structure> SORCERER_CASTLE = place("sorcerer_castle");
+    public static final ResourceKey<Structure> VEIL_ALTAR = place("veil_altar");
     /** Where the land does not put anything of its own. */
     private static final TagKey<Structure> CLEARINGS = TagKey.create(Registries.STRUCTURE, Magi.id("clearings"));
 

@@ -43,6 +43,7 @@ final class Levitate implements PowerType {
                 one.hurtMarked = true;
             }
             if (target instanceof LivingEntity living) {
+                WoodEffects.mark(use.player(), living);
                 WandEffects.touch(use.player(), living);
             }
             WandEffects.worked(use.player());

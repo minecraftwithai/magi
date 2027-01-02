@@ -118,6 +118,7 @@ public final class FireBolt extends ThrowableItemProjectile {
                 if (target instanceof LivingEntity living) {
                     WoodEffects.shotPush(wizard, living, getDeltaMovement(), 0.4);
                     WoodEffects.drink(wizard, living, before - living.getHealth());
+                    WoodEffects.mark(wizard, living);
                     WandEffects.touch(wizard, living);
                 }
                 WandEffects.worked(wizard);
