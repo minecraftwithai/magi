@@ -1,0 +1,175 @@
+{
+  "format": 1,
+  "window": [
+    427,
+    240
+  ],
+  "elements": [
+    {
+      "id": "root",
+      "type": "group",
+      "anchor": "center",
+      "at": [
+        0,
+        0
+      ],
+      "width": 151,
+      "height": 180
+    },
+    {
+      "id": "book",
+      "type": "piece",
+      "parent": "root",
+      "anchor": "top_left",
+      "at": [
+        0,
+        0
+      ],
+      "width": 151,
+      "height": 180,
+      "piece": "field_books/book",
+      "state": "normal"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "parent": "root",
+      "anchor": "top",
+      "at": [
+        4,
+        14
+      ],
+      "width": 40,
+      "height": 8,
+      "text": "Campânula",
+      "color": "#3a2a18",
+      "shadow": false
+    },
+    {
+      "id": "frame",
+      "type": "piece",
+      "parent": "root",
+      "anchor": "top_left",
+      "at": [
+        45,
+        22
+      ],
+      "width": 68,
+      "height": 68,
+      "piece": "field_books/circle",
+      "state": "normal"
+    },
+    {
+      "id": "use",
+      "type": "piece",
+      "parent": "root",
+      "anchor": "top_left",
+      "at": [
+        23,
+        91
+      ],
+      "width": 26,
+      "height": 26,
+      "piece": "field_books/small_frame",
+      "state": "normal"
+    },
+    {
+      "id": "level",
+      "type": "text",
+      "parent": "root",
+      "anchor": "top_left",
+      "at": [
+        55,
+        94
+      ],
+      "width": 50,
+      "height": 8,
+      "text": "Magia 2",
+      "color": "#4a3418",
+      "shadow": false
+    },
+    {
+      "id": "stars",
+      "type": "group",
+      "parent": "root",
+      "anchor": "top_left",
+      "at": [
+        55,
+        105
+      ],
+      "width": 64,
+      "height": 9
+    },
+    {
+      "id": "text",
+      "type": "text",
+      "parent": "root",
+      "anchor": "top_left",
+      "at": [
+        23,
+        121
+      ],
+      "width": 112,
+      "height": 8,
+      "text": "Puxa itens.",
+      "color": "#4a3418",
+      "shadow": false,
+      "wrap": 112
+    },
+    {
+      "id": "back",
+      "type": "piece",
+      "parent": "root",
+      "anchor": "top_left",
+      "at": [
+        23,
+        159
+      ],
+      "width": 13,
+      "height": 9,
+      "piece": "field_books/back",
+      "state": "normal"
+    },
+    {
+      "id": "next",
+      "type": "piece",
+      "parent": "root",
+      "anchor": "top_left",
+      "at": [
+        122,
+        159
+      ],
+      "width": 13,
+      "height": 9,
+      "piece": "field_books/next",
+      "state": "normal"
+    },
+    {
+      "id": "number",
+      "type": "text",
+      "parent": "root",
+      "anchor": "top",
+      "at": [
+        4,
+        160
+      ],
+      "width": 40,
+      "height": 8,
+      "text": "3 / 42",
+      "color": "#8a6a3c",
+      "shadow": false
+    },
+    {
+      "id": "end",
+      "type": "group",
+      "parent": "root",
+      "anchor": "top_left",
+      "at": [
+        23,
+        158
+      ],
+      "width": 112,
+      "height": 1
+    }
+  ]
+}

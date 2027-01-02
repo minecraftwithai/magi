@@ -1,6 +1,7 @@
 package io.github.minecraftwithai.magi.client.gear;
 
 import io.github.minecraftwithai.magi.Magi;
+import io.github.minecraftwithai.magi.MagiCraft;
 import io.github.minecraftwithai.magi.MagiEntities;
 import io.github.minecraftwithai.magi.MagiGear;
 import io.github.minecraftwithai.magi.arms.FlyingAnchor;
@@ -8,6 +9,7 @@ import io.github.minecraftwithai.magi.arms.FlyingRay;
 import io.github.minecraftwithai.magi.arms.Tethered;
 import io.github.minecraftwithai.magi.client.body.Piece;
 import net.minecraft.client.model.HumanoidModel;
+import net.minecraft.client.renderer.blockentity.CampfireRenderer;
 import net.minecraft.client.renderer.entity.EntityRenderer;
 import net.minecraft.client.renderer.entity.LivingEntityRenderer;
 import net.minecraft.client.renderer.entity.NoopRenderer;
@@ -57,6 +59,8 @@ final class GearSetup {
     static void onRenderers(EntityRenderersEvent.RegisterRenderers event) {
         event.registerEntityRenderer(MagiEntities.PEBBLE.get(), context -> new ThrownItemRenderer<>(context, 0.5f, false));
         event.registerEntityRenderer(MagiEntities.STAFF_FLAME.get(), NoopRenderer::new);
+        event.registerEntityRenderer(MagiEntities.CRYSTAL_BOLT.get(), NoopRenderer::new);
+        event.registerBlockEntityRenderer(MagiCraft.CAMPFIRE_ENTITY.get(), CampfireRenderer::new);
         event.registerEntityRenderer(MagiEntities.FLYING_ANCHOR.get(), context -> new TetheredRenderer<>(context, true));
         event.registerEntityRenderer(MagiEntities.FLYING_RAY.get(), context -> new TetheredRenderer<>(context, false));
         event.registerEntityRenderer(MagiEntities.WATCHER_BLADE.get(), BladeRenderer::new);

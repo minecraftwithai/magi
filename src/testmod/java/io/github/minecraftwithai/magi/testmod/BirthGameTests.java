@@ -32,7 +32,7 @@ public final class BirthGameTests {
     private BirthGameTests() {
     }
 
-    /** Those whose place is not built yet. */
+    /** Those whose place is not built yet, and the one that comes with its lake. */
     private static Set<EntityType<?>> waiting() {
         return Set.of(MagiEntities.FIRE_DRAGON.get(), MagiEntities.ICE_DRAGON.get(), MagiEntities.LIGHTNING_DRAGON.get(), MagiEntities.WATER_DRAGON.get(),
                 MagiEntities.SALAMANDER_MOTHER.get(), MagiEntities.MOTHER_OF_TIDES.get(), MagiEntities.CROWN_SPIDER.get(),

@@ -137,15 +137,21 @@ public final class MagiGear {
         return kit.survivesFire() ? rare.fireResistant() : rare;
     }
 
-    /** With the damage and the speed that the ones of the game have for their material. */
     private static void tools(Kit kit, String name) {
-        Tier tier = kit.tier();
-        boolean best = kit.isBest();
-        item(name + "sword", properties -> new SwordItem(tier, 3, -2.4f, of(kit, properties)));
-        item(name + "pickaxe", properties -> new PickaxeItem(tier, 1, -2.8f, of(kit, properties)));
-        item(name + "axe", properties -> new AxeItem(tier, best ? 5 : 5.5f, best ? -3 : -3.1f, of(kit, properties)));
-        item(name + "shovel", properties -> new ShovelItem(tier, 1.5f, -3, of(kit, properties)));
-        item(name + "hoe", properties -> new HoeItem(tier, -(int) tier.getAttackDamageBonus(), best ? 0 : -1, of(kit, properties)));
+        tools(kit.tier(), kit.isBest(), name, () -> of(kit, new Item.Properties()));
+    }
+
+    /**
+     * With the damage and the speed that the ones of the game have for their material.
+     *
+     * @param best as good as diamond, and not between it and iron
+     */
+    static void tools(Tier tier, boolean best, String name, Supplier<Item.Properties> properties) {
+        ITEMS.register(name + "sword", () -> new SwordItem(tier, 3, -2.4f, properties.get()));
+        ITEMS.register(name + "pickaxe", () -> new PickaxeItem(tier, 1, -2.8f, properties.get()));
+        ITEMS.register(name + "axe", () -> new AxeItem(tier, best ? 5 : 5.5f, best ? -3 : -3.1f, properties.get()));
+        ITEMS.register(name + "shovel", () -> new ShovelItem(tier, 1.5f, -3, properties.get()));
+        ITEMS.register(name + "hoe", () -> new HoeItem(tier, -(int) tier.getAttackDamageBonus(), best ? 0 : -1, properties.get()));
     }
 
     /** The arrows also leave a dispenser, and the shears also work in one. */

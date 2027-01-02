@@ -14,8 +14,10 @@ import io.github.minecraftwithai.magi.RoseColor;
 import io.github.minecraftwithai.magi.altar.WitchAltarBlock;
 import io.github.minecraftwithai.magi.brew.RuneCircle;
 import io.github.minecraftwithai.magi.spell.Spells;
+import io.github.minecraftwithai.magi.tree.Timber;
 import io.github.minecraftwithai.magi.wand.Wood;
 import io.github.minecraftwithai.magi.wizard.Wizard;
+import java.util.Arrays;
 import java.util.List;
 import java.util.Locale;
 import java.util.Map;
@@ -70,10 +72,16 @@ public final class WizardGameTests {
                 .map(recipe -> recipe.assemble(grid, helper.getLevel().registryAccess()).getItem()).orElse(Items.AIR);
     }
 
+    /** Of the game, or of the trees of the mod. */
+    private static ResourceLocation planks(Wood wood) {
+        String name = wood.name().toLowerCase(Locale.ROOT) + "_planks";
+        return Arrays.stream(Timber.values()).anyMatch(one -> one.wood() == wood) ? Magi.id(name) : ResourceLocation.withDefaultNamespace(name);
+    }
+
     @GameTest(template = "empty")
     public static void thePlankChoosesTheWand(GameTestHelper helper) {
         for (Wood wood : Wood.values()) {
-            Item plank = ForgeRegistries.ITEMS.getValue(ResourceLocation.withDefaultNamespace(wood.name().toLowerCase(Locale.ROOT) + "_planks"));
+            Item plank = ForgeRegistries.ITEMS.getValue(planks(wood));
             equal(helper, MagiItems.WANDS.get(wood).get(), craft(helper, Items.AIR, Items.AIR, MagiItems.GROVE_BRANCH.get(), Items.AIR, Items.STRING,
                     Items.AIR, plank), wood.wandName());
         }

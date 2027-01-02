@@ -104,7 +104,7 @@ Beber o suco torna o jogador bruxo e pede a ordem das três maestrias. Não há 
 
 O bruxo usa uma de cada vez. Montada na bancada: um **núcleo**, uma tábua e um fio. Para melhorar, funde-se com outra varinha na bigorna de mármore.
 
-A tábua escolhe a madeira. Cada uma das 11 madeiras do jogo dá à varinha um cabo próprio e um jeito pequeno, que só vale para o bruxo e com ela na mão. A força continua sendo do núcleo, e a escola, do cristal.
+A tábua escolhe a madeira. Cada uma das 11 madeiras do jogo dá à varinha um cabo próprio e um jeito pequeno, que só vale para o bruxo e com ela na mão. A força continua sendo do núcleo.
 
 | Madeira | Cabo | O jeito dela |
 |---|---|---|
@@ -119,10 +119,13 @@ A tábua escolhe a madeira. Cada uma das 11 madeiras do jogo dá à varinha um c
 | Bambu | Panda | A espera dos feitiços é 5% menor |
 | Carmesim | Hoglin | Os feitiços empurram 25% mais |
 | Distorcida | Tentáculo | Levantar itens alcança 2 blocos a mais |
+| Das fadas | Asas e flor | Você não toma dano de queda |
+| Antiga | Folha e cristal verde | O feitiço atirado joga longe o inimigo que acerta |
+| Salgueiro-sangrento | Garra com uma gota de sangue | Ao ferir um inimigo com um feitiço, você recupera um quarto do dano, no mínimo meio coração |
 
 Com uma varinha em cada mão, vale a da mão principal.
 
-As duas madeiras do bosque também vão dar varinha, a das fadas e a da árvore antiga. Os desenhos estão prontos; falta decidir o nome das madeiras e o jeito de cada varinha.
+As três últimas são as madeiras do mod: a das fadas, a antiga e a do salgueiro-sangrento. Cada uma tem tronco, tábuas, escada, laje, cerca, portão, porta, alçapão, placa, botão, folhas e muda. As duas primeiras crescem no Bosque das Criaturas; o salgueiro, por enquanto, só da muda. Os nomes ainda podem mudar.
 
 O núcleo muda a aura e a **sintonia**, de 1 a 50.
 
@@ -173,20 +176,35 @@ A tela mostra a varinha pronta, com a sintonia e o fio, antes de fundir. A fusã
 
 **Bigorna de mármore.** Feita como a do Minecraft: três blocos de mármore em cima, uma barra de ouro no meio e três embaixo. Não cai, não se gasta e não pede experiência. Só funde varinhas.
 
-O núcleo é a força. O **cristal lapidado** de um veio é a escola, e a varinha leva um só. Sem cristal, ela funciona do mesmo jeito. A aura mistura a cor do núcleo com a do veio. Trocar o cristal quebra o que estava encaixado e devolve uma lasca de pedra preciosa.
+### Cajado de cristal
 
-| Cristal | A escola na varinha |
+Uma arma à parte, que não é varinha: por enquanto só atira o poder do seu elemento. São seis, um para cada veio, com o cristal lapidado preso numa garra de ferro. Todos usam o mesmo **cabo reforçado**, preto, feito de 2 ferros, tinta de polvo e azeviche.
+
+Só um bruxo usa. Cada tiro gasta 8 de mana e espera 1 segundo. Aguenta 500 tiros.
+
+| Cajado | Dano | Alcance | O que o tiro faz |
+|---|---|---|---|
+| Seiva | 3 | 20 blocos | Prende no lugar por 2 segundos |
+| Brasa | 4 | 20 blocos | Queima por 4 segundos e põe fogo onde bate |
+| Geada | 4 | 20 blocos | Deixa lento por 4 segundos |
+| Tempestade | 5 | 28 blocos | É o mais rápido e o que vai mais longe |
+| Maré | 3 | 22 blocos | Empurra e apaga fogo |
+| Véu | 4 | 22 blocos | Definha por 4 segundos |
+
+**Para mais tarde:** fundir o cajado com a varinha, e inventar mais magias de cada elemento para o jogador escolher.
+
+### Armadura de cristal
+
+Seis, uma de cada veio, no feitio da de diamante e com a defesa da de ferro. Cada peça ajuda 5%; o conjunto, 20%.
+
+| Armadura | Em que ajuda |
 |---|---|
-| Seiva | Fora de combate a mana volta um pouco mais rápido. |
-| Brasa | Fogo e lava gastam menos mana. |
-| Geada | Gelo gasta menos mana. |
-| Tempestade | O raio chega um pouco mais longe e gasta um pouco mais. |
-| Maré | Água e a bolha de ar gastam menos mana. |
-| Véu | Trevas gastam menos mana. |
-
-Cinco núcleos e seis cristais. O coração de dragão continua o teto: o cristal não empurra a sintonia além de 50. O desconto da escola vale uma vez. A armadura do mesmo veio não soma com o cristal da varinha. Vale o que estiver vestido; se os dois forem da mesma escola, fica o da varinha.
-
-**Cajado de cristal:** um para cada veio, com o cristal lapidado preso numa garra de ferro. Os seis usam o mesmo **cabo reforçado**, preto, feito de ferro, tinta de polvo e azeviche. Os desenhos estão prontos; falta decidir como o cajado se junta com a varinha de madeira.
+| Seiva | Fora de combate, a mana volta mais rápido |
+| Brasa | O Fogo e o cajado de brasa gastam menos mana |
+| Geada | O gelo gasta menos mana |
+| Tempestade | O raio chega mais longe |
+| Maré | A Água e a Respiração gastam menos mana |
+| Véu | As trevas gastam menos mana |
 
 ### Vassoura
 
@@ -206,7 +224,7 @@ Ela também **engarrafa uma carga** de uma espécie com impressão completa, num
 
 - **Caldeirão:** o do Minecraft, com fogo embaixo (fogueira, fogo ou bloco de magma).
 - **Colher de madeira:** tigela e graveto. Mexe o caldeirão e joga fora o caldo morto.
-- **Pilão:** tigela, pedra e graveto. Mói cristal bruto, pedra preciosa, lasca de núcleo, pepita de ouro, dente e chifre.
+- **Pilão:** tigela, pedra e graveto. Vai na bancada com o que se quer moer, e não se gasta. Mói cristal bruto, pedra preciosa, lasca de núcleo, pepita de ouro, dente e chifre.
 
 ### Potes, frascos e ferramentas
 
@@ -229,7 +247,7 @@ Ela também **engarrafa uma carga** de uma espécie com impressão completa, num
 
 ### Livros
 
-Páginas enchem sozinhas quando o bruxo vê a coisa de verdade. Cada livro começa com um livro comum e um item:
+Páginas enchem sozinhas quando o jogador vê a coisa de verdade, com o livro na mochila. Não precisa ser bruxo. O que foi escrito é do jogador: não se perde com a morte, e outro exemplar do livro mostra o mesmo. O que falta aparece como sombra. Cada livro começa com um livro comum e um item:
 
 | Livro | Item para fazer |
 |---|---|
@@ -238,10 +256,10 @@ Páginas enchem sozinhas quando o bruxo vê a coisa de verdade. Cada livro come�
 | Poções | Cogumelo-de-elixir |
 | Magias | Página solta |
 
-- **Plantas:** a flor vista no mundo. Sem a página, a muda não pega.
-- **Criaturas:** o mob visto de perto. A página diz se é hostil, neutro ou domesticável, e qual drop é relíquia.
-- **Poções:** a receita aprendida. Sem estar preparada, o caldeirão devolve um caldo morto.
-- **Magias:** o feitiço visto (feiticeiro, página de torre, dragão). Sem catalisador no altar, a página não vira magia usável.
+- **Plantas:** a flor vista no mundo, a até 8 blocos. Sem a página, a muda não pega. As mudas de árvore pegam sempre.
+- **Criaturas:** o mob visto de perto, a até 16 blocos e sem parede no meio. A página diz se é hostil, neutro ou manso, e o que ele deixa ou dá. Qual drop é relíquia entra com a transmutação.
+- **Poções:** a receita aprendida, ou o frasco na mochila. Sem estar preparada, o caldeirão devolve um caldo morto.
+- **Magias:** o feitiço visto (feiticeiro, página de torre, dragão) ou aprendido no altar. Sem catalisador no altar, a página não vira magia usável.
 
 ### Livro de Receitas e páginas soltas
 
@@ -272,20 +290,20 @@ A **página solta** explica um feitiço: o que faz, o nível e o catalisador. Qu
 
 ### Fogueira colorida
 
-Corante troca a cor. Uma área de 8 blocos, um efeito.
+Corante numa fogueira acesa troca a cor, e o laranja devolve a comum. Também se faz na bancada, com a fogueira e o corante. Uma área de 8 blocos, um efeito. Duas da mesma cor não somam.
 
 | Cor | Efeito |
 |---|---|
-| Branca | Mana mais rápida |
-| Azul | Comida não estraga; o caldeirão ferve mais rápido |
-| Vermelha | Vida sobe devagar |
+| Branca | A mana volta duas vezes mais rápido |
+| Azul | Assa a comida duas vezes mais rápido |
+| Vermelha | Meio coração a cada 3 segundos |
 | Preta | Fantasma não agarra quem está na luz |
 | Verde | Planta do mod avança um estágio por noite |
 | Amarela | Luz de tocha, sem efeito mágico |
 
 ### Correio, pó e capa
 
-- **Correio:** junco-de-correio + pena de corvo. Marca um pouso. A coruja leva um stack, devagar, e pode ser derrubada no caminho. Não teleporta gente.
+- **Correio:** junco-de-correio + pena de corvo. Marca um pouso. Sem um em casa (ou perto da coruja), ela não aceita ser domesticada. A coruja leva um stack, devagar, e pode ser derrubada no caminho. Não teleporta gente.
 - **Pó de teletransporte:** pó limpo, pérola do ender e redstone. Rende dois marcos. É um marco no chão. A magia só salta entre pós **seus**. A distância puxa mais mana. O pó sozinho não transporta.
 - **Capa de invisibilidade:** 4 couros raros + 1 ectoplasma espesso. Agachar some com o bruxo para mobs distantes. Atacar, levar dano ou ficar perto demais quebra o efeito.
 
@@ -316,6 +334,8 @@ Corante troca a cor. Uma área de 8 blocos, um efeito.
   - A defesa é a do diamante, com a resistência e a durabilidade da netherita: defesa 20 (capacete 3, peitoral 8, calça 6, botas 3), resistência 3 por peça, peitoral de 592 golpes (diamante 528, netherita 592). Vestida, tem em relevo o que cada dragão tem: chifres e placas de pedra no fogo, cristais no gelo, crista dourada no raio, pérola, chifres e barbatanas na água. São só visuais.
 - **Ferramentas de dragão:** espada, picareta, machado, pá e enxada, uma família por elemento. A receita tem a forma das ferramentas do jogo, com escama de dragão no lugar do minério e pele de dragão no lugar do graveto, tudo do mesmo elemento. Os números ficam entre o diamante e a netherita: 1.800 usos, velocidade 8 e 7,5 de dano na espada (diamante 1.561, 8 e 7; netherita 2.031, 9 e 8). Pegam obsidiana, como as de diamante. Só a espada tem efeito: a de fogo queima por 4 segundos, a de gelo deixa lento por 2, a do raio dá 4 a mais a cada quinto golpe, e a d'água dá 2 a mais em quem está molhado. A lâmina é clara e discreta, só puxando para o tom do dragão, e o cabo sai na cor da pele.
 - **Cristal de veio:** quatro peças, no feitio das de diamante, na cor do veio e com o símbolo dele no peito, defesa de ferro, para quem ainda não tem escama de dragão. O bônus é o mesmo desconto da escola do cristal, e não soma com a varinha.
+- **Ferramentas de cristal:** espada, picareta, machado, pá e enxada de cada um dos seis veios, com os mesmos números das de presa de cobra: 500 usos, velocidade 7 e 6,5 de dano na espada. A picareta quebra o mesmo que a de ferro, então não pega obsidiana. A receita é a das ferramentas do jogo, com cristal lapidado e graveto comum. Por enquanto são itens comuns: entre um veio e outro, só muda a cor. O azeviche não vira ferramenta.
+  - **Para mais tarde:** um item diferente e só dele para cada um dos seis veios.
 
 A capa de invisibilidade é vestida no lugar do peitoral. Agachar some com o bruxo para mobs a mais de 3 blocos. Bater em alguém ou ser achado desfaz por 5 segundos. Na bancada: couro raro, ectoplasma espesso e couro raro na fileira de cima, e um couro raro em cada ponta da fileira de baixo.
 
@@ -338,9 +358,9 @@ A clava do ogro é a oitava, na tabela de ferramentas.
 
 ## Minérios
 
-Seis veios. Raros no nível do ouro, não espalhados como carvão. A poção da mineração brilha cada um na cor da escola, além do minério vanilla. Fortuna solta mais cristal bruto. Seda leva o bloco. No altar, o bruto vira cristal lapidado. O pó sai do pilão, e pó não volta a ser lapidado. Quebrar um cristal lapidado no altar dá **duas lascas de pedra preciosa**. Nove brutos viram um bloco de luz, só decoração.
+Seis veios. Raros no nível do ouro, não espalhados como carvão. A poção da mineração brilha cada um na cor da escola, além do minério vanilla. Fortuna solta mais cristal bruto. Seda leva o bloco. No altar, o bruto vira cristal lapidado. O pó sai do pilão, e pó não volta a ser lapidado. Quebrar um cristal lapidado no altar dá **duas lascas de pedra preciosa**. Para lapidar, clique com o bruto no altar consertado; para quebrar, clique agachado com o lapidado. Nove brutos viram um bloco de luz, só decoração.
 
-| Veio | Onde | Itens | Além da varinha e da armadura |
+| Veio | Onde | Itens | Além do cajado, da armadura e das ferramentas |
 |---|---|---|---|
 | Seiva | Bosque, perto da superfície | Cristal, pó e lanterna de seiva | O pó substitui o elixir no primeiro nível extra da regeneração. |
 | Brasa | Caldeira, e um pouco nos deltas de basalto | Cristal, pó e bloco que não queima | Catalisador fraco de Fogo. Na bomba, ocupa o lugar do musgo-de-brasa. A escama de dragão continua sendo a lava. |
@@ -349,7 +369,9 @@ Seis veios. Raros no nível do ouro, não espalhados como carvão. A poção da 
 | Maré | Recife e fossa | Cristal, pó e frasco de maré | Catalisador fraco de Água. Na poção do peixe, ocupa o lugar da escama. O frasco, com água dentro, respira por 10 segundos e pode ser dado a quem não é bruxo. |
 | Véu | Fundo da floresta assombrada; mais denso no Véu | Cristal e pó | Trevas fracas. Na poção sinistra, ocupa o lugar da seiva sangrenta. Não purifica nada. |
 
-**Azeviche:** uma pedra preta de amuleto, que não é um veio. O minério tem o feitio do de esmeralda, na pedra e na ardósia, e a pedra dele faz o cabo reforçado dos cajados. Falta acertar a profundidade e a raridade.
+**Azeviche:** uma pedra preta de amuleto, que não é um veio. O minério tem o feitio do de esmeralda, na pedra e na ardósia, e a pedra dele faz o cabo reforçado dos cajados. É tão difícil de achar quanto o diamante, e fica fundo como ele, mas cada veio vem grande como o de carvão. Contados num mundo comum: 40 blocos por pedaço de 16 por 16, contra 16 de diamante.
+
+O veio de seiva nasce no Bosque das Criaturas. Enquanto os outros biomas não existem, os demais ficam em deltas de basalto (brasa), montanhas geladas (geada), colinas ventosas (tempestade), oceanos (maré) e floresta escura (Véu). As plantas seguem a mesma ideia.
 
 O veio não aposenta o mob. A pele da salamandra e a escama de dragão continuam com o ofício de antes. O pó de brasa é um item só, com duas fontes: o pilão e a salamandra. O cristal é o caminho de quem mina.
 
@@ -386,7 +408,7 @@ Comum e incomum podem ser replantadas depois que o livro de plantas registra a p
 | Orquídea-fada | Aldeia das fadas | Raro | Encolher. Colher sem a fada permitir vira a aldeia contra você. |
 | Erva-do-trovão | Serra do Trovão e ilhota do Triângulo, só com chuva | Raro | Trovão na versão fraca. Impulso da poção de velocidade. |
 | Trevo-de-quatro-folhas | Clareira do bosque, bem escondido | Raro | Sorte. |
-| Salgueiro-sangrento | Dentro do cemitério; o item é a **seiva sangrenta**, que não tem relação com o veio de Seiva | Raro | Comida enfeitiçada, azar, magia de sangue. |
+| Salgueiro-sangrento | Dentro do cemitério; o item é a **seiva sangrenta**, que não tem relação com o veio de Seiva. Sai do tronco com a mão vazia, e ele se enche de novo em cerca de um dia | Raro | Comida enfeitiçada, azar, magia de sangue. A madeira dele dá a varinha que rouba vida. |
 | Lótus-abissal | Água parada no fundo do Triângulo | Épico | Oferta ao dragão d'água. Especialidade peixe. Poções altas do mar. |
 | Brasa-de-alma | Vale das almas, sobre terra de alma | Raro | A seiva sangrenta do Nether. Sobe fraqueza e poção sinistra. |
 | Fungo-ácido | Floresta distorcida | Incomum | O mesmo papel da dedaleira, para quem está no Nether. |
@@ -485,7 +507,7 @@ Mestiço **não nasce no mundo**. Nasce da poção do amor. Ele tem o corpo de u
 
 | Mob | Item | Para que serve |
 |---|---|---|
-| Coruja | Fruto-do-bosque | Leva um stack entre correios. Não luta. |
+| Coruja | Fruto-do-bosque, com um Poste do Correio em casa ou por perto | Leva um stack entre correios. Não luta. |
 | Corvo | Fruto ou item brilhante | Dá uma pena de corvo por dia. Uma vez por dia traz um item largado no chão da região. Não substitui a coruja. |
 | Rato (vilas e porões) | Semente | Familiar de ombro. Avisa hostil perto. Rato domesticado na aldeia faz os outros pararem de roer aquele baú. Drop selvagem: pele de rato (comum), quatro viram um couro. |
 | Javali (florestas) | Raiz ou vegetal | Montaria de terra. Neutro perto dos filhotes antes da confiança. Presa de javali (incomum) se a briga acontecer: escudo de presas. |
@@ -511,12 +533,12 @@ Como estão no jogo hoje. Um coração são 2 de vida. O dano é o do golpe comu
 
 | Criatura | Vida | Dano | Onde nasce |
 |---|---|---|---|
-| Slime de elixir | 20 | 3 | Floresta florida, bétulas, pântano |
-| Coruja | 10 | | Floresta florida, bétulas |
-| Pato | 6 | | Floresta florida, bétulas, pântano, rio |
-| Fada | 12 | 3 | Floresta florida, bétulas |
-| Elfo | 24 | 5 | Floresta florida, bétulas |
-| Unicórnio | 40 | 7 | Floresta florida, bétulas |
+| Slime de elixir | 20 | 3 | Bosque das Criaturas, pântano |
+| Coruja | 10 | | Bosque das Criaturas |
+| Pato | 6 | | Bosque das Criaturas, pântano, rio |
+| Fada | 12 | 3 | Bosque das Criaturas; 8 em cada vila |
+| Elfo | 24 | 5 | Bosque das Criaturas; 7 em cada árvore antiga |
+| Unicórnio | 40 | 7 | Bosque das Criaturas |
 | Goblin | 16 | 3 | Colinas ventosas |
 | Centauro | 50 | 8 | Planícies |
 | Gigante | 200 | 18 | Planície de girassóis |
@@ -543,7 +565,7 @@ Como estão no jogo hoje. Um coração são 2 de vida. O dano é o do golpe comu
 | Dragões | 300 | 16 | Esperam os ninhos |
 | Ogro | 120 | 14 | Colinas ventosas, ermos |
 | Basilisco | 150 | 10 | Deserto, ermos |
-| Monstro do lago | 160 | 12 | Espera o lago fundo |
+| Monstro do lago | 160 | 12 | Lago fundo do bosque, um em cada |
 | Monstro da fossa | 350 | 20 | Espera a fossa |
 
 O dragão voa por uns 16 segundos e depois fica 25 no chão, ao alcance da espada.
@@ -552,18 +574,17 @@ O dragão voa por uns 16 segundos e depois fica 25 no chão, ao alcance da espad
 
 | Criatura | O que falta |
 |---|---|
-| Slime de elixir | Sugar o elixir com o frasco |
 | Coruja | O correio |
 | Pato | Espalhar campânula |
-| Elfo | A árvore antiga, e o fruto na troca. Por enquanto ele aceita bagas |
+| Elfo | A árvore antiga no bosque |
 | Goblin | Roubar planta. De baú ele já rouba |
 | Gigante | A horta que se colhe. Ele já rega a plantação de trigo e outras |
-| Grifo e dragões | Ninho, ovo e a pedra da oferta. A oferta é entregue na mão |
+| Grifo e dragões | Ninho, ovo e a pedra da oferta. A oferta é entregue na mão, e as plantas ainda não entram nela |
 | Sereia | O favor da nau e a lágrima de mar |
 | Cavalo-marinho | O balde |
 | Enguia | A rede |
-| As duas mães | O veio e a oferta |
-| Fantasmas | A fogueira preta e a Expulsão |
+| As duas mães | O ninho e a oferta |
+| Fantasmas | A Expulsão |
 | Basilisco e monstros da água | A magia sonora. Hoje um golpe forte quebra o olhar do basilisco |
 
 ## Dragões
@@ -893,7 +914,7 @@ Todo item do mod está aqui. Item sem origem ou sem uso não entra no jogo.
 | Lágrima de mar | Favor da sereia | Especialidade peixe, frasco de respiração longa |
 | Fragmento de vazio | Castelo menor, no Véu | Especialidade Vazio |
 | Azeviche | O minério dele | Cabo reforçado dos cajados de cristal |
-| Cristal bruto, lapidado e pó | Os seis veios | Varinha, armadura, catalisador fraco, poções |
+| Cristal bruto, lapidado e pó | Os seis veios | Cajado, armadura, ferramentas, catalisador fraco, poções |
 
 As plantas estão na tabela de Plantas, com lugar e uso.
 
@@ -913,7 +934,7 @@ As plantas estão na tabela de Plantas, com lugar e uso.
 ## Ordem para dar vida sem construir tudo de uma vez
 
 1. Bosque, com corvo, coelho-lunar e sapo-de-bruxa. Suco, colher, torre rachada com o golem dormindo, conserto do altar, primeira varinha, mana, pontos, três tetos.
-2. Plantas comuns e incomuns, slime de elixir, coruja, fogueira, os quatro livros, pilão. Veio de seiva no bosque, primeira varinha com cristal.
+2. Plantas comuns e incomuns, slime de elixir, coruja, fogueira, os quatro livros, pilão. Veio de seiva no bosque, primeiro cajado de cristal.
 3. Um punhado de magias até o nível 8 e um punhado de poções até o nível 6.
 4. Recife, sereia, mar raso, poção do peixe. Pilha de poções assim que Poções chega a 5.
 5. Golem acordado, token, mesa de essência, duas formas comuns, uma especialidade simples (elfo ou cobra). Salamandra e brasa-de-alma no Nether, como caminho paralelo do fogo.

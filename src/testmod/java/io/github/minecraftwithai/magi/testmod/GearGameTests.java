@@ -728,7 +728,7 @@ public final class GearGameTests {
                 equal(helper, Magi.ID + ":" + armor.look(), armor.getMaterial().getName(), "where its images are");
             }
         }
-        equal(helper, 17 * 9 + 7 + 19, MagiGear.all().size(), "all of them");
+        equal(helper, 17 * 9 + 7 + 19 + 6 * 10, MagiGear.all().size(), "all of them");
         helper.succeed();
     }
 }

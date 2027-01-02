@@ -32,12 +32,15 @@ public final class Magi {
 
     public Magi(FMLJavaModLoadingContext context) {
         IEventBus bus = context.getModEventBus();
+        MagiNature.load();
         MagiBlocks.BLOCKS.register(bus);
         MagiItems.ITEMS.register(bus);
         MagiGear.ITEMS.register(bus);
+        MagiNature.ITEMS.register(bus);
         MagiItems.TABS.register(bus);
         MagiEntities.ENTITIES.register(bus);
         MagiBlocks.ENTITIES.register(bus);
+        MagiWorld.register(bus);
         MagiMenus.TYPES.register(bus);
         MagiRecipes.TYPES.register(bus);
         MagiRecipes.SERIALIZERS.register(bus);
@@ -46,6 +49,7 @@ public final class Magi {
         bus.addListener(MagiEntities::onAttributes);
         bus.addListener(MagiEntities::onSpawnPlacements);
         MinecraftForge.EVENT_BUS.addListener(Magi::onMissing);
+        MagiNetwork.register();
         Spells.register();
     }
 
@@ -54,6 +58,9 @@ public final class Magi {
             FlowerPotBlock pot = (FlowerPotBlock) Blocks.FLOWER_POT;
             MagiBlocks.ROSES.forEach((color, rose) -> pot.addPlant(rose.getId(), MagiBlocks.POTTED_ROSES.get(color)));
             MagiGear.onSetup();
+            MagiWoods.onSetup();
+            MagiWoodcraft.onSetup();
+            MagiPlants.onSetup();
         });
     }
 

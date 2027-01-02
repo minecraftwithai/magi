@@ -112,11 +112,12 @@ public final class FireBolt extends ThrowableItemProjectile {
             Entity target = hit.getEntity();
             DamageSource fire = new DamageSource(level().registryAccess().registryOrThrow(Registries.DAMAGE_TYPE)
                     .getHolderOrThrow(DamageTypes.FIREBALL), this, wizard);
+            float before = target instanceof LivingEntity living ? living.getHealth() : 0;
             if (target.hurt(fire, (float) damage)) {
                 target.setSecondsOnFire(BURNING_SECONDS);
                 if (target instanceof LivingEntity living) {
-                    Vec3 way = getDeltaMovement();
-                    living.knockback(0.4 * WoodEffects.push(wizard), -way.x, -way.z);
+                    WoodEffects.shotPush(wizard, living, getDeltaMovement(), 0.4);
+                    WoodEffects.drink(wizard, living, before - living.getHealth());
                     WandEffects.touch(wizard, living);
                 }
                 WandEffects.worked(wizard);

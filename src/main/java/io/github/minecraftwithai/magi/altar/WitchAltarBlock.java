@@ -4,6 +4,7 @@ import io.github.minecraftwithai.japi.api.Effects;
 import io.github.minecraftwithai.japi.api.Trees;
 import io.github.minecraftwithai.magi.Magi;
 import io.github.minecraftwithai.magi.MagiItems;
+import io.github.minecraftwithai.magi.crystal.Polishing;
 import io.github.minecraftwithai.magi.tower.TowerGolem;
 import io.github.minecraftwithai.magi.wizard.Wizard;
 import java.util.function.Predicate;
@@ -31,7 +32,7 @@ import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.Shapes;
 import net.minecraft.world.phys.shapes.VoxelShape;
 
-/** Cracked, it asks for shards. Mended, it opens the tree of the wizard to be changed. */
+/** Cracked, it asks for shards. Mended, it opens the tree of the wizard to be changed, and polishes crystals. */
 public final class WitchAltarBlock extends HorizontalDirectionalBlock {
     public static final BooleanProperty REPAIRED = BooleanProperty.create("repaired");
     public static final int SHARDS = 3;
@@ -69,7 +70,9 @@ public final class WitchAltarBlock extends HorizontalDirectionalBlock {
     public InteractionResult use(BlockState state, Level level, BlockPos pos, Player who, InteractionHand hand, BlockHitResult hit) {
         if (who instanceof ServerPlayer player) {
             if (state.getValue(REPAIRED)) {
-                open(player, pos);
+                if (!Polishing.use(player, pos, player.getItemInHand(hand))) {
+                    open(player, pos);
+                }
             } else {
                 repair(state, player, pos, player.getItemInHand(hand));
             }

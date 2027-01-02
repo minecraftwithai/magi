@@ -46,6 +46,7 @@ import io.github.minecraftwithai.magi.creature.sea.MotherOfTides;
 import io.github.minecraftwithai.magi.creature.sea.ReefMermaid;
 import io.github.minecraftwithai.magi.creature.sea.StormEel;
 import io.github.minecraftwithai.magi.creature.sea.TideCrab;
+import io.github.minecraftwithai.magi.crystal.CrystalBolt;
 import io.github.minecraftwithai.magi.spell.FireBolt;
 import io.github.minecraftwithai.magi.tower.Boulder;
 import io.github.minecraftwithai.magi.tower.TowerGolem;
@@ -182,6 +183,7 @@ public final class MagiEntities {
     /** What the players throw, and the sword that turns around them. */
     public static final RegistryObject<EntityType<Pebble>> PEBBLE = shot("pebble", Pebble::new, 0.25f);
     public static final RegistryObject<EntityType<StaffFlame>> STAFF_FLAME = shot("staff_flame", StaffFlame::new, 0.4f);
+    public static final RegistryObject<EntityType<CrystalBolt>> CRYSTAL_BOLT = shot("crystal_bolt", CrystalBolt::new, 0.4f);
     public static final RegistryObject<EntityType<FlyingAnchor>> FLYING_ANCHOR = shot("flying_anchor", FlyingAnchor::new, 0.8f);
     public static final RegistryObject<EntityType<FlyingRay>> FLYING_RAY = shot("flying_ray", FlyingRay::new, 0.8f);
     public static final RegistryObject<EntityType<WatcherBlade>> WATCHER_BLADE = shot("watcher_blade", WatcherBlade::new, 0.4f);

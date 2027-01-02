@@ -36,7 +36,7 @@ final class GearSteps {
     private GearSteps() {
     }
 
-    private static ItemStack stack(String name) {
+    static ItemStack stack(String name) {
         Item item = ForgeRegistries.ITEMS.getValue(Magi.id(name));
         if (item == null || item == Items.AIR) {
             throw new IllegalStateException("there is no " + name);
@@ -44,7 +44,7 @@ final class GearSteps {
         return new ItemStack(item);
     }
 
-    private static void place() {
+    static void place() {
         step("a place for the gear", () -> {
             GAME.options.hideGui = true;
             commands("gamemode survival @a", "fill -8 151 -4 8 158 24 air", "fill -12 150 -12 12 150 24 grass_block", "time set 6000", "difficulty easy",
@@ -52,7 +52,7 @@ final class GearSteps {
         }, after(20, () -> Piece.names().size() == 20));
     }
 
-    private static void leave() {
+    static void leave() {
         step("no gear is left", () -> {
             GAME.options.hideGui = false;
             GAME.options.setCameraType(CameraType.FIRST_PERSON);
@@ -61,7 +61,7 @@ final class GearSteps {
         }, () -> true);
     }
 
-    private static Runnable clear() {
+    static Runnable clear() {
         return server(player -> player.serverLevel().getEntities(player, player.getBoundingBox().inflate(60)).forEach(Entity::discard));
     }
 

@@ -11,7 +11,7 @@ O que desenhar, e em que ordem. Segue a "Ordem para dar vida" do [magi.md](magi.
 
 **O que não entra aqui:** construções (torre, castelo) esperam a ferramenta de estruturas. Animação dos mobs é feita no anima3d depois do desenho aprovado. As das criaturas estão prontas e no jogo, listadas em [MOVIMENTOS.md](art/criaturas/MOVIMENTOS.md).
 
-`[x]` já tem desenho pronto e aprovado. O que ainda não está no jogo fica em [`art/guardado/`](art/guardado/README.md); as criaturas, em [`art/criaturas/`](art/criaturas/README.md); as armaduras, ferramentas e armas, em [`art/equipamentos/`](art/equipamentos/README.md).
+`[x]` já tem desenho pronto e aprovado. O que ainda não está no jogo fica em [`art/guardado/`](art/guardado/README.md); os minérios, madeiras, plantas e ofício, em [`art/bosque/`](art/bosque/README.md); as criaturas, em [`art/criaturas/`](art/criaturas/README.md); as armaduras, ferramentas e armas, em [`art/equipamentos/`](art/equipamentos/README.md).
 
 ## As telas do mod
 
@@ -79,22 +79,23 @@ Do primeiro item até beber o suco.
 - [x] **Mobs:** slime de elixir, coruja, pato
 - [x] **Plantas:** campânula (`bluebell`), fruto-do-bosque (`forest_fruit`, com três fases), cogumelo-de-elixir (`elixir_mushroom`), orquídea-fada (`fairy_orchid`), trevos (`clover_patch`) e o trevo-de-quatro-folhas (`four_leaf_clover`)
 - [x] **Veio de seiva:** minério, cristal bruto, cristal lapidado, pó, bloco de luz e lanterna de seiva
-- [x] **Cajados de cristal:** um para cada veio (`crystal_staff_*`), todos com o mesmo cabo reforçado (`reinforced_handle`). Ocupam o lugar da varinha de galho com o cristal. Falta decidir como eles se juntam com o jeito de cada madeira
+- [x] **Cajados de cristal:** um para cada veio (`crystal_staff_*`), todos com o mesmo cabo reforçado (`reinforced_handle`). São uma arma à parte da varinha
 - [x] **Azeviche:** minério e pedra (`jet_ore`, `jet`), para o cabo reforçado
 - [x] **Itens:** frasco de elixir, pilão, pó de ouro, livro de plantas, livro de criaturas, livro de poções, livro de magias
 - [x] **Blocos:** fogueira colorida nas seis cores
-- [x] **Duas madeiras novas, só do bosque.** Cada uma tem tronco, tronco descascado, tábuas, folhas, muda, alçapão e porta. Falta decidir o nome
+- [x] **Duas madeiras novas, só do bosque.** Cada uma tem tronco, tronco descascado, tábuas, folhas, muda, alçapão e porta. Os nomes ainda podem mudar
   - **Das fadas** (`fairy_*`): madeira arroxeada, da cor do cabelo de orquídea delas, com folhas verdes comuns
   - **Da árvore antiga, a casa dos elfos** (`ancient_*`): madeira avermelhada e folhas num verde que combina. Tem também o tronco com musgo (`mossy_ancient_log`)
-- [x] **Duas varinhas novas, uma de cada madeira do bosque** (`fairy_wand`, `ancient_wand`): com elas, as 11 varinhas viram 13. Falta decidir o jeito de cada uma, como as outras têm no [magi.md](magi.md#varinha)
-- [x] **Telas:** as páginas dos livros (`field_books`)
+- [x] **Três varinhas novas** (`fairy_wand`, `ancient_wand` e `blood_willow_wand`, do salgueiro-sangrento): com elas, as 11 varinhas viram 14. O jeito de cada uma está no [magi.md](magi.md#varinha)
+- [x] **Telas:** as páginas dos livros (`field_books`), já no jogo
 
 ## Leva 4: os primeiros poderes
 
 - [x] **Mobs:** fada, elfo, unicórnio
 - **Ícones e efeitos:** Fogo, Água, Respiração, Encolher, Dano, Pontes, Nuvem de vento, Enfeitiçar comida, Expulsão de fantasmas, Gelo, Sonora
 - **Poções:** Crescimento, Mineração, Peixe, Velocidade, Encolhimento, Captura, Amor, e a tela da pilha
-- [x] **Plantas:** videira-de-névoa, flor-de-geada, lírio-do-véu, salgueiro-sangrento e a seiva sangrenta, raiz-de-ogro
+- [x] **Plantas:** videira-de-névoa, flor-de-geada, lírio-do-véu, raiz-de-ogro
+- [x] **Salgueiro-sangrento** (`blood_willow_*`): a árvore, a cortina, a seiva sangrenta, e a madeira completa, com tábuas, porta e alçapão
 - [x] **Itens:** pó limpo, pó sujo, pelo de unicórnio, lágrima de unicórnio, chifre de unicórnio, semente antiga, teia grossa, pena de grifo
 - [x] **Itens:** pó de chifre, frasco de chifre, pigmento de fada, pote de captura vazio e cheio
 - **Itens, por desenhar:** sino rachado
@@ -140,6 +141,8 @@ Do primeiro item até beber o suco.
 - [x] **Veios de brasa, geada e tempestade:** minério, cristal bruto, cristal lapidado, pó e bloco de luz de cada; bloco que não queima, bloco que não derrete
 - [x] **Armaduras:** quatro de dragão
 - [x] **Armaduras de cristal de veio:** seis, no feitio da de diamante, com um símbolo discreto no peito
+- [x] **Ferramentas de cristal de veio:** espada, picareta, machado, pá e enxada dos seis (`crystal_*_sword` e as outras), no feitio das do jogo, com cabo de madeira
+- [ ] **Um item só de cada veio:** para mais tarde, ainda a inventar
 - [x] **Ferramentas, uma família de cada elemento:** espada, picareta, machado, pá e enxada de dragão
 - [x] **Planta:** erva-do-trovão
 - **Blocos, por desenhar:** pedra da oferta, ovos do ninho

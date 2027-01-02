@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "magi:crystal_staff",
+  "pattern": [
+    "IC",
+    "HI"
+  ],
+  "key": {
+    "I": {
+      "tag": "forge:ingots/iron"
+    },
+    "C": {
+      "item": "magi:crystal_tide"
+    },
+    "H": {
+      "item": "magi:reinforced_handle"
+    }
+  },
+  "result": {
+    "item": "magi:crystal_staff_tide"
+  }
+}

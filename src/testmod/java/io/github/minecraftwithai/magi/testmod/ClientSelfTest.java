@@ -114,9 +114,11 @@ final class ClientSelfTest {
     private static final boolean ON = Boolean.getBoolean("magi.selftest");
     /** Only one part of it, or all if empty. */
     private static final String PART = System.getProperty("magi.selftest.part", "");
+    /** The parts that look at the land of the game itself. */
+    private static final boolean NORMAL = PART.equals("tower") || PART.equals("wilds") || PART.equals("land");
     private static final String WORLD = "magi_selftest_" + System.currentTimeMillis();
     /** A common world takes longer to be made. */
-    private static final long PATIENCE = PART.equals("tower") ? 90_000 : 45_000;
+    private static final long PATIENCE = NORMAL ? 90_000 : 45_000;
     private static final BlockPos ALTAR = new BlockPos(0, 151, 3);
     static final Minecraft GAME = Minecraft.getInstance();
 
@@ -141,6 +143,10 @@ final class ClientSelfTest {
                 && !GAME.getSingleplayerServer().getPlayerList().getPlayers().isEmpty());
         if (PART.equals("tower")) {
             towers();
+        } else if (PART.equals("wilds")) {
+            NatureSteps.wilds();
+        } else if (PART.equals("land")) {
+            LandSteps.land();
         } else {
             garden();
         }
@@ -166,7 +172,8 @@ final class ClientSelfTest {
             golem();
         }
         Map<String, Runnable> creatures = Map.of("grove", CreatureSteps::grove, "field", CreatureSteps::field, "haunted", CreatureSteps::haunted,
-                "sea", CreatureSteps::sea, "fire", CreatureSteps::fire, "gear", GearSteps::gear, "arms", GearSteps::arms, "sun", SunSteps::sun);
+                "sea", CreatureSteps::sea, "fire", CreatureSteps::fire, "gear", GearSteps::gear, "arms", GearSteps::arms, "sun", SunSteps::sun,
+                "nature", NatureSteps::nature, "books", BookSteps::books);
         creatures.forEach((name, steps) -> {
             if (part(name)) {
                 steps.run();
@@ -236,6 +243,8 @@ final class ClientSelfTest {
             picture("tree_" + spell.getPath());
             step("learning " + spell, () -> tree().detailsButton().ifPresent(ClientSelfTest::click),
                     after(3, () -> Nodes.get(GAME.player, spell).orElseThrow().learned()));
+            // The button only changes when it is drawn again, and a slow computer may take some ticks to do it.
+            picture("tree_" + spell.getPath() + "_learned");
             step("preparing " + spell, () -> tree().detailsButton().ifPresent(ClientSelfTest::click),
                     () -> Nodes.works(GAME.player, spell));
         }
@@ -786,7 +795,7 @@ final class ClientSelfTest {
     private static void createWorld() {
         GAME.createWorldOpenFlows().createFreshLevel(WORLD,
                 new LevelSettings(WORLD, GameType.SURVIVAL, false, Difficulty.EASY, true, new GameRules(), WorldDataConfiguration.DEFAULT),
-                new WorldOptions(1, PART.equals("tower"), false), PART.equals("tower") ? WorldPresets::createNormalWorldDimensions : ClientSelfTest::sea);
+                new WorldOptions(1, PART.equals("tower") || PART.equals("land"), false), NORMAL ? WorldPresets::createNormalWorldDimensions : ClientSelfTest::sea);
     }
 
     /** A flat sea with all that grows in it: much faster than the land of the game. The Nether is as always. */
