@@ -115,7 +115,7 @@ final class ClientSelfTest {
     /** Only one part of it, or all if empty. */
     private static final String PART = System.getProperty("magi.selftest.part", "");
     /** The parts that look at the land of the game itself. */
-    private static final boolean NORMAL = PART.equals("tower") || PART.equals("wilds") || PART.equals("land");
+    private static final boolean NORMAL = PART.equals("tower") || PART.equals("wilds") || PART.equals("land") || PART.equals("forest") || PART.equals("haunts");
     private static final String WORLD = "magi_selftest_" + System.currentTimeMillis();
     /** A common world takes longer to be made. */
     private static final long PATIENCE = NORMAL ? 90_000 : 45_000;
@@ -145,6 +145,10 @@ final class ClientSelfTest {
             towers();
         } else if (PART.equals("wilds")) {
             NatureSteps.wilds();
+        } else if (PART.equals("forest")) {
+            HauntedSteps.forest();
+        } else if (PART.equals("haunts")) {
+            HauntedSteps.haunts();
         } else if (PART.equals("land")) {
             LandSteps.land();
         } else {
@@ -179,6 +183,9 @@ final class ClientSelfTest {
                 steps.run();
             }
         });
+        if (part("gloom")) {
+            GloomSteps.gloom();
+        }
         if (part("wand")) {
             wand();
         }
@@ -795,7 +802,7 @@ final class ClientSelfTest {
     private static void createWorld() {
         GAME.createWorldOpenFlows().createFreshLevel(WORLD,
                 new LevelSettings(WORLD, GameType.SURVIVAL, false, Difficulty.EASY, true, new GameRules(), WorldDataConfiguration.DEFAULT),
-                new WorldOptions(1, PART.equals("tower") || PART.equals("land"), false), NORMAL ? WorldPresets::createNormalWorldDimensions : ClientSelfTest::sea);
+                new WorldOptions(1, PART.equals("tower") || PART.equals("land") || PART.equals("forest") || PART.equals("haunts"), false), NORMAL ? WorldPresets::createNormalWorldDimensions : ClientSelfTest::sea);
     }
 
     /** A flat sea with all that grows in it: much faster than the land of the game. The Nether is as always. */

@@ -43,12 +43,15 @@ final class NatureSteps {
     private static final Logger LOGGER = LogUtils.getLogger();
     private static final String SWEEP = "fill -12 151 1 12 166 24 air";
 
+    /** What a picture of the tab shows, and how many pictures show all of it. */
+    private static final int PAGE = 77;
+    private static final int PAGES = 3;
     private static final List<String> TOOLS = List.of("sword", "pickaxe", "axe", "shovel", "hoe");
 
     private NatureSteps() {
     }
 
-    private static void scene(String name, String stand, String wait, String... blocks) {
+    static void scene(String name, String stand, String wait, String... blocks) {
         List<String> all = new ArrayList<>(List.of("kill @e[type=!player]", SWEEP, "fill -12 150 -12 12 150 24 grass_block"));
         all.addAll(List.of(blocks));
         all.addAll(List.of("kill @e[type=item]", "tp @a " + stand));
@@ -61,18 +64,18 @@ final class NatureSteps {
         picture("nature_" + wait);
     }
 
-    private static String set(double x, int y, int z, String block) {
+    static String set(double x, int y, int z, String block) {
         return "setblock " + (int) x + " " + y + " " + z + " " + (block.contains(":") ? block : "magi:" + block);
     }
 
     static void nature() {
         step("free as a spectator", commands("gamemode creative @a", "clear @a", "time set 6000", "weather clear"), after(5, () -> true));
-        for (int page = 0; page < 2; page++) {
-            int first = page * 77;
+        for (int page = 0; page < PAGES; page++) {
+            int first = page * PAGE;
             step("the tab " + page, () -> {
                 List<ItemStack> all = MagiNature.all().stream().map(ItemStack::new).toList();
-                GAME.setScreen(new ShowcaseScreen(all.subList(first, Math.min(all.size(), first + 77)), List.of()));
-            }, after(5, () -> GAME.screen != null));
+                GAME.setScreen(new ShowcaseScreen(all.subList(Math.min(all.size(), first), Math.min(all.size(), first + PAGE)), List.of()));
+            }, after(5, () -> GAME.screen != null && MagiNature.all().size() <= PAGES * PAGE));
             picture("nature_tab_" + page);
         }
 
@@ -130,7 +133,7 @@ final class NatureSteps {
         scene("the lotus", "0.5 151 2 0 24", "lotus", "fill -3 151 4 3 153 8 glass", "fill -2 151 5 2 153 7 water", "fill -2 151 5 2 151 7 sand", "fill -2 152 4 2 153 4 glass",
                 set(-1, 152, 5, "abyss_lotus[open=false]"), set(1, 152, 5, "abyss_lotus[open=true]"));
         List<String> craft = new ArrayList<>();
-        int column = -5;
+        int column = -7;
         for (Timber timber : Timber.values()) {
             String id = "magi:" + timber.id();
             String text = "{front_text:{messages:['\"Bosque\"','\"das\"','\"Criaturas\"','\"\"']}}";
@@ -145,8 +148,8 @@ final class NatureSteps {
             craft.add("summon magi:chest_boat " + (column + 2.3) + " 151 3.5 {Wood:\"" + timber.id() + "\",Rotation:[150f,0f]}");
             column += 4;
         }
-        scene("signs and boats", "0.5 153 -2 0 14", "woodcraft", craft.toArray(String[]::new));
-        scene("the signs", "0.5 151.6 1.5 0 -4", "signs", craft.stream().filter(one -> !one.startsWith("summon")).toArray(String[]::new));
+        scene("signs and boats", "0.5 153 -3.5 0 14", "woodcraft", craft.toArray(String[]::new));
+        scene("the signs", "0.5 151.6 -0.5 0 -4", "signs", craft.stream().filter(one -> !one.startsWith("summon")).toArray(String[]::new));
         scene("the post", "0.5 151 3.4 0 12", "owl_post", set(-1, 151, 6, "owl_post[facing=north]"), set(1, 151, 6, "owl_post[facing=north,mail=true]"));
 
         step("a night for the fires", commands("time set 18000"), after(5, () -> true));
@@ -205,7 +208,7 @@ final class NatureSteps {
         }, after(15, () -> GAME.level.getEntitiesOfClass(ArmorStand.class, GAME.player.getBoundingBox().inflate(20)).size() == Vein.values().length));
         picture("nature_tools_held");
 
-        List<String> hands = new ArrayList<>(List.of("fairy_wand", "ancient_wand", "blood_willow_wand", "crystal_staff_sap", "crystal_staff_storm",
+        List<String> hands = new ArrayList<>(List.of("fairy_wand", "ancient_wand", "blood_willow_wand", "gloom_wand", "crystal_staff_sap", "crystal_staff_storm",
                 "crystal_tide_sword", "crystal_storm_pickaxe"));
         for (String name : hands) {
             step("holding " + name, () -> {
