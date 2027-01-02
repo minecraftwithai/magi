@@ -107,11 +107,12 @@ Do primeiro item até beber o suco.
 - [x] **Plantas:** junco-de-correio, urtiga-invertida, lótus-abissal
 - [x] **Veio de maré:** minério, cristal bruto, cristal lapidado, pó, bloco de luz, frasco de maré
 - [x] **Itens:** concha, escama de sereia, pena rosa, barbatana elétrica, pele de enguia, dente de enguia
-- **Itens, por desenhar:** frasco de concha, lágrima de mar, rede, balde do cavalo-marinho
+- [x] **Itens do recife:** frasco de concha, lágrima de mar, rede, balde do cavalo-marinho
 - [x] **Armadura e ferramentas de enguia**
 - [x] Escama de lago, dente de monstro, tinta de monstro
 - [x] **Bloco:** correio, vazio e com carta (`owl_post`)
-- **Blocos, por desenhar:** coral do santuário, altar de coral
+- [x] **Blocos do santuário:** pedra, tijolos, coral vivo e morto, altar de coral
+- [x] **Madeira de coqueiro:** a árvore, o coco, os blocos, as placas, o barco e a varinha
 - **Telas:** envio do correio
 
 ## Leva 6: transmutação e criaturas

@@ -123,10 +123,11 @@ A tábua escolhe a madeira. Cada uma das 11 madeiras do jogo dá à varinha um c
 | Antiga | Folha e cristal verde | O feitiço atirado joga longe o inimigo que acerta |
 | Salgueiro-sangrento | Garra com uma gota de sangue | Ao ferir um inimigo com um feitiço, você recupera um quarto do dano, no mínimo meio coração |
 | Sombria | Galho torto com uma luz azul presa | Quem é atingido por um feitiço brilha por 5 segundos, mesmo no escuro e atrás de paredes |
+| Coqueiro | Tronco claro em anéis, punho de palha trançada | Funciona debaixo d'água: a água não apaga nem freia o fogo, e o empurrão dela vale 1,5 vez |
 
 Com uma varinha em cada mão, vale a da mão principal.
 
-As quatro últimas são as madeiras do mod: a das fadas, a antiga, a do salgueiro-sangrento e a sombria. Cada uma tem tronco, tábuas, escada, laje, cerca, portão, porta, alçapão, placa, botão, folhas e muda. As duas primeiras crescem no Bosque das Criaturas, a sombria na Floresta Mal-Assombrada, e o salgueiro no cemitério ou da muda. Os nomes ainda podem mudar.
+As cinco últimas são as madeiras do mod: a das fadas, a antiga, a do salgueiro-sangrento, a sombria e a do coqueiro. Cada uma tem tronco, tábuas, escada, laje, cerca, portão, porta, alçapão, placa, botão, folhas e muda. As duas primeiras crescem no Bosque das Criaturas, a sombria na Floresta Mal-Assombrada, o salgueiro no cemitério ou da muda, e o coqueiro na areia do Recife das Marés. A muda do coqueiro é o próprio **coco**: maduro, colhe-se com a mão e cresce outro. Ele é comida, e no pilão vira dois cocos abertos, que enchem mais. Os nomes ainda podem mudar.
 
 O núcleo muda a aura e a **sintonia**, de 1 a 50.
 
@@ -231,9 +232,9 @@ Ela também **engarrafa uma carga** de uma espécie com impressão completa, num
 
 | Item | Como faz | Para que serve |
 |---|---|---|
-| Frasco de concha | Frasco de vidro + concha | Não quebra nem se perde quando a receita falha |
+| Frasco de concha | Frasco de vidro + concha | Serve no caldeirão como o frasco de vidro. O caldo morto quebra o vidro; a concha aguenta, limpa o caldeirão e fica inteira. Depois de beber, ela volta |
 | Pote de captura | 5 vidros + tábua | Ingrediente da poção de captura; volta vazio ao soltar o mob |
-| Rede | 5 fios + 2 gravetos | Prende a enguia por pouco tempo. Solta a enguia se ela morrer presa |
+| Rede | 5 fios + 2 gravetos | De arremessar. Prende por 5 segundos um bicho pequeno da água: peixe, lula, axolote, tartaruga, cavalo-marinho, caranguejo ou enguia. Preso, ele não anda nem ataca, e o peixe pode ser recolhido vivo. Não prende sereia, guardião nem chefe. A enguia explode se morrer presa |
 | Clava do ogro | Clava quebrada + osso enorme | 10 de dano, lenta e pesada, empurra longe, 600 usos. Segurar por 1 segundo carrega o golpe: no chão, 8 de dano e joga para cima todos a até 4 blocos. Espera de 4 segundos |
 | Adaga venenosa | Adaga de pedra + presa de aranha | 3 de dano, rápida, 250 usos. Envenena por 4 segundos |
 | Escudo de presas | Escudo + 2 presas de javali | Quem bate de perto em quem defende leva 3 de volta. 450 usos |
@@ -459,7 +460,7 @@ Raros no mundo. Cada um é a casa de um dragão, de um povo ou dos dois. Quem n�
 | Serra do Trovão | Colina varrida de chuva | Dragão do raio, grifo, erva-do-trovão | Escama, crista, coração de raio, pena de grifo |
 | Ilha dos Esqueletos | Costa seca, sol forte | Esqueletos que não queimam, cacto-de-sal | Osso pálido, forte da ilha |
 | Floresta Mal-Assombrada | Noite permanente: dentro dela é sempre meia-noite, com névoa roxa, e fora o dia segue normal. Nasce dentro da floresta escura, com a **madeira sombria**, em árvores vivas e mortas | Fantasma, lobisomem, feiticeiro, corvo, dedaleira, videira, lírio | Trevas, portal do Véu |
-| Recife das Marés | Mar raso, água clara | Sereia, flamingo, cavalo-marinho, caranguejo, junco, alga-lunar | Troca com sereia, santuário |
+| Recife das Marés | Mar raso de água turquesa, com ilhotas de areia e **coqueiros**. Nasce em metade dos mares quentes e mornos e das praias deles | Sereia, flamingo, cavalo-marinho, caranguejo, junco, alga-lunar | Troca com sereia, santuário |
 | Triângulo das Bermudas | Mar fundo, bússola e mapa giram, raio mesmo com céu limpo | Dragão d'água, monstro da fossa, enguia, lótus, nau quebrada | Pérola, coração d'água, urtiga |
 
 ## Estruturas
@@ -476,7 +477,7 @@ Raros no mundo. Cada um é a casa de um dragão, de um povo ou dos dois. Quem n�
 | Castelo | Floresta mal-assombrada | Cinco feiticeiros, biblioteca de dois andares, sala de poções, quarto na torre, celas e um altar quebrado. Páginas, relógio lunar, cinza. Baús com lasca de altar, um núcleo de golem e o **cano de feiticeiro**, um por castelo |
 | Forte da ilha | Ilha dos esqueletos | Esqueletos, osso pálido, baú com mapa de nau |
 | Ninho | No bioma de cada dragão | O dragão, a pedra da oferta, um ovo que não sai do ninho |
-| Santuário submerso | Recife | Sereias, altar de coral, lágrima de mar por um favor |
+| Santuário submerso | Recife | Um templo redondo sob uma cúpula em concha, com três casinhas em volta, três sereias, dois baús e o **altar de coral**, que só queima dentro da água. Quebrar o coral ou o altar irrita as sereias, apaga a chama por um dia e espanta os flamingos. A lágrima de mar, por um favor, vem com o Triângulo |
 | Nau do Triângulo | Triângulo | Urtiga, mapa inútil lá dentro, enguia em volta, escotilha para a fossa |
 | Ninho da salamandra-mãe | Deltas de basalto | A mãe, veio de brasa que é dela, lava |
 | Gruta da mãe das marés | Fundo da fossa, ao lado do ninho do dragão d'água | Lótus, a mãe, cristal de maré na parede |
