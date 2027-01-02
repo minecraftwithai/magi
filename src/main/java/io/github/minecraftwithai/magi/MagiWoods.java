@@ -3,7 +3,11 @@ package io.github.minecraftwithai.magi;
 import io.github.minecraftwithai.magi.plant.HangingPlantBlock;
 import io.github.minecraftwithai.magi.tree.BleedingLogBlock;
 import io.github.minecraftwithai.magi.tree.BranchBlock;
+import io.github.minecraftwithai.magi.tree.HangingCoconutBlock;
 import io.github.minecraftwithai.magi.tree.MagiSaplingBlock;
+import io.github.minecraftwithai.magi.tree.PalmCrownBlock;
+import io.github.minecraftwithai.magi.tree.PalmFrondBlock;
+import io.github.minecraftwithai.magi.tree.PalmTrunkBlock;
 import io.github.minecraftwithai.magi.tree.SapLogBlock;
 import io.github.minecraftwithai.magi.tree.StrippableBlock;
 import io.github.minecraftwithai.magi.tree.Timber;
@@ -16,6 +20,7 @@ import java.util.stream.Stream;
 import net.minecraft.core.Direction;
 import net.minecraft.tags.BlockTags;
 import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.DoubleHighBlockItem;
 import net.minecraft.world.item.Item;
@@ -42,7 +47,7 @@ import net.minecraft.world.level.material.PushReaction;
 import net.minecraftforge.fml.util.ObfuscationReflectionHelper;
 import net.minecraftforge.registries.RegistryObject;
 
-/** Four trees, with all that the game makes of a wood. */
+/** Five trees, with all that the game makes of a wood. */
 public final class MagiWoods {
     private static final Method BURNS = ObfuscationReflectionHelper.findMethod(FireBlock.class, "m_53444_", Block.class, int.class, int.class);
 
@@ -54,6 +59,14 @@ public final class MagiWoods {
     public static final RegistryObject<HangingPlantBlock> BLOOD_WILLOW_CURTAIN;
     /** The bare ends of the gloom trees, and their roots. */
     public static final RegistryObject<BranchBlock> GLOOM_BRANCH;
+    /** What a coconut palm is made of. None of it is an item: the trunk gives logs. */
+    public static final RegistryObject<PalmTrunkBlock> COCONUT_TRUNK;
+    public static final RegistryObject<PalmCrownBlock> COCONUT_CROWN;
+    public static final RegistryObject<PalmFrondBlock> COCONUT_FROND;
+    public static final RegistryObject<HangingCoconutBlock> HANGING_COCONUT;
+    /** Eaten, or planted in the sand. */
+    public static final RegistryObject<Item> COCONUT;
+    public static final RegistryObject<Item> OPEN_COCONUT;
 
     /** Each block of one wood. */
     public record Set(RegistryObject<? extends RotatedPillarBlock> log, RegistryObject<? extends RotatedPillarBlock> wood,
@@ -77,6 +90,22 @@ public final class MagiWoods {
         GLOOM_BRANCH = MagiNature.block("gloom_branch", () -> new BranchBlock(BlockTags.create(Magi.id("gloom_logs")), BlockBehaviour.Properties.of()
                 .mapColor(MapColor.COLOR_BLACK).forceSolidOn().instrument(NoteBlockInstrument.BASS).strength(0.4f).sound(SoundType.WOOD).noOcclusion().ignitedByLava()));
         BLOODY_SAP = MagiNature.item("bloody_sap", Rarity.RARE);
+        COCONUT_TRUNK = MagiBlocks.BLOCKS.register("coconut_trunk", () -> new PalmTrunkBlock(SETS.get(Timber.COCONUT).log(), BlockBehaviour.Properties.of()
+                .mapColor(MapColor.WOOD).forceSolidOn().instrument(NoteBlockInstrument.BASS).strength(2).sound(SoundType.WOOD).noOcclusion().ignitedByLava()));
+        COCONUT_CROWN = MagiBlocks.BLOCKS.register("coconut_crown", () -> new PalmCrownBlock(leaves(Timber.COCONUT).strength(0.6f)));
+        COCONUT_FROND = MagiBlocks.BLOCKS.register("coconut_frond", () -> new PalmFrondBlock(leaves(Timber.COCONUT).noCollission()));
+        HANGING_COCONUT = MagiBlocks.BLOCKS.register("hanging_coconut", () -> new HangingCoconutBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_BROWN)
+                .randomTicks().strength(0.3f, 3).sound(SoundType.WOOD).noOcclusion().pushReaction(PushReaction.DESTROY)));
+        COCONUT = MagiNature.ITEMS.register("coconut", () -> new BlockItem(SETS.get(Timber.COCONUT).sapling().get(), new Item.Properties()
+                .food(new FoodProperties.Builder().nutrition(3).saturationMod(0.3f).build())) {
+            /** Its own, and not that of the sprout. */
+            @Override
+            public String getDescriptionId() {
+                return getOrCreateDescriptionId();
+            }
+        });
+        OPEN_COCONUT = MagiNature.ITEMS.register("open_coconut", () -> new Item(new Item.Properties()
+                .food(new FoodProperties.Builder().nutrition(5).saturationMod(0.6f).build())));
     }
 
     private MagiWoods() {
@@ -118,8 +147,11 @@ public final class MagiWoods {
         RegistryObject<ButtonBlock> button = MagiNature.block(id + "_button", () -> new ButtonBlock(BlockBehaviour.Properties.of().noCollission()
                 .strength(0.5f).pushReaction(PushReaction.DESTROY), timber.set(), 30, true));
         RegistryObject<LeavesBlock> leaves = MagiNature.block(id + "_leaves", () -> new LeavesBlock(leaves(timber)));
-        RegistryObject<MagiSaplingBlock> sapling = MagiNature.block(id + "_sapling", () -> new MagiSaplingBlock(timber, BlockBehaviour.Properties.of()
-                .mapColor(MapColor.PLANT).noCollission().randomTicks().instabreak().sound(SoundType.GRASS).pushReaction(PushReaction.DESTROY)));
+        Supplier<MagiSaplingBlock> young = () -> new MagiSaplingBlock(timber, BlockBehaviour.Properties.of()
+                .mapColor(MapColor.PLANT).noCollission().randomTicks().instabreak().sound(SoundType.GRASS).pushReaction(PushReaction.DESTROY));
+        // What is planted to have a palm is the coconut.
+        RegistryObject<MagiSaplingBlock> sapling = timber == Timber.COCONUT ? MagiBlocks.BLOCKS.register(id + "_sapling", young)
+                : MagiNature.block(id + "_sapling", young);
         return new Set(log, wood, strippedLog, strippedWood, planks, stairs, slab, fence, gate, door, trapdoor, plate, button, leaves, sapling);
     }
 
@@ -161,6 +193,9 @@ public final class MagiWoods {
         burns(BLOOD_WILLOW_LOG_SAP.get(), 5, 5);
         burns(BLOOD_WILLOW_CURTAIN.get(), 15, 100);
         burns(GLOOM_BRANCH.get(), 5, 20);
+        burns(COCONUT_TRUNK.get(), 5, 5);
+        burns(COCONUT_CROWN.get(), 30, 60);
+        burns(COCONUT_FROND.get(), 30, 60);
         ComposterBlock.COMPOSTABLES.put(BLOOD_WILLOW_CURTAIN.get(), 0.5f);
     }
 

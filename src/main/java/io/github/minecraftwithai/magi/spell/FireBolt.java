@@ -39,6 +39,7 @@ public final class FireBolt extends ThrowableItemProjectile {
     private double damage;
     private double left;
     private boolean bends;
+    private boolean swims;
 
     public FireBolt(EntityType<? extends FireBolt> type, Level level) {
         super(type, level);
@@ -49,6 +50,7 @@ public final class FireBolt extends ThrowableItemProjectile {
         this.damage = damage;
         this.left = range;
         this.bends = WoodEffects.has(wizard, Wood.BIRCH);
+        this.swims = WoodEffects.crossesWater(wizard);
         setDeltaMovement(wizard.getLookAngle().scale(SPEED));
     }
 
@@ -66,7 +68,7 @@ public final class FireBolt extends ThrowableItemProjectile {
     public void tick() {
         if (level().isClientSide) {
             level().addParticle(ParticleTypes.FLAME, getX(), getY() + 0.15, getZ(), 0, 0, 0);
-        } else if (left <= 0 || isInWater()) {
+        } else if (left <= 0 || isInWater() && !swims) {
             fade();
             return;
         } else {
@@ -75,7 +77,12 @@ public final class FireBolt extends ThrowableItemProjectile {
             }
             left -= getDeltaMovement().length();
         }
+        Vec3 way = getDeltaMovement();
         super.tick();
+        if (swims && isInWater() && !isRemoved()) {
+            setDeltaMovement(way);
+            hasImpulse = true;
+        }
     }
 
     private void fade() {

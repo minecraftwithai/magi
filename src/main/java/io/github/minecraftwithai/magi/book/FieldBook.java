@@ -8,6 +8,7 @@ import io.github.minecraftwithai.magi.MagiCraft;
 import io.github.minecraftwithai.magi.MagiCrystals;
 import io.github.minecraftwithai.magi.MagiEntities;
 import io.github.minecraftwithai.magi.MagiPlants;
+import io.github.minecraftwithai.magi.MagiReef;
 import io.github.minecraftwithai.magi.MagiWoods;
 import io.github.minecraftwithai.magi.book.FieldPage.Brew;
 import io.github.minecraftwithai.magi.book.FieldPage.Creature;
@@ -75,6 +76,10 @@ public enum FieldBook {
         plant(all, "salt_cactus", MagiPlants.SALT_CACTUS, () -> Blocks.SAND, 2, null);
         plant(all, "inverted_nettle", MagiPlants.INVERTED_NETTLE, () -> Blocks.GRAVEL, 2, null);
         plant(all, "abyss_lotus", MagiPlants.ABYSS_LOTUS, () -> Blocks.DARK_PRISMARINE, 4, null);
+        plant(all, "sanctuary_coral", MagiReef.SANCTUARY_CORAL, () -> Blocks.PRISMARINE, 3, null);
+        MagiWoods.Set palm = MagiWoods.SETS.get(Timber.COCONUT);
+        all.add(new Plant("coconut_palm", List.of(MagiWoods.COCONUT, palm.leaves(), palm.log()), () -> Blocks.SAND, 1,
+                List.of(MagiWoods.OPEN_COCONUT, () -> WANDS.get(Timber.COCONUT.wood()).get())));
         // Of the mountains.
         plant(all, "frost_flower", MagiPlants.FROST_FLOWER, () -> Blocks.SNOW_BLOCK, 2, null);
         plant(all, "ogre_root", MagiPlants.OGRE_ROOT, () -> Blocks.COARSE_DIRT, 2, null);

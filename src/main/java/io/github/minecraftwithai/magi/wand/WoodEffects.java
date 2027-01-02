@@ -62,6 +62,8 @@ public final class WoodEffects {
     /** At least half a heart. */
     static final float WILLOW_SIP = 1;
     static final int GLOOM_GLOW = 100;
+    /** The water holds who is pushed in it: this is what it takes away. */
+    static final double COCONUT_PUSH = 1.5;
 
     private static final int DROPS = 10;
     private static final String JUNGLE_NEAR = "magi:jungle_near";
@@ -77,7 +79,12 @@ public final class WoodEffects {
 
     /** How much more the spells of this player push. */
     public static double push(ServerPlayer player) {
-        return has(player, Wood.CRIMSON) ? CRIMSON_PUSH : 1;
+        return has(player, Wood.CRIMSON) ? CRIMSON_PUSH : crossesWater(player) && player.isInWater() ? COCONUT_PUSH : 1;
+    }
+
+    /** Coconut: the water does not put out nor slow down the spells. */
+    public static boolean crossesWater(ServerPlayer player) {
+        return has(player, Wood.COCONUT);
     }
 
     /** The push of a spell that was shot: that of the ancient wood throws them far. */

@@ -1,5 +1,6 @@
 package io.github.minecraftwithai.magi.book;
 
+import io.github.minecraftwithai.magi.tree.PalmPart;
 import java.util.List;
 import java.util.function.Supplier;
 import net.minecraft.network.chat.Component;
@@ -28,7 +29,7 @@ public sealed interface FieldPage {
     record Plant(String id, List<Supplier<? extends ItemLike>> plants, Supplier<? extends ItemLike> home, int rarity,
                  List<Supplier<? extends ItemLike>> use) implements FieldPage {
         boolean isOf(Block block) {
-            return plants.stream().map(plant -> plant.get().asItem()).anyMatch(item -> item instanceof BlockItem plant && plant.getBlock() == block);
+            return block instanceof PalmPart && id.equals(PalmPart.PAGE) || plants.stream().map(plant -> plant.get().asItem()).anyMatch(item -> item instanceof BlockItem plant && plant.getBlock() == block);
         }
     }
 

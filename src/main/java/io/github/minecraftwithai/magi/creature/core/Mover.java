@@ -199,11 +199,11 @@ public final class Mover {
         }
     }
 
-    void save(CompoundTag tag) {
+    public void save(CompoundTag tag) {
         tag.putString("Color", color());
     }
 
-    void load(CompoundTag tag) {
+    public void load(CompoundTag tag) {
         color(tag.getString("Color"));
     }
 }

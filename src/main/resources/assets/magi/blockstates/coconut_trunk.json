@@ -1,0 +1,700 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "foot": "true"
+      },
+      "apply": {
+        "model": "magi:block/coconut_trunk_foot"
+      }
+    },
+    {
+      "when": {
+        "foot": "false",
+        "shift": "0",
+        "facing": "north"
+      },
+      "apply": {
+        "model": "magi:block/coconut_trunk_0",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "foot": "false",
+        "shift": "0",
+        "facing": "east"
+      },
+      "apply": {
+        "model": "magi:block/coconut_trunk_0"
+      }
+    },
+    {
+      "when": {
+        "foot": "false",
+        "shift": "0",
+        "facing": "south"
+      },
+      "apply": {
+        "model": "magi:block/coconut_trunk_0",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "foot": "false",
+        "shift": "0",
+        "facing": "west"
+      },
+      "apply": {
+        "model": "magi:block/coconut_trunk_0",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "foot": "false",
+        "shift": "1",
+        "facing": "north"
+      },
+      "apply": {
+        "model": "magi:block/coconut_trunk_1",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "foot": "false",
+        "shift": "1",
+        "facing": "east"
+      },
+      "apply": {
+        "model": "magi:block/coconut_trunk_1"
+      }
+    },
+    {
+      "when": {
+        "foot": "false",
+        "shift": "1",
+        "facing": "south"
+      },
+      "apply": {
+        "model": "magi:block/coconut_trunk_1",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "foot": "false",
+        "shift": "1",
+        "facing": "west"
+      },
+      "apply": {
+        "model": "magi:block/coconut_trunk_1",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "foot": "false",
+        "shift": "2",
+        "facing": "north"
+      },
+      "apply": {
+        "model": "magi:block/coconut_trunk_2",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "foot": "false",
+        "shift": "2",
+        "facing": "east"
+      },
+      "apply": {
+        "model": "magi:block/coconut_trunk_2"
+      }
+    },
+    {
+      "when": {
+        "foot": "false",
+        "shift": "2",
+        "facing": "south"
+      },
+      "apply": {
+        "model": "magi:block/coconut_trunk_2",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "foot": "false",
+        "shift": "2",
+        "facing": "west"
+      },
+      "apply": {
+        "model": "magi:block/coconut_trunk_2",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "foot": "false",
+        "shift": "3",
+        "facing": "north"
+      },
+      "apply": {
+        "model": "magi:block/coconut_trunk_3",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "foot": "false",
+        "shift": "3",
+        "facing": "east"
+      },
+      "apply": {
+        "model": "magi:block/coconut_trunk_3"
+      }
+    },
+    {
+      "when": {
+        "foot": "false",
+        "shift": "3",
+        "facing": "south"
+      },
+      "apply": {
+        "model": "magi:block/coconut_trunk_3",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "foot": "false",
+        "shift": "3",
+        "facing": "west"
+      },
+      "apply": {
+        "model": "magi:block/coconut_trunk_3",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "foot": "false",
+        "shift": "4",
+        "facing": "north"
+      },
+      "apply": {
+        "model": "magi:block/coconut_trunk_4",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "foot": "false",
+        "shift": "4",
+        "facing": "east"
+      },
+      "apply": {
+        "model": "magi:block/coconut_trunk_4"
+      }
+    },
+    {
+      "when": {
+        "foot": "false",
+        "shift": "4",
+        "facing": "south"
+      },
+      "apply": {
+        "model": "magi:block/coconut_trunk_4",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "foot": "false",
+        "shift": "4",
+        "facing": "west"
+      },
+      "apply": {
+        "model": "magi:block/coconut_trunk_4",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "foot": "false",
+        "shift": "5",
+        "facing": "north"
+      },
+      "apply": {
+        "model": "magi:block/coconut_trunk_5",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "foot": "false",
+        "shift": "5",
+        "facing": "east"
+      },
+      "apply": {
+        "model": "magi:block/coconut_trunk_5"
+      }
+    },
+    {
+      "when": {
+        "foot": "false",
+        "shift": "5",
+        "facing": "south"
+      },
+      "apply": {
+        "model": "magi:block/coconut_trunk_5",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "foot": "false",
+        "shift": "5",
+        "facing": "west"
+      },
+      "apply": {
+        "model": "magi:block/coconut_trunk_5",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "foot": "false",
+        "shift": "6",
+        "facing": "north"
+      },
+      "apply": {
+        "model": "magi:block/coconut_trunk_6",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "foot": "false",
+        "shift": "6",
+        "facing": "east"
+      },
+      "apply": {
+        "model": "magi:block/coconut_trunk_6"
+      }
+    },
+    {
+      "when": {
+        "foot": "false",
+        "shift": "6",
+        "facing": "south"
+      },
+      "apply": {
+        "model": "magi:block/coconut_trunk_6",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "foot": "false",
+        "shift": "6",
+        "facing": "west"
+      },
+      "apply": {
+        "model": "magi:block/coconut_trunk_6",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "foot": "false",
+        "shift": "7",
+        "facing": "north"
+      },
+      "apply": {
+        "model": "magi:block/coconut_trunk_7",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "foot": "false",
+        "shift": "7",
+        "facing": "east"
+      },
+      "apply": {
+        "model": "magi:block/coconut_trunk_7"
+      }
+    },
+    {
+      "when": {
+        "foot": "false",
+        "shift": "7",
+        "facing": "south"
+      },
+      "apply": {
+        "model": "magi:block/coconut_trunk_7",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "foot": "false",
+        "shift": "7",
+        "facing": "west"
+      },
+      "apply": {
+        "model": "magi:block/coconut_trunk_7",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "foot": "false",
+        "shift": "8",
+        "facing": "north"
+      },
+      "apply": {
+        "model": "magi:block/coconut_trunk_8",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "foot": "false",
+        "shift": "8",
+        "facing": "east"
+      },
+      "apply": {
+        "model": "magi:block/coconut_trunk_8"
+      }
+    },
+    {
+      "when": {
+        "foot": "false",
+        "shift": "8",
+        "facing": "south"
+      },
+      "apply": {
+        "model": "magi:block/coconut_trunk_8",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "foot": "false",
+        "shift": "8",
+        "facing": "west"
+      },
+      "apply": {
+        "model": "magi:block/coconut_trunk_8",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "foot": "false",
+        "shift": "9",
+        "facing": "north"
+      },
+      "apply": {
+        "model": "magi:block/coconut_trunk_9",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "foot": "false",
+        "shift": "9",
+        "facing": "east"
+      },
+      "apply": {
+        "model": "magi:block/coconut_trunk_9"
+      }
+    },
+    {
+      "when": {
+        "foot": "false",
+        "shift": "9",
+        "facing": "south"
+      },
+      "apply": {
+        "model": "magi:block/coconut_trunk_9",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "foot": "false",
+        "shift": "9",
+        "facing": "west"
+      },
+      "apply": {
+        "model": "magi:block/coconut_trunk_9",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "foot": "false",
+        "shift": "10",
+        "facing": "north"
+      },
+      "apply": {
+        "model": "magi:block/coconut_trunk_10",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "foot": "false",
+        "shift": "10",
+        "facing": "east"
+      },
+      "apply": {
+        "model": "magi:block/coconut_trunk_10"
+      }
+    },
+    {
+      "when": {
+        "foot": "false",
+        "shift": "10",
+        "facing": "south"
+      },
+      "apply": {
+        "model": "magi:block/coconut_trunk_10",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "foot": "false",
+        "shift": "10",
+        "facing": "west"
+      },
+      "apply": {
+        "model": "magi:block/coconut_trunk_10",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "foot": "false",
+        "shift": "11",
+        "facing": "north"
+      },
+      "apply": {
+        "model": "magi:block/coconut_trunk_11",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "foot": "false",
+        "shift": "11",
+        "facing": "east"
+      },
+      "apply": {
+        "model": "magi:block/coconut_trunk_11"
+      }
+    },
+    {
+      "when": {
+        "foot": "false",
+        "shift": "11",
+        "facing": "south"
+      },
+      "apply": {
+        "model": "magi:block/coconut_trunk_11",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "foot": "false",
+        "shift": "11",
+        "facing": "west"
+      },
+      "apply": {
+        "model": "magi:block/coconut_trunk_11",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "foot": "false",
+        "shift": "12",
+        "facing": "north"
+      },
+      "apply": {
+        "model": "magi:block/coconut_trunk_12",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "foot": "false",
+        "shift": "12",
+        "facing": "east"
+      },
+      "apply": {
+        "model": "magi:block/coconut_trunk_12"
+      }
+    },
+    {
+      "when": {
+        "foot": "false",
+        "shift": "12",
+        "facing": "south"
+      },
+      "apply": {
+        "model": "magi:block/coconut_trunk_12",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "foot": "false",
+        "shift": "12",
+        "facing": "west"
+      },
+      "apply": {
+        "model": "magi:block/coconut_trunk_12",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "foot": "false",
+        "shift": "13",
+        "facing": "north"
+      },
+      "apply": {
+        "model": "magi:block/coconut_trunk_13",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "foot": "false",
+        "shift": "13",
+        "facing": "east"
+      },
+      "apply": {
+        "model": "magi:block/coconut_trunk_13"
+      }
+    },
+    {
+      "when": {
+        "foot": "false",
+        "shift": "13",
+        "facing": "south"
+      },
+      "apply": {
+        "model": "magi:block/coconut_trunk_13",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "foot": "false",
+        "shift": "13",
+        "facing": "west"
+      },
+      "apply": {
+        "model": "magi:block/coconut_trunk_13",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "foot": "false",
+        "shift": "14",
+        "facing": "north"
+      },
+      "apply": {
+        "model": "magi:block/coconut_trunk_14",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "foot": "false",
+        "shift": "14",
+        "facing": "east"
+      },
+      "apply": {
+        "model": "magi:block/coconut_trunk_14"
+      }
+    },
+    {
+      "when": {
+        "foot": "false",
+        "shift": "14",
+        "facing": "south"
+      },
+      "apply": {
+        "model": "magi:block/coconut_trunk_14",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "foot": "false",
+        "shift": "14",
+        "facing": "west"
+      },
+      "apply": {
+        "model": "magi:block/coconut_trunk_14",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "foot": "false",
+        "shift": "15",
+        "facing": "north"
+      },
+      "apply": {
+        "model": "magi:block/coconut_trunk_15",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "foot": "false",
+        "shift": "15",
+        "facing": "east"
+      },
+      "apply": {
+        "model": "magi:block/coconut_trunk_15"
+      }
+    },
+    {
+      "when": {
+        "foot": "false",
+        "shift": "15",
+        "facing": "south"
+      },
+      "apply": {
+        "model": "magi:block/coconut_trunk_15",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "foot": "false",
+        "shift": "15",
+        "facing": "west"
+      },
+      "apply": {
+        "model": "magi:block/coconut_trunk_15",
+        "y": 180
+      }
+    }
+  ]
+}

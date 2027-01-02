@@ -3,6 +3,7 @@ package io.github.minecraftwithai.magi.brew;
 import io.github.minecraftwithai.magi.Magi;
 import io.github.minecraftwithai.magi.MagiBlocks;
 import io.github.minecraftwithai.magi.MagiItems;
+import io.github.minecraftwithai.magi.MagiReef;
 import java.util.List;
 import java.util.Map;
 import net.minecraft.ChatFormatting;
@@ -59,6 +60,7 @@ public final class BrewCauldronBlock extends AbstractCauldronBlock implements En
     public static final TagKey<Block> HEAT = BlockTags.create(Magi.id("heats_cauldrons"));
     /** What goes into a brew, even if no recipe asks for it: it ruins them. */
     public static final TagKey<Item> INGREDIENTS = ItemTags.create(Magi.id("cauldron_ingredients"));
+    private static final String IN_SHELL = "in_shell";
     private static final int BETWEEN_STIRS = 12;
     private static final double SURFACE = 0.94;
 
@@ -111,7 +113,8 @@ public final class BrewCauldronBlock extends AbstractCauldronBlock implements En
         ItemStack held = player.getItemInHand(hand);
         boolean ingredient = isIngredient(level, held);
         boolean spoon = held.is(MagiItems.WOODEN_SPOON.get());
-        boolean bottle = held.is(Items.GLASS_BOTTLE);
+        boolean shell = held.is(MagiReef.SHELL_FLASK.get());
+        boolean bottle = shell || held.is(Items.GLASS_BOTTLE);
         if (!player.mayBuild() || !(ingredient || spoon || bottle || held.isEmpty() && player.getOffhandItem().isEmpty())) {
             return InteractionResult.PASS;
         }
@@ -126,6 +129,8 @@ public final class BrewCauldronBlock extends AbstractCauldronBlock implements En
                 stir(server, cauldron, player, stage);
             } else if (bottle && stage == BrewStage.READY) {
                 fill(server, cauldron, player, hand);
+            } else if (bottle && stage == BrewStage.RUINED) {
+                dip(server, pos, player, held, shell);
             } else if (ingredient && stage == BrewStage.MIX) {
                 if (isHeated(level, pos)) {
                     add(server, cauldron, player, held);
@@ -188,11 +193,37 @@ public final class BrewCauldronBlock extends AbstractCauldronBlock implements En
 
     private static void fill(ServerLevel level, BrewCauldronEntity cauldron, Player player, InteractionHand hand) {
         player.awardStat(Stats.USE_CAULDRON);
-        player.setItemInHand(hand, ItemUtils.createFilledResult(player.getItemInHand(hand), player, cauldron.bottle(), false));
+        ItemStack flask = player.getItemInHand(hand);
+        ItemStack brew = cauldron.bottle();
+        if (flask.is(MagiReef.SHELL_FLASK.get())) {
+            brew.getOrCreateTag().putBoolean(IN_SHELL, true);
+        }
+        player.setItemInHand(hand, ItemUtils.createFilledResult(flask, player, brew, false));
         sound(level, cauldron.getBlockPos(), SoundEvents.BOTTLE_FILL, 1, 1);
         if (cauldron.isEmpty()) {
             empty(level, cauldron.getBlockPos(), player);
         }
+    }
+
+    /** What is left of a wrong recipe breaks the glass. One with a shell takes it all out, and is as it was. */
+    private static void dip(ServerLevel level, BlockPos pos, Player player, ItemStack flask, boolean shell) {
+        if (shell) {
+            empty(level, pos, player);
+            sound(level, pos, SoundEvents.BOTTLE_EMPTY, 0.8f, 0.8f);
+            tell(player, "shell");
+            return;
+        }
+        if (!player.getAbilities().instabuild) {
+            flask.shrink(1);
+        }
+        sound(level, pos, SoundEvents.GLASS_BREAK, 0.7f, 1.2f);
+        tell(player, "broken");
+    }
+
+    /** What is left in the hand of who drank a brew. */
+    static ItemStack flaskOf(ItemStack brew) {
+        boolean shell = brew.hasTag() && brew.getTag().getBoolean(IN_SHELL);
+        return new ItemStack(shell ? MagiReef.SHELL_FLASK.get() : Items.GLASS_BOTTLE);
     }
 
     private static void empty(ServerLevel level, BlockPos pos, Player player) {
