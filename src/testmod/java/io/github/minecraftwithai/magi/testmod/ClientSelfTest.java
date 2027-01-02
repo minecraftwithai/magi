@@ -115,7 +115,8 @@ final class ClientSelfTest {
     /** Only one part of it, or all if empty. */
     private static final String PART = System.getProperty("magi.selftest.part", "");
     /** The parts that look at the land of the game itself. */
-    private static final boolean NORMAL = PART.equals("tower") || PART.equals("wilds") || PART.equals("land") || PART.equals("forest") || PART.equals("haunts") || PART.equals("reef") || PART.equals("sanctuary");
+    private static final boolean NORMAL = PART.equals("tower") || PART.equals("wilds") || PART.equals("land") || PART.equals("forest") || PART.equals("haunts") || PART.equals("reef") || PART.equals("sanctuary")
+            || PART.equals("triangle");
     private static final String WORLD = "magi_selftest_" + System.currentTimeMillis();
     /** A common world takes longer to be made. */
     private static final long PATIENCE = NORMAL ? 90_000 : 45_000;
@@ -153,6 +154,8 @@ final class ClientSelfTest {
             ReefSteps.reef();
         } else if (PART.equals("sanctuary")) {
             ReefSteps.sanctuary();
+        } else if (PART.equals("triangle")) {
+            TriangleSteps.triangle();
         } else if (PART.equals("land")) {
             LandSteps.land();
         } else {
@@ -192,6 +195,9 @@ final class ClientSelfTest {
         }
         if (part("palm")) {
             ReefSteps.palm();
+        }
+        if (part("abyss")) {
+            TriangleSteps.abyss();
         }
         if (part("wand")) {
             wand();
@@ -809,7 +815,7 @@ final class ClientSelfTest {
     private static void createWorld() {
         GAME.createWorldOpenFlows().createFreshLevel(WORLD,
                 new LevelSettings(WORLD, GameType.SURVIVAL, false, Difficulty.EASY, true, new GameRules(), WorldDataConfiguration.DEFAULT),
-                new WorldOptions(1, PART.equals("tower") || PART.equals("land") || PART.equals("forest") || PART.equals("haunts") || PART.equals("reef") || PART.equals("sanctuary"), false), NORMAL ? WorldPresets::createNormalWorldDimensions : ClientSelfTest::sea);
+                new WorldOptions(1, NORMAL && !PART.equals("wilds"), false), NORMAL ? WorldPresets::createNormalWorldDimensions : ClientSelfTest::sea);
     }
 
     /** A flat sea with all that grows in it: much faster than the land of the game. The Nether is as always. */

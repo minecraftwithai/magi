@@ -7,6 +7,7 @@ import io.github.minecraftwithai.japi.api.Modifiers;
 import io.github.minecraftwithai.japi.api.Stat;
 import io.github.minecraftwithai.magi.MagiEntities;
 import io.github.minecraftwithai.magi.MagiItems;
+import io.github.minecraftwithai.magi.MagiPlants;
 import io.github.minecraftwithai.magi.creature.beast.Basilisk;
 import io.github.minecraftwithai.magi.creature.dragon.DragonKind;
 import io.github.minecraftwithai.magi.creature.dragon.ElementDragon;
@@ -574,7 +575,8 @@ public final class BeastGameTests {
             sweep(helper, player);
         });
         ElementDragon water = mob(helper, MagiEntities.WATER_DRAGON.get(), 0, 4);
-        player.setItemInHand(HAND, new ItemStack(Items.KELP, 5));
+        player.setItemInHand(HAND, new ItemStack(MagiPlants.ABYSS_LOTUS.get(), 5));
+        player.getInventory().add(new ItemStack(Items.KELP, 5));
         for (int day = 0; day < 3; day++) {
             level.setDayTime(before + day * DAY);
             water.interact(player, HAND);

@@ -109,6 +109,8 @@ final class ReefSteps {
             whole[0] = many.containsKey("magi:coconut_trunk") && many.containsKey("magi:hanging_coconut");
             middle[0] = at;
         }), () -> whole[0]);
+        int[] loose = {-1};
+        step("no plant is in the water without a floor", server(player -> loose[0] = LandSteps.loosePlants(player.serverLevel(), middle[0], 90)), () -> loose[0] == 0);
         step("from above", () -> eye(middle[0], 45, 1, 1, 0.1).run(), after(120, () -> GAME.levelRenderer.hasRenderedAllChunks()));
         picture("reef_above");
         for (int i = 0; i < 4; i++) {
@@ -189,5 +191,7 @@ final class ReefSteps {
         place.see("side", -2, 8, 1, 11, 7.5, 0, false);
         place.see("above", 20, 45, 30, 0, 12, 0, false);
         place.see("house", 9, 7, 21, 18, 2, 9, false);
+        int[] loose = {-1};
+        step("no plant is in the water without a floor", server(player -> loose[0] = LandSteps.loosePlants(player.serverLevel(), player.blockPosition(), 48)), () -> loose[0] == 0);
     }
 }

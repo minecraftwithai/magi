@@ -45,7 +45,7 @@ final class NatureSteps {
 
     /** What a picture of the tab shows, and how many pictures show all of it. */
     private static final int PAGE = 77;
-    private static final int PAGES = 3;
+    private static final int PAGES = 4;
     private static final List<String> TOOLS = List.of("sword", "pickaxe", "axe", "shovel", "hoe");
 
     private NatureSteps() {
@@ -103,10 +103,10 @@ final class NatureSteps {
                     set(2, 153, 7, wood + "_slab[type=top]"), set(1, 153, 7, wood + "_trapdoor[facing=north,half=bottom,open=true]"),
                     set(3, 151, 7, wood + "_fence[east=true]"), set(4, 151, 7, wood + "_fence_gate[facing=south]"), set(5, 151, 7, wood + "_fence[west=true]"),
                     set(-2, 151, 5, wood + "_pressure_plate"), set(0, 152, 6, wood + "_button[face=wall,facing=north]"),
-                    set(2, 151, 5, wood + "_trapdoor[facing=north]"), set(4, 153, 7, wood + "_leaves[persistent=true]"), set(5, 153, 7, wood + "_leaves[persistent=true]"),
-                    set(4, 151, 5, wood + "_sapling"), set(6, 151, 7, timber == Timber.ANCIENT ? "mossy_ancient_log" : timber == Timber.BLOOD_WILLOW ? "blood_willow_log_sap"
+                    set(2, 151, 5, wood + "_trapdoor[facing=north]"), set(4, 153, 7, wood + (timber.isTree() ? "_leaves[persistent=true]" : "_planks")),
+                    set(5, 153, 7, wood + (timber.isTree() ? "_leaves[persistent=true]" : "_planks")), set(4, 151, 5, wood + (timber.isTree() ? "_sapling" : "_button")), set(6, 151, 7, timber == Timber.ANCIENT ? "mossy_ancient_log" : timber == Timber.BLOOD_WILLOW ? "blood_willow_log_sap"
                             : wood + "_planks"), set(7, 151, 7, timber == Timber.ANCIENT ? "mossy_ancient_log" : timber == Timber.BLOOD_WILLOW ? "blood_willow_log_sap" : wood + "_log"));
-            scene("the tree " + wood, "0.5 153 -9.5 0 -12", "tree_" + wood, "place feature magi:" + wood + "_tree 0 151 10");
+            if (timber.isTree()) scene("the tree " + wood, "0.5 153 -9.5 0 -12", "tree_" + wood, "place feature magi:" + wood + "_tree 0 151 10");
         }
 
         List<String> plants = new ArrayList<>(List.of("fill -8 150 4 8 150 9 grass_block"));
@@ -133,7 +133,7 @@ final class NatureSteps {
         scene("the lotus", "0.5 151 2 0 24", "lotus", "fill -3 151 4 3 153 8 glass", "fill -2 151 5 2 153 7 water", "fill -2 151 5 2 151 7 sand", "fill -2 152 4 2 153 4 glass",
                 set(-1, 152, 5, "abyss_lotus[open=false]"), set(1, 152, 5, "abyss_lotus[open=true]"));
         List<String> craft = new ArrayList<>();
-        int column = -7;
+        int column = -11;
         for (Timber timber : Timber.values()) {
             String id = "magi:" + timber.id();
             String text = "{front_text:{messages:['\"Bosque\"','\"das\"','\"Criaturas\"','\"\"']}}";
