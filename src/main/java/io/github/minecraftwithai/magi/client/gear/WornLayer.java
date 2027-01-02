@@ -9,6 +9,7 @@ import io.github.minecraftwithai.magi.arms.WolfHood;
 import io.github.minecraftwithai.magi.client.body.Piece;
 import io.github.minecraftwithai.magi.gear.Kit;
 import io.github.minecraftwithai.magi.gear.KitArmor;
+import io.github.minecraftwithai.magi.triangle.AbyssalArmor;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.model.HumanoidModel;
 import net.minecraft.client.model.geom.ModelPart;
@@ -42,6 +43,8 @@ final class WornLayer<T extends LivingEntity, M extends HumanoidModel<T>> extend
         } else if (head.getItem() instanceof WolfHood) {
             put("wolf_hood", "wolf_hood", head, pose, buffers, light, model.head, "hood");
             put("wolf_hood", "wolf_hood", head, pose, buffers, light, model.body, "collar");
+        } else if (AbyssalArmor.hasVisor(head)) {
+            put(AbyssalArmor.isVisorUp(head) ? "abyssal_visor_up" : "abyssal_visor", "abyssal_visor", head, pose, buffers, light, model.head, "head");
         }
         ItemStack chest = who.getItemBySlot(EquipmentSlot.CHEST);
         if (chest.getItem() instanceof KitArmor armor) {

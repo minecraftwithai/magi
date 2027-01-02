@@ -8,7 +8,9 @@ import io.github.minecraftwithai.magi.creature.core.Daily;
 import io.github.minecraftwithai.magi.creature.core.FightGoal;
 import io.github.minecraftwithai.magi.creature.core.Guardian;
 import io.github.minecraftwithai.magi.creature.core.Hunter;
+import io.github.minecraftwithai.magi.creature.core.Offering;
 import io.github.minecraftwithai.magi.creature.core.Stance;
+import io.github.minecraftwithai.magi.creature.core.TakesOfferings;
 import io.github.minecraftwithai.magi.creature.core.Voice;
 import io.github.minecraftwithai.magi.creature.core.Way;
 import java.util.ArrayList;
@@ -41,7 +43,7 @@ import org.jetbrains.annotations.Nullable;
  * Stays at its home, and sleeps while nobody comes. It gives a scale for an offering, a warning to who comes too near, and no
  * second one.
  */
-public final class ElementDragon extends Guardian {
+public final class ElementDragon extends Guardian implements TakesOfferings {
     private static final String SLEEP = "sleep";
     private static final String AIR = "air";
     private static final String BLOWS = "breath_air";
@@ -97,7 +99,18 @@ public final class ElementDragon extends Guardian {
     protected void registerGoals() {
         goalSelector.addGoal(1, new FlightGoal());
         goalSelector.addGoal(3, new GoHomeGoal(12));
-        goalSelector.addGoal(5, new RandomStrollGoal(this, 0.6));
+        goalSelector.addGoal(4, new GoHomeGoal(2.5) {
+            @Override
+            public boolean canUse() {
+                return hasNest() && super.canUse();
+            }
+        });
+        goalSelector.addGoal(5, new RandomStrollGoal(this, 0.6) {
+            @Override
+            public boolean canUse() {
+                return !hasNest() && super.canUse();
+            }
+        });
         Hunter.watches(this, 6);
         Hunter.answers(this);
     }
@@ -146,7 +159,7 @@ public final class ElementDragon extends Guardian {
     private void guard(@Nullable Player near) {
         // Who gave it something is welcome for the day.
         boolean intruder = near != null && counts(near) && Blows.gap(this, near) < NEAR && offered.isReady(level())
-                && !near.getMainHandItem().is(kind.offerings()) && hasLineOfSight(near);
+                && !near.getMainHandItem().is(offering().held()) && hasLineOfSight(near);
         intruded = intruder ? intruded + 1 : Math.max(0, intruded - 1);
         if (intruded == WARNS && intruder) {
             roar(near);
@@ -188,27 +201,47 @@ public final class ElementDragon extends Guardian {
     @Override
     protected InteractionResult mobInteract(Player player, InteractionHand hand) {
         ItemStack held = player.getItemInHand(hand);
-        if (!held.is(kind.offerings())) {
+        if (!held.is(offering().held())) {
             return InteractionResult.PASS;
         }
-        if (!level().isClientSide && getTarget() == null && !mover().isBusy()) {
-            if (!offered.isReady(level())) {
-                player.displayClientMessage(Component.translatable("magi.dragon.tomorrow"), true);
-                return InteractionResult.CONSUME;
-            }
-            offered.use(level());
-            offerings++;
-            intruded = 0;
-            if (!player.getAbilities().instabuild) {
-                held.shrink(1);
-            }
-            mover().habit("");
-            mover().begin(offering, player, () -> {
-                BehaviorUtils.throwItem(this, new ItemStack(gift()), player.position());
-                playSound(SoundEvents.ENDER_DRAGON_AMBIENT, 1, voice().pitch() * 1.2f);
-            });
+        if (!level().isClientSide) {
+            offer(player, held);
         }
         return InteractionResult.sidedSuccess(level().isClientSide);
+    }
+
+    @Override
+    public Offering offering() {
+        return kind.offering();
+    }
+
+    @Override
+    public boolean offer(Player player, ItemStack held) {
+        if (getTarget() != null || mover().isBusy()) {
+            return false;
+        }
+        if (!offered.isReady(level())) {
+            player.displayClientMessage(Component.translatable("magi.dragon.tomorrow"), true);
+            return false;
+        }
+        if (!offering().take(player, held)) {
+            return false;
+        }
+        offered.use(level());
+        offerings++;
+        intruded = 0;
+        mover().habit("");
+        mover().begin(offering, player, () -> {
+            BehaviorUtils.throwItem(this, new ItemStack(gift()), player.position());
+            playSound(SoundEvents.ENDER_DRAGON_AMBIENT, 1, voice().pitch() * 1.2f);
+        });
+        return true;
+    }
+
+    /** Who killed it has its heart, and that nest stays empty. */
+    @Override
+    protected boolean isFollowed(DamageSource source) {
+        return !(source.getEntity() instanceof Player) && !(getKillCredit() instanceof Player);
     }
 
     private Item gift() {

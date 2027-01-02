@@ -1,0 +1,53 @@
+{
+  "loader": "forge:separate_transforms",
+  "gui_light": "front",
+  "base": {
+    "parent": "magi:item/shipwreck_wand_in_hand"
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "magi:item/shipwreck_wand"
+      }
+    },
+    "ground": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "magi:item/shipwreck_wand"
+      }
+    },
+    "fixed": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "magi:item/shipwreck_wand"
+      }
+    }
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "magi:thread": 0.25
+      },
+      "model": "magi:item/wand/shipwreck_moon_thread"
+    },
+    {
+      "predicate": {
+        "magi:thread": 0.5
+      },
+      "model": "magi:item/wand/shipwreck_web_ball"
+    },
+    {
+      "predicate": {
+        "magi:thread": 0.75
+      },
+      "model": "magi:item/wand/shipwreck_unicorn_lock"
+    },
+    {
+      "predicate": {
+        "magi:thread": 1.0
+      },
+      "model": "magi:item/wand/shipwreck_royal_silk"
+    }
+  ]
+}

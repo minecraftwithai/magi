@@ -1,0 +1,24 @@
+{
+  "type": "magi:wand",
+  "category": "equipment",
+  "group": "magi:wand",
+  "pattern": [
+    "  C",
+    " S ",
+    "P  "
+  ],
+  "key": {
+    "C": {
+      "tag": "magi:wand_cores"
+    },
+    "S": {
+      "tag": "magi:wand_threads"
+    },
+    "P": {
+      "item": "magi:shipwreck_planks"
+    }
+  },
+  "result": {
+    "item": "magi:shipwreck_wand"
+  }
+}

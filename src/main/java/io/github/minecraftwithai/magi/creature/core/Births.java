@@ -1,6 +1,7 @@
 package io.github.minecraftwithai.magi.creature.core;
 
 import io.github.minecraftwithai.magi.world.Nights;
+import io.github.minecraftwithai.magi.world.Storms;
 import net.minecraft.core.BlockPos;
 import net.minecraft.tags.BlockTags;
 import net.minecraft.tags.FluidTags;
@@ -79,7 +80,7 @@ public final class Births {
     }
 
     public static boolean inTheStorm(EntityType<?> type, ServerLevelAccessor level, MobSpawnType reason, BlockPos pos, RandomSource random) {
-        return level.getDifficulty() != Difficulty.PEACEFUL && inWater(type, level, reason, pos, random) && (asked(reason) || level.getLevel().isRaining());
+        return level.getDifficulty() != Difficulty.PEACEFUL && inWater(type, level, reason, pos, random) && (asked(reason) || level.getLevel().isRaining() || Storms.isEndless(level, pos));
     }
 
     public static boolean nearLava(EntityType<?> type, ServerLevelAccessor level, MobSpawnType reason, BlockPos pos, RandomSource random) {

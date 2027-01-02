@@ -3,8 +3,10 @@ package io.github.minecraftwithai.magi.client.gear;
 import com.mojang.blaze3d.vertex.PoseStack;
 import io.github.minecraftwithai.magi.client.body.Piece;
 import net.minecraft.client.Minecraft;
+import net.minecraft.client.model.HumanoidArmorModel;
 import net.minecraft.client.model.HumanoidModel;
 import net.minecraft.client.model.geom.PartPose;
+import net.minecraft.client.model.geom.builders.CubeDeformation;
 import net.minecraft.client.model.geom.builders.CubeListBuilder;
 import net.minecraft.client.model.geom.builders.LayerDefinition;
 import net.minecraft.client.model.geom.builders.MeshDefinition;
@@ -51,6 +53,32 @@ public final class GearLooks {
                 return nothing;
             }
         };
+    }
+
+    /** An armor whose left is not its right in a mirror: its image has the shape of that of a player. */
+    public static IClientItemExtensions twoSided() {
+        return new IClientItemExtensions() {
+            private HumanoidModel<?> inner;
+            private HumanoidModel<?> outer;
+
+            @Override
+            public HumanoidModel<?> getHumanoidArmorModel(LivingEntity who, ItemStack stack, EquipmentSlot slot, HumanoidModel<?> original) {
+                if (outer == null) {
+                    inner = new HumanoidModel<>(twoSided(0.5f).bakeRoot());
+                    outer = new HumanoidModel<>(twoSided(1).bakeRoot());
+                }
+                return slot == EquipmentSlot.LEGS ? inner : outer;
+            }
+        };
+    }
+
+    private static LayerDefinition twoSided(float around) {
+        CubeDeformation grown = new CubeDeformation(around);
+        MeshDefinition mesh = HumanoidArmorModel.createBodyLayer(grown);
+        mesh.getRoot().addOrReplaceChild("left_arm", CubeListBuilder.create().texOffs(32, 48).addBox(-1, -2, -2, 4, 12, 4, grown), PartPose.offset(5, 2, 0));
+        mesh.getRoot().addOrReplaceChild("left_leg", CubeListBuilder.create().texOffs(16, 48).addBox(-2, 0, -2, 4, 12, 4, grown.extend(-0.1f)),
+                PartPose.offset(1.9f, 12, 0));
+        return LayerDefinition.create(mesh, 64, 64);
     }
 
     private static LayerDefinition nothing() {

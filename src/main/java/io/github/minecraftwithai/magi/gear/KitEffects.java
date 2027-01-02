@@ -1,6 +1,7 @@
 package io.github.minecraftwithai.magi.gear;
 
 import io.github.minecraftwithai.magi.Magi;
+import io.github.minecraftwithai.magi.triangle.AbyssalArmor;
 import java.util.Optional;
 import java.util.UUID;
 import net.minecraft.core.particles.ParticleTypes;
@@ -213,7 +214,7 @@ public final class KitEffects {
     static void onBreak(PlayerEvent.BreakSpeed event) {
         Player player = event.getEntity();
         if (Kit.ofTool(player.getMainHandItem()).filter(Kit.EEL::equals).isPresent() && player.isEyeInFluidType(ForgeMod.WATER_TYPE.get())
-                && !EnchantmentHelper.hasAquaAffinity(player)) {
+                && !EnchantmentHelper.hasAquaAffinity(player) && !AbyssalArmor.isWhole(player)) {
             event.setNewSpeed(event.getNewSpeed() * UNDER_WATER);
         }
     }
