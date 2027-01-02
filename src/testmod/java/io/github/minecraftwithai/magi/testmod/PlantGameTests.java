@@ -4,6 +4,7 @@ import static io.github.minecraftwithai.magi.testmod.TestPlayers.*;
 
 import io.github.minecraftwithai.magi.Magi;
 import io.github.minecraftwithai.magi.MagiBlocks;
+import io.github.minecraftwithai.magi.MagiWorld;
 import io.github.minecraftwithai.magi.MagiItems;
 import io.github.minecraftwithai.magi.book.FieldBook;
 import io.github.minecraftwithai.magi.book.FieldNotes;
@@ -85,7 +86,7 @@ public final class PlantGameTests {
     @GameTest(template = "empty")
     public static void eachOneGrowsInItsPlace(GameTestHelper helper) {
         growsIn(helper, "ember_moss", Set.of(Biomes.BASALT_DELTAS));
-        growsIn(helper, "moon_kelp", Set.of(Biomes.WARM_OCEAN, Biomes.LUKEWARM_OCEAN, Biomes.DEEP_LUKEWARM_OCEAN));
+        growsIn(helper, "moon_kelp", Set.of(Biomes.WARM_OCEAN, Biomes.LUKEWARM_OCEAN, Biomes.DEEP_LUKEWARM_OCEAN, MagiWorld.TIDE_REEF));
         helper.succeed();
     }
 

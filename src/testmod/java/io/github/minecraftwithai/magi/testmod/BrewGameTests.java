@@ -5,6 +5,7 @@ import static io.github.minecraftwithai.magi.testmod.TestPlayers.*;
 import io.github.minecraftwithai.japi.api.Progression;
 import io.github.minecraftwithai.magi.MagiBlocks;
 import io.github.minecraftwithai.magi.MagiItems;
+import io.github.minecraftwithai.magi.MagiReef;
 import io.github.minecraftwithai.magi.RoseColor;
 import io.github.minecraftwithai.magi.brew.BrewCauldronBlock;
 import io.github.minecraftwithai.magi.brew.BrewCauldronEntity;
@@ -163,11 +164,33 @@ public final class BrewGameTests {
             is(helper, BrewStage.MIX);
             add(helper, player, wrong);
             is(helper, BrewStage.RUINED);
-            equal(helper, Items.GLASS_BOTTLE, click(helper, player, new ItemStack(Items.GLASS_BOTTLE)).getItem(), "nothing to take");
+            equal(helper, 1, click(helper, player, new ItemStack(Items.GLASS_BOTTLE, 2)).getCount(), "it breaks the glass");
+            is(helper, BrewStage.RUINED);
             equal(helper, 2, click(helper, player, new ItemStack(Items.BONE, 2)).getCount(), "nothing more goes in");
             stir(helper, player, 1);
             helper.assertBlockPresent(Blocks.CAULDRON, POT);
         }
+        helper.succeed();
+    }
+
+    /** A flask with a shell takes the dead broth out, and comes back from a good brew too. */
+    @GameTest(template = "empty")
+    public static void theShellFlaskLasts(GameTestHelper helper) {
+        ServerPlayer player = cook(helper, Blocks.CAMPFIRE.defaultBlockState());
+        add(helper, player, Items.SUGAR);
+        add(helper, player, Items.FEATHER);
+        is(helper, BrewStage.RUINED);
+        ItemStack flask = click(helper, player, new ItemStack(MagiReef.SHELL_FLASK.get()));
+        equal(helper, MagiReef.SHELL_FLASK.get(), flask.getItem(), "the flask");
+        helper.assertBlockPresent(Blocks.CAULDRON, POT);
+        helper.setBlock(POT, WATER);
+        ingredients(Items.POPPY).forEach(item -> add(helper, player, item));
+        stir(helper, player, BrewCauldronEntity.STIRS);
+        is(helper, BrewStage.READY);
+        ItemStack brew = click(helper, player, new ItemStack(MagiReef.SHELL_FLASK.get()));
+        helper.assertTrue(!brew.is(MagiReef.SHELL_FLASK.get()) && !brew.isEmpty(), "filled: " + brew);
+        player.setItemInHand(InteractionHand.MAIN_HAND, brew);
+        equal(helper, MagiReef.SHELL_FLASK.get(), brew.finishUsingItem(helper.getLevel(), player).getItem(), "after it is drunk");
         helper.succeed();
     }
 

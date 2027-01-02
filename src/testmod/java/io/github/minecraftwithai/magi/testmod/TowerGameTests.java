@@ -88,7 +88,8 @@ public final class TowerGameTests {
         var registries = helper.getLevel().registryAccess();
         var made = recipes.getRecipes().stream().map(recipe -> recipe.getResultItem(registries).getItem()).collect(Collectors.toSet());
         marbles().forEach(marble -> equal(helper, true, made.contains(marble.asItem()), "a recipe of " + marble));
-        long cuts = recipes.getAllRecipesFor(RecipeType.STONECUTTING).stream().filter(recipe -> recipe.getId().getNamespace().equals(Magi.ID)).count();
+        long cuts = recipes.getAllRecipesFor(RecipeType.STONECUTTING).stream().filter(recipe -> recipe.getId().getNamespace().equals(Magi.ID)
+                && recipe.getId().getPath().contains("marble")).count();
         equal(helper, 10L, cuts, "cuts");
         helper.succeed();
     }
