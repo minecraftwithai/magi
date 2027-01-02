@@ -43,6 +43,8 @@ final class NatureSteps {
     private static final Logger LOGGER = LogUtils.getLogger();
     private static final String SWEEP = "fill -12 151 1 12 166 24 air";
 
+    private static final List<String> TOOLS = List.of("sword", "pickaxe", "axe", "shovel", "hoe");
+
     private NatureSteps() {
     }
 
@@ -175,7 +177,36 @@ final class NatureSteps {
             picture("nature_armors" + (back ? "_back" : ""));
         }
 
-        List<String> hands = new ArrayList<>(List.of("fairy_wand", "ancient_wand", "blood_willow_wand", "crystal_staff_sap", "crystal_staff_storm"));
+        step("the tools of crystal", () -> {
+            List<ItemStack> tools = new ArrayList<>();
+            for (Vein vein : Vein.values()) {
+                TOOLS.forEach(tool -> tools.add(GearSteps.stack("crystal_" + vein.id() + "_" + tool)));
+                tools.add(GearSteps.stack("crystal_" + vein.id()));
+                while (tools.size() % 11 != 0) {
+                    tools.add(ItemStack.EMPTY);
+                }
+            }
+            GAME.setScreen(new ShowcaseScreen(tools, List.of()));
+        }, after(5, () -> GAME.screen != null));
+        picture("nature_tools");
+        step("the tools in the hands", () -> {
+            GAME.setScreen(null);
+            commands("kill @e[type=!player]", SWEEP, "clear @a", "tp @a 0.5 151.3 0 0 14").run();
+            server(player -> {
+                for (Vein vein : Vein.values()) {
+                    ArmorStand stand = new ArmorStand(player.level(), 4.25 - vein.ordinal() * 1.5, 151, 5);
+                    stand.setYRot(200);
+                    stand.setShowArms(true);
+                    stand.setItemInHand(InteractionHand.MAIN_HAND, GearSteps.stack("crystal_" + vein.id() + "_sword"));
+                    stand.setItemInHand(InteractionHand.OFF_HAND, GearSteps.stack("crystal_" + vein.id() + "_pickaxe"));
+                    player.level().addFreshEntity(stand);
+                }
+            }).run();
+        }, after(15, () -> GAME.level.getEntitiesOfClass(ArmorStand.class, GAME.player.getBoundingBox().inflate(20)).size() == Vein.values().length));
+        picture("nature_tools_held");
+
+        List<String> hands = new ArrayList<>(List.of("fairy_wand", "ancient_wand", "blood_willow_wand", "crystal_staff_sap", "crystal_staff_storm",
+                "crystal_tide_sword", "crystal_storm_pickaxe"));
         for (String name : hands) {
             step("holding " + name, () -> {
                 GAME.options.hideGui = false;

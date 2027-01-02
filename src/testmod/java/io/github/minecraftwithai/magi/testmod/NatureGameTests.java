@@ -46,9 +46,11 @@ import net.minecraft.core.registries.Registries;
 import net.minecraft.gametest.framework.GameTest;
 import net.minecraft.gametest.framework.GameTestHelper;
 import net.minecraft.resources.ResourceKey;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.tags.BlockTags;
+import net.minecraft.tags.ItemTags;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.effect.MobEffect;
@@ -57,6 +59,8 @@ import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.EquipmentSlot;
+import net.minecraft.world.entity.ai.attributes.AttributeModifier;
+import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.entity.item.ItemEntity;
 import net.minecraft.world.entity.monster.Husk;
 import net.minecraft.world.inventory.TransientCraftingContainer;
@@ -313,6 +317,41 @@ public final class NatureGameTests {
         near(helper, recovers * 1.2, Modifiers.of(player).apply(Stat.RESERVE_RECOVERY, 10, Wizard.MANA), "sap");
         Combat.fight(player);
         near(helper, recovers, Modifiers.of(player).apply(Stat.RESERVE_RECOVERY, 10, Wizard.MANA), "sap in a fight");
+        helper.succeed();
+    }
+
+    @GameTest(template = "empty")
+    public static void theToolsOfEachCrystalAreCommonOnes(GameTestHelper helper) {
+        ServerPlayer player = join(helper);
+        Item none = Items.AIR;
+        Item stick = Items.STICK;
+        for (Vein vein : Vein.values()) {
+            Item gem = MagiCrystals.POLISHED.get(vein).get();
+            Map<String, ItemStack> made = Map.of("sword", make(helper, player, gem, none, none, gem, none, none, stick),
+                    "pickaxe", make(helper, player, gem, gem, gem, none, stick, none, none, stick),
+                    "axe", make(helper, player, gem, gem, none, gem, stick, none, none, stick),
+                    "shovel", make(helper, player, gem, none, none, stick, none, none, stick),
+                    "hoe", make(helper, player, gem, gem, none, none, stick, none, none, stick));
+            Map<String, Double> hits = Map.of("sword", 5.5, "pickaxe", 3.5, "axe", 8.0, "shovel", 4.0, "hoe", 0.5);
+            made.forEach((name, tool) -> {
+                equal(helper, Magi.id("crystal_" + vein.id() + "_" + name), ForgeRegistries.ITEMS.getKey(tool.getItem()), "the recipe");
+                equal(helper, 500, tool.getMaxDamage(), vein + " " + name + " lasts");
+                near(helper, hits.get(name), tool.getAttributeModifiers(EquipmentSlot.MAINHAND).get(Attributes.ATTACK_DAMAGE).stream()
+                        .mapToDouble(AttributeModifier::getAmount).sum(), vein + " " + name + " hits");
+                helper.assertTrue(tool.is(ItemTags.create(new ResourceLocation(name + "s"))), vein + " " + name + " is not one of them");
+                helper.assertTrue(tool.getItem().isValidRepairItem(tool, new ItemStack(gem)), vein + " mends its " + name);
+                helper.assertTrue(!tool.getItem().isValidRepairItem(tool, new ItemStack(Items.DIAMOND)), "a diamond does not");
+            });
+            ItemStack pickaxe = made.get("pickaxe");
+            helper.assertTrue(pickaxe.isCorrectToolForDrops(Blocks.DIAMOND_ORE.defaultBlockState()), vein + " takes diamonds");
+            helper.assertTrue(!pickaxe.isCorrectToolForDrops(Blocks.OBSIDIAN.defaultBlockState()), vein + " takes obsidian");
+            near(helper, 7, pickaxe.getDestroySpeed(Blocks.STONE.defaultBlockState()), vein + " digs");
+
+            Husk husk = helper.spawnWithNoFreeWill(EntityType.HUSK, 1, 2, 1);
+            made.get("sword").hurtEnemy(husk, player);
+            helper.assertTrue(husk.getActiveEffects().isEmpty() && !husk.isOnFire(), vein + " only cuts");
+            husk.discard();
+        }
         helper.succeed();
     }
 
