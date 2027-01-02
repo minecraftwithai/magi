@@ -1,0 +1,108 @@
+{
+  "name": "coconut_sapling",
+  "kind": "block",
+  "size": 16,
+  "seed": 0,
+  "mode": "compose",
+  "reference": null,
+  "vanilla": null,
+  "compose": {
+    "legend": {
+      "l": "#9aca48",
+      "g": "#5f9a30",
+      "G": "#3f7226",
+      "d": "#683b1a",
+      "D": "#3a5c1c",
+      "k": "#3a1f0a",
+      "K": "#4d7a24",
+      "o": "#824a20",
+      "h": "#a8663a",
+      "f": "#4f2d12",
+      "n": "#74782c",
+      "y": "#a3b83c"
+    },
+    "materials": {},
+    "layers": [
+      {
+        "shape": {
+          "type": "grid",
+          "rows": [
+            "................",
+            ".gl..........lg.",
+            "lgGg........gGgl",
+            ".lgGg.l..l.gGgl.",
+            "..lgGgg..ggGgl..",
+            ".g.lgGg..gGgl.g.",
+            "..gggGGggGGggg..",
+            "....ggGGGGgg....",
+            "......gKDg......",
+            ".......KD.......",
+            "......kKDk......",
+            "....kdnynodk....",
+            "...kdhooooofk...",
+            "...kohoodoofk...",
+            "...kdhoodoffk...",
+            "....kkffffkk...."
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "material": null,
+        "shading": "flat",
+        "mirror": "none",
+        "erase": false,
+        "part": null,
+        "face": "all",
+        "cube": null,
+        "through": false
+      }
+    ],
+    "faces": {},
+    "reference": null,
+    "model": null,
+    "version": "1.20.1"
+  },
+  "block": {
+    "placement": "auto",
+    "states": {},
+    "render": "auto",
+    "shape": "cross",
+    "upper": [],
+    "stages": [],
+    "ages": null,
+    "potted": false,
+    "icon": null
+  },
+  "particle": null,
+  "gui": null,
+  "armor": null,
+  "downscale": {
+    "method": "box",
+    "preserve_edges": true
+  },
+  "palette": {
+    "preset": null,
+    "accents": [],
+    "extract": false,
+    "max_colors": null,
+    "ramp_hue_shift": 0.08
+  },
+  "post": {
+    "tiling": "none",
+    "light_direction": "top_left",
+    "max_colors": null,
+    "outline": "none",
+    "outline_color": null,
+    "remove_orphans": false,
+    "clamp": true
+  },
+  "animation": null,
+  "compare_with": "block/jungle_sapling",
+  "in_hand": null,
+  "edits": {},
+  "target": {
+    "version": "1.20.1",
+    "loader": "forge"
+  },
+  "export": null
+}
